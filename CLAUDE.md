@@ -11,3 +11,9 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Use the existing site styles, no local formatting. New styles are fine when Sandy asks for a new layout or a bigger, different look; add them to the shared stylesheet, not inline. When you think a new style would work better somewhere, propose it to Sandy first.
 - Check the live page in the browser, not only the code.
 - When something is needed from Sandy, ask for one specific action, briefly.
+
+## Pleasant Street case (site/pleasant-street.html) — layout rules, this case only for now
+- Founder case study structure: Overview, then Context · Pipeline · Design · Outcome · Lessons. Text draft: https://claude.ai/artifact/BigG97wvxPKAqNvXhXBcA1
+- Contents at the top linking to those five sections; on narrow screens they collapse into a menu button.
+- Two columns on large screens: each part's text on one side, its visual on the other; on narrow screens the visual goes under its text.
+- New styles for this go into the shared stylesheet, not inline, scoped to this case until Sandy extends them.
