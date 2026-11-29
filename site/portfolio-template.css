@@ -1241,6 +1241,6 @@ body.portfolio-template.case-study.tint-lazy :is(img,video,iframe,.figure-panel,
 body.portfolio-template .opening-title.case-header-text:has(+ .pp-grid){display:block;padding-bottom:var(--space-8)}
 body.portfolio-template .pp-grid{columns:3 280px;column-gap:var(--card-gap);margin-top:var(--space-4)}
 body.portfolio-template .pp-grid>.figure-panel{display:block;break-inside:avoid;margin:0 0 var(--card-gap);padding:var(--space-4);border-radius:0}
-body.portfolio-template .pp-grid>.figure-panel img{display:block;width:100%;height:auto;border-radius:0}
+body.portfolio-template .pp-grid>.figure-panel :is(img,video){display:block;width:100%;height:auto;border-radius:0}
 body.portfolio-template .pp-grid>.figure-panel>.figure-caption{display:flex;flex-direction:column;gap:var(--space-1);margin-top:var(--space-3)}
 body.portfolio-template .pp-grid .pp-project{width:fit-content;font-size:var(--type-small);color:var(--accent-text);text-decoration:underline;text-underline-offset:3px}
