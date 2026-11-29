@@ -10,6 +10,7 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Publish right away: push to GitHub after each finished change. Sandy gave standing permission on 2026-11-26; do not ask her to say "publish".
 - Use the existing site styles, no local formatting. New styles are fine when Sandy asks for a new layout or a bigger, different look; add them to the shared stylesheet, not inline. When you think a new style would work better somewhere, propose it to Sandy first.
 - Check the live page in the browser, not only the code.
+- Before and after every push, look at the page at all three breakpoints (desktop, tablet, phone): nothing sticks out, everything lines up, even spacing on all sides. Never push without looking.
 - Cards and images on this site have square corners. No rounded corners, ever.
 - Follow the system already set in the stylesheets: reuse the site's own classes, tokens and patterns. Never fall back on default or generic styles.
 - When something is needed from Sandy, ask for one specific action, briefly.
@@ -17,7 +18,7 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 
 ## Pleasant Street case (site/pleasant-street.html) — layout rules, this case only for now
 - Founder case study structure: Overview, then Context · Pipeline · Design · Outcome · Lessons. Text draft: https://claude.ai/artifact/BigG97wvxPKAqNvXhXBcA1
-- Contents in the top header bar linking to those five sections; on narrow screens they collapse into a menu button.
+- The header has no contents menu: only the logo and the close cross (Sandy, 2026-11-29).
 - Everything below the header follows the BP case study template (bigoil.html): its sections, full-width text, figure panels under the text, "See more", Lessons cards. No layouts of our own.
 - New styles for this go into the shared stylesheet, not inline, scoped to this case until Sandy extends them.
 - No repetition anywhere: no caption, figure title or text inside an image may repeat the text next to it. The approved draft is the only source of case text.
