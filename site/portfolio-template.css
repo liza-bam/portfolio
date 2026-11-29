@@ -1167,7 +1167,8 @@ body.ps-page .original-study .portfolio-accordion-body{display:flow-root}
 body.ps-page .ps-row > .portfolio-evidence{float:right;width:50%;margin:0 0 var(--space-8) var(--space-8)}
 body.ps-page .ps-row.ps-row-below{display:flex;flex-direction:column;gap:var(--space-6);margin-bottom:var(--space-10)}
 body.ps-page .ps-row.ps-row-below > .portfolio-evidence{float:none;width:auto;max-width:100%;margin:0;order:1;align-self:flex-start}
-body.ps-page .ps-row.ps-row-below:has(img[src$="ps-checks.png"]) > .portfolio-evidence{max-width:760px}
+body.ps-page .ps-row.ps-row-wide > .portfolio-evidence{align-self:stretch;width:100%}
+body.ps-page .ps-row.ps-row-wide img{width:100%;height:auto}
 body.ps-page .portfolio-accordion-body :is(h3,.ps-row,details.figure-more){clear:both}
 @media(max-width:1000px){body.ps-page .ps-row{display:flex;flex-direction:column;gap:var(--space-6);margin-bottom:var(--space-8)}body.ps-page .ps-row > .portfolio-evidence{float:none;width:auto;margin:0;order:1}}
 @media(max-width:1000px){
