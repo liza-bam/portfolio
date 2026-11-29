@@ -32,6 +32,16 @@
 <div class="case-title">
 <h1 id="title">Pleasant Street</h1>
 <p class="subheader-1 project-subtitle">A free map of vacation homes that links guests directly to each host’s own website.</p>
+<p class="case-context">We set out to make it the biggest map of its kind, because guests who want to book directly with a host need one place to find them.</p>
+<div class="ps-shows">
+<p class="ps-shows-lead"><strong>What this case shows:</strong> how I designed a product that AI agents fill on their own, reliably and within a budget, and the interfaces around it.</p>
+<ul class="ps-shows-list" aria-label="Parts of this case">
+<li><a href="#pipeline">AI-agent pipeline</a></li>
+<li><a href="#checks">Checks on AI output</a></li>
+<li><a href="#console">Console for running the agents</a></li>
+<li><a href="#design">Map for guests</a></li>
+</ul>
+</div>
 <dl class="ps-facts">
 <div><dt>Result</dt><dd>140,264 homes on the live map (November 28, 2026), collected by AI agents with no hand edits.</dd></div>
 <div><dt>My role</dt><dd>Founder and Product Designer. I defined the product, designed the AI-agent pipeline that collects the listings, and designed the interface and its design system.</dd></div>
@@ -129,7 +139,7 @@
 </div>
 <figure class="figure-panel ps-visual"><figcaption class="figure-caption"><div><div class="figure-title">One area through the five pipeline steps</div><span>Who does each step (me, a script or an AI agent), what passes between them, and what each step has cost so far.</span></div></figcaption><a href="assets/pleasant-case/ps-flow.png" rel="noopener" target="_blank"><img alt="Five steps top to bottom, Plan, Search, Read, Check and Publish, with columns for Sandy, the script and AI agents, and the cost of each step on the right." loading="lazy" src="assets/pleasant-case/ps-flow.png"/></a></figure>
 </div>
-<div class="ps-row">
+<div class="ps-row" id="checks">
 <div class="ps-text">
 <p class="portfolio-reading"><strong>The 14 checks.</strong> Fourteen yes-or-no checks stand between a web page and the map. A yes moves the home on. A no sends it to a fixed outcome: back to the queue, set aside, held, or to me. Nothing goes live until it passes.</p>
 </div>
@@ -154,14 +164,14 @@
 </div>
 <div class="ps-row">
 <div class="ps-text">
-<h3>One design system for two products</h3>
+<h3 id="design-system">One design system for two products</h3>
 <p class="portfolio-reading">Pleasant Street and Lazy share one design system: the Lazy colours, Lobster and Noto Serif. Pleasant Street adds what a dense map needs: a deeper green for text on the water (4.5:1 contrast, where the brand teal reaches 2.7:1), an action red used only with white text, and a seven-step type scale.</p>
 </div>
 <figure class="figure-panel ps-visual"><figcaption class="figure-caption"><div><div class="figure-title">Pleasant Street design system</div><span>Tokens shared with Lazy, the ones Pleasant Street adds, the type scale and the core components.</span></div></figcaption><a href="assets/pleasant-case/design-system.webp" rel="noopener" target="_blank"><img alt="Pleasant Street design system: colour tokens water, ink, coral, green deep, green, action red, mint and line; Lobster and Noto Serif; a seven-step type scale; buttons, fact pills and map circles." height="2200" loading="lazy" src="assets/pleasant-case/design-system.webp" width="2880"/></a></figure>
 </div>
 <div class="ps-row">
 <div class="ps-text">
-<h3>For me: the console</h3>
+<h3 id="console">For me: the console</h3>
 <p class="portfolio-reading">Agents work out of sight, so I designed an interface to supervise them. Its first version counted areas, the unit the system stores. I read the map in homes, so I had it rebuilt in homes, and it showed at once that Florida held 48,399 homes and no tourist areas. It works by state, the way I plan. The overview shows alerts only when something needs me. Each state has one action, Continue, which runs its next work in a fixed order within a budget.</p>
 </div>
 <div class="ps-visual ps-visual-stack">
