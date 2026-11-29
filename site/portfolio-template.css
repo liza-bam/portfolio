@@ -1163,6 +1163,10 @@ body.ps-page .original-study :is(ol,ul).portfolio-reading{padding-left:1.4em;mar
 body.ps-page .original-study ol.portfolio-reading{list-style:decimal}
 body.ps-page .original-study ul.portfolio-reading{list-style:disc}
 body.ps-page .original-study :is(ol,ul).portfolio-reading > li{display:list-item;margin-bottom:var(--space-2)}
+body.ps-page .ps-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--space-8);align-items:start;margin-block:0 var(--space-10)}
+body.ps-page .ps-row > .portfolio-evidence{margin:0}
+body.ps-page .ps-row:has(> .portfolio-evidence[hidden]){grid-template-columns:minmax(0,1fr)}
+@media(max-width:1000px){body.ps-page .ps-row{grid-template-columns:minmax(0,1fr);gap:var(--space-6)}}
 @media(max-width:1000px){
   }
 @media(max-width:700px){

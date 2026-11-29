@@ -42,12 +42,14 @@
 </section>
 
 <div class="original-study case-story-full">
-
 <section class="case-story-step" id="context" aria-labelledby="context-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="context-title">Context</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<div class="ps-row"><div class="ps-text">
 <p class="portfolio-reading"><a href="https://lazy.vacations">Lazy</a> designs websites for vacation-rental hosts. We launched Pleasant Street to market it. A map this large draws interest whenever we pitch it, and it sends guests to hosts’ own websites. That traffic earns hosts’ trust and brings them to Lazy.</p>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div><span>Why Lazy built a free map. Guests find hosts’ own websites and book direct; hosts who see those guests come to Lazy for a website; every Lazy site joins the map.</span></div></figcaption><a href="assets/pleasant-case/ps-loop.png" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.png"/></a></figure></div>
+</div>
 <p class="portfolio-reading">Many independent hosts run their own websites to take bookings directly. Guests who want to book direct have no single place to find them: booking platforms keep guests on their own pages, and vacation directories list only the hosts who pay a subscription.</p>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div><span>Guests find hosts’ own websites and book direct; hosts who see those guests come to Lazy for a website; every Lazy site joins the map.</span></div></figcaption><a href="assets/pleasant-case/ps-loop.png" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.png"/></a></figure></div>
-<h3>Who it serves</h3>
+<p class="portfolio-reading"><strong>Who it serves:</strong></p>
 <ul class="portfolio-reading">
 <li><strong>Guests</strong> who want to book direct and need the facts that decide a stay: how many it sleeps, pets, children.</li>
 <li><strong>Hosts</strong> who want guests to find their own site.</li>
@@ -59,6 +61,7 @@
 
 <section class="case-story-step" id="pipeline" aria-labelledby="pipeline-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="pipeline-title">Pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <h3>The problem</h3>
+<div class="ps-row"><div class="ps-text">
 <p class="portfolio-reading">Left on their own, AI agents:</p>
 <ol class="portfolio-reading">
 <li><strong>Forget the steps and where to search:</strong> each area was searched its own way, and Sonoma came from a single source.</li>
@@ -66,27 +69,37 @@
 <li><strong>Spend unpredictably:</strong> a stuck agent kept spending and produced nothing.</li>
 <li><strong>Hide their progress:</strong> a collection of more than 5,000 California homes sat unpublished for three days, and only one session knew about it.</li>
 </ol>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problems with AI agents and the decisions that fixed them</div><span>Each problem is joined to the decision that fixed it, and each line carries the result: 391 homes published with no hand edits, and discarded photos down from 119 to 7. The trade-off stands apart: an estimated guest count is better than an empty field, but pets and children are never guessed.</span></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.png" rel="noopener" target="_blank"><img alt="Four problems on the left joined to five decisions on the right, each line labelled with its result: 391 homes with no hand edits, Hot Springs 73 of 73 homes pass, about 35 cents an area, 203 areas in one click, discarded photos 119 to 7." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.png"/></a></figure></div>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problems with AI agents and the decisions that fixed them</div><span>Left to themselves, AI agents forget steps, return data that only looks right, spend unpredictably and hide their progress. Each problem is joined to the decision that fixed it, and each line carries the result: 391 homes published with no hand edits, and discarded photos down from 119 to 7. One trade-off stands apart: an estimated guest count is better than an empty field, but pets and children are never guessed.</span></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.png" rel="noopener" target="_blank"><img alt="Four problems on the left joined to the decisions on the right, each line labelled with its result." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.png"/></a></figure></div>
+</div>
 <h3>Key decisions</h3>
+<div class="ps-row"><div class="ps-text">
 <ol class="portfolio-reading">
 <li><strong>Code runs the process; agents only judge.</strong> The first unattended run published 391 new homes for $9.49, with no hand edits.</li>
 <li><strong>Every value is quoted from its source.</strong> Hot Springs, rebuilt by these rules alone, passed 73 of 73 homes. During the audit, a small AI model reread a home in Elk, California, blind. It returned 3 bedrooms while quoting “2 Bedrooms”, probably mixing the number up with “3 Bathrooms”. The script refused the 3; the home has 2 bedrooms.</li>
 <li><strong>Every fix becomes a rule with a check.</strong> Discarded photos fell from 119 to 7.</li>
 <li><strong>Every run has a budget.</strong> A regular run costs about 35¢ an area for the AI that reads and checks pages, plus the search agent, capped at $5 an area.</li>
 <li><strong>A console of homes and states.</strong> 203 areas in 20 states, accepted in one click.</li>
-<li><strong>Estimated values for guests, bedrooms and bathrooms.</strong> They get the most probable value, because the map points to the host’s own site. Pets and children are never guessed.</li>
+<li><strong>Estimated values for guests, bedrooms and bathrooms.</strong> Guests, bedrooms and bathrooms get the most probable value, because the map points to the host’s own site. Pets and children are never guessed.</li>
 </ol>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the quote check caught an AI misreading</div><span>A home in Elk, California: the host’s page, what a small AI model read blind, the script’s check and the result.</span></div></figcaption><a href="assets/pleasant-case/ps-quote-check.png" rel="noopener" target="_blank"><img alt="Two rows from the host’s page through the AI model’s answer and the script’s check. Guests 8, quoted as 8 Guests: kept. Bedrooms 3, quoted as 2 Bedrooms: refused; the 3 probably came from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.png"/></a></figure></div>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the quote check caught an AI misreading</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.png" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.png"/></a></figure></div>
+</div>
 <h3>How it works</h3>
-<p class="portfolio-reading"><strong>The whole system.</strong> I set the order and the budget. Code runs the steps and the checks. Agents search and read.</p>
-<p class="portfolio-reading">I work from a single console that shows only what needs me: I accept areas, set the budget, decide on flagged homes and retry anything stuck. Behind it the pipeline runs on its own. It plans, an AI agent searches, scripts read and check every home, and publishing puts the homes on the live map. Every part writes to a record, so nothing happens without a trace.</p>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The Pleasant Street system</div><span>The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web.</span></div></figcaption><a href="assets/pleasant-case/ps-system.png" rel="noopener" target="_blank"><img alt="System map: Sandy and the console on the left; the runner, search agent, prepare, check and publish steps in the middle; the records they write; listing sites, hosts’ websites and the live map on the web." loading="lazy" src="assets/pleasant-case/ps-system.png"/></a></figure></div>
-<details class="figure-more" id="checks">
-<summary>See more: the 14 checks between a host’s page and the map<span aria-hidden="true">+</span></summary>
-<p class="portfolio-reading"><strong>The 14 checks.</strong> Fourteen yes-or-no checks stand between a web page and the map. A yes moves the home on. A no sends it to a fixed outcome: back to the queue, set aside, held, or to me. Nothing goes live until it passes.</p>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The 14 checks between a host’s page and the map</div><span>Each part of the pipeline with its checks, and what happens to a home, an area or a code change that fails one.</span></div></figcaption><a href="assets/pleasant-case/ps-checks.png" rel="noopener" target="_blank"><img alt="The pipeline parts in run order with their checks phrased as questions, and the outcome of each no: back to the queue, set aside, not kept, held, or to Sandy." loading="lazy" src="assets/pleasant-case/ps-checks.png"/></a></figure></div>
+<div class="ps-row"><div class="ps-text">
+<p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong> I set the order and the budget. Code runs the steps and the checks. Agents search and read.</p>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The Pleasant Street system</div><span>The whole system on one page. I work from a single console that shows only what needs me: I accept areas, set the budget, decide on flagged homes and retry anything stuck. Behind it the pipeline runs on its own. It plans, an AI agent searches, scripts read and check every home, and publishing puts the homes on the live map. Every part writes to a record, so nothing happens without a trace.</span></div></figcaption><a href="assets/pleasant-case/ps-system.png" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.png"/></a></figure></div>
+</div>
+<details class="figure-more" id="checks"><summary>See more: architecture, level 2<span aria-hidden="true">+</span></summary>
+<div class="ps-row"><div class="ps-text">
+<p class="portfolio-reading"><strong>Architecture, level 2: components and checks.</strong> Sources, agents, code and records, and where each check sends a failure.</p>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The 14 checks between a host’s page and the map</div><span>Fourteen yes-or-no checks stand between a web page and the map. A yes moves the home on. A no sends it to a fixed outcome: back to the queue, set aside, held, or to me. Nothing goes live until it passes.</span></div></figcaption><a href="assets/pleasant-case/ps-checks.png" rel="noopener" target="_blank"><img alt="The pipeline parts in run order with their checks phrased as questions, and the outcome of each no." loading="lazy" src="assets/pleasant-case/ps-checks.png"/></a></figure></div>
+</div>
 </details>
-<p class="portfolio-reading"><strong>One area, five steps.</strong></p>
+<div class="ps-row"><div class="ps-text">
+<p class="portfolio-reading"><strong>Flow, level 1: one area, five steps.</strong></p>
 <ol class="portfolio-reading">
 <li><strong>Plan.</strong> Code picks the emptiest areas within the budget.</li>
 <li><strong>Search.</strong> An agent covers every source.</li>
@@ -94,12 +107,14 @@
 <li><strong>Check.</strong> Field rules, then an audit of 10 homes.</li>
 <li><strong>Publish.</strong> Code publishes and confirms it live.</li>
 </ol>
-<p class="portfolio-reading">Scripts do most of the work; AI is called in only where judgement is needed, which keeps the cost low.</p>
-<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">One area through the five pipeline steps</div><span>Who does each step (me, a script or an AI agent), what passes between them, and what each step has cost so far.</span></div></figcaption><a href="assets/pleasant-case/ps-flow.png" rel="noopener" target="_blank"><img alt="Five steps top to bottom, Plan, Search, Read, Check and Publish, with columns for Sandy, the script and AI agents, and the cost of each step on the right." loading="lazy" src="assets/pleasant-case/ps-flow.png"/></a></figure></div>
+</div>
+<div class="portfolio-evidence" hidden><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">One area through the five pipeline steps</div><span>One area, from plan to map, top to bottom. The columns show who does each step (me, a script or an AI agent), and the right edge shows what each step has cost so far. Scripts do most of the work; AI is called in only where judgement is needed, which keeps the cost low.</span></div></figcaption><a href="assets/pleasant-case/ps-flow.png" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.png"/></a></figure></div>
+</div>
 </div></div></section>
 
 <section class="case-story-step" id="design" aria-labelledby="design-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="design-title">Design</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <h3>For guests: the map</h3>
+<div class="ps-row"><div class="ps-text">
 <p class="portfolio-reading">I chose a deliberately understated visual direction drawn from 1950s design: a script wordmark, serif type, a turquoise palette, rounded controls and illustrated houses. The map should feel like a local guide, not another booking platform.</p>
 <ul class="portfolio-reading">
 <li><strong>Clusters instead of pins.</strong> At this density, individual pins become noise. Numbered circles show how many homes are in an area.</li>
@@ -108,18 +123,24 @@
 <li><strong>Facts that can be unknown.</strong> Pets and children show as allowed, not allowed or unknown, and are never guessed.</li>
 <li><strong>Mobile.</strong> The map, search and cards adapted to a narrow screen.</li>
 </ul>
-<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The live map</div><span>Numbered circles, filters, the map and cards switch, and a card that leads to the host’s own website.</span></div></figcaption><a href="assets/current/pleasant-map.png" rel="noopener" target="_blank"><img alt="Pleasant Street map of Cape Cod with numbered circles, filters, a map and cards switch and a property card with an Open website button." height="1900" loading="lazy" src="assets/current/pleasant-map.png" width="2880"/></a></figure></div>
+</div>
+<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The live map</div></div></figcaption><a href="assets/current/pleasant-map.png" rel="noopener" target="_blank"><img alt="Pleasant Street map of Cape Cod with numbered circles, filters, a map and cards switch and a property card with an Open website button." loading="lazy" src="assets/current/pleasant-map.png" width="2880" height="1900"/></a></figure></div>
+</div>
+<div class="ps-row"><div class="ps-text">
+<p class="portfolio-reading"><strong>One design system for two products.</strong> Pleasant Street and Lazy share one design system: the Lazy colours, Lobster and Noto Serif. Pleasant Street adds what a dense map needs: a deeper green for text on the water (4.5:1 contrast, where the brand teal reaches 2.7:1), an action red used only with white text, and a seven-step type scale.</p>
+</div>
+<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Pleasant Street design system</div></div></figcaption><a href="assets/pleasant-case/design-system.webp" rel="noopener" target="_blank"><img alt="Pleasant Street design system: colour tokens, Lobster and Noto Serif, a seven-step type scale, buttons, fact pills and map circles." loading="lazy" src="assets/pleasant-case/design-system.webp" width="2880" height="2200"/></a></figure></div>
+</div>
 <h3 id="console">For me: the console</h3>
+<div class="ps-row"><div class="ps-text">
 <p class="portfolio-reading">Agents work out of sight, so I designed an interface to supervise them. Its first version counted areas, the unit the system stores. I read the map in homes, so I had it rebuilt in homes, and it showed at once that Florida held 48,399 homes and no tourist areas. It works by state, the way I plan. The overview shows alerts only when something needs me. Each state has one action, Continue, which runs its next work in a fixed order within a budget.</p>
-<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The console overview</div><span>Alerts only when something needs me, progress, spend today and the next run.</span></div></figcaption><a href="assets/pleasant-case/console-overview.webp" rel="noopener" target="_blank"><img alt="Pleasant Street console overview: a Needs you panel with three California areas, tourist areas with enough homes, spend today, and a Collect the next 4 areas button." height="1720" loading="lazy" src="assets/pleasant-case/console-overview.webp" width="2560"/></a></figure></div>
-<h3 id="design-system">One design system for two products</h3>
-<p class="portfolio-reading">Pleasant Street and Lazy share one design system: the Lazy colours, Lobster and Noto Serif. Pleasant Street adds what a dense map needs: a deeper green for text on the water (4.5:1 contrast, where the brand teal reaches 2.7:1), an action red used only with white text, and a seven-step type scale.</p>
-<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Pleasant Street design system</div><span>Tokens shared with Lazy, the ones Pleasant Street adds, the type scale and the core components.</span></div></figcaption><a href="assets/pleasant-case/design-system.webp" rel="noopener" target="_blank"><img alt="Pleasant Street design system: colour tokens water, ink, coral, green deep, green, action red, mint and line; Lobster and Noto Serif; a seven-step type scale; buttons, fact pills and map circles." height="2200" loading="lazy" src="assets/pleasant-case/design-system.webp" width="2880"/></a></figure></div>
+</div>
+<div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The console overview</div></div></figcaption><a href="assets/pleasant-case/console-overview.webp" rel="noopener" target="_blank"><img alt="Pleasant Street console overview: a Needs you panel, tourist areas with enough homes, spend today, and a Collect the next 4 areas button." loading="lazy" src="assets/pleasant-case/console-overview.webp" width="2560" height="1720"/></a></figure></div>
+</div>
 </div></div></section>
 
 <section class="case-story-step" id="outcome" aria-labelledby="outcome-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="outcome-title">Outcome</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <ul class="portfolio-reading">
-<li><strong>140,264 homes on the live map</strong> (November 28, 2026), each linking to the host’s own website.</li>
 <li><strong>California grew from 870 to 1,840 homes</strong> as the pipeline matured.</li>
 <li><strong>About one cent</strong> per page an agent reads.</li>
 </ul>
@@ -133,7 +154,6 @@
 <article class="case-lesson-card"><h3>A test set checks every change before it reaches the map</h3><p>A fix in one area broke another. Now a test set checked by eye stands between every change and the live map.</p></article>
 <article class="case-lesson-card"><h3>What I would do differently</h3><p>Build the checks, the test set and the console first, and only then scale the collection.</p></article>
 </div></section>
-
 </div>
 </main>
 <footer class="case-footer"><a class="brand-logo" href="index.html" aria-label="Home"><img src="assets/inkpromptu-logo.png" alt="" width="48" height="48"></a><ul class="case-footer-contact" role="list"><li><a href="https://www.linkedin.com/in/atayts" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a href="mailto:sandy@tayts.com" aria-label="Email sandy@tayts.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a></li><li><a href="tel:+14153173404" aria-label="Call 415-317-3404"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></li></ul></footer>
