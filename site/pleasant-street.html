@@ -66,18 +66,18 @@
 
 <section class="case-story-step" id="pipeline" aria-labelledby="pipeline-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="pipeline-title">Pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <p class="case-callout">The map only works if it is complete: hundreds of thousands of homes, each read from its host’s own site and kept current. That is too much to do by hand, so AI agents do it.</p>
-<p class="portfolio-reading">The map is built by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers what went wrong when the agents worked on their own, the decisions that fixed it, and how the system works now.</p>
-<h3>The problem</h3>
+<p class="portfolio-reading">The map is built by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers why AI agents can’t run this alone, the decisions that keep them reliable, and how the system works.</p>
+<h3>Why AI agents need a fixed process</h3>
 <div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problems with AI agents and the decisions that fixed them</div></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.webp" rel="noopener" target="_blank"><img alt="Four problems on the left joined to the decisions on the right, each line labelled with its result." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.webp"/></a></figure></div>
 <div class="ps-text">
-<p class="portfolio-reading">The first version let AI agents run the collection by themselves. Four problems followed. The diagram links each one to the decision that fixed it and the result.</p>
-<p class="portfolio-reading">Left on their own, AI agents:</p>
+<p class="portfolio-reading">The simplest plan would be to give the whole job to an AI agent. At this scale it doesn’t hold up. Left on their own, AI agents:</p>
 <ol class="portfolio-reading">
-<li><strong>Forget the steps and where to search:</strong> each area was searched its own way, and Sonoma came from a single source.</li>
+<li><strong>Forget the steps and where to search:</strong> each area gets searched its own way; Sonoma came from a single source.</li>
 <li><strong>Return data that looks right but isn’t:</strong> the review screen called Hot Springs ready, yet its 73 homes had cut-off descriptions and blank pet policies that the pages stated.</li>
 <li><strong>Spend unpredictably:</strong> a stuck agent kept spending and produced nothing.</li>
-<li><strong>Hide their progress:</strong> a collection of more than 5,000 California homes sat unpublished for three days, and only one session knew about it.</li>
+<li><strong>Hide their progress:</strong> more than 5,000 California homes sat unpublished for three days, and only one session knew about it.</li>
 </ol>
+<p class="portfolio-reading">The diagram links each risk to the decision that answers it.</p>
 </div>
 </div>
 <h3>Key decisions about the agents’ work</h3>
