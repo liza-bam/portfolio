@@ -1188,8 +1188,9 @@ body.ps-page .rc7-vis{margin:var(--space-4) 0}
 body.case-study.tint-lazy .opening{--font-body:Inter,sans-serif;--body-weight:350}
 body.case-study.tint-lazy .opening :is(.project-subtitle,.case-context,.case-facts dt,.case-facts dd,.video-open,.video-open-label strong,.video-open-label span){font-family:Inter,sans-serif}
 body.case-study.tint-lazy .opening :is(.case-context,.case-facts dd,.video-open-label span span){font-weight:350}
-body.portfolio-template.case-study.tint-lazy .opening h1#title{font-family:"Inter Tight",Inter,sans-serif!important;font-weight:600!important;font-size:var(--type-case-title)!important;line-height:1.08!important;letter-spacing:normal}
+body.portfolio-template.case-study.tint-lazy .opening h1#title{font-family:Lobster,cursive!important;font-weight:400!important;font-size:var(--type-case-title)!important;line-height:1.08!important;letter-spacing:normal}
 body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a{display:inline-flex;align-items:center;height:36px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent-dark);font:500 15px/1 Inter,sans-serif;letter-spacing:normal;text-transform:none;box-shadow:none}
 body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:first-child{background:var(--accent);color:#fff}
 body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
 body.portfolio-template.case-study.tint-lazy .opening :is(.video-open,.video-open-poster){border-radius:0}
+body.portfolio-template.case-study.tint-lazy :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link){border-radius:0!important}
