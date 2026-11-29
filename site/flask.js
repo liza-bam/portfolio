@@ -2,7 +2,7 @@
 // Afterwards the flask sprinkles confetti when hovered or clicked.
 (() => {
   const COLORS = ['#f2a035', '#82b747', '#69b8aa', '#b598be', '#87b9d4', '#e8647c', '#f4c84a', '#2c6e7e'];
-  const FLY = 600, POP = 1300, DRAIN = 600, EMPTY = 138, FULL = 30, MOUTH = [83 / 170, 40 / 170];
+  const FLY = 500, POP = 900, DRAIN = 400, EMPTY = 138, FULL = 30, MOUTH = [83 / 170, 40 / 170];
   const body = document.body, stage = document.querySelector('.profile');
   const canvas = stage.querySelector('canvas'), ctx = canvas.getContext('2d');
   const flask = stage.querySelector('.flask'), liquid = stage.querySelector('.liquid');
@@ -94,16 +94,16 @@
     intro = false;
     try { sessionStorage.setItem('flask-intro', 'done'); } catch (e) {}
     flask.classList.add('up');
-    setTimeout(() => body.classList.add('loaded'), still ? 0 : 450);
+    setTimeout(() => body.classList.add('loaded'), still ? 0 : 250);
     if (returning) { document.querySelectorAll('.card').forEach(card => card.classList.add('in', 'drawn')); return; }
-    setTimeout(() => document.querySelectorAll('.card').forEach(card => enter.observe(card)), still ? 0 : 2200);
+    setTimeout(() => document.querySelectorAll('.card').forEach(card => enter.observe(card)), still ? 0 : 700);
   }
 
   // Cards that come into view together are drawn one after another.
   const enter = new IntersectionObserver(entries => entries.filter(en => en.isIntersecting).forEach((en, i) => {
-    en.target.style.setProperty('--s', `${i * .3}s`);
+    en.target.style.setProperty('--s', `${i * .12}s`);
     en.target.classList.add('in');
-    setTimeout(() => en.target.classList.add('drawn'), (i * .3 + 2.2) * 1000);
+    setTimeout(() => en.target.classList.add('drawn'), (i * .12 + 1) * 1000);
     enter.unobserve(en.target);
   }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.work .card').forEach(card => card.insertAdjacentHTML('afterbegin',
@@ -125,8 +125,8 @@
       flask.classList.add('shown');
       setTimeout(() => {
         stage.classList.add('intro-name-visible');
-        setTimeout(play, 220);
-      }, 400);
+        setTimeout(play, 120);
+      }, 250);
     }));
   }
 

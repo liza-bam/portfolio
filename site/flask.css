@@ -46,17 +46,17 @@ body.flask-home .profile h1{position:relative;font-size:clamp(48px,8vw,88px);mar
 .ai-mark{display:inline-block;vertical-align:3px;margin-left:6px;padding:0 6px;border:1px solid var(--accent);border-radius:999px;font:600 11px/16px var(--font-body);letter-spacing:0;color:var(--accent)}
 
 /* Work cards are drawn like a blueprint: the outline traces itself, a greyscale draft appears, then the final card. */
-.work .card{position:relative;background:transparent;border-color:transparent;transition:background-color .5s ease calc(var(--s,0s) + 1.5s),border-color .4s ease calc(var(--s,0s) + 1.5s)}
+.work .card{position:relative;background:transparent;border-color:transparent;transition:background-color .4s ease calc(var(--s,0s) + .6s),border-color .3s ease calc(var(--s,0s) + .6s)}
 .work .card .outline{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.work .card .outline rect{fill:none;stroke:var(--text-primary);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s cubic-bezier(.6,0,.3,1) var(--s,0s),opacity .5s ease calc(var(--s,0s) + 1.5s)}
+.work .card .outline rect{fill:none;stroke:var(--text-primary);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .5s cubic-bezier(.6,0,.3,1) var(--s,0s),opacity .4s ease calc(var(--s,0s) + .6s)}
 .work .card .card-image{border-bottom-color:transparent;opacity:0}
-.work .card .card-body{background:linear-gradient(var(--text-primary),var(--text-primary)) no-repeat 0 0/0 1px;transition:background-size .5s ease calc(var(--s,0s) + .45s)}
+.work .card .card-body{background:linear-gradient(var(--text-primary),var(--text-primary)) no-repeat 0 0/0 1px;transition:background-size .4s ease calc(var(--s,0s) + .2s)}
 .work .card .card-body>*{opacity:0}
 .work .card.in{background:var(--surface);border-color:var(--rule)}
 .work .card.in .outline rect{stroke-dashoffset:0;opacity:0}
 .work .card.in .card-body{background-size:100% 1px}
-.work .card.in .card-image{animation:draft-image 1.3s ease calc(var(--s,0s) + .6s) both}
-.work .card.in .card-body>*{animation:draft-text 1.3s ease calc(var(--s,0s) + .7s) both}
+.work .card.in .card-image{animation:draft-image .7s ease calc(var(--s,0s) + .15s) both}
+.work .card.in .card-body>*{animation:draft-text .7s ease calc(var(--s,0s) + .2s) both}
 @keyframes draft-image{0%{opacity:0;filter:grayscale(1) contrast(.7) brightness(1.2)}35%,60%{opacity:.55;filter:grayscale(1) contrast(.7) brightness(1.2)}100%{opacity:1;filter:none}}
 @keyframes draft-text{0%{opacity:0}35%,60%{opacity:.4}100%{opacity:1}}
 
@@ -90,8 +90,8 @@ body.flask-home .profile h1{position:relative;font-size:clamp(48px,8vw,88px);mar
 /* Load sequence: the flask fills and pops in the middle of the screen, rises, then name, copy, pills, cards. */
 .seq{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .loaded .seq{opacity:1;transform:none}
-.loaded .seq-3{transition-delay:1.3s}
-.loaded .seq-4{transition-delay:1.8s}
+.loaded .seq-3{transition-delay:.6s}
+.loaded .seq-4{transition-delay:.9s}
 .flask.intro{opacity:1;transform:translateY(var(--rise,0)) scale(.65)}
 .flask.intro.shown{opacity:1;transform:translateY(var(--rise,0)) scale(1);transition:opacity .12s ease,transform .4s cubic-bezier(.3,1.7,.5,1)}
 .flask.intro.up{transform:none;transition:transform .7s cubic-bezier(.5,0,.2,1)}
