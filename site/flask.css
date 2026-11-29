@@ -90,8 +90,8 @@ body.flask-home .profile h1{position:relative;font-size:clamp(48px,8vw,88px);mar
 /* Load sequence: the flask fills and pops in the middle of the screen, rises, then name, copy, pills, cards. */
 .seq{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .loaded .seq{opacity:1;transform:none}
-.loaded .seq-3{transition-delay:.6s}
-.loaded .seq-4{transition-delay:.9s}
+.loaded .seq-3{transition-delay:0s}
+.loaded .seq-4{transition-delay:0s}
 .flask.intro{opacity:1;transform:translateY(var(--rise,0)) scale(.65)}
 .flask.intro.shown{opacity:1;transform:translateY(var(--rise,0)) scale(1);transition:opacity .12s ease,transform .4s cubic-bezier(.3,1.7,.5,1)}
 .flask.intro.up{transform:none;transition:transform .7s cubic-bezier(.5,0,.2,1)}

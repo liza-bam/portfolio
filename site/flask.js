@@ -94,9 +94,9 @@
     intro = false;
     try { sessionStorage.setItem('flask-intro', 'done'); } catch (e) {}
     flask.classList.add('up');
-    setTimeout(() => body.classList.add('loaded'), still ? 0 : 250);
+    body.classList.add('loaded');
     if (returning) { document.querySelectorAll('.card').forEach(card => card.classList.add('in', 'drawn')); return; }
-    setTimeout(() => document.querySelectorAll('.card').forEach(card => enter.observe(card)), still ? 0 : 700);
+    setTimeout(() => document.querySelectorAll('.card').forEach(card => enter.observe(card)), 0);
   }
 
   // Cards that come into view together are drawn one after another.
@@ -119,14 +119,14 @@
     // The intro always starts at the top of the page, even on reload.
     history.scrollRestoration = 'manual';
     scrollTo(0, 0);
-    const r = flask.getBoundingClientRect();
-    stage.style.setProperty('--rise', `${innerHeight / 2 - (r.top + r.height / 2)}px`);
+    // The flask appears in place, bursts at once, and the page appears with it: no waiting.
     requestAnimationFrame(() => requestAnimationFrame(() => {
       flask.classList.add('shown');
-      setTimeout(() => {
-        stage.classList.add('intro-name-visible');
-        setTimeout(play, 120);
-      }, 250);
+      stage.classList.add('intro-name-visible');
+      size(); seed(); dots = dots.filter(p => p.stay);
+      liquid.setAttribute('y', FULL);
+      burst(46); start = null; phase = 'settle'; run();
+      rise();
     }));
   }
 
