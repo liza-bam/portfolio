@@ -116,8 +116,8 @@ body:not(.loaded) .reveal{visibility:hidden}
 @media(prefers-reduced-motion:reduce){.seq,.flask.intro{opacity:1;transform:none;transition:none}}
 
 /* Pills share one width so the row reads evenly. */
-.flask-home .filters{gap:8px}.flask-home .filters button{min-width:120px;text-align:center;padding-inline:10px}
-@media(max-width:600px){.flask-home .filters button{min-width:0;flex:0 0 calc((100% - 16px)/3)}}
+.flask-home .filters{gap:8px;flex-wrap:wrap}.flask-home .filters button{min-width:120px;text-align:center;padding-inline:10px;white-space:nowrap}
+@media(max-width:600px){.flask-home .filters button{min-width:0;flex:0 0 auto;padding-inline:16px}}
 
 /* Hover: cards stay put and answer with colour and size. */
 .work .card.drawn{transition:transform .2s ease,box-shadow .2s ease,border-color .15s ease}
