@@ -1234,6 +1234,7 @@ body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a
 body.portfolio-template.case-study.tint-lazy .opening :is(.video-open,.video-open-poster){border-radius:0}
 body.portfolio-template.case-study.tint-lazy :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 /* Pretty Pictures gallery (pretty-pictures.html): pictures at their own proportions in columns, square corners. */
+body.portfolio-template .opening-title.case-header-text:has(+ .pp-grid){display:block;padding-bottom:var(--space-8)}
 body.portfolio-template .pp-grid{columns:3 280px;column-gap:var(--card-gap);margin-top:var(--space-4)}
 body.portfolio-template .pp-grid>.figure-panel{display:block;break-inside:avoid;margin:0 0 var(--card-gap);padding:var(--space-4);border-radius:0}
 body.portfolio-template .pp-grid>.figure-panel img{display:block;width:100%;height:auto;border-radius:0}
