@@ -24,3 +24,4 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Every section and every diagram opens with a short lead: what it is and why it is here, so the case reads as one story. Professional portfolio tone, no jargon, no headline style.
 - Diagrams are exported from Claude Design (the canvas export), never screenshots. Large diagrams run full width under their text; a short text with its diagram may sit in two columns on large screens only.
 - Short lists of results use the template's result cards (rc7), not a lone bullet list.
+- Key statements (a challenge, a serious conclusion) use the callout style `p.case-callout`: large text with an accent line on the left.

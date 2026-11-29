@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Abel&amp;family=Inter+Tight:wght@500;600;700&amp;family=Inter:ital,wght@0,300..700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="bigoil.css?v=20261123-btn" rel="stylesheet"/><link href="bigoil-opening.css?v=20261125-type" rel="stylesheet"/>
-<link href="case-study-template.css?v=20261125-type" rel="stylesheet"/><link href="portfolio-template.css?v=20261129-sum" rel="stylesheet"/>
+<link href="case-study-template.css?v=20261125-type" rel="stylesheet"/><link href="portfolio-template.css?v=20261129-call" rel="stylesheet"/>
 <link href="cs-drama.css?v=20261125-head" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet"/><link href="assets/lazy/lazy-tokens.css?v=20261117-lz-3" rel="stylesheet"/><link href="assets/lazy/lazy-components.css?v=20261117-lz-3" rel="stylesheet"/><link rel="stylesheet" href="case-results.css?v=20261125-gal7">
 <script src="case-reading.js?v=4" defer></script>
 <script src="pleasant-case.js?v=1" defer></script>
@@ -57,23 +57,15 @@
 <section class="case-story-step" id="context" aria-labelledby="context-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="context-title">Context</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <div class="ps-row"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div></div></figcaption><a href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.webp"/></a></figure></div>
 <div class="ps-text">
-<p class="portfolio-reading">I run <a href="https://lazy.vacations">Lazy</a>, a business that helps vacation-rental hosts get direct bookings. To make our offer more valuable, we needed traffic of our own.</p>
-<p class="portfolio-reading">Pleasant Street is a free aggregator that gathers independent hosts from across the US in one place. Its size is what makes it valuable: the more homes it holds, the more useful it is to guests, and the more guests it attracts, the more hosts want to work with us.</p>
+<p class="portfolio-reading">I run <a href="https://lazy.vacations">Lazy</a>, a no-code website builder for vacation-rental hosts. Pleasant Street is our marketing strategy: a source of traffic we own.</p>
+<p class="portfolio-reading">Many hosts take bookings on their own websites, but guests rarely find them: booking platforms don’t link to hosts’ sites, and directories list only hosts who pay. Pleasant Street puts these sites on one free map. The more homes it holds, the more guests use it, and the more guests it sends to hosts, the more hosts come to Lazy.</p>
 <p class="portfolio-reading">The diagram shows that cycle from start to finish.</p>
 </div>
 </div>
-<p class="portfolio-reading">Many independent hosts run their own websites to take bookings directly. Guests who want to book direct have no single place to find them: booking platforms keep guests on their own pages, and vacation directories list only the hosts who pay a subscription.</p>
-<p class="portfolio-reading"><strong>Who it serves:</strong></p>
-<ul class="portfolio-reading">
-<li><strong>Guests</strong> who want to book direct and need the facts that decide a stay: how many it sleeps, pets, children.</li>
-<li><strong>Hosts</strong> who want guests to find their own site.</li>
-<li><strong>Me, as the operator,</strong> who runs the agents and their budget.</li>
-</ul>
-<p class="portfolio-reading"><strong>Scope:</strong> the US only: a market I know, no translation, and legal rules I understand. No prices: nightly prices change all the time, and keeping them current would cost more than they are worth. Guests see the price on the host’s own site, so the pipeline stopped paying agents to collect it.</p>
-<p class="portfolio-reading"><strong>The challenge:</strong> the map is only useful if it is complete. That means hundreds of thousands of homes, each read from its host’s own site and kept current. No team could do it by hand, so the collection had to be done by AI agents, and done reliably.</p>
 </div></div></section>
 
 <section class="case-story-step" id="pipeline" aria-labelledby="pipeline-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="pipeline-title">Pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="case-callout">The map only works if it is complete: hundreds of thousands of homes, each read from its host’s own site and kept current. That is too much to do by hand, so AI agents do it.</p>
 <p class="portfolio-reading">The map is built by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers what went wrong when the agents worked on their own, the decisions that fixed it, and how the system works now.</p>
 <h3>The problem</h3>
 <div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problems with AI agents and the decisions that fixed them</div></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.webp" rel="noopener" target="_blank"><img alt="Four problems on the left joined to the decisions on the right, each line labelled with its result." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.webp"/></a></figure></div>
