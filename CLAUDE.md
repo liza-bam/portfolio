@@ -15,6 +15,6 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 
 ## Pleasant Street case (site/pleasant-street.html) — layout rules, this case only for now
 - Founder case study structure: Overview, then Context · Pipeline · Design · Outcome · Lessons. Text draft: https://claude.ai/artifact/BigG97wvxPKAqNvXhXBcA1
-- Contents at the top linking to those five sections; on narrow screens they collapse into a menu button.
-- Two columns on large screens: each part's text on one side, its visual on the other; on narrow screens the visual goes under its text.
+- Contents in the top header bar linking to those five sections; on narrow screens they collapse into a menu button.
+- Everything below the header follows the BP case study template (bigoil.html): its sections, full-width text, figure panels under the text, "See more", Lessons cards. No layouts of our own.
 - New styles for this go into the shared stylesheet, not inline, scoped to this case until Sandy extends them.
