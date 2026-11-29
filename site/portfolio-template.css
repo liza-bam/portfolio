@@ -1178,6 +1178,7 @@ body.portfolio-template.case-study.ps-page .original-study p.case-callout{max-wi
 body.ps-page .original-study .case-story-heading{--case-story-h2-size:48px}
 @media(max-width:700px){body.ps-page .original-study .case-story-heading{--case-story-h2-size:40px}}
 body.ps-page .original-study .case-story-heading h2{color:var(--accent)}
+body.ps-page{--figure-title-font:500 18px/1.5 var(--font-body)}
 body.ps-page .ps-strengths .rc7-card{grid-column:span 3}
 @media(max-width:1000px){body.ps-page .ps-strengths .rc7-card{grid-column:span 6}}
 @media(max-width:700px){body.ps-page .ps-strengths .rc7-card{grid-column:1/-1}}
