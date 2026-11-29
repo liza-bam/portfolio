@@ -46,6 +46,7 @@
 <div class="ps-row"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div></div></figcaption><a href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><a href="https://lazy.vacations">Lazy</a> designs websites for vacation-rental hosts. We launched Pleasant Street to market it. A map this large draws interest whenever we pitch it, and it sends guests to hosts’ own websites. That traffic earns hosts’ trust and brings them to Lazy.</p>
+<p class="portfolio-reading">The diagram shows that cycle from start to finish.</p>
 </div>
 </div>
 <p class="portfolio-reading">Many independent hosts run their own websites to take bookings directly. Guests who want to book direct have no single place to find them: booking platforms keep guests on their own pages, and vacation directories list only the hosts who pay a subscription.</p>
@@ -60,9 +61,11 @@
 </div></div></section>
 
 <section class="case-story-step" id="pipeline" aria-labelledby="pipeline-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="pipeline-title">Pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="portfolio-reading">The map is built by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers what went wrong when the agents worked on their own, the decisions that fixed it, and how the system works now.</p>
 <h3>The problem</h3>
 <div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problems with AI agents and the decisions that fixed them</div></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.webp" rel="noopener" target="_blank"><img alt="Four problems on the left joined to the decisions on the right, each line labelled with its result." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.webp"/></a></figure></div>
 <div class="ps-text">
+<p class="portfolio-reading">The first version let AI agents run the collection by themselves. Four problems followed. The diagram links each one to the decision that fixed it and the result.</p>
 <p class="portfolio-reading">Left on their own, AI agents:</p>
 <ol class="portfolio-reading">
 <li><strong>Forget the steps and where to search:</strong> each area was searched its own way, and Sonoma came from a single source.</li>
@@ -72,7 +75,8 @@
 </ol>
 </div>
 </div>
-<h3>Key decisions</h3>
+<h3>Key decisions about the agents’ work</h3>
+<p class="portfolio-reading">Six decisions changed how the agents work, each one made in response to the problems above. The diagram follows one real home through the second of them, the quote check.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the quote check caught an AI misreading</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div>
 <div class="ps-text">
 <ol class="portfolio-reading">
@@ -85,7 +89,8 @@
 </ol>
 </div>
 </div>
-<h3>How it works</h3>
+<h3>How the pipeline works</h3>
+<p class="portfolio-reading">Two views of the same system. The architecture shows its parts, where its data is kept and where each check sits. The flow shows the order in which one area moves through it, and what each step costs.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The Pleasant Street system</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong> I set the order and the budget. Code runs the steps and the checks. Agents search and read.</p>

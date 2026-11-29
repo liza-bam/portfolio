@@ -18,3 +18,7 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Contents in the top header bar linking to those five sections; on narrow screens they collapse into a menu button.
 - Everything below the header follows the BP case study template (bigoil.html): its sections, full-width text, figure panels under the text, "See more", Lessons cards. No layouts of our own.
 - New styles for this go into the shared stylesheet, not inline, scoped to this case until Sandy extends them.
+- No repetition anywhere: no caption, figure title or text inside an image may repeat the text next to it. The approved draft is the only source of case text.
+- Every section and every diagram opens with a short lead: what it is and why it is here, so the case reads as one story. Professional portfolio tone, no jargon, no headline style.
+- Diagrams are exported from Claude Design (the canvas export), never screenshots. Large diagrams run full width under their text; a short text with its diagram may sit in two columns on large screens only.
+- Short lists of results use the template's result cards (rc7), not a lone bullet list.
