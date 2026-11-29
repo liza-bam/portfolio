@@ -1174,7 +1174,7 @@ body.ps-page .rc7-card{grid-column:span 4}
 @media(min-width:1001px){body.ps-page .ps-row.ps-row-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8);align-items:start;margin-bottom:var(--space-10)}body.ps-page .ps-row.ps-row-two > .portfolio-evidence{float:none;width:auto;margin:0;grid-column:2;grid-row:1}body.ps-page .ps-row.ps-row-two > .ps-text{grid-column:1;grid-row:1}}
 body.ps-page .rc7-vis{margin:var(--space-4) 0}
 body.ps-page .ps-strengths{margin:0}
-body.portfolio-template.case-study.ps-page .original-study p.case-callout{max-width:60ch;margin:0 0 var(--space-8);padding:var(--space-1) 0 var(--space-1) var(--space-6);border-left:4px solid var(--accent);font:500 var(--type-case-subtitle)/1.5 var(--font-body);color:var(--accent-dark)}
+body.portfolio-template.case-study.ps-page .original-study p.case-callout{max-width:60ch;margin:0 0 var(--space-8);padding:var(--space-1) 0 var(--space-1) var(--space-6);border-left:4px solid var(--accent);font:500 var(--type-body)/1.6 var(--font-body);color:var(--accent-dark)}
 body.ps-page .original-study .case-story-heading{--case-story-h2-size:48px}
 @media(max-width:700px){body.ps-page .original-study .case-story-heading{--case-story-h2-size:40px}}
 body.ps-page .original-study .case-story-heading h2{color:var(--accent)}
