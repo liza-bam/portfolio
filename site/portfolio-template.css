@@ -1163,10 +1163,13 @@ body.ps-page .original-study :is(ol,ul).portfolio-reading{padding-left:1.4em;mar
 body.ps-page .original-study ol.portfolio-reading{list-style:decimal}
 body.ps-page .original-study ul.portfolio-reading{list-style:disc}
 body.ps-page .original-study :is(ol,ul).portfolio-reading > li{display:list-item;margin-bottom:var(--space-2)}
-body.ps-page .ps-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--space-8);align-items:start;margin-block:0 var(--space-10)}
-body.ps-page .ps-row > .portfolio-evidence{margin:0}
-body.ps-page .ps-row:has(> .portfolio-evidence[hidden]){grid-template-columns:minmax(0,1fr)}
-@media(max-width:1000px){body.ps-page .ps-row{grid-template-columns:minmax(0,1fr);gap:var(--space-6)}}
+body.ps-page .original-study .portfolio-accordion-body{display:flow-root}
+body.ps-page .ps-row > .portfolio-evidence{float:right;width:50%;margin:0 0 var(--space-8) var(--space-8)}
+body.ps-page .ps-row.ps-row-below{display:flex;flex-direction:column;gap:var(--space-6);margin-bottom:var(--space-10)}
+body.ps-page .ps-row.ps-row-below > .portfolio-evidence{float:none;width:auto;max-width:100%;margin:0;order:1;align-self:flex-start}
+body.ps-page .ps-row.ps-row-below:has(img[src$="ps-checks.png"]) > .portfolio-evidence{max-width:760px}
+body.ps-page .portfolio-accordion-body :is(h3,.ps-row,details.figure-more){clear:both}
+@media(max-width:1000px){body.ps-page .ps-row{display:flex;flex-direction:column;gap:var(--space-6);margin-bottom:var(--space-8)}body.ps-page .ps-row > .portfolio-evidence{float:none;width:auto;margin:0;order:1}}
 @media(max-width:1000px){
   }
 @media(max-width:700px){
