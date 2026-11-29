@@ -68,8 +68,6 @@
 <p class="case-callout">The map only works if it is complete: hundreds of thousands of homes, each read from its host’s own site and kept current. That is too much to do by hand, so AI agents do it.</p>
 <p class="portfolio-reading">The map is built by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers why AI agents can’t run this alone, the decisions that keep them reliable, and how the system works.</p>
 <h3>Why AI agents need a fixed process</h3>
-<div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks of AI agents and the decisions that answer them</div></div></figcaption><a href="assets/pleasant-case/ps-problems-decisions.webp" rel="noopener" target="_blank"><img alt="Four risks on the left joined to the decisions on the right, each line labelled with its result." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.webp"/></a></figure></div>
-<div class="ps-text">
 <p class="portfolio-reading">The simplest plan would be to give the whole job to an AI agent. At this scale it doesn’t hold up. Left on their own, AI agents:</p>
 <ol class="portfolio-reading">
 <li><strong>Forget the steps and where to search:</strong> each area gets searched its own way; Sonoma came from a single source.</li>
@@ -77,23 +75,22 @@
 <li><strong>Spend unpredictably:</strong> a stuck agent kept spending and produced nothing.</li>
 <li><strong>Hide their progress:</strong> more than 5,000 California homes sat unpublished for three days, and only one session knew about it.</li>
 </ol>
-<p class="portfolio-reading">The diagram links each risk to the decision that answers it.</p>
-</div>
-</div>
 <h3>Key decisions</h3>
-<p class="portfolio-reading">Six decisions keep the agents reliable. The diagram follows one real home through the second of them, the quote check.</p>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Quote check on a home in Elk, California</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div>
+<p class="portfolio-reading">Six decisions keep the agents reliable.</p>
+<div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks of AI agents and the decisions that answer them</div></div></figcaption><a href="assets/pleasant-case/ps-decisions.webp" rel="noopener" target="_blank"><img alt="Four challenges on the left joined to the decisions on the right, each line labelled with its result; a trade-off card below." loading="lazy" src="assets/pleasant-case/ps-decisions.webp"/></a></figure></div>
 <div class="ps-text">
 <ol class="portfolio-reading">
-<li><strong>Code runs the process; agents only judge.</strong> The first unattended run published 391 new homes for $9.49, with no hand edits.</li>
-<li><strong>Every value is quoted from its source.</strong> Hot Springs, rebuilt by these rules alone, passed 73 of 73 homes. During the audit, a small AI model reread a home in Elk, California, blind. It returned 3 bedrooms while quoting “2 Bedrooms”, probably mixing the number up with “3 Bathrooms”. The script refused the 3; the home has 2 bedrooms.</li>
-<li><strong>Every fix becomes a rule with a check.</strong> Discarded photos fell from 119 to 7.</li>
-<li><strong>Every run has a budget.</strong> A regular run costs about 35¢ an area for the AI that reads and checks pages, plus the search agent, capped at $5 an area.</li>
-<li><strong>A console of homes and states.</strong> 203 areas in 20 states, accepted in one click.</li>
-<li><strong>Estimated values when the page is silent.</strong> When a host’s page does not state guests, bedrooms or bathrooms, they get the most probable value, marked as estimated, because the map points to the host’s own site. Pets and children are never guessed.</li>
+<li>Code fixes the steps, their order and the sources; an agent is called only to search or to read a page.</li>
+<li>A mistake found once becomes a rule, and every page after it is checked for that mistake.</li>
+<li>A script compares every value with the words it was quoted from and refuses any value the quote doesn’t support.</li>
+<li>Each area gets a spending limit before it starts, so a stuck agent stops there.</li>
+<li>Homes and states sit in one console, so the progress of every run is visible.</li>
+<li>When a page is silent, guests, bedrooms and bathrooms get the most probable value, marked as estimated. Pets and children are never guessed.</li>
 </ol>
 </div>
 </div>
+<p class="portfolio-reading">The next diagram follows one real home through the quote check.</p>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Quote check on a home in Elk, California</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div></div>
 <h3>How the pipeline works</h3>
 <p class="portfolio-reading">Two views of the same system. The architecture shows its parts, where its data is kept and where each check sits. The flow shows the order in which one area moves through it, and what each step costs.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Parts of the system and what passes between them</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
