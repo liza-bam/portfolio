@@ -1179,7 +1179,7 @@ body.ps-page .rc7-vis{margin:var(--space-4) 0}
   }
 @media(max-width:700px){
   body.portfolio-template.case-study.ps-page .masthead > .portfolio-section-nav.ps-contents{grid-column:2;grid-row:1;justify-self:end;display:block}
-  body.ps-page .ps-contents-toggle{display:inline-flex;align-items:center;min-height:40px;padding:0 var(--space-4);border:1px solid var(--border-subtle);border-radius:5px;background:#fff;color:var(--text-primary);font:500 var(--type-small)/1.4 var(--font-body);cursor:pointer}
+  body.ps-page .ps-contents-toggle{display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;background:none;color:var(--text-primary);cursor:pointer}
   body.ps-page .ps-contents ul{display:none;position:absolute;z-index:20;right:0;top:calc(100% + var(--space-2));min-width:200px;flex-direction:column;padding:var(--space-2);border:1px solid var(--border-subtle);border-radius:5px;background:#fff}
   body.ps-page .ps-contents.is-open ul{display:flex}
 }
