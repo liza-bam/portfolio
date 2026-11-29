@@ -1197,4 +1197,4 @@ body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a
 body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:first-child{background:var(--accent);color:#fff}
 body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
 body.portfolio-template.case-study.tint-lazy .opening :is(.video-open,.video-open-poster){border-radius:0}
-body.portfolio-template.case-study.tint-lazy :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link){border-radius:0!important}
+body.portfolio-template.case-study.tint-lazy :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}

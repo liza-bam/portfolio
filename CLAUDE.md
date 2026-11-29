@@ -10,6 +10,8 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Publish right away: push to GitHub after each finished change. Sandy gave standing permission on 2026-11-26; do not ask her to say "publish".
 - Use the existing site styles, no local formatting. New styles are fine when Sandy asks for a new layout or a bigger, different look; add them to the shared stylesheet, not inline. When you think a new style would work better somewhere, propose it to Sandy first.
 - Check the live page in the browser, not only the code.
+- Cards and images on this site have square corners. No rounded corners, ever.
+- Follow the system already set in the stylesheets: reuse the site's own classes, tokens and patterns. Never fall back on default or generic styles.
 - When something is needed from Sandy, ask for one specific action, briefly.
 - Titles, headings and captions (site, case drafts, diagrams, anything for this portfolio): plain and descriptive, written for a serious portfolio of a senior specialist. A title says what the section or picture shows. Never a slogan, a catchy phrase, wordplay or a newspaper-style headline (no "One value, one quote", "Probable beats empty", "The loop that makes the map pay"). Check every title you write against this rule before it goes anywhere.
 
