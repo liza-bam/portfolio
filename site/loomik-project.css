@@ -99,3 +99,8 @@ h1 {
   color: var(--muted);
   font-size: .875rem;
 }
+
+.project-study { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px) clamp(24px, 4vw, 56px); padding-bottom: clamp(36px, 6vw, 64px); }
+.project-study h2 { margin: 0 0 .4rem; color: var(--accent); font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em; }
+.project-study p { margin: 0; max-width: 60ch; color: var(--ink); }
+@media (max-width: 760px) { .project-study { grid-template-columns: minmax(0, 1fr); } }
