@@ -1173,6 +1173,8 @@ body.tint-lazy .lzs-col:nth-child(4) .lzs-chip{background:#e5ecee}
 .ps-case .ps-row-text .ps-text{max-width:760px}
 .ps-case .ps-text h3{margin-top:0}
 .ps-case .ps-visual{margin:0}
+.ps-case .ps-row:has(> .ps-visual[hidden]){grid-template-columns:minmax(0,1fr)}
+.ps-case .ps-row:has(> .ps-visual[hidden]) .ps-text{max-width:760px}
 .ps-case .ps-visual img{display:block;width:100%;height:auto}
 .ps-case .ps-visual-stack{display:grid;gap:var(--space-6)}
 @media(max-width:1000px){
