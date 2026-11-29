@@ -1171,8 +1171,6 @@ body.ps-page .ps-row.ps-row-wide > .portfolio-evidence{align-self:stretch;width:
 body.ps-page .ps-row.ps-row-wide img{width:100%;height:auto}
 body.ps-page .portfolio-accordion-body :is(h3,.ps-row,details.figure-more){clear:both}
 body.ps-page .rc7-card{grid-column:span 4}
-body.portfolio-template.ps-page h1#title{font-size:clamp(40px,5.8vw,84px)!important;line-height:1.05;white-space:nowrap}
-@media(max-width:900px){body.portfolio-template.ps-page h1#title{font-size:min(72px,14vw)!important}}
 @media(min-width:1001px){body.ps-page .ps-row.ps-row-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8);align-items:start;margin-bottom:var(--space-10)}body.ps-page .ps-row.ps-row-two > .portfolio-evidence{float:none;width:auto;margin:0;grid-column:2;grid-row:1}body.ps-page .ps-row.ps-row-two > .ps-text{grid-column:1;grid-row:1}}
 body.ps-page .rc7-vis{margin:var(--space-4) 0}
 @media(max-width:700px){body.ps-page .rc7-card{grid-column:1/-1}}
@@ -1185,3 +1183,13 @@ body.ps-page .rc7-vis{margin:var(--space-4) 0}
   body.ps-page .ps-contents ul{display:none;position:absolute;z-index:20;right:0;top:calc(100% + var(--space-2));min-width:200px;flex-direction:column;padding:var(--space-2);border:1px solid var(--border-subtle);border-radius:5px;background:#fff}
   body.ps-page .ps-contents.is-open ul{display:flex}
 }
+
+/* Lazy and Pleasant Street openings: the Rancourt case look, in Lazy colours */
+body.case-study.tint-lazy .opening{--font-body:Inter,sans-serif;--body-weight:350}
+body.case-study.tint-lazy .opening :is(.project-subtitle,.case-context,.case-facts dt,.case-facts dd,.video-open,.video-open-label strong,.video-open-label span){font-family:Inter,sans-serif}
+body.case-study.tint-lazy .opening :is(.case-context,.case-facts dd,.video-open-label span span){font-weight:350}
+body.portfolio-template.case-study.tint-lazy .opening h1#title{font-family:"Inter Tight",Inter,sans-serif!important;font-weight:600!important;font-size:var(--type-case-title)!important;line-height:1.08!important;letter-spacing:normal}
+body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a{display:inline-flex;align-items:center;height:36px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent-dark);font:500 15px/1 Inter,sans-serif;letter-spacing:normal;text-transform:none;box-shadow:none}
+body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:first-child{background:var(--accent);color:#fff}
+body.portfolio-template.case-study.tint-lazy .opening .case-header .case-links a:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+body.portfolio-template.case-study.tint-lazy .opening :is(.video-open,.video-open-poster){border-radius:0}
