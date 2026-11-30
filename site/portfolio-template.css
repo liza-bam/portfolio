@@ -1254,3 +1254,4 @@ body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-lin
 body.portfolio-template.case-study.tint-diagrams :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 body.portfolio-template.tint-diagrams .portfolio-evidence-grid .figure-artwork-fit{height:auto;max-height:none;width:100%;object-fit:contain}
 body.portfolio-template.case-study.tint-diagrams .original-study .ps-strengths .ps-vis{justify-content:flex-start}
+body.portfolio-template.case-study.tint-diagrams .opening .video-open-poster{aspect-ratio:auto;height:auto;object-fit:contain}
