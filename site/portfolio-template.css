@@ -1245,3 +1245,12 @@ body.portfolio-template .pp-grid>.figure-panel{display:block;break-inside:avoid;
 body.portfolio-template .pp-grid>.figure-panel :is(img,video){display:block;width:100%;height:auto;border-radius:0}
 body.portfolio-template .pp-grid>.figure-panel>.figure-caption{display:flex;flex-direction:column;gap:var(--space-1);margin-top:var(--space-3)}
 body.portfolio-template .pp-grid .pp-project{width:fit-content;font-size:var(--type-small);color:var(--accent-text);text-decoration:underline;text-underline-offset:3px}
+
+/* Diagram maker case: the Diagrams design system's blue-grey, with the Pleasant Street case layout */
+body.case-study.tint-diagrams{--sheet:#f4f7fb;--canvas:#e3eaf4;--dot:#b7c6dc;--accent:#07498f;--accent-text:#07498f;--accent-dark:#053a72;--accent-tint:#e6eef8;--border-subtle:#c9d5e5;--rule:#bccbdf;--band:#ebf0f7;--lagoon:#4a7fd0;--teal:#3baa5c;--ribbon-gold:#ffe45c;--flamingo:#e5483b;--mint-line:#c9d5e5}
+body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-links a{display:inline-flex;align-items:center;height:36px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent-dark);font:500 15px/1 Inter,sans-serif;letter-spacing:normal;text-transform:none;box-shadow:none}
+body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-links a:first-child{background:var(--accent);color:#fff}
+body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-links a:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+body.portfolio-template.case-study.tint-diagrams :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
+body.portfolio-template.tint-diagrams .portfolio-evidence-grid .figure-artwork-fit{height:auto;max-height:none;width:100%;object-fit:contain}
+body.portfolio-template.case-study.tint-diagrams .original-study .ps-strengths .ps-vis{justify-content:flex-start}

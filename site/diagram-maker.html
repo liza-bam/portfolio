@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Diagram maker: a Claude skill for explanatory diagrams · Sandy Tayts</title>
+<meta content="A Claude skill that draws explanatory diagrams in my style and learns from my corrections. I designed the style, the design system behind it and the way the skill learns." name="description"/>
+<link href="https://sandy.tayts.com/diagram-maker.html" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Sandy Tayts" property="og:site_name"/>
+<meta content="Diagram maker: a Claude skill for explanatory diagrams" property="og:title"/>
+<meta content="A Claude skill that draws explanatory diagrams in my style and learns from my corrections. I designed the style, the design system behind it and the way the skill learns." property="og:description"/>
+<meta content="https://sandy.tayts.com/diagram-maker.html" property="og:url"/>
+<meta content="https://sandy.tayts.com/assets/covers/diagram-maker.webp" property="og:image"/>
+<meta content="A swimlane diagram with people, AI agents, systems and notification icons" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Abel&amp;family=Inter+Tight:wght@500;600;700&amp;family=Inter:ital,wght@0,300..700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="bigoil.css?v=20261123-btn" rel="stylesheet"/><link href="bigoil-opening.css?v=20261125-type" rel="stylesheet"/>
+<link href="case-study-template.css?v=20261125-type" rel="stylesheet"/><link href="portfolio-template.css?v=20261129-dm2" rel="stylesheet"/>
+<link href="cs-drama.css?v=20261125-head" rel="stylesheet"/><link rel="stylesheet" href="case-results.css?v=20261125-gal7">
+<script src="case-reading.js?v=4" defer></script>
+</head>
+<body class="portfolio-template case-study tint-diagrams ps-page">
+<a class="skip" href="#main">Skip to case study</a>
+<header class="masthead shell"><a aria-label="Inkpromptu home" class="name brand-logo" href="index.html"><img alt="Inkpromptu" height="48" src="assets/inkpromptu-logo.png" width="48"/></a><a aria-label="Close case study" class="back" href="index.html"><svg aria-hidden="true" fill="none" height="20" viewbox="0 0 20 20" width="20"><path d="M3 3L17 17M17 3L3 17" stroke="currentColor" stroke-width="1.5"></path></svg></a></header>
+<main id="main" class="ps-case">
+<section aria-labelledby="title" class="opening shell">
+<div class="opening-title case-header has-links">
+<div class="case-title">
+<h1 id="title">Diagram maker</h1>
+<p class="subheader-1 project-subtitle">A Claude skill that draws explanatory diagrams in my style and learns from my corrections. I designed the style, the design system behind it and the way the skill learns.</p>
+</div>
+<div class="case-media">
+<a aria-label="Open the diagram maker skill on GitHub" class="video-open" href="https://github.com/liza-bam/clause-skills/tree/main/diagram-maker" rel="noopener" target="_blank"><img alt="A swimlane diagram drawn with the skill: people above, systems and AI agents below, an arrow for every message and notification icons on the way" class="video-open-poster" height="2100" src="assets/dh/dh26-bad-update-2026.webp" width="2380"/><span class="video-open-label"><strong>Get the skill</strong><span>github.com/liza-bam/clause-skills</span></span></a>
+<nav aria-label="Open the work" class="case-links"><a href="https://github.com/liza-bam/clause-skills/tree/main/diagram-maker" rel="noopener" target="_blank">Get the skill</a><a href="#how">How it works</a><a href="#diagrams">Diagrams</a></nav>
+</div>
+</div>
+</section>
+
+<div class="original-study case-story-full">
+<section class="case-story-step case-summary" aria-label="Summary">
+<div class="rc7 rc7-four case-result-metrics ps-strengths" role="group" aria-label="What the skill does">
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">44</span><span class="ps-big-label">rules learned from my corrections</span></div><h4>Every correction becomes a rule</h4><p>The skill improves from use: nothing I correct has to be corrected twice.</p></div>
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">73</span><span class="ps-big-label">pictures in one hand&#8209;drawn style</span></div><h4>Pictures, not boxes</h4><p>People, AI agents, things and signals, so every actor is recognisable at a glance.</p></div>
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">9</span><span class="ps-big-label">kinds of diagrams</span></div><h4>One set of parts</h4><p>Service blueprints, flows, system maps, problem-to-decision maps and more, all built from the same components.</p></div>
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">Free</span><span class="ps-big-label">on GitHub, for Claude and Claude Code</span></div><h4>A public skill</h4><p>Anyone can install it, with the pictures, the components and the lessons so far.</p></div>
+</div>
+</section>
+
+<section class="case-story-step" id="context" aria-labelledby="context-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="context-title">Context</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="portfolio-reading">I design services and systems, and my case studies explain them with diagrams: service blueprints, flows, architecture. Since 2019 I have drawn them one way: people above, systems below, an arrow for every message with the message written on it, and a picture for everyone in the story.</p>
+<p class="portfolio-reading">My Digital Hub and Pleasant Street case studies needed many such diagrams. Standard diagram kits are clean but made of plain boxes, and redrawing each diagram by hand doesn't scale.</p>
+<p class="case-callout">I wanted a diagram agent that draws only diagrams, but draws them well, in my style, and gets better each time I correct it.</p>
+</div></div></section>
+
+<section class="case-story-step" id="how" aria-labelledby="how-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="how-title">How it works</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="portfolio-reading">The diagram maker has three parts: a design system that holds the look, a skill that holds the way of working, and a log of lessons that grows with every correction.</p>
+<h3>Design system</h3>
+<p class="portfolio-reading">I built the Diagrams design system in Claude Design: colour, type and spacing tokens; eleven components, from cards for people, systems and AI agents to arrows, labels on the line, choices, notification icons, the legend and the caption; and 73 pictures. I set the style on one diagram, the swimlane story at the top of this page, in which a laptop update breaks an app, AI agents find and fix the cause, and the engineer approves once. Other kinds of diagrams grew from there.</p>
+<h3>The skill</h3>
+<p class="portfolio-reading">The skill is the way of working. For every diagram, it:</p>
+<ol class="portfolio-reading">
+<li><strong>Reads the design system and every lesson so far,</strong> so a correction made once is never needed again.</li>
+<li><strong>Takes every fact from its source.</strong> For a system, it writes an inventory from the code before drawing: three drafts drawn from memory each had wrong parts.</li>
+<li><strong>Chooses the layout from the reader’s question:</strong> who did what over time, what happens next, what connects to what, or why each decision was made.</li>
+<li><strong>Builds every card, arrow and label as a separate element,</strong> so I can move any of them by hand, and rereads the file before each change to keep my edits.</li>
+<li><strong>Does exactly what I ask and nothing else.</strong> If something doesn’t fit, it says so and asks.</li>
+<li><strong>Checks the result as a picture</strong> against a checklist before handing it over.</li>
+</ol>
+<h3>Lessons</h3>
+<p class="portfolio-reading">When I correct a diagram, the skill fixes it and writes the correction down as a rule with its reason. When I approve one, it becomes the reference for its kind. Four of the rules, with the problem each one fixed:</p>
+</div></div>
+<div class="case-lesson-grid">
+<article class="case-lesson-card"><h3>Draw what reaches the person and what comes back</h3><p>An arrow of checked homes to me, with nothing coming back, suggested an approval step that doesn’t exist.</p></article>
+<article class="case-lesson-card"><h3>Turn a wide flow top to bottom</h3><p>A left-to-right flow 4,168 px wide was too wide to read. With steps as rows and actors as columns, it reads in one look.</p></article>
+<article class="case-lesson-card"><h3>Copy button labels from the real screen</h3><p>Two console buttons drawn from memory didn’t exist as drawn.</p></article>
+<article class="case-lesson-card"><h3>Keep labels above frames and arrows</h3><p>Labels I moved by hand kept sliding under the arrows, so frames are now drawn as shapes and labels go last.</p></article>
+</div>
+</section>
+
+<section class="case-story-step" id="diagrams" aria-labelledby="diagrams-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="diagrams-title">Diagrams</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="portfolio-reading">The skill drew the diagrams in my Pleasant Street case study. Here are four of them, each a different kind.</p>
+<div class="portfolio-evidence portfolio-evidence-grid cols-2"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">System map</div></div></figcaption><a class="portfolio-evidence-link" href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img class="figure-artwork-fit" alt="Pleasant Street at a glance: the person and the console on the left, the pipeline steps in one column, the records each step writes and the web sources on the right." loading="lazy" src="assets/pleasant-case/ps-system.webp" width="2400" height="1522"/></a></figure><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Flow, top to bottom</div></div></figcaption><a class="portfolio-evidence-link" href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img class="figure-artwork-fit" alt="Five pipeline steps as rows, with columns for the person, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp" width="2400" height="1801"/></a></figure><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Problem to decision</div></div></figcaption><a class="portfolio-evidence-link" href="assets/pleasant-case/ps-problems-decisions.webp" rel="noopener" target="_blank"><img class="figure-artwork-fit" alt="Problems with AI agents on the left joined to the decisions on the right, each line labelled with what the decision achieved." loading="lazy" src="assets/pleasant-case/ps-problems-decisions.webp" width="2400" height="1678"/></a></figure><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Loop</div></div></figcaption><a class="portfolio-evidence-link" href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img class="figure-artwork-fit" alt="A loop of four cards: the map, a guest, the host’s own website and Lazy, joined by labelled arrows." loading="lazy" src="assets/pleasant-case/ps-loop.webp" width="2400" height="1688"/></a></figure></div>
+</div></div></section>
+
+<section class="case-story-step" id="outcome" aria-labelledby="outcome-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="outcome-title">Outcome</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
+<p class="portfolio-reading">The skill is public in my Claude skills repository on GitHub. Anyone can install it in Claude or Claude Code and draw in this style, and each correction they make adds a rule to their own copy.</p>
+<p class="portfolio-reading"><a href="https://github.com/liza-bam/clause-skills/tree/main/diagram-maker" rel="noopener" target="_blank">Diagram maker on GitHub</a></p>
+</div></div></section>
+</div>
+</main>
+<footer class="case-footer"><a class="brand-logo" href="index.html" aria-label="Home"><img src="assets/inkpromptu-logo.png" alt="" width="48" height="48"></a><ul class="case-footer-contact" role="list"><li><a href="https://www.linkedin.com/in/atayts" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a href="mailto:sandy@tayts.com" aria-label="Email sandy@tayts.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a></li><li><a href="tel:+14153173404" aria-label="Call 415-317-3404"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></li></ul></footer>
+<script defer="" src="rancourt.js?v=20261123-view"></script><script defer="" src="portfolio-overviews.js?v=20261123-view"></script>
+<script defer="" src="brand-flask.js?v=20261118-b1"></script><!-- Elfsight AI Chatbot | Portfolio chat -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-df9a75b7-ad06-44a6-84df-c454e26442c2" data-elfsight-app-lazy></div>
+</body>
+</html>
