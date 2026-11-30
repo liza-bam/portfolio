@@ -812,6 +812,7 @@ body.portfolio-template .case-photo{flex:none;width:96px;height:96px;border-radi
 /* A button under a page title, such as Download my resume on About. */
 body.portfolio-template .case-title-action{display:inline-flex;align-items:center;margin-top:var(--space-3,12px);text-decoration:none}
 body.portfolio-template .case-header-text .case-did{grid-area:did}
+body.portfolio-template.about-page .opening-title.case-header.case-header-text{grid-template-areas:"title" "intro"}
 
 /* Timeline: years on the left, a teal rail, cards with trust links on the right. */
 body.portfolio-template .original-study .tl{--tl-when:168px;--tl-rail:40px;position:relative;list-style:none;margin:0;padding:var(--space-4) 0 var(--space-8)}
