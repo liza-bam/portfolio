@@ -1253,5 +1253,10 @@ body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-lin
 body.portfolio-template.case-study.tint-diagrams .opening .case-header .case-links a:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
 body.portfolio-template.case-study.tint-diagrams :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 body.portfolio-template.tint-diagrams .portfolio-evidence-grid .figure-artwork-fit{height:auto;max-height:none;width:100%;object-fit:contain}
-body.portfolio-template.case-study.tint-diagrams .original-study .ps-strengths .ps-vis{justify-content:flex-start}
 body.portfolio-template.case-study.tint-diagrams .opening .video-open-poster{aspect-ratio:auto;height:auto;object-fit:contain}
+body.portfolio-template.case-study.tint-diagrams .original-study .ps-strengths .ps-vis{height:auto;min-height:176px;justify-content:space-between;gap:var(--space-4)}
+body.portfolio-template.case-study.tint-diagrams .dm-head{display:flex;flex-direction:column;gap:var(--space-2)}
+body.portfolio-template.case-study.tint-diagrams .dm-rule{margin:0;padding:8px 10px;background:#fff;border:1.5px solid #333638;font:600 14px/1.3 var(--font-body);color:#333638}
+body.portfolio-template.case-study.tint-diagrams .dm-rule span{display:block;font:400 12px/1.3 var(--font-body);color:#5f6468}
+body.portfolio-template.case-study.tint-diagrams .dm-icons{display:flex;flex-wrap:wrap;gap:8px}
+body.portfolio-template.case-study.tint-diagrams .dm-icons img{width:28px;height:28px;object-fit:contain}
