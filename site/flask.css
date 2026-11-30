@@ -61,8 +61,8 @@ body.flask-home .profile h1{position:relative;font-size:clamp(48px,8vw,88px);mar
 @keyframes draft-text{0%{opacity:0}35%,60%{opacity:.4}100%{opacity:1}}
 
 /* Experimental projects: generous photographic prints with quiet white borders. */
-.flask-home #lab{position:relative;left:50%;transform:translateX(-50%);width:min(1800px,calc(100vw - 96px));scroll-margin-top:96px}
-.cards.lab{grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;padding:20px 20px 36px;align-items:stretch}
+.flask-home #lab{scroll-margin-top:96px}
+.cards.lab{padding:20px 0 36px;align-items:stretch}
 .lab .card{position:relative;border:1px solid var(--rule);padding:14px 14px 0;background:#fff;box-shadow:0 4px 12px rgba(34,54,64,.09);transition:rotate .25s ease,scale .25s ease}
 .lab .card:nth-child(4n+1){rotate:-1.5deg}
 .lab .card:nth-child(4n+2){rotate:1deg}
@@ -75,8 +75,7 @@ body.flask-home .profile h1{position:relative;font-size:clamp(48px,8vw,88px);mar
 .lab .card{opacity:0}
 .lab .card.in{animation:lab-drop .7s cubic-bezier(.3,1.4,.5,1) var(--s,0s) both}
 @keyframes lab-drop{0%{opacity:0;transform:translateY(-50px) rotate(-4deg)}100%{opacity:1;transform:none}}
-@media(max-width:1859px){.cards.lab{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1120px;margin-inline:auto;gap:40px}}
-@media(max-width:780px){.flask-home #lab{width:calc(100vw - 40px)}.cards.lab{grid-template-columns:1fr;max-width:500px;gap:32px;padding:16px 8px 28px}.lab .card{padding:12px 12px 0}.lab .card .card-body{padding:18px 4px 22px}}
+@media(max-width:600px){.cards.lab{max-width:500px;margin-inline:auto;padding:16px 8px 28px}.lab .card{padding:12px 12px 0}.lab .card .card-body{padding:18px 4px 22px}}
 /* A simple section heading lets the project artwork carry the personality. */
 .group h2.section-title{margin:0 0 32px;padding:0;font:600 clamp(28px,4vw,38px)/1.2 "Grandstander",var(--font-heading);letter-spacing:0;color:var(--text-primary);text-align:center;text-wrap:balance}
 @media(max-width:600px){.group h2.section-title{margin-bottom:24px}}
