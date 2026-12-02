@@ -18,6 +18,18 @@
     "image": "https://sandy.tayts.com/assets/og/portfolio-20261121.jpg"
   },
   {
+    "project": "portfolio",
+    "path": "pretty-pictures.html",
+    "url": "https://sandy.tayts.com/pretty-pictures.html",
+    "image": "https://sandy.tayts.com/assets/og/portfolio-20261121.jpg"
+  },
+  {
+    "project": "portfolio",
+    "path": "privacy.html",
+    "url": "https://sandy.tayts.com/privacy.html",
+    "image": "https://sandy.tayts.com/assets/og/portfolio-20261121.jpg"
+  },
+  {
     "project": "rancourt",
     "path": "rancourt-store/blogs/our-story/celebrating-250-years-of-america-with-our-commemorative-boat-shoe/index.html",
     "url": "https://sandy.tayts.com/rancourt-store/blogs/our-story/celebrating-250-years-of-america-with-our-commemorative-boat-shoe/",
@@ -750,9 +762,21 @@
     "image": "https://sandy.tayts.com/assets/og/loomik-20261121.jpg"
   },
   {
+    "project": "loomik",
+    "path": "loomik-case.html",
+    "url": "https://sandy.tayts.com/loomik-case.html",
+    "image": "https://sandy.tayts.com/assets/og/loomik-20261121.jpg"
+  },
+  {
     "project": "sarabesh",
     "path": "sarabesh/index.html",
     "url": "https://sandy.tayts.com/sarabesh/",
+    "image": "https://sandy.tayts.com/assets/og/sarabesh-20261121.jpg"
+  },
+  {
+    "project": "sarabesh",
+    "path": "sarabesh-case.html",
+    "url": "https://sandy.tayts.com/sarabesh-case.html",
     "image": "https://sandy.tayts.com/assets/og/sarabesh-20261121.jpg"
   },
   {
@@ -970,5 +994,11 @@
     "path": "frey/shop/index.html",
     "url": "https://sandy.tayts.com/frey/shop/",
     "image": "https://sandy.tayts.com/assets/og/frey-20261121.jpg"
+  },
+  {
+    "project": "pleasant-street",
+    "path": "pleasant-street.html",
+    "url": "https://sandy.tayts.com/pleasant-street.html",
+    "image": "https://sandy.tayts.com/assets/og/pleasant-street-20261130.jpg"
   }
 ]

@@ -10,7 +10,7 @@ class Metadata(HTMLParser):
  def __init__(self):super().__init__();self.title='';self.in_title=False;self.description=''
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
-  if tag=='title':self.in_title=True
+  if tag=='title' and not self.title:self.in_title=True  # first <title> only; inline SVG titles are not the page title
   if tag=='meta' and a.get('name')=='description':self.description=a.get('content','')
  def handle_endtag(self,tag):
   if tag=='title':self.in_title=False

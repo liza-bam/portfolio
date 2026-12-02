@@ -5,7 +5,8 @@ const root=path.resolve(__dirname,'..'),config=JSON.parse(fs.readFileSync(path.j
 const origin=process.env.PORTFOLIO_PREVIEW_ORIGIN||'http://localhost:8766';
 const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 (async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const page=await browser.newPage({viewport:{width:1200,height:630},deviceScaleFactor:1});
-for(const item of config.projects){
+const only=process.argv.slice(2);
+for(const item of config.projects.filter(p=>!only.length||only.includes(p.slug))){
  const home=item.slug==='portfolio',brass=['sarabesh','dwellers'].includes(item.slug),mint=item.slug==='frey';
  const art=home?'<div class="montage">'+['assets/covers/rancourt.webp','assets/covers/digital-hub.webp','assets/covers/sarabesh.webp','dwellers/assets/dwellers-cover.png'].map(a=>'<img src="'+origin+'/'+a+'">').join('')+'</div>':'<img class="art" src="'+origin+'/'+item.art+'">';
  const html='<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Inter+Tight:wght@500;600&display=swap"><style>'+ 

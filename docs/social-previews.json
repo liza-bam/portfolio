@@ -9,7 +9,9 @@
       "pages": [
         "index.html",
         "about.html",
-        "contact.html"
+        "contact.html",
+        "privacy.html",
+        "pretty-pictures.html"
       ],
       "image": "assets/og/portfolio-20261121.jpg"
     },
@@ -54,6 +56,16 @@
         "lazy.html"
       ],
       "image": "assets/og/lazy-20261121.jpg"
+    },
+    {
+      "slug": "pleasant-street",
+      "title": "Pleasant Street",
+      "summary": "A friendly map of independent rentals, filled by agents.",
+      "art": "assets/covers/pleasant-street-map.webp",
+      "pages": [
+        "pleasant-street.html"
+      ],
+      "image": "assets/og/pleasant-street-20261130.jpg"
     },
     {
       "slug": "looped-in",
@@ -114,7 +126,8 @@
       "art": "assets/covers/loomik.webp",
       "pages": [
         "loomik/**/index.html",
-        "loomik-classic/**/index.html"
+        "loomik-classic/**/index.html",
+        "loomik-case.html"
       ],
       "image": "assets/og/loomik-20261121.jpg"
     },
@@ -124,7 +137,8 @@
       "summary": "The Last Electrician · Explore a city of brass and clockwork.",
       "art": "assets/covers/sarabesh.webp",
       "pages": [
-        "sarabesh/index.html"
+        "sarabesh/index.html",
+        "sarabesh-case.html"
       ],
       "image": "assets/og/sarabesh-20261121.jpg"
     },
