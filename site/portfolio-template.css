@@ -584,6 +584,7 @@ body.portfolio-template .case-header .video-open{aspect-ratio:auto;display:grid;
 .video-open-poster{position:static;display:block;width:100%;aspect-ratio:16/9;object-fit:cover;filter:none;border-bottom:1px solid var(--rule)}
 /* Video previews: when a narrow screen crops a poster, keep its left side, where the poster text is */
 .video-open-poster{object-position:left center}
+body.portfolio-template .case-header > .case-media > .case-picture{display:block;width:100%;height:auto;border:1px solid var(--rule)}
 .video-open-poster[src*="li-story-poster"]{object-position:center}
 .video-open::after{content:none}
 .video-open-label{position:static;display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-3) var(--space-3) var(--space-4)}
