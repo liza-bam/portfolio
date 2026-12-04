@@ -1,0 +1,67 @@
+/* Pages rebuilt for the IES tour: styled after the captured IES screens. */
+.b-page{padding:24px 32px 64px;color:#393a3d;font-size:14px;overflow:auto;height:100%;box-sizing:border-box}
+.b-note{display:flex;gap:12px;align-items:flex-start;background:#fff8e1;border:1px solid #f2d77c;border-radius:8px;padding:10px 14px;margin:0 0 20px;font-size:13px;line-height:1.45;color:#5c4a00}
+.b-note b{white-space:nowrap}
+.b-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 0 20px}
+.b-head h1{font-size:28px;font-weight:500;margin:0;color:#393a3d}
+.b-head-right{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.b-link{color:#0077c5;text-decoration:none;font-size:15px;cursor:pointer}
+.b-btn{display:inline-flex;align-items:center;height:36px;padding:0 18px;border:2px solid #1a3e6f;border-radius:4px;color:#1a3e6f;background:#fff;font-weight:600;font-size:15px}
+.b-btn.primary{background:#1a3e6f;color:#fff}
+.b-chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 24px}
+.b-chips span.lbl{font-size:16px;font-weight:600;margin-right:6px}
+.b-chip{border:1px solid #d5dee3;border-radius:9999px;padding:6px 14px;color:#205ea3;background:#fff}
+.b-tabs{display:inline-flex;margin:0 0 16px}
+.b-tabs span{height:36px;display:inline-flex;align-items:center;padding:0 22px;border:2px solid #6b6c72;margin-left:-2px;font-weight:600;font-size:15px;color:#393a3d}
+.b-tabs span:first-child{background:#6b6c72;color:#fff;border-radius:4px 0 0 4px;margin-left:0}
+.b-tabs span:last-child{border-radius:0 4px 4px 0}
+.b-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+.b-grid.solo{grid-template-columns:minmax(0,1fr)}
+.b-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:0 0 24px}
+.b-card{border:1px solid #d4d7dc;border-radius:8px;background:#fff;padding:14px 16px}
+.b-card .t{font-size:14px;color:#6b6c72;margin-bottom:6px}
+.b-card .v{font-size:24px;font-weight:500;color:#393a3d}
+.b-card .s{font-size:13px;color:#6b6c72;margin-top:4px}
+.b-card .l{margin-top:10px}
+.b-money{display:flex;border:1px solid #d4d7dc;border-radius:8px;overflow:hidden;margin:0 0 24px;background:#fff}
+.b-money div{flex:1;padding:12px 16px;border-right:1px solid #e3e5e8}
+.b-money div:last-child{border-right:0}
+.b-money .v{font-size:20px;font-weight:500}
+.b-money .t{font-size:13px;color:#6b6c72;margin-top:2px}
+.b-money i{display:block;height:6px;border-radius:3px;margin-top:10px}
+.b-box{border:1px solid #d4d7dc;border-radius:8px;background:#fff;margin:0 0 24px}
+.b-box h3{font-size:16px;font-weight:600;margin:0;padding:14px 16px;border-bottom:1px solid #e3e5e8}
+.b-tools{display:flex;gap:10px;align-items:center;padding:12px 16px;border-bottom:1px solid #e3e5e8;flex-wrap:wrap}
+.b-input{height:34px;border:1px solid #8d9096;border-radius:4px;padding:0 10px;display:inline-flex;align-items:center;color:#8d9096;min-width:200px}
+.b-select{height:34px;border:1px solid #8d9096;border-radius:4px;padding:0 30px 0 10px;display:inline-flex;align-items:center;color:#393a3d;position:relative}
+.b-select:after{content:"";position:absolute;right:11px;top:12px;width:6px;height:6px;border-right:2px solid #393a3d;border-bottom:2px solid #393a3d;transform:rotate(45deg)}
+table.b-table{width:100%;border-collapse:collapse}
+.b-table th{text-align:left;font-weight:600;padding:10px 12px;background:#f4f5f8;border-bottom:1px solid #d4d7dc;white-space:nowrap}
+.b-table td{padding:12px;border-bottom:1px solid #e3e5e8;vertical-align:top}
+.b-table td.a{color:#0077c5;white-space:nowrap}
+.b-table tr:last-child td{border-bottom:0}
+.b-pill{display:inline-block;white-space:nowrap;border-radius:9999px;padding:2px 10px;font-size:12px;font-weight:600;background:#eceef1;color:#393a3d}
+.b-pill.red{background:#fde8e8;color:#a8211e}.b-pill.green{background:#e3f4ea;color:#1b6b3a}.b-pill.blue{background:#e5f0fa;color:#1a3e6f}.b-pill.amber{background:#fff3d6;color:#7a5200}
+.b-ai{border:2px solid transparent;border-radius:10px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#3b82f6,#22c55e) border-box;padding:16px;margin:0 0 16px}
+.b-ai .h{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px;margin-bottom:8px}
+.b-ai .h i{width:28px;height:28px;border-radius:50%;background:#1a3e6f;flex:none}
+.b-side{border:1px solid #d4d7dc;border-radius:8px;padding:16px;background:#fff;margin:0 0 16px}
+.b-side .h{font-weight:600;font-size:15px;margin-bottom:8px}
+.b-side ul,.b-ai ul{margin:0;padding-left:18px;line-height:1.6}
+.b-side p,.b-ai p{margin:0 0 6px;line-height:1.5}
+.b-steps{display:flex;gap:0;margin:0 0 24px}
+.b-steps span{flex:1;padding:10px 12px;border-top:4px solid #d4d7dc;color:#6b6c72;font-size:13px}
+.b-steps span.on{border-top-color:#2ca01c;color:#393a3d;font-weight:600}
+.b-form{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px 20px;padding:16px}
+.b-form label{display:block;font-size:13px;color:#6b6c72;margin-bottom:4px}
+.b-form .f{height:34px;border:1px solid #8d9096;border-radius:4px;padding:0 10px;display:flex;align-items:center}
+.b-bar{display:flex;align-items:flex-end;gap:14px;height:160px;padding:16px;border-bottom:1px solid #e3e5e8}
+.b-bar div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;font-size:12px;color:#6b6c72;height:100%}
+.b-bar i{display:block;width:60%;background:#2ca01c;border-radius:3px 3px 0 0}
+.b-bar i.o{background:#0077c5}
+.b-check li{list-style:none;margin:0 0 8px;padding-left:4px}
+.b-check li:before{content:"";display:inline-block;width:14px;height:14px;border:2px solid #8d9096;border-radius:50%;margin:0 10px -3px -22px}
+.b-check li.done:before{background:#2ca01c;border-color:#2ca01c}
+.b-switch{display:inline-block;width:34px;height:18px;border-radius:9px;background:#2ca01c;vertical-align:middle;position:relative;margin-right:8px}
+.b-switch:after{content:"";position:absolute;right:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff}
+.b-switch.off{background:#8d9096}.b-switch.off:after{right:auto;left:2px}
