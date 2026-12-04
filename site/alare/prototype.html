@@ -1,0 +1,656 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alarè prototype</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&display=swap"><style>/* Layout shared by wireframes and prototype. Breakpoints are container widths of #site. */
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, select, input, textarea { font: inherit; color: inherit; }
+#bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 16px; background: #fff; border-bottom: 1px solid #c9ccd0; font: 15px system-ui, sans-serif; color: #222; }
+#bar span { color: #5f6468; } #bar .grp { display: flex; gap: 6px; align-items: center; }
+#bar button { min-height: 32px; padding: 4px 12px; border: 1px solid #c9ccd0; background: #fff; border-radius: 6px; cursor: pointer; }
+#bar button[aria-pressed=true] { background: #07498f; border-color: #07498f; color: #fff; }
+#stage { padding: 24px 16px 48px; overflow-x: auto; }
+#site { container: site / inline-size; margin: 0 auto; position: relative; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.app { position: relative; min-height: 820px; display: flex; flex-direction: column; }
+.top { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 12px 20px; position: sticky; top: 0; z-index: 8; }
+.top .tabs { display: flex; gap: 4px; order: 3; width: 100%; overflow-x: auto; }
+.top .tabs button { min-height: 40px; padding: 6px 14px; background: none; border: 0; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+.top .ask { flex: 1; } .top .ask input { width: 100%; min-height: 40px; padding: 6px 14px; }
+.me { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.work { flex: 1; display: grid; gap: 20px; padding: 20px; align-content: start; }
+.pane { min-width: 0; }
+.list, .moves { display: none; } .app[data-pane=list] .list, .app[data-pane=moves] .moves { display: block; }
+.app[data-pane=list] .brief, .app[data-pane=moves] .brief { display: none; }
+.panes { position: sticky; bottom: 0; display: flex; } .panes button { flex: 1; min-height: 52px; border: 0; background: none; cursor: pointer; }
+@container site (min-width: 768px) {
+  .top .tabs { order: 0; width: auto; } .panes { display: none; }
+  .work { grid-template-columns: 260px minmax(0, 1fr); }
+  .no-list .work { grid-template-columns: minmax(0, 1fr); }
+  .list, .moves, .app .brief { display: block !important; }
+  .moves { grid-column: 2; } .no-list .moves { grid-column: 1; }
+}
+@container site (min-width: 1200px) {
+  .work { grid-template-columns: 280px minmax(0, 1fr) 320px; }
+  .no-list .work { grid-template-columns: minmax(0, 1fr) 320px; }
+  .moves { grid-column: auto; } .no-list .moves { grid-column: auto; }
+  .list, .moves { position: sticky; top: 0; align-self: start; }
+}
+.brief > * + * { margin-top: 20px; }
+.card { overflow-x: auto; }
+.two { display: grid; gap: 20px; } .two > * { margin: 0 !important; }
+@container site (min-width: 1200px) { .two { grid-template-columns: 1fr 1fr; } }
+.items, .moves-list, .signals, .rank, .bars, .sell, .opened, .tiles, .steps { list-style: none; margin: 0; padding: 0; }
+.items { display: grid; gap: 8px; }
+.item { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; text-align: left; padding: 12px; cursor: pointer; }
+.iname { font-weight: 600; } .spark { grid-column: 1 / -1; display: block; height: 28px; }
+.moves-list { display: grid; gap: 12px; } .move p { margin: 4px 0 10px; }
+.signals { display: grid; gap: 8px; } .signals li { display: flex; gap: 10px; align-items: center; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.chart { display: block; margin: 0; } .chart svg { width: 100%; height: 200px; display: block; overflow: visible; }
+.chart polyline { fill: none; vector-effect: non-scaling-stroke; stroke-width: 2.5; stroke-linejoin: round; } .chart .plan { stroke-dasharray: 6 5; }
+.chart figcaption { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; }
+div.ph.chart { height: 200px; display: grid; place-items: center; text-align: center; padding: 16px; }
+.tbl { width: 100%; border-collapse: collapse; } .tbl th, .tbl td { text-align: left; padding: 8px 6px; }
+.rank li { display: grid; grid-template-columns: 1.4fr 1fr auto auto; gap: 12px; align-items: center; padding: 8px 0; }
+.rank .spark { grid-column: auto; }
+.bars li { display: grid; grid-template-columns: 1.3fr 1fr auto; gap: 10px; align-items: center; padding: 6px 0; }
+.bar { height: 12px; border-radius: 6px; position: relative; } .bar::after { content: ''; position: absolute; inset: 0; width: var(--w); border-radius: inherit; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0; } .facts dd { margin: 2px 0 0; font-weight: 600; }
+.dochead { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.comment { padding: 12px 0; } .comment p { margin: 6px 0; } .comment label { margin-right: 12px; }
+.tiles { display: grid; gap: 16px; } @container site (min-width: 768px) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+.steps { display: flex; gap: 8px; } .steps li { padding: 4px 12px; border-radius: 99px; }
+.board { display: grid; gap: 16px; } @container site (min-width: 768px) { .board { grid-template-columns: repeat(3, 1fr); } }
+.col .mini { margin-top: 10px; }
+.big { margin: 0 0 8px; }
+.scrim { position: absolute; inset: 0; z-index: 9; } .modal { position: absolute; z-index: 10; top: 80px; left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 32px)); padding: 24px; }
+.modal label { display: block; margin: 12px 0; } .modal input, .modal textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; }
+.modal .check { display: flex; gap: 8px; align-items: center; margin: 8px 0; } .modal .check input { width: auto; display: inline; margin: 0; }
+.ph { display: inline-block; height: .9em; vertical-align: middle; border-radius: 4px; }
+p.ph.text { display: block; height: 3.2em; } p.ph.short { width: 60%; height: 1.4em; }
+.btn { min-height: 40px; padding: 6px 16px; cursor: pointer; }
+.chip { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: .8em; white-space: nowrap; }
+/* added: alerts, cash lanes, threads, plan, contacts */
+.grow1 { flex: 1; } .signals .btn { min-height: 32px; padding: 0 12px; }
+.bell { min-height: 40px; padding: 0 12px; display: inline-flex; gap: 8px; align-items: center; cursor: pointer; border-radius: 999px; }
+.count { min-width: 22px; height: 22px; border-radius: 11px; display: inline-grid; place-items: center; font-size: 13px; font-weight: 700; }
+.brief h3, .modal h3 { font-size: 15px; margin: 16px 0 8px; }
+.lanes { list-style: none; margin: 0; padding: 0; }
+.lanes li { display: grid; grid-template-columns: 1.2fr 2.4fr auto auto; gap: 12px; align-items: center; padding: 6px 0; }
+@container site (max-width: 767px) { .lanes li { grid-template-columns: 1fr auto; } .lanechart { grid-column: 1 / -1; order: 3; } }
+.lanechart svg { display: block; width: 100%; height: 36px; overflow: visible; }
+.lanechart polyline, .bal polyline { fill: none; vector-effect: non-scaling-stroke; stroke-width: 2.5; }
+polyline.proj { stroke-dasharray: 5 4; } line.zero { vector-effect: non-scaling-stroke; stroke-width: 1.5; stroke-dasharray: 2 3; }
+.num { font-weight: 600; text-align: right; }
+.whatif { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; } .whatif select { min-height: 40px; padding: 0 8px; }
+.whatif input[type=range] { width: 180px; vertical-align: middle; } output { font-weight: 700; display: inline-block; min-width: 3.5em; }
+.in { min-height: 40px; padding: 0 10px; width: 10em; } .in.short { width: 5em; }
+.contacts { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; } @container site (min-width: 768px) { .contacts { grid-template-columns: repeat(3, 1fr); } }
+.contacts .last { min-height: 3em; }
+.thread { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; max-height: 260px; overflow-y: auto; }
+.thread li { padding: 8px 12px; border-radius: 12px; max-width: 85%; } .thread .mine { justify-self: end; }
+.rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; } .rules li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.modal .rules .check, .modal .check.inline { display: inline-flex; margin: 4px 12px 4px 0; } .modal .rules input.in { display: inline-block; width: 5em; margin: 0; }
+.modal { max-height: calc(100% - 120px); overflow-y: auto; }
+.edit { outline-offset: 4px; } .edit p:first-child { margin-top: 0; }
+.add { margin-top: 12px; } .add textarea { display: block; width: 100%; margin: 4px 0 8px; padding: 8px; }
+.kz::before { border-top: 2px dashed currentColor; }
+.toast { margin: 12px 20px 0; padding: 10px 16px; border-radius: 10px; }
+input[type=range] { min-height: 24px; }
+.chart figcaption .note { flex-basis: 100%; }
+.col .add { margin-top: 12px; } .col .add .in { width: 100%; display: block; margin: 4px 0 8px; }
+.mini p { margin: 6px 0; }
+.steps button { border: 0; background: none; color: inherit; font: inherit; min-height: 32px; padding: 0 4px; cursor: pointer; }
+@container site (max-width: 767px) { .top .prod, .top .ask { display: none; } .top { gap: 8px 12px; padding: 10px 16px; } .top .logo { margin-right: auto; } }
+
+.mail { padding: 28px 20px; min-height: 100vh; box-sizing: border-box; font: 400 17px/26px "Geist", system-ui, sans-serif; color: var(--ink); background: var(--ground); } .mail h1 { font: 650 30px/36px "Bricolage Grotesque", system-ui, sans-serif; margin: 24px auto 8px; } .mail .from { display: flex; gap: 12px; align-items: center; margin-top: 12px; } .mail .btn, .mail button { margin: 8px 0 16px; }
+.mail > * { max-width: 640px; margin-left: auto; margin-right: auto; }
+:root{--ground:#F5F3F8;--surface:#FFFFFF;--surface-sunk:#ECE7F0;--line:#E4DDE8;--ink:#1E1524;--muted:#6A5F70;--plum:#531163;--orchid:#803A92;--orchid-tint:#E9D7EE;--on-plum:#FFFFFF;--on-plum-muted:#E9D7EE;--glow:#C9A3D4;--up:#0F6B53;--up-tint:#DDF2EA;--watch:#8A4F00;--watch-tint:#FFEBC2;--risk:#A3221B;--risk-tint:#FCE3E0;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-8:32px;--space-12:48px;--radius-sm:10px;--radius-md:16px;--radius-lg:24px;--radius-pill:999px;--font-display:"Bricolage Grotesque", system-ui, sans-serif;--font-sans:"Geist", system-ui, sans-serif}[data-theme=dark]{--ground:#160B1B;--surface:#22142A;--surface-sunk:#1B0F21;--line:#3A2A42;--ink:#F3ECF5;--muted:#B9AAC0;--plum:#6B2380;--orchid:#D9A7E8;--orchid-tint:#3A1E45;--on-plum:#FFFFFF;--on-plum-muted:#E9D7EE;--glow:#C9A3D4;--up:#7FD9BC;--up-tint:#133A30;--watch:#F2B866;--watch-tint:#3D2B0F;--risk:#F4938A;--risk-tint:#44191A;}/* Alarè components. Class names match the app's markup, so the prototype uses this file as its theme. */
+.app { --font-display: "Bricolage Grotesque", system-ui, sans-serif; --font-sans: "Geist", system-ui, sans-serif; font: 400 16px/24px var(--font-sans); color: var(--ink); background: var(--ground); font-feature-settings: "tnum" 1; }
+.app h1 { font: 650 36px/40px var(--font-display); letter-spacing: -.01em; margin: 0; }
+.app h2 { font: 600 18px/24px var(--font-sans); margin: 0 0 var(--space-3); }
+.app .label, .app figcaption, .app small { font-size: 14px; line-height: 20px; color: var(--muted); }
+.app :focus-visible { outline: 3px solid var(--orchid); outline-offset: 2px; }
+
+/* Header */
+.top { background: var(--ground); border-bottom: 1px solid var(--line); }
+.answer b + * { display: block; }
+.logo { font: 700 22px/1 var(--font-display); color: var(--plum); }
+.prod { color: var(--muted); }
+.top .tabs button { border-radius: var(--radius-pill); color: var(--muted); }
+.top .tabs button[aria-current] { background: var(--plum); color: var(--on-plum); }
+.top .ask input { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface); }
+.me { background: var(--orchid-tint); color: var(--plum); font-weight: 600; }
+
+/* Answer tile: the one bold thing on every screen */
+.answer { background: var(--plum); color: var(--on-plum-muted); border-radius: var(--radius-lg); padding: var(--space-6); font: 500 26px/34px var(--font-display); margin: 0; }
+.answer b { display: block; color: var(--on-plum); font: 700 56px/56px var(--font-display); margin: var(--space-2) 0; }
+.answer .chip { vertical-align: 4px; }
+
+/* Cards */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-5); }
+
+/* List items */
+.item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.item:hover { border-color: var(--orchid); }
+.item[aria-pressed=true] { background: var(--orchid-tint); border-color: var(--orchid); }
+.iname { font-weight: 600; } .ival { font-weight: 600; } .ichg { font-size: 14px; color: var(--muted); }
+
+/* Moves */
+.moves { background: var(--surface-sunk); border-radius: var(--radius-md); padding: var(--space-4); }
+.move { background: var(--surface); border-radius: var(--radius-md); padding: var(--space-4); }
+.move p { color: var(--muted); font-size: 14px; line-height: 20px; }
+
+/* Buttons */
+.btn { min-height: 40px; padding: 0 var(--space-4); border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 600; }
+.btn:hover { border-color: var(--orchid); }
+.btn.fill { background: var(--plum); border-color: var(--plum); color: var(--on-plum); }
+
+/* Chips: colour never alone, the word is always there */
+.chip { background: var(--orchid-tint); color: var(--plum); font: 500 13px/18px var(--font-sans); padding: 3px 10px; border-radius: var(--radius-pill); }
+.chip[data-tone=excellent], .chip[data-tone=good], .chip[data-tone=onplan], .chip[data-tone=kept], .chip[data-tone=open] { background: var(--up-tint); color: var(--up); }
+.chip[data-tone=watch], .chip[data-tone=close], .chip[data-tone=okay] { background: var(--watch-tint); color: var(--watch); }
+.chip[data-tone=warning], .chip[data-tone=needshelp], .chip[data-tone=broken], .chip[data-tone=offplan] { background: var(--risk-tint); color: var(--risk); }
+.chip[data-tone=closed] { background: var(--surface-sunk); color: var(--muted); }
+
+/* Signals */
+.signals .dot { background: var(--risk); } .signals [data-kind=good] .dot { background: var(--up); }
+
+/* Charts */
+.chart polyline.a { stroke: var(--orchid); } .chart polyline.b { stroke: var(--up); } .chart polyline.plan { stroke: var(--muted); }
+.chart figcaption span::before { content: ''; display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.chart .k0::before { background: var(--orchid); } .chart .k1::before { background: var(--up); } .chart .k2::before { background: var(--muted); }
+.spark svg { height: 28px; } .spark polyline { stroke-width: 2; }
+.bar { background: var(--surface-sunk); } .bar::after { background: var(--orchid); } .bar.out::after { background: var(--plum); }
+
+/* Tables, lists, misc */
+.tbl th { font: 500 13px/18px var(--font-sans); color: var(--muted); } .tbl td { border-top: 1px solid var(--line); font-weight: 500; }
+.rank li + li, .comment + .comment, .sell li + li { border-top: 1px solid var(--line); }
+.rank .chg, .ichg { font-weight: 600; }
+.notice { background: var(--watch-tint); color: var(--watch); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); }
+.seg { display: flex; gap: var(--space-1); background: var(--surface-sunk); border-radius: var(--radius-pill); padding: 4px; width: max-content; }
+.seg button { min-height: 36px; padding: 0 var(--space-4); border: 0; border-radius: var(--radius-pill); background: none; color: var(--muted); }
+.seg [aria-selected=true] { background: var(--surface); color: var(--ink); font-weight: 600; }
+.steps li { background: var(--surface-sunk); color: var(--muted); } .steps [aria-current] { background: var(--plum); color: var(--on-plum); }
+blockquote { margin: var(--space-3) 0 0; padding: var(--space-3) var(--space-4); background: var(--surface-sunk); border-radius: var(--radius-sm); }
+.big { font: 700 44px/48px var(--font-display); color: var(--plum); }
+.facts dd { font: 700 22px/28px var(--font-display); }
+.panes { background: var(--surface); border-top: 1px solid var(--line); } .panes button { color: var(--muted); } .panes [aria-current] { color: var(--plum); font-weight: 700; }
+.scrim { background: rgba(30, 21, 36, .45); } .modal { background: var(--surface); border-radius: var(--radius-lg); }
+.modal input, .modal textarea, .comment select, .comment input { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); min-height: 40px; }
+fieldset { border: 1px solid var(--line); border-radius: var(--radius-md); }
+.sample { display: inline-block; padding: 2px 10px; border-radius: var(--radius-pill); background: var(--watch-tint); color: var(--watch); font: 500 13px/18px var(--font-sans); }
+
+/* Alerts, cash lanes, threads */
+.bell { background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; } .bell:hover { border-color: var(--orchid); }
+.count { background: var(--risk); color: #fff; }
+.lanechart .in { stroke: var(--up); } .lanechart .out { stroke: var(--orchid); } .bal .a { stroke: var(--plum); } line.zero { stroke: var(--risk); }
+[data-theme=dark] .bal .a { stroke: var(--orchid); }
+.chart .kz::before { background: none; border-top: 2px dashed var(--risk); height: 0; }
+.thread li { background: var(--surface-sunk); } .thread .mine { background: var(--plum); color: var(--on-plum); }
+.in, .add textarea { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); }
+input[type=range] { accent-color: var(--orchid); }
+.whatif select { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); }
+.contacts h2 { font: 650 22px/28px var(--font-display); }
+.toast { background: var(--up-tint); color: var(--up); font-weight: 600; }
+.chip[data-tone^=up], .chip[data-tone=connected] { background: var(--up-tint); color: var(--up); }
+.chip[data-tone^=down], .chip[data-tone=covenantbroken] { background: var(--risk-tint); color: var(--risk); }
+.chip[data-tone=raising], .chip[data-tone=firstcall], .chip[data-tone=planned] { background: var(--surface-sunk); color: var(--ink); }
+/* Dark: plum text would sit on dark fills; lift it to orchid */
+[data-theme=dark] .chip:not([data-tone^=up]):not([data-tone^=down]) { color: var(--orchid); }
+[data-theme=dark] .chip[data-tone=excellent], [data-theme=dark] .chip[data-tone=good], [data-theme=dark] .chip[data-tone=onplan], [data-theme=dark] .chip[data-tone=kept], [data-theme=dark] .chip[data-tone=open], [data-theme=dark] .chip[data-tone=connected] { color: var(--up); }
+[data-theme=dark] .chip[data-tone=watch], [data-theme=dark] .chip[data-tone=close], [data-theme=dark] .chip[data-tone=okay] { color: var(--watch); }
+[data-theme=dark] .chip[data-tone=warning], [data-theme=dark] .chip[data-tone=needshelp], [data-theme=dark] .chip[data-tone=broken], [data-theme=dark] .chip[data-tone=offplan], [data-theme=dark] .chip[data-tone=covenantbroken] { color: var(--risk); }
+[data-theme=dark] .logo, [data-theme=dark] .me, [data-theme=dark] .panes [aria-current], [data-theme=dark] .big { color: var(--orchid); }
+[data-theme=dark] .count { color: var(--surface); }
+#bar button[aria-pressed=true]{background:#531163;border-color:#531163} body{background:#E9E4EE} #site{background:var(--ground)} #bar .sample{background:#FFEBC2;color:#8A4F00;padding:2px 10px;border-radius:999px;font-size:13px}</style></head><body>
+<div id="bar"><b>Alarè prototype</b><div class="grp"><span>Role</span><button data-role="founder">Founder</button><button data-role="investor">Investor</button><button data-role="bank">Bank</button></div>
+<div class="grp"><span>Width</span><button data-w="390">Phone</button><button data-w="834">Tablet</button><button data-w="1200">Small display</button><button data-w="1440">Desktop</button></div><div class="grp"><span>Theme</span><button onclick="var s=document.getElementById('site');s.dataset.theme=s.dataset.theme?'':'dark';this.setAttribute('aria-pressed',!!s.dataset.theme)">Dark</button></div><span class="sample">Sample data where Alarè’s screens give none</span></div>
+<div id="stage"><div id="site"></div></div>
+<script>// To-be Alarè: content for the wireframes and the prototype.
+// Names, amounts, ratings and sentences in quotes come word for word from Alarè's own app screens.
+// A value of null has no source: wireframes show a grey bar; the prototype fills it from sample.js, marked as sample data.
+window.DATA = {
+  roles: {
+    founder: { product: 'Alarè Leadership', who: 'Founder', screens: ['Today', 'Cash', 'Works', 'Plan', 'Summary', 'Investors and bank', 'Connect'] },
+    investor: { product: 'Alarè Venture Capital', who: 'Investor', screens: ['Portfolio', 'Value', 'Deals'] },
+    bank: { product: 'Alarè Corporate Banking', who: 'Bank', screens: ['Loans'] }
+  },
+  company: 'Start Pro Corporation',
+  facts: [['Company Stage', 'Startup'], ['Previous Capital', '$10,000,000'], ['Monthly Net Burn', '$500,000'], ['Capital Seeking', '$100,000,000']],
+  useOfFunds: [['Product Development', '60%'], ['Marketing Sales', '20%'], ['Operation / Inventory', '10%'], ['Legal / Other', '10%']],
+
+  // founder
+  numbers: [
+    { key: 'runway', name: 'Runway', unit: 'months', value: null, change: null, plan: null },
+    { key: 'cashin', name: 'Cash in', value: null, change: null, plan: null },
+    { key: 'cashout', name: 'Cash out', value: null, change: null, plan: null },
+    { key: 'burn', name: 'Monthly net burn', value: '$500,000', change: null, plan: null },
+    { key: 'revenue', name: 'Revenue', value: null, change: null, plan: null },
+    { key: 'customers', name: 'Customers', value: null, change: null, plan: null }
+  ],
+  signals: [  // founder; each opens the screen it is about
+    { kind: 'risk', text: 'Burn is up against the plan', task: 'warn', go: 'Cash' },
+    { kind: 'risk', text: 'A big customer is leaving', task: 'warn', go: 'Works', tab: 2 },
+    { kind: 'good', text: 'Revenue is ahead of plan', task: 'plan', go: 'Plan' }
+  ],
+  works: { tabs: ['Products', 'Channels', 'Customers'], rows: 6 },
+  cashIn: ['Customers', 'Investors', 'Loans'],
+  planKeys: ['cashin', 'cashout', 'burn', 'revenue', 'customers'],
+  alertRules: {
+    founder: [['runway', 'Runway falls below', 'months'], ['over', 'Cash out goes over the plan by', '%'], ['rev', 'Revenue falls below the plan by', '%'], ['late', 'A customer is late paying by', 'days']],
+    investor: [['runway', 'A company’s runway falls below', 'months'], ['off', 'A company goes off plan by', '%'], ['sell', 'A sell window opens', '']],
+    bank: [['drop', 'A loan’s rating drops', ''], ['cov', 'DSCR comes within this much of a covenant:', ''], ['data', 'A client stops sharing data for', 'days']]
+  },
+  channels: ['In Alarè', 'Email', 'Phone'],
+  cashOut: ['Product Development', 'Marketing Sales', 'Operation / Inventory', 'Legal / Other', 'Loan repayments'],
+  topics: [
+      { title: 'Introduction', paras: ['Imagine the future leaders of technology—visionaries who will revolutionize industries and drive innovation. These pioneers face numerous challenges and need advanced tools to navigate their journeys successfully.', 'Start Pro Corporation is here to bridge that gap. Our cutting-edge software solutions are designed to accelerate the growth of technology companies, enabling leaders to make better decisions, streamline operations, and achieve extraordinary success.'] },
+      { title: 'Problem', lead: 'Tech companies often struggle with:', bullets: ['Navigating a complex landscape of risks and uncertainties.', 'Suboptimal decision-making due to lack of comprehensive, real-time information.', 'Inefficient team collaboration and communication spread across multiple platforms.', 'High resource wastage on repetitive and administrative tasks.', 'Disparate data sources complicating the analysis and action on business metrics.', 'Limited leadership and organizational development experience among founders and executives.'] },
+      { title: 'Opportunity', paras: ['There is a significant opportunity to create a new category of tools and services—leadership productivity software. This software will address the most common challenges faced by technology leaders and their teams, resulting in improved performance and higher success rates.', 'Our suite of technology solutions will enhance productivity, decision-making speed and accuracy, confidence, and strategic planning for tech leaders and startups, leading to at least a 10% performance increase. This, in turn, will boost overall business outcomes and financial returns.'], lead2: "AB Tech's goals:", bullets: ['To cultivate high-performing technology leaders.', 'To accelerate the operational success of tech startups.', 'To mitigate risks in new and evolving markets.'] }
+    ],
+  comments: [
+    { name: 'Stuart Palmer', text: 'Improve the Introduction topic, make it more attractive and informative, to captivate potential investors.', tag: 'Introduction' },
+    { name: 'Andrey Lawrence', text: 'Improve the Business Model, make it more attractive and informative, to captivate potential investors.', tag: 'Business Model' },
+    { name: 'Brooke Cage', text: 'Improve the Market topic, make it more attractive and informative, to captivate potential investors.', tag: 'Market' }
+  ],
+  team: ['Stuart Palmer', 'Andrey Lawrence', 'Brooke Cage', 'Lian Bekyan', 'Levi Clancy'],
+  readers: [{ name: null, kind: 'Investor' }, { name: null, kind: 'Investor' }, { name: null, kind: 'Bank' }],
+  connect: [
+    { name: 'Bank accounts', what: 'Cash in and cash out' },
+    { name: 'Accounting', what: 'Costs, profit, the plan' },
+    { name: 'Billing', what: 'Revenue by product and customer' }
+  ],
+  founderMoves: [
+    { title: 'Share this month’s summary', why: 'Investors and the bank see the same numbers', to: 'Investors and the bank', task: 'share' },
+    { title: 'Explain the burn', why: 'Burn is up against the plan', to: 'Investors and the bank', task: 'warn' },
+    { title: 'Assign 3 open comments', why: 'Comments without an owner stall the summary', to: 'The team', task: 'write', go: 'Summary' },
+    { title: 'Ask the team to review the plan', why: 'Everyone sees the numbers they are measured on', to: 'The team', task: 'plan' }
+  ],
+
+  // investor
+  companies: [
+    { name: 'AB Tech', status: null, note: null },
+    { name: 'Start Pro Corporation', status: null, note: null },
+    { name: 'DF Digital', status: null, note: null }
+  ],
+  spend: ['Product Development', 'Marketing Sales', 'Operation / Inventory', 'Legal / Other'],
+  planRows: ['Revenue', 'Monthly net burn', 'Customers', 'Runway'],
+  sell: [
+    { name: 'AB Tech', when: 'Q3 - 2023', text: 'New round of funding - estimated market cap increase to +15%.' },
+    { name: 'Start Pro Corporation', when: 'Q1 - 2024', text: 'IPO imminent - estimated stake value increases 45% secondary market opportunity available.' },
+    { name: 'DF Digital', when: 'Q3 - 2024', text: 'Secondary market shows increased demand for shares of this startup - high-return liquidation opportunity.' }
+  ],
+  estimate: ['Last funding round', 'Results from the company’s own accounts', 'Secondary market demand'],
+  pipeline: [['Deals', 3], ['Funds', 2], ['Exits', 1]],
+  stages: { Deals: ['First call', 'Term sheet', 'Due diligence', 'Closed'], Funds: ['Raising', 'Investing', 'Fully invested'], Exits: ['Planned', 'In progress', 'Closed'] },
+  orgs: { investor: 'Northstar Ventures', bank: 'First Coast Bank' },
+  investorMoves: [
+    { title: 'Call the company that needs help most', why: 'Off plan; the founder added a note', to: null, task: 'help' },
+    { title: 'Review AB Tech’s value', why: 'New round of funding - estimated market cap increase to +15%.', to: 'AB Tech', task: 'value' },
+    { title: 'Check the DF Digital sell window', why: 'Secondary market shows increased demand for shares of this startup - high-return liquidation opportunity.', to: 'DF Digital', task: 'value' }
+  ],
+
+  // bank: sorted riskiest first; rating = the screen's Performance rating, else its Loan Health rating (DF Digital and IChain: the screenshot is cut off below Loan Health)
+  loans: [
+    { name: 'AB Tech', amount: '$ 10,000,000', rating: 'Warning', text: 'High risk, requires careful risk assessment.', full: true },
+    { name: 'Start Pro Corporation', amount: '$ 2,500,000', rating: 'Watch', text: 'Marginal, needs improvement.', full: true },
+    { name: 'Global Sync', amount: '$ 3,200,000', rating: 'Okay', text: 'Fair, requires close monitoring.', full: true },
+    { name: 'IChain', amount: '$ 9,000,000', rating: 'Okay', text: 'Moderate. DSCR > 1.1, Current Ratio > 0.9, High Leverage.', full: true },
+    { name: 'Open Armour', amount: '$ 7,500,000', rating: 'Good', text: 'Good Performance.', full: true },
+    { name: 'JKL Inc.', amount: '$6,800,000', rating: 'Good', text: 'Good Performance.', full: true },
+    { name: 'DF Digital', amount: '$ 4,200,000', rating: 'Good', text: 'Good. DSCR > 1.8, Current Ratio > 1.2, Moderate Leverage.', full: true },
+    { name: 'Aura', amount: '$ 5,000,000', rating: 'Excellent', text: 'Excellent Performance.', full: true }
+  ],
+  covenants: ['DSCR', 'Current Ratio', 'Leverage'],
+  bankMoves: [
+    { title: 'Review Start Pro Corporation', why: 'Covenant broken: DSCR below 1.20', to: 'Start Pro Corporation', task: 'slip' },
+    { title: 'Review AB Tech', why: 'High risk, requires careful risk assessment.', to: 'AB Tech', task: 'slip' },
+    { title: 'Offer more to a growing client', why: 'Steady growth and room in the covenants', to: null, task: 'grow' }
+  ]
+};
+// Sample data for the prototype only: fills what Alarè's screens don't give. Marked "Sample data" on screen.
+// One model: Start Pro Corporation is the founder's company, a Northstar Ventures holding and a First Coast Bank loan.
+(() => {
+  const $ = (k) => k ? '$' + Math.round(k).toLocaleString('en-US') + ',000' : '$0';
+  const walk = (start, step, wob, n = 12) => Array.from({ length: n }, (_, i) => +(start + step * i + Math.sin(i * 1.7) * wob).toFixed(2));
+  const cash = { balance: 8000, past: ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], next: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'], year: 2027,
+    in: { Customers: [96, 101, 105, 110, 115, 120], Investors: [0, 0, 0, 0, 0, 0], Loans: [0, 0, 0, 0, 0, 0] },
+    out: { 'Product Development': [290, 298, 306, 314, 322, 331], 'Marketing Sales': [150, 155, 160, 165, 169, 173], 'Operation / Inventory': [52, 53, 55, 56, 57, 58], 'Legal / Other': [30, 32, 33, 35, 36, 38], 'Loan repayments': [20, 20, 20, 20, 20, 20] } };
+  const sum = (o) => o[Object.keys(o)[0]].map((_, i) => Object.values(o).reduce((s, a) => s + a[i], 0));
+  const tin = sum(cash.in), tout = sum(cash.out), burn = tout.map((x, i) => x - tin[i]);
+  const pct = (a) => { const d = Math.round((a[a.length - 1] - a[a.length - 2]) / a[a.length - 2] * 100); return (d >= 0 ? '+' : '−') + Math.abs(d) + '%'; };
+  const customers = [33, 35, 36, 38, 39, 42];
+  const v = {
+    cashin: $(tin[5]), 'cashin.chg': pct(tin), 'cashin.plan': '$130,000',
+    cashout: $(tout[5]), 'cashout.chg': pct(tout), 'cashout.plan': '$560,000',
+    'burn.chg': pct(burn), 'burn.plan': '$430,000',
+    revenue: $(cash.in.Customers[5]), 'revenue.chg': pct(cash.in.Customers), 'revenue.plan': '$110,000',
+    customers: String(customers[5]), 'customers.chg': '+' + (customers[5] - customers[4]), 'customers.plan': '40',
+    'runway.chg': '−1 month', 'move.grow.to': 'Aura'
+  };
+  const series = {
+    cash: { a: tout, b: tin, plan: tout.map(() => 560), keys: ['Cash out', 'Cash in', 'Plan for cash out'], note: 'Jul to Dec 2026, in $ thousands a month' },
+    cashin: { a: tin }, cashout: { a: tout }, burn: { a: burn }, revenue: { a: cash.in.Customers }, customers: { a: customers }, runway: { a: [19, 18, 17, 16, 15, 14] }
+  };
+  const contacts = [['Northstar Ventures', 'Investor', 'Opened today'], ['Harbor Seed', 'Investor', 'Not yet'], ['First Coast Bank', 'Bank', 'Opened Monday']];
+  contacts.forEach(([n, k, o], i) => { v[`reader.${i}`] = n; v[`reader.${i}.opened`] = o; });
+  const works = {
+    Products: { Growing: [['Pro plan', '$64,000', '+14%'], ['Enterprise plan', '$38,000', '+9%'], ['Add-ons', '$11,000', '+6%']], Falling: [['Starter plan', '$7,000', '−18%'], ['Legacy licence', '$2,000', '−30%'], ['Training', '$1,000', '−12%']] },
+    Channels: { Growing: [['Partners', '$31,000', '+22%'], ['Direct sales', '$62,000', '+7%'], ['Referrals', '$9,000', '+15%']], Falling: [['Paid search', '$4,000', '−25%'], ['Events', '$3,000', '−40%'], ['Social ads', '$2,000', '−8%']] },
+    Customers: { Growing: [['Lumen Health', '$18,000', '+20%'], ['Quarry Labs', '$12,000', '+11%'], ['Northwind AI', '$9,000', '+9%']], Falling: [['Orbit Retail', '$6,000', '−35%'], ['Tessel', '$3,000', '−14%'], ['Small customers', '$3,000', '−11%']] }
+  };
+  // investor: Northstar Ventures' holdings. runway, burn and plan for Start Pro come from the founder's numbers above
+  const co = {
+    'AB Tech': { status: 'Needs help', runway: 5, raised: 10000, left: 3500, signal: 'Runway under 6 months', note: 'We’re cutting marketing in half and closing the bridge round in May.', spend: [40, 38, 14, 8], inv: 4800, val: 4900, valchg: '+2%',
+      plan: [['$60,000', '$95,000'], ['$700,000', '$520,000'], ['18', '30'], [null, '12 months']], est: [['Last funding round', '$48,000,000 after the money'], ['Results', '$60,000 revenue a month, falling'], ['Secondary market', 'Little demand']] },
+    'Start Pro Corporation': { status: 'Off plan', runway: null, raised: 10000, left: 8000, signal: 'Cash out is over the plan', note: 'Burn is up because we hired two engineers early; revenue is ahead of plan.', spend: [55, 28, 10, 7], inv: 3000, val: 4140, valchg: '+38%',
+      plan: [[$(cash.in.Customers[5]), '$110,000'], ['$500,000', '$430,000'], [String(customers[5]), '40'], [null, '18 months']], est: [['Last funding round', '$30,000,000 after the money'], ['Results', $(cash.in.Customers[5]) + ' revenue a month, growing 4% a month'], ['Secondary market', 'Some demand']] },
+    'DF Digital': { status: 'On plan', runway: 22, raised: 9000, left: 5720, signal: 'Revenue is ahead of plan', note: 'On plan; nothing to add this month.', spend: [52, 30, 12, 6], inv: 2000, val: 3040, valchg: '+52%',
+      plan: [['$210,000', '$190,000'], ['$260,000', '$280,000'], ['65', '60'], [null, '20 months']], est: [['Last funding round', '$36,000,000 after the money'], ['Results', '$210,000 revenue a month, growing'], ['Secondary market', 'Strong demand']] }
+  };
+  const spendCats = ['Product Development', 'Marketing Sales', 'Operation / Inventory', 'Legal / Other'], rows = ['Revenue', 'Monthly net burn', 'Customers', 'Runway'];
+  Object.entries(co).forEach(([n, c]) => {
+    Object.assign(v, { [`co.${n}.status`]: c.status, [`co.${n}.runway`]: c.runway, [`co.${n}.raised`]: $(c.raised), [`co.${n}.left`]: $(c.left), [`co.${n}.spent`]: $(c.raised - c.left),
+      [`co.${n}.signal`]: c.signal, [`co.${n}.note`]: c.note, [`co.${n}.inv`]: $(c.inv), [`co.${n}.val`]: $(c.val), [`co.${n}.valchg`]: c.valchg });
+    spendCats.forEach((s, i) => { v[`co.${n}.${s}`] = c.spend[i]; v[`co.${n}.${s}.$`] = $((c.raised - c.left) * c.spend[i] / 100); });
+    rows.forEach((r, i) => { v[`co.${n}.${r}`] = c.plan[i][0]; v[`co.${n}.${r}.plan`] = c.plan[i][1]; });
+  });
+  const est = Object.fromEntries(Object.entries(co).map(([n, c]) => [n, c.est]));
+  Object.assign(v, { 'sell.AB Tech': 'Closed', 'sell.Start Pro Corporation': 'Closed', 'sell.DF Digital': 'Closed' });
+  const sellNow = { name: 'DF Digital', when: 'Q1 - 2027', text: 'A secondary buyer offers the last round’s price for up to half of the stake.', until: 'Open until 31 Jan 2027' };
+  const pipeline = { Deals: [['Northwind AI', 0], ['Lumen Health', 1], ['Quarry Labs', 2]], Funds: [['Fund I', 2], ['Fund II', 0]], Exits: [['DF Digital secondary', 0]] };
+  // bank: First Coast Bank's loans
+  const dscr = { 'AB Tech': 0.9, 'Start Pro Corporation': 0.85, 'Global Sync': 1.25, IChain: 1.2, 'Open Armour': 1.9, 'JKL Inc.': 1.6, 'DF Digital': 2.0, Aura: 2.4 };
+  Object.entries(dscr).forEach(([n, d]) => {
+    v[`dscr.${n}`] = d.toFixed(2);
+    series[`dscr.${n}`] = { a: walk(d + (d < 1.3 ? .45 : 0), d < 1.3 ? -.04 : .01, .05), plan: walk(1.2, 0, 0), keys: ['DSCR', '', 'Covenant: 1.20'], note: 'Last 12 months' };
+    series[`cr.${n}`] = n === 'Start Pro Corporation'
+      ? { a: [11000, 10600, 10200, 9750, 9300, 8900, 8550, 8400, 8250, 8150, 8050, 8000], b: [70, 74, 78, 82, 87, 92, 96, 101, 105, 110, 115, 120], keys: ['Cash', 'Revenue'], note: 'Last 12 months, in $ thousands; cash ' + $(11000) + ' to ' + $(8000) + ', revenue $70,000 to $120,000 a month', split: true }
+      : { a: walk(d * 300, n === 'AB Tech' ? -12 : 10, 20), b: walk(d * 200, n === 'AB Tech' ? -4 : 9, 12), keys: ['Cash', 'Revenue'], note: 'Last 12 months, in $ thousands' };
+    const cr = d * 0.7, lev = 3.6 - d;
+    Object.assign(v, { [`cov.${n}.DSCR`]: d.toFixed(2) + ' (min 1.20)', [`cov.${n}.DSCR.st`]: d < 1.2 ? 'Broken' : d < 1.3 ? 'Close' : 'Kept',
+      [`cov.${n}.Current Ratio`]: cr.toFixed(2) + ' (min 0.90)', [`cov.${n}.Current Ratio.st`]: cr < .9 ? 'Broken' : cr < 1 ? 'Close' : 'Kept',
+      [`cov.${n}.Leverage`]: lev.toFixed(1) + '× (max 3.0×)', [`cov.${n}.Leverage.st`]: lev > 3 ? 'Broken' : lev > 2.5 ? 'Close' : 'Kept' });
+  });
+  // one thread per organisation and company; who wrote each line: founder, investor or bank
+  const threads = {
+    'Northstar Ventures|Start Pro Corporation': [['investor', 'Why is burn up this month?'], ['founder', 'We hired two engineers early; revenue is ahead of plan. Details are in the summary.']],
+    'Harbor Seed|Start Pro Corporation': [],
+    'First Coast Bank|Start Pro Corporation': [['bank', 'Please keep sharing the monthly numbers before the 10th.']],
+    'Northstar Ventures|AB Tech': [['founder', 'We’re cutting marketing in half and closing the bridge round in May.']],
+    'Northstar Ventures|DF Digital': []
+  };
+  const msg = { share: 'Hi all, this month’s summary is in Alarè with live numbers. Revenue is ahead of plan; cash out is over because we hired early. Questions welcome in the thread.',
+    warn: 'Cash out is 11% over the plan this month: we hired two engineers early. Revenue is ahead of plan.',
+    write: '', plan: 'Here is next quarter’s plan in Alarè. Please check the numbers for your area by Friday.',
+    help: 'Hi, I saw the runway signal. Can we talk this week about the bridge round and the marketing cut?',
+    value: 'Hi, I’d like to look at selling up to half of our stake in the open secondary window. Can you share the buyer’s terms?',
+    pay: 'Hi, your loan is missing delinquency, write-off and performance data. Could you connect your accounting in Alarè?',
+    slip: 'Hi, DSCR dropped below the covenant this month. Can we review the plan on a call?',
+    grow: 'Hi, revenue has grown steadily and you have room in the covenants. Would more credit help this quarter?' };
+  const alerts = { founder: { runway: 9, over: 10, rev: 10, late: 30 }, investor: { runway: 6, off: 10 }, bank: { cov: '0.10', data: 30 } };
+  const grow = { 'JKL Inc.': true, Aura: true };
+  window.SAMPLE = { v, series, msg, works, cash, threads, alerts, grow, contacts, est, sellNow, pipeline };
+})();
+// To-be Alarè: one layout for wireframes and prototype. Theme = the stylesheet; data = data.js (+ sample.js in the prototype).
+const D = window.DATA, S = window.SAMPLE || null;
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const copy = (o) => JSON.parse(JSON.stringify(o));
+const st = { role: 'founder', screen: 'Today', sel: 0, pane: 'brief', modal: null, width: 0, worksTab: 0,
+  whatif: { lane: 'Marketing Sales', pct: 0 }, plan: {}, saved: false,
+  comments: D.comments.map((c) => ({ ...c, owner: '', due: '' })),
+  threads: S ? copy(S.threads) : {}, alerts: S ? copy(S.alerts) : { founder: {}, investor: {}, bank: {} },
+  alertsOn: {}, channels: { 'In Alarè': true, Email: true, Phone: false }, stages: {}, topics: {}, toast: null, connected: {}, readersOff: {},
+  added: S ? copy(S.pipeline) : { Deals: [], Funds: [], Exits: [] } };
+
+// ---------- values: the source's, else the sample's (prototype only), else a grey bar
+const sv = (key) => S && S.v[key] != null ? S.v[key] : null;
+const v = (x, key, w) => x != null ? esc(x) : sv(key) != null ? esc(sv(key)) : `<span class="ph" style="width:${w || 4}em"></span>`;
+const chip = (t, key) => { const x = t != null ? t : sv(key); return x ? `<span class="chip" data-tone="${esc(x).toLowerCase().replace(/\s/g, '')}">${esc(x)}</span>` : '<span class="ph" style="width:5em"></span>'; };
+const btn = (t, act, fill, arg) => `<button class="btn${fill ? ' fill' : ''}" data-act="${act}"${arg != null ? ` data-arg="${esc(arg)}"` : ''}>${esc(t)}</button>`;
+const card = (title, body, cls) => `<section class="card ${cls || ''}">${title ? `<h2>${esc(title)}</h2>` : ''}${body}</section>`;
+const ph = (label, h) => `<div class="ph chart" role="img" aria-label="${esc(label)}" style="height:${h || 200}px">${esc(label)}</div>`;
+const money = (k) => k ? '$' + Math.round(k).toLocaleString('en-US') + ',000' : '$0';
+
+// ---------- charts
+function poly(arr, n, max, min, off, cls) {
+  const pt = arr.map((y, i) => `${((i + off) / (n - 1) * 100).toFixed(2)},${(40 - (y - min) / (max - min) * 40).toFixed(2)}`).join(' ');
+  return `<polyline class="${cls}" points="${pt}"/>`;
+}
+function lines(sr) { // {a, b?, plan?, keys}
+  const all = [].concat(sr.a, sr.b || [], sr.plan || []), max = Math.max(...all) * 1.1 || 1, n = sr.a.length;
+  return `<figure class="chart"><svg viewBox="0 0 100 40" preserveAspectRatio="none">${sr.plan ? poly(sr.plan, n, max, 0, 0, 'plan') : ''}${sr.b ? poly(sr.b, n, max, 0, 0, 'b') : ''}${poly(sr.a, n, max, 0, 0, 'a')}</svg>
+    <figcaption>${(sr.keys || []).map((k, i) => k ? `<span class="k${i}">${esc(k)}</span>` : '').join('')}${sr.note ? `<span class="note">${esc(sr.note)}</span>` : ''}</figcaption></figure>`;
+}
+const chart = (key, label) => S && S.series[key] ? lines(S.series[key]) : ph(label);
+const spark = (key) => S && S.series[key] ? `<span class="spark">${lines({ ...S.series[key], b: null, plan: null, keys: [] })}</span>` : '<span class="ph spark"></span>';
+function pastFuture(past, proj, cls, zero) { // solid past, dashed projection, optional zero line
+  const all = past.concat(proj, zero ? [0] : []), min = Math.min(...all, 0), max = Math.max(...all) * 1.08 || min + 1, n = past.length + proj.length;
+  const zy = (40 - (0 - min) / (max - min) * 40).toFixed(2);
+  return `<svg viewBox="0 0 100 40" preserveAspectRatio="none">${zero ? `<line class="zero" x1="0" x2="100" y1="${zy}" y2="${zy}"/>` : ''}${poly(past, n, max, min, 0, cls)}${poly([past[past.length - 1]].concat(proj), n, max, min, past.length - 1, cls + ' proj')}</svg>`;
+}
+
+// ---------- the cash model (prototype): each lane carries on at its own monthly trend
+function model(whatif) {
+  if (!S) return null;
+  const c = S.cash, g = (a) => a[0] ? Math.pow(a[a.length - 1] / a[0], 1 / (a.length - 1)) - 1 : 0;
+  const lane = (name, arr, sign) => { const k = whatif && whatif.lane === name ? 1 + whatif.pct / 100 : 1;
+    return { name, sign, past: arr, g: g(arr), proj: c.next.map((_, i) => arr[arr.length - 1] * Math.pow(1 + g(arr), i + 1) * k) }; };
+  const lanes = Object.entries(c.in).map(([n, a]) => lane(n, a, 1)).concat(Object.entries(c.out).map(([n, a]) => lane(n, a, -1)));
+  const net = (i, which) => lanes.reduce((s, l) => s + l.sign * l[which][i], 0);
+  const past = [c.balance]; for (let i = c.past.length - 1; i > 0; i--) past.unshift(past[0] - net(i, 'past'));
+  let bal = c.balance, zero = null; const proj = c.next.map((_, i) => { bal += net(i, 'proj'); if (zero === null && bal < 0) zero = i; return bal; });
+  return { lanes, past, proj, runway: zero === null ? c.next.length : zero + 1, zeroAt: zero === null ? 'after ' + c.next[c.next.length - 1] : `${c.next[zero]} ${c.year + Math.floor(zero / 12)}` };
+}
+if (S) { const r = model(null).runway; S.v.runway = r; S.v[`co.${D.company}.runway`] = r;
+  D.companies.forEach((c) => { if (S.v[`co.${c.name}.Runway`] == null) S.v[`co.${c.name}.Runway`] = S.v[`co.${c.name}.runway`] + ' months'; }); }
+
+// ---------- shared parts
+function moves(list) {
+  return `<h2>Moves</h2><ol class="moves-list">${list.slice(0, 3).map((m, i) => `<li class="move"><b>${esc(m.title)}</b><p>${esc(m.why)}</p>${m.go ? btn('Open', 'go', i === 0, m.go + '|0') : btn('Open', 'move', i === 0, i)}</li>`).join('')}</ol>`;
+}
+const signalRows = (list) => `<ul class="signals">${list.map((s) => `<li data-kind="${s.kind}"><span class="dot" aria-hidden="true"></span><span class="grow1">${s.text}</span>${btn('Open', 'go', false, s.go + '|' + (s.sel || 0) + '|' + (s.tab != null ? s.tab : ''))}</li>`).join('')}</ul>`;
+function roleSignals() {
+  if (st.role === 'founder') return D.signals.map((s) => ({ ...s, text: esc(s.text) }));
+  if (st.role === 'investor') return D.companies.map((c, i) => ({ kind: sv(`co.${c.name}.status`) === 'On plan' ? 'good' : 'risk', text: `${esc(c.name)}: ${v(null, `co.${c.name}.signal`, 10)}`, go: 'Portfolio', sel: i }));
+  return D.loans.map((l, i) => ({ l, i })).filter(({ l }) => ['Warning', 'Watch'].includes(l.rating) || !l.full)
+    .map(({ l, i }) => ({ kind: 'risk', text: `${esc(l.name)}: ${!l.full ? 'data missing' : S && D.covenants.some((c) => sv(`cov.${l.name}.${c}.st`) === 'Broken') ? 'covenant broken' : esc(l.rating)}`, go: 'Loans', sel: i }));
+}
+const thread = (company) => btn(st.role === 'investor' ? 'Message the founder' : 'Message the client', 'thread', false, `${D.orgs[st.role]}|${company}`);
+const threadTitle = (key) => { const [org, co] = key.split('|'); return st.role === 'founder' ? org : st.role === 'investor' ? 'Founder, ' + co : co; };
+const worse = (row, a, p) => { const x = num(a), y = num(p); return row === 'Monthly net burn' || row === 'cashout' || row === 'burn' ? x > y : x < y; };
+const planChip = (row, a, p) => S && a && p ? chip(worse(row, a, p) ? 'Off plan' : 'On plan') : v(null, '', 4);
+
+// ---------- founder
+const planOf = (k) => st.plan[k] != null ? st.plan[k] : sv(k + '.plan');
+const num = (s) => +String(s).replace(/[^0-9.]/g, '');
+function vsPlan(k) { // "14% over" from the actual and the plan, prototype only
+  if (!S || !planOf(k)) return null; const d = Math.round((num(sv(k)) - num(planOf(k))) / num(planOf(k)) * 100);
+  return d === 0 ? 'on' : `${Math.abs(d)}% ${d > 0 ? 'over' : 'under'}`; }
+const numList = () => `<h2>Numbers</h2><ul class="items">${D.numbers.map((n, i) => `<li><button class="item" data-act="num" data-arg="${i}">
+  <span class="iname">${esc(n.name)}</span><span class="ival">${v(n.value, n.key)}${n.unit ? ` ${n.unit}` : ''}</span>${spark(n.key)}<span class="ichg">${v(n.change, n.key + '.chg', 3)}</span></button></li>`).join('')}</ul>`;
+const fMoves = () => moves(D.founderMoves);
+const F = {
+  Today: () => ({ list: numList(), brief: `<h1>Today</h1>
+    <p class="answer">Runway <b>${v(null, 'runway', 2)} months</b>Cash out is ${v(vsPlan('cashout'), '', 3)} the plan</p>
+    ${card('Signals', signalRows(roleSignals()))}
+    ${card('Cash in and cash out', chart('cash', 'Chart: cash in and cash out by month, with the plan line'))}
+    ${card('Against the plan', `<table class="tbl"><thead><tr><th>Number</th><th>Actual</th><th>Plan</th><th>Change</th><th></th></tr></thead><tbody>${D.numbers.slice(1, 5).map((n) => `<tr><td>${esc(n.name)}</td><td>${v(n.value, n.key)}</td><td>${v(planOf(n.key), n.key + '.plan')}</td><td>${v(n.change, n.key + '.chg', 3)}</td><td>${planChip(n.key, n.value || sv(n.key), planOf(n.key))}</td></tr>`).join('')}</tbody></table><p>${btn('Edit the plan', 'screen', false, 'Plan')}</p>`)}`, moves: fMoves() }),
+  Cash: () => {
+    const m = model(st.whatif), on = st.whatif.pct !== 0, lanesAll = D.cashIn.concat(D.cashOut);
+    const head = on ? `With ${esc(st.whatif.lane)} ${st.whatif.pct > 0 ? '+' : '−'}${Math.abs(st.whatif.pct)}%, the cash lasts` : 'At this burn the cash lasts';
+    const laneRow = (name, sign) => { const l = m && m.lanes.find((x) => x.name === name);
+      const trend = l ? (l.g === 0 ? 'Flat' : `${l.g > 0 ? 'Up' : 'Down'} ${Math.abs(l.g * 100).toFixed(1)}% a month`) : null;
+      return `<li><span>${esc(name)}</span><span class="lanechart">${l ? pastFuture(l.past, l.proj, sign > 0 ? 'in' : 'out') : '<span class="ph" style="display:block;height:36px"></span>'}</span>
+        <span class="num">${l ? money(l.past[l.past.length - 1]) : v(null, '', 4)}</span>${trend ? `<span class="chip">${trend}</span>` : chip(null, '')}</li>`; };
+    return { list: numList(), brief: `<h1>Cash</h1>
+      <p class="answer">${head} <b>${m ? m.runway : v(null, '', 2)} months</b>It runs out in ${m ? esc(m.zeroAt) : v(null, '', 5)}</p>
+      ${card('What if', `<div class="whatif"><label>Change <select data-in="wl">${lanesAll.map((n) => `<option${n === st.whatif.lane ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>
+        <label>by <input type="range" min="-50" max="50" step="5" value="${st.whatif.pct}" data-in="wp" aria-label="Change in percent"> <output id="wpo">${st.whatif.pct > 0 ? '+' : ''}${st.whatif.pct}%</output></label>${btn('Reset', 'reset')}</div>
+        <p class="label">Moves the projection and the date the cash runs out. Nothing is saved.</p>`)}
+      ${card('Cash balance', m ? `<figure class="chart bal">${pastFuture(m.past, m.proj, 'a', true)}<figcaption><span class="k0">Last 6 months, then the projection (dashed)</span><span class="kz">Zero</span></figcaption></figure>` : ph('Chart: cash balance, last 6 months solid, projection dashed, with the zero line', 200))}
+      ${card('Cash lanes', `<p class="label">Each lane: the last 6 months solid, the next 18 months dashed, at its own trend.</p>
+        <h3>Cash in</h3><ul class="lanes">${D.cashIn.map((n) => laneRow(n, 1)).join('')}</ul><h3>Cash out</h3><ul class="lanes">${D.cashOut.map((n) => laneRow(n, -1)).join('')}</ul>`)}`, moves: fMoves() };
+  },
+  Works: () => { const tab = D.works.tabs[st.worksTab]; return { list: numList(), brief: `<h1>What works</h1>
+    <p class="answer">Ranked by how much each one adds, growing first</p>
+    <div class="seg" role="tablist">${D.works.tabs.map((t, i) => `<button role="tab" data-act="tab" data-arg="${i}" aria-selected="${i === st.worksTab}">${t}</button>`).join('')}</div>
+    ${['Growing', 'Falling'].map((g) => card(g, `<ol class="rank">${Array.from({ length: D.works.rows / 2 }, (_, i) => { const r = S && S.works[tab][g][i];
+      return `<li><span>${r ? esc(r[0]) : v(null, '', 7)}</span>${S ? `<span class="spark">${lines({ a: Array.from({ length: 8 }, (_, k) => 10 + (g === 'Growing' ? k : -k) * (.4 + i * .2) + Math.sin(k + i) * .6), keys: [] })}</span>` : '<span class="ph spark"></span>'}<span>${r ? esc(r[1]) : v(null, '', 4)}</span><span class="chg">${r ? chip((r[2].startsWith('+') ? 'Up ' : 'Down ') + r[2].slice(1)) : v(null, '', 3)}</span></li>`; }).join('')}</ol>`)).join('')}`, moves: fMoves() }; },
+  Plan: () => ({ list: numList(), brief: `<h1>The plan</h1><p class="answer">What you expect each month. Today and the summary compare against it</p>
+    ${card('Monthly plan', `<table class="tbl"><thead><tr><th>Number</th><th>Plan a month</th><th>Actual</th></tr></thead><tbody>${D.planKeys.map((k) => { const n = D.numbers.find((x) => x.key === k);
+      return `<tr><td>${esc(n.name)}</td><td><input class="in" data-in="plan:${k}" value="${esc(planOf(k) || '')}" aria-label="Plan for ${esc(n.name)}"></td><td>${v(n.value, k)}</td></tr>`; }).join('')}</tbody></table>
+      <p>${btn(st.saved ? 'Saved' : 'Save the plan', 'save', true)} ${btn('Ask the team to review', 'move', false, 3)}</p>`)}`, moves: fMoves() }),
+  Summary: () => ({ brief: `<div class="dochead"><h1>Executive Summary</h1>${btn('Share', 'share', true)}</div>
+    <p class="answer">This month’s numbers are already in. Edit the words; assign the comments</p>
+    ${card('Live numbers', `<dl class="facts">${D.facts.map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${esc(x)}</dd></div>`).join('')}<div><dt>Runway</dt><dd>${v(null, 'runway', 2)} months</dd></div></dl><p class="label">From your connected accounts, updated each night</p>`)}
+    ${D.topics.map((t, i) => card(t.title, `<div class="edit" contenteditable="true" data-topic="${i}">${st.topics[i] != null ? st.topics[i] : (t.paras || []).map((p) => `<p>${esc(p)}</p>`).join('') + (t.lead ? `<p>${esc(t.lead)}</p>` : '') + (t.bullets ? `<ul>${t.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : '') + (t.lead2 ? `<p>${esc(t.lead2.replace(/^AB Tech's/, D.company + '’s'))}</p>` : '')}</div>`)).join('')}
+    ${card('Comments', st.comments.map((c, i) => `<div class="comment"><b>${esc(c.name)}</b> ${c.tag ? `<span class="chip">${esc(c.tag)}</span>` : ''}<p>${esc(c.text)}</p>
+      <label>Owner <select data-in="owner:${i}"><option value="">Nobody yet</option>${D.team.map((t) => `<option${t === c.owner ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label> <label>Due <input type="date" data-in="due:${i}" value="${esc(c.due)}"></label></div>`).join('') +
+      `<div class="add"><label>New comment <textarea id="newc" rows="2"></textarea></label>${btn('Add comment', 'addComment')}</div>`)}`, moves: fMoves() }),
+  'Investors and bank': () => ({ brief: `<div class="dochead"><h1>Investors and bank</h1>${btn('Share the summary', 'share', true)}</div>
+    <p class="answer">Who sees your numbers, what they opened, and what they asked</p>
+    <ul class="contacts">${D.readers.map((r, i) => { const name = sv(`reader.${i}`) || `Contact ${i + 1}`, key = `${name}|${D.company}`, t = st.threads[key] || [], last = t.filter((x) => x[0] !== 'founder').pop();
+      return `<li class="card"><h2>${v(r.name, `reader.${i}`, 8)}</h2><p>${chip(r.kind)} <span class="label">Summary:</span> ${v(null, `reader.${i}.opened`, 5)}</p>
+        <p class="last">${last ? `“${esc(last[1])}”` : S ? '<span class="label">No messages yet</span>' : v(null, '', 12)}</p>${btn('Message', 'thread', i === 0, key)}</li>`; }).join('')}</ul>`, moves: fMoves() }),
+  Connect: () => ({ brief: `<ol class="steps">${[['Connect', 'Connect'], ['Plan', 'Plan'], ['Team', 'Summary'], ['Share', 'Investors and bank']].map(([t, s], i) => `<li${i === 0 ? ' aria-current="step"' : ''}><button data-act="screen" data-arg="${s}">${t}</button></li>`).join('')}</ol>
+    <h1>Connect your numbers once</h1><p class="answer">Alarè keeps them up to date. You can add more later</p>
+    <ul class="tiles">${D.connect.map((c, i) => `<li class="card"><h2>${esc(c.name)}</h2><p>${esc(c.what)}</p>${st.connected[i] ? chip('Connected') : btn('Connect', 'connect', false, i)}</li>`).join('')}</ul>
+    <p>${btn('Upload a spreadsheet instead', 'upload')} ${btn('Continue', 'screen', true, 'Plan')}</p>` })
+};
+
+// ---------- investor
+const coList = () => `<h2>Portfolio</h2><p class="label">Who needs help first</p><ul class="items">${D.companies.map((c, i) => `<li><button class="item" data-act="sel" data-arg="${i}" aria-pressed="${st.sel === i}">
+  <span class="iname">${esc(c.name)}</span>${chip(c.status, `co.${c.name}.status`)}<span class="ival">${v(null, `co.${c.name}.runway`, 2)} months</span></button></li>`).join('')}</ul>`;
+const I = {
+  Portfolio: () => { const c = D.companies[st.sel] || D.companies[0]; return { list: coList(), brief: `<div class="dochead"><h1>${esc(c.name)}</h1>${thread(c.name)}</div>
+    <p class="answer">${chip(c.status, `co.${c.name}.status`)} Runway <b>${v(null, `co.${c.name}.runway`, 2)} months</b>Raised ${v(null, `co.${c.name}.raised`)}</p>
+    ${card('Signals and the founder’s notes', `<ul class="signals"><li data-kind="${sv(`co.${c.name}.status`) === 'On plan' ? 'good' : 'risk'}"><span class="dot"></span>${v(null, `co.${c.name}.signal`, 14)}</li></ul><blockquote>${v(c.note, `co.${c.name}.note`, 18)}</blockquote>`)}
+    <div class="two">${card('Where the money went', `<p>Spent ${v(null, `co.${c.name}.spent`)} of ${v(null, `co.${c.name}.raised`)} raised; ${v(null, `co.${c.name}.left`)} left</p><ul class="bars">${D.spend.map((s) => `<li><span>${esc(s)}</span><span class="bar out" style="--w:${S ? sv(`co.${c.name}.${s}`) : 50}%"></span><span>${v(null, `co.${c.name}.${s}.$`)}</span></li>`).join('')}</ul>`)}
+    ${card('Against the plan', `<table class="tbl"><thead><tr><th></th><th>Actual</th><th>Plan</th><th></th></tr></thead><tbody>${D.planRows.map((r) => `<tr><td>${esc(r)}</td><td>${v(null, `co.${c.name}.${r}`)}</td><td>${v(null, `co.${c.name}.${r}.plan`)}</td><td>${planChip(r, sv(`co.${c.name}.${r}`), sv(`co.${c.name}.${r}.plan`))}</td></tr>`).join('')}</tbody></table>`)}</div>`, moves: moves(D.investorMoves) }; },
+  Value: () => { const c = D.companies[st.sel] || D.companies[0]; return { list: coList(), brief: `<h1>What each stake is worth</h1>
+    ${card('', `<table class="tbl"><thead><tr><th>Company</th><th>Invested</th><th>Worth now</th><th>Change</th><th></th></tr></thead><tbody>${D.companies.map((c) => `<tr><td>${esc(c.name)}</td><td>${v(null, `co.${c.name}.inv`)}</td><td>${v(null, `co.${c.name}.val`)}</td><td>${v(null, `co.${c.name}.valchg`, 3)}</td><td>${btn('How it’s estimated', 'how', false, D.companies.indexOf(c))}</td></tr>`).join('')}</tbody></table>`)}
+    ${card(`How ${c.name} is estimated`, `<dl class="facts">${(S ? S.est[c.name] : D.estimate.map((e) => [e, null])).map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${v(x, '', 8)}</dd></div>`).join('')}</dl>`)}
+    ${card('Open now', S ? `<p><b>${esc(S.sellNow.name)}</b> <span class="label">${esc(S.sellNow.when)}</span> ${chip('Open')} <span class="label">${esc(S.sellNow.until)}</span></p><p>${esc(S.sellNow.text)}</p>${btn('Start a sale', 'move', true, 2)}` : `<p>${v(null, '', 12)}</p>${btn('Start a sale', 'move', true, 2)}`)}
+    ${card('Past sell windows', `<ul class="sell">${D.sell.map((s) => `<li><b>${esc(s.name)}</b> <span class="label">${esc(s.when)}</span> ${chip(null, `sell.${s.name}`)}<p>${esc(s.text)}</p></li>`).join('')}</ul>`)}`, moves: moves(D.investorMoves) }; },
+  Deals: () => ({ brief: `<h1>Deals, funds and exits</h1><div class="board">${D.pipeline.map(([t, n]) => { const items = S ? st.added[t] : (st.added[t].length ? st.added[t] : Array.from({ length: n }, () => [null, 0]));
+    return `<section class="col"><h2>${t}</h2>${items.map(([name, s], i) => { const stages = D.stages[t];
+      return `<div class="card mini"><b>${v(name, '', 8)}</b><p>${chip(stages[s])}</p><p>${s > 0 ? btn('Back', 'stage', false, `${t}|${i}|-1`) : ''} ${s < stages.length - 1 ? btn('Next stage', 'stage', false, `${t}|${i}|1`) : ''}</p></div>`; }).join('')}
+      ${t === 'Deals' ? `<div class="add"><label>New deal <input class="in" id="nd"></label> ${btn('Add deal', 'addDeal')}</div>` : ''}</section>`; }).join('')}</div>`, moves: moves(D.investorMoves) })
+};
+
+// ---------- bank
+const B = {
+  Loans: () => { const l = D.loans[st.sel] || D.loans[0]; return {
+    list: `<h2>Loans</h2><p class="label">Riskiest first</p><ul class="items">${D.loans.map((x, i) => `<li><button class="item" data-act="sel" data-arg="${i}" aria-pressed="${st.sel === i}">
+      <span class="iname">${esc(x.name)}</span>${chip(x.rating)}<span class="ival">${esc(x.amount)}</span><span class="ichg">DSCR ${v(null, `dscr.${x.name}`, 2)}</span>${S && D.covenants.some((c) => sv(`cov.${x.name}.${c}.st`) === 'Broken') ? chip('Covenant broken') : ''}${S && S.grow[x.name] ? '<span class="chip" data-tone="good">Ready for more</span>' : ''}</button></li>`).join('')}</ul>`,
+    brief: `<div class="dochead"><h1>${esc(l.name)}</h1>${thread(l.name)}</div><p class="answer">${chip(l.rating)} ${esc(l.amount)} <b>DSCR ${v(null, `dscr.${l.name}`, 2)}</b>${S ? (num(sv(`dscr.${l.name}`)) < 1.2 ? 'Below the 1.20 covenant' : 'Above the 1.20 covenant') : `Against the covenant ${v(null, '', 3)}`}</p>
+      ${l.full ? '' : `<p class="notice">Delinquency, write-offs and performance are missing for this loan. ${btn('Ask the client', 'move', false, 1)}</p>`}
+      <div class="two">${card('Can they pay?', `<p class="big">DSCR ${v(null, `dscr.${l.name}`, 2)}</p>${chart(`dscr.${l.name}`, 'Chart: DSCR by month, with the covenant line')}`)}
+      ${card('Covenants', `<table class="tbl"><tbody>${D.covenants.map((c) => `<tr><td>${c}</td><td>${v(null, `cov.${l.name}.${c}`, 3)}</td><td>${chip(null, `cov.${l.name}.${c}.st`)}</td></tr>`).join('')}</tbody></table>`)}</div>
+      ${card('Cash and revenue', chart(`cr.${l.name}`, 'Chart: cash and revenue by month'))}`,
+    moves: moves(D.bankMoves) }; }
+};
+const SCREENS = { founder: F, investor: I, bank: B };
+
+// ---------- pop-ups
+const toOf = (m) => m.task === 'help' ? D.companies[0].name : m.task === 'grow' ? sv('move.grow.to') : m.to;
+function deliver(m, text) { // a sent Move lands in the right threads
+  const to = toOf(m) || '', role = st.role;
+  const keys = role === 'founder' ? (m.to === 'Investors and the bank' ? D.readers.map((r, i) => `${sv(`reader.${i}`) || 'Contact ' + (i + 1)}|${D.company}`) : [])
+    : to.split(', ').filter(Boolean).map((c) => `${D.orgs[role]}|${c}`);
+  keys.forEach((k) => (st.threads[k] = st.threads[k] || []).push([role, text]));
+  return `Sent to ${to || 'the team'}${keys.length ? '. It’s in the thread' : ''}`;
+}
+function modal() {
+  if (!st.modal) return '';
+  const [kind, arg] = st.modal, ml = { founder: D.founderMoves, investor: D.investorMoves, bank: D.bankMoves }[st.role];
+  let body = '';
+  if (kind === 'move') { const m = ml[+arg], to = toOf(m);
+    body = `<h2>${esc(m.title)}</h2><p class="label">Goal</p><p>${esc(m.why)}</p>
+    <label>To <input value="${to ? esc(to) : ''}"></label><label>Message <textarea id="mv" rows="5">${esc(S && S.msg[m.task] || '')}</textarea></label>
+    <p>${btn('Send', 'msend', true, arg)} ${btn('Later', 'close')}</p>`; }
+  if (kind === 'thread') { const t = st.threads[arg] || [];
+    body = `<h2>${esc(threadTitle(arg))}</h2><ol class="thread">${t.length ? t.map(([who, text]) => `<li class="${who === st.role ? 'mine' : 'theirs'}">${esc(text)}</li>`).join('') : '<li class="empty label">No messages yet</li>'}</ol>
+    <label>Message <textarea id="msg" rows="3"></textarea></label><p>${btn('Send', 'send', true, arg)} ${btn('Close', 'close')}</p>`; }
+  if (kind === 'share') body = `<h2>Share the summary</h2><p>They see the live numbers, not a copy.</p>
+    <fieldset><legend>Who sees it</legend>${D.readers.map((r, k) => `<label class="check"><input type="checkbox" data-in="rd:${k}"${st.readersOff[k] ? '' : ' checked'}> ${v(r.name, `reader.${k}`, 7)} <span class="label">${r.kind}</span></label>`).join('')}</fieldset>
+    <p class="label">Opened</p><ul class="opened">${D.readers.map((r, k) => `<li>${v(r.name, `reader.${k}`, 7)} ${v(null, `reader.${k}.opened`, 5)}</li>`).join('')}</ul><p>${btn('Share', 'doShare', true)} ${btn('Cancel', 'close')}</p>`;
+  if (kind === 'how') { const c = D.companies[+arg] || D.companies[0]; body = `<h2>How ${esc(c.name)} is estimated</h2><dl class="facts">${(S ? S.est[c.name] : D.estimate.map((e) => [e, null])).map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${v(x, '', 8)}</dd></div>`).join('')}</dl><p>${btn('Close', 'close', true)}</p>`; }
+  if (kind === 'alerts') body = `<h2>Alerts</h2><h3>Now</h3>${signalRows(roleSignals())}
+    <h3>Alert me when</h3><ul class="rules">${D.alertRules[st.role].map(([k, text, unit]) => { const val = st.alerts[st.role][k], on = st.alertsOn[st.role + k] != null ? st.alertsOn[st.role + k] : true;
+      return `<li><label class="check"><input type="checkbox" data-in="on:${k}"${on ? ' checked' : ''}> ${esc(text)}</label>${unit || k === 'cov' ? `<input class="in short" data-in="al:${k}" value="${val != null ? esc(val) : ''}" aria-label="${esc(text)}"> <span class="label">${esc(unit)}</span>` : ''}</li>`; }).join('')}</ul>
+    <h3>Send alerts to</h3><p>${D.channels.map((c) => `<label class="check inline"><input type="checkbox" data-in="ch:${c}"${st.channels[c] ? ' checked' : ''}> ${c}</label>`).join(' ')}</p><p>${btn('Done', 'close', true)}</p>`;
+  return `<div class="scrim" data-act="close"></div><div class="modal" role="dialog" aria-modal="true" aria-label="${esc(kind)}">${body}</div>`;
+}
+
+// ---------- render
+const EMAIL = { founder: ['Burn is up against the plan', 'Today', 'brief'], investor: ['AB Tech: Runway under 6 months', 'Portfolio', 'list'], bank: ['Start Pro Corporation: covenant broken', 'Loans', 'list'] };
+function render() {
+  if (st.email) { const [subj] = EMAIL[st.role]; document.getElementById('site').innerHTML = `<div class="mail"><p class="label">Inbox</p><p class="from"><span class="me">A</span><span><b>Alarè</b><br><span class="label">Alert</span></span></p><h1>${esc(subj)}</h1><p>Alarè found this in last night’s numbers.</p><p>${btn('Open in Alarè', 'fromEmail', true)}</p><p class="label">You get this because the alert is on. Change it in Alarè, under Alerts.</p></div>`; return; }
+  const r = D.roles[st.role], p = SCREENS[st.role][st.screen](), n = roleSignals().filter((s) => s.kind === 'risk').length;
+  document.getElementById('site').innerHTML = `<div class="app${p.list ? '' : ' no-list'}" data-pane="${st.pane}">
+    <header class="top"><span class="logo">Alarè</span><span class="prod">${esc(r.product.replace('Alarè ', ''))}</span>
+      <nav class="tabs">${r.screens.map((s) => `<button data-act="screen" data-arg="${s}" ${s === st.screen ? 'aria-current="page"' : ''}>${s}</button>`).join('')}</nav>
+      <label class="ask"><span class="sr">Ask Alarè</span><input placeholder="Ask Alarè about any number"></label>
+      <button class="bell" data-act="alerts" aria-label="Alerts, ${n} need attention">Alerts <span class="count">${n}</span></button><span class="me" aria-label="${r.who}">${r.who[0]}</span></header>
+    ${st.toast ? `<p class="toast" role="status">${esc(st.toast)}</p>` : ''}<div class="work">${p.list ? `<aside class="pane list">${p.list}</aside>` : ''}<main class="pane brief">${p.brief}</main>${p.moves ? `<aside class="pane moves">${p.moves}</aside>` : ''}</div>
+    <nav class="panes">${(p.list ? ['list', 'brief', 'moves'] : ['brief', 'moves']).map((x) => `<button data-act="pane" data-arg="${x}" ${x === st.pane ? 'aria-current="page"' : ''}>${{ list: 'List', brief: 'Briefing', moves: 'Moves' }[x]}</button>`).join('')}</nav>
+    ${modal()}</div>`;
+  document.querySelectorAll('#bar [data-role]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.role === st.role));
+  document.querySelectorAll('#bar [data-w]').forEach((b) => b.setAttribute('aria-pressed', +b.dataset.w === st.width));
+}
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-act],[data-role],[data-w]'); if (!t) return;
+  if (t.dataset.role) Object.assign(st, { role: t.dataset.role, screen: D.roles[t.dataset.role].screens[0], sel: 0, pane: 'brief', modal: null });
+  if (t.dataset.w) { st.width = +t.dataset.w; document.getElementById('site').style.width = st.width + 'px'; }
+  const a = t.dataset.act, g = t.dataset.arg; st.toast = null;
+  if (a === 'screen') Object.assign(st, { screen: g, sel: 0, pane: 'brief', saved: false });
+  if (a === 'sel') Object.assign(st, { sel: +g, pane: 'brief' });
+  if (a === 'num') Object.assign(st, { screen: ['revenue', 'customers'].includes(D.numbers[g].key) ? 'Works' : 'Cash', pane: 'brief' });
+  if (a === 'go') { const [s, i, tb] = g.split('|'); Object.assign(st, { screen: s, sel: +i, pane: 'brief', modal: null }); if (tb) st.worksTab = +tb; }
+  if (a === 'connect') { st.connected[+g] = true; st.toast = `${D.connect[+g].name} connected. Numbers arrive tonight`; }
+  if (a === 'upload') st.toast = 'Spreadsheet received. Alarè reads it tonight';
+  if (a === 'doShare') { const n = D.readers.filter((_, k) => !st.readersOff[k]).length; st.modal = null; st.toast = `Shared with ${n} reader${n === 1 ? '' : 's'}`; }
+  if (a === 'msend') { const ml = { founder: D.founderMoves, investor: D.investorMoves, bank: D.bankMoves }[st.role]; st.toast = deliver(ml[+g], document.getElementById('mv').value.trim()); st.modal = null; }
+  if (a === 'addDeal') { const x = document.getElementById('nd').value.trim(); if (x) st.added.Deals.push([x, 0]); }
+  if (a === 'pane') st.pane = g;
+  if (a === 'tab') st.worksTab = +g;
+  if (a === 'reset') st.whatif.pct = 0;
+  if (a === 'save') st.saved = true;
+  if (a === 'stage') { const [col, i, d] = g.split('|'), items = st.added[col].length ? st.added[col] : (st.added[col] = Array.from({ length: D.pipeline.find((x) => x[0] === col)[1] }, () => [null, 0])); items[+i][1] = Math.max(0, Math.min(items[+i][1] + +d, D.stages[col].length - 1)); }
+  if (a === 'addComment') { const x = document.getElementById('newc').value.trim(); if (x) st.comments.push({ name: 'You', text: x, tag: '', owner: '', due: '' }); }
+  if (a === 'send') { const x = document.getElementById('msg').value.trim(); if (x) (st.threads[g] = st.threads[g] || []).push([st.role, x]); }
+  if (['move', 'share', 'how', 'thread', 'alerts'].includes(a)) st.modal = [a, g];
+  if (a === 'close') st.modal = null;
+  if (a === 'fromEmail') { const [, scr, pn] = EMAIL[st.role]; Object.assign(st, { email: false, screen: scr, sel: 0, pane: pn, modal: null }); }
+  render();
+});
+document.addEventListener('input', (e) => { if (e.target.dataset.topic != null) st.topics[e.target.dataset.topic] = e.target.innerHTML; if (e.target.dataset.in === 'wp') document.getElementById('wpo').textContent = (e.target.value > 0 ? '+' : '') + e.target.value + '%'; });
+document.addEventListener('change', (e) => {
+  const k = e.target.dataset.in; if (!k) return; const [kind, key] = k.split(':'), val = e.target.value;
+  if (kind === 'wl') st.whatif.lane = val;
+  if (kind === 'wp') st.whatif.pct = +val;
+  if (kind === 'plan') { st.plan[key] = val; st.saved = false; }
+  if (kind === 'owner') st.comments[+key].owner = val;
+  if (kind === 'due') st.comments[+key].due = val;
+  if (kind === 'on') st.alertsOn[st.role + key] = e.target.checked;
+  if (kind === 'al') st.alerts[st.role][key] = val;
+  if (kind === 'ch') st.channels[key] = e.target.checked;
+  if (kind === 'rd') st.readersOff[key] = !e.target.checked;
+  if (['wl', 'wp', 'plan'].includes(kind)) setTimeout(render);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' || !e.target.closest('.ask')) return;
+  const q = e.target.value.toLowerCase(), m = model(null);
+  st.toast = !S ? 'Alarè answers from your numbers here' : /runway|cash|last/.test(q) ? `Runway is ${m.runway} months; the cash runs out in ${m.zeroAt}`
+    : /burn/.test(q) ? `Monthly net burn is $500,000, against a plan of ${planOf('burn')}` : /revenue|sales/.test(q) ? `Revenue is ${sv('revenue')} a month, ${sv('revenue.chg')} on last month`
+    : 'Try asking about runway, burn or revenue';
+  render();
+});
+const fit = [1440, 1200, 834, 390].find((w) => w <= innerWidth - 32) || 390;
+st.width = fit; document.getElementById('site').style.width = fit + 'px';
+const em = location.hash.match(/^#email-(\w+)/); if (em && D.roles[em[1]]) Object.assign(st, { role: em[1], screen: D.roles[em[1]].screens[0], email: true });
+render();
+</script></body></html>
