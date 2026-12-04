@@ -27,17 +27,22 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 def month(d):
     if not d:
         return "Present"
+    if "-" not in d:
+        return d
     y, m = d.split("-")[:2]
     return f"{MONTHS[int(m) - 1]} {y}"
 
 
 def span(job):
+    if job.get("startDate") and job.get("startDate") == job.get("endDate"):
+        return month(job["startDate"])
     return f"{month(job.get('startDate'))} – {month(job.get('endDate'))}"
 
 
 def cert_line(c):
     tail = f", {month(c['date'])}" if c.get("date") else ""
-    return f"{c['name']} — {c['issuer']}{tail}"
+    issuer = f" — {c['issuer']}" if c.get("issuer") else ""
+    return f"{c['name']}{issuer}{tail}"
 
 
 b = DATA["basics"]
@@ -49,7 +54,9 @@ contact = [place, "sandy.tayts.com", "linkedin.com/in/atayts"]
 lines = [b["name"], b["label"], " | ".join(contact), "", "SUMMARY", b["summary"], "", "EXPERIENCE"]
 for job in DATA["work"]:
     lines += ["", job["position"], f"{job['name']} | {span(job)}"]
-    lines += [f"- {h}" for h in job["highlights"]]
+    if job.get("summary"):
+        lines.append(job["summary"])
+    lines += [f"- {h}" for h in job.get("highlights", [])]
 lines += ["", "SKILLS"]
 lines += [f"{s['name']}: {', '.join(s['keywords'])}" for s in DATA["skills"]]
 lines += ["", "CERTIFICATIONS"]
@@ -87,9 +94,12 @@ story += section("SUMMARY") + [Paragraph(escape(b["summary"]), BODY)]
 story += section("EXPERIENCE")
 for job in DATA["work"]:
     head = [Paragraph(escape(job["position"]), ROLE), Paragraph(f"{escape(job['name'])} | {span(job)}", WHERE)]
-    story += [KeepTogether(head + [bullets(job["highlights"][:1])])]
-    if len(job["highlights"]) > 1:
-        story += [bullets(job["highlights"][1:])]
+    hl = job.get("highlights", [])
+    if job.get("summary"):
+        head.append(Paragraph(escape(job["summary"]), BODY))
+    story += [KeepTogether(head + ([bullets(hl[:1])] if hl else []))]
+    if len(hl) > 1:
+        story += [bullets(hl[1:])]
 story += section("SKILLS")
 story += [Paragraph(f"<b>{escape(s['name'])}:</b> {escape(', '.join(s['keywords']))}", style("sk", 9.5, 13, after=3)) for s in DATA["skills"]]
 story += section("CERTIFICATIONS") + [bullets([cert_line(c) for c in DATA["certificates"]])]
