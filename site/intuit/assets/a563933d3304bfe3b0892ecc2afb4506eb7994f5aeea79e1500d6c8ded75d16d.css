@@ -1,0 +1,19 @@
+/*!
+ * b2b-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.RlTaYIUnSMH2eAlfZfrRdQ\=\= {
+  display: inline;
+  color: var(--color-action-special-use);
+  font-size: var(--font-size-action-small);
+  cursor: pointer;
+}
+  .RlTaYIUnSMH2eAlfZfrRdQ\=\=:focus {
+    outline: 5px auto -webkit-focus-ring-color;
+  }
+  .RlTaYIUnSMH2eAlfZfrRdQ\=\=:hover {
+    text-decoration: underline;
+  }
+
+
+/*# sourceMappingURL=1246.e3d8eb9512cae67f.css.map*/

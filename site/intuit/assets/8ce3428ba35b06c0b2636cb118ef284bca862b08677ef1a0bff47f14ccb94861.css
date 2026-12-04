@@ -1,0 +1,58 @@
+/*!
+ * dfy-project-agent-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.IB0oleBx3uLmhUtpeIb0GA\=\= {
+  min-width: 440px;
+  border-radius: var(--radius-x-large);
+  background: conic-gradient(
+    from 150deg at 34.72% 28.57%,
+    #5dabff 0,
+    #236cff 40.21153271198273deg,
+    #38e8f6 212.00538396835327deg,
+    #5dabff 320.3948664665222deg
+  );
+  padding: 2px;
+  box-shadow: 0 6px 24px 0 rgba(0, 0, 0, 0.2);
+
+  &::before,
+  &::after {
+    content: none !important;
+    border-width: 0 !important;
+    display: none !important;
+  }
+}
+
+.E20jrPI8RkQmF9mSLvGfDA\=\= {
+  padding: 0px;
+
+  &:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    text-decoration: none;
+  }
+}
+
+.sM1cO2lJXuJca9ZnX3UkwA\=\= {
+  text-align: right;
+}
+
+.wdMQxwm251qoB4tHuUJXxA\=\= {
+  color: #0066cc;
+  textdecoration: none;
+  font-size: 13px !important;
+}
+
+.HmmlGUMJqVqCjkc9\+o4Hqg\=\=,
+.HmmlGUMJqVqCjkc9\+o4Hqg\=\= * {
+  font-size: 13px !important;
+}
+
+._9lPlCXDuRk3zmPA6wVR3uA\=\=,
+._9lPlCXDuRk3zmPA6wVR3uA\=\= * {
+  font-size: 20px !important;
+}
+
+
+/*# sourceMappingURL=3397.04b8ef9334f38d29.css.map*/

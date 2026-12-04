@@ -1,0 +1,9 @@
+/*!
+ * qbo-quickfills-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+[class*=Menu-menu-list-wrapper-][class*=DropdownTypeahead-menuWrapper-][class*=DropdownTypeahead-quickbooks-]:has(.idsRow){width:-moz-min-content !important;width:min-content !important}.idsRow{border-bottom:1px solid #d4d7dc;padding:10px}.idsRow.singleColumn,.idsRow.multiColumn{min-width:344px;max-width:528px}.idsRow li,.idsRow span{width:100%}.idsRow:hover .subText{color:var(--color-text-primary) !important}.idsRow[aria-selected=true] .subText{color:#393a3d !important}.idsRowItem{width:100%;display:flex;gap:10px}.idsRowItem .column{display:flex;flex-direction:column;width:50%;max-width:100%}.idsRowItem .column .text{white-space:normal;overflow:hidden;text-overflow:ellipsis;word-break:break-word}.idsRowItem .column .subText{color:var(--color-text-secondary)}.idsRowItem .column .category,.idsRowItem .column .sku{font-style:italic}@media(max-width: 768px){.idsRow.singleColumn{min-width:90vw;max-width:90vw}.idsRow.multiColumn{min-width:90vw;max-width:90vw}.idsRowItem{display:block}.idsRowItem .column{display:flex;flex-direction:column;width:100%}.idsRowItem .column .description{color:var(--color-text-secondary)}}
+.FlyOut-flyOut-30e1863{background-color:#fff;background-color:var(--color-colorContainerBackgroundPrimary,#fff);border-radius:8px;border-radius:var(--radius-radiusLarge,8px);box-shadow:0 2px 8px #4c555b33;box-sizing:border-box;padding:20px}.FlyOut-hidden-30e1863{opacity:0;visibility:hidden}.FlyOut-dark-30e1863{--color-colorContainerBackgroundPrimary:#393a3d}.FlyOut-intuitnext-30e1863.FlyOut-dark-30e1863{--color-colorContainerBackgroundPrimary:#181c1f}
+/*# sourceMappingURL=index.css.map */
+
+/*# sourceMappingURL=8560.db110d9e6f9a6cb4.css.map*/

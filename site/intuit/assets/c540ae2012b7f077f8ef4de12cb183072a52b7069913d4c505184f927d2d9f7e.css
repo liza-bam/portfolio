@@ -1,0 +1,639 @@
+/*!
+ * budgeting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.linked-transaction-header-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.linked-transaction-title-container {
+    width: 70%;
+    display: flex;
+}
+
+.linked-transaction-title-container h5 {
+    font-weight: var(--font-weight-component-bold);
+    size: 14px;
+}
+
+.linked-transaction-link {
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-gray-200) !important
+}
+
+.linked-transaction-link:hover:active:focus {
+    color: var(--color-gray-200);
+}
+
+.linked-transaction-link>span {
+    width: 20px;
+    height: 20px;
+}
+
+.transactions-panel-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    padding-top: 5px;
+    box-shadow: var(--elevation-level-1) var(--color-gray-200);
+    border-radius: var(--radius-medium); /* SemanticContextMatchOnly */
+    margin-bottom: 16px;
+}
+
+.transaction-card-skeleton {
+    padding: 12px;
+    padding-bottom: 15px;
+}
+
+.card-skeleton-header {
+    width: 40%;
+    height: 14px;
+    margin-bottom: 13px;
+}
+
+.card-skeleton-body {
+    width: 60%;
+    height: 14px;
+    margin-bottom: 7px;
+}
+
+.linked-transaction-body p {
+    margin: 0px;
+    padding-top: 2px;
+    color: var(--color-gray-200);
+    font-weight: var(--font-weight-component);
+    font-size: var(--font-size-component-small);
+}
+
+.linked-transactions-skeleton-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.linked-transactions-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+}
+
+.linked-transactions-list {
+    flex: 1 1;
+    overflow-y: auto;
+    min-height: 0;
+    padding-right: 8px;
+}
+
+
+.linked-transactions-error-header {
+    display: flex;
+    align-items: center;
+}
+
+.linked-transactions-error-header h4 {
+    display: inline-block;
+    margin-left: 4px;
+}
+
+.show-hide-button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    justify-content: flex-end;
+}
+
+.center-align-content-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.pbDrawerContent.upload-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  overflow-y: hidden;
+}
+
+.pbDrawerContent.summary-view {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  padding: 20px;
+}
+
+.pbDrawerContent.project-management-agent-view {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  padding: 0;
+}
+
+.pbUploadContainer {
+  padding: 40px 60px;
+}
+
+.pbUploadHeaderContainer {
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  height: 100%;
+}
+
+.pbUploadHeader {
+  text-align: center;
+  font-size: var(--font-size-heading-5);
+  font-style: normal;
+  font-weight: var(--font-weight-heading);
+  line-height: 130%;
+}
+
+.pbUploadSubtitle {
+  display: flex;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 64px;
+  margin-top: 8px;
+  font-size: var(--font-size-component-medium);
+}
+
+.pbUploadDropzone {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.pbImportHelper {
+  font-size: var(--font-size-component-x-small);
+  text-align: center;
+}
+
+.pbUploadButton {
+  display: flex;
+  align-content: center;
+  color: var(--color-action-standard);
+  background: transparent;
+}
+
+.pbUploadIcon {
+  margin-right: 4px;
+  height: 30px;
+  width: 30px;
+  color: var(--color-action-standard);
+}
+
+.pbUploadButtonText {
+  margin-top: 4px;
+  font-size: 18px;
+}
+
+.pbGenaiDisclaimerLink {
+  margin-top: -5px !important;
+}
+
+:root {
+  --skeleton-gap: 5vh;
+  --skeleton-height: 40vh;
+}
+
+@media (max-height: 100vh) {
+  :root {
+    --skeleton-gap: 5vh;
+    --skeleton-height: 40vh;
+  }
+}
+
+@media (min-height: 101vh) {
+  :root {
+    --skeleton-gap: 8vh;
+    --skeleton-height: 60vh;
+  }
+}
+
+.pbLoadingSkeleton {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5vh;
+  gap: var(--skeleton-gap);
+}
+
+.pbContentLoadingSkeleton {
+  height: 40vh;
+  height: var(--skeleton-height);
+  width: 200px;
+}
+
+.pbHeaderLoadingSkeleton {
+  height: 50px;
+  width: 150px;
+}
+
+.pbAutofillPanelProjectAgentHeaderContent {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.pbAutofillPanelProjectAgentHeaderContent img,
+.pbAutofillPanelProjectAgentHeaderContent svg {
+  margin-right: 6px;
+}
+
+.pbAgentDrawer [class*='chat-window-drawer'] {
+  min-height: auto !important;
+  height: calc(100vh - 200px) !important;
+  max-height: calc(100vh - 200px);
+  position: sticky !important;
+  top: 0px !important;
+  z-index: 0 !important;
+}
+
+.pbAgentDrawer button[class*='StyledCollapseButton'] {
+  z-index: 1;
+}
+
+
+
+.Avatar-avatar-6d5a73f{height:32px;width:32px;border-radius:100%}.AvatarsList-avatarsList-f30d1cc{display:flex;flex-direction:row;align-items:center}.AvatarsList-avatarsList-f30d1cc.AvatarsList-overlap-955ec34>:not(:first-child){margin-left:-8px}.AvatarsList-avatarsList-f30d1cc.AvatarsList-overlap-955ec34>:not(:last-child){-webkit-mask-image:radial-gradient(circle at 124% 50%,transparent 40%,#fff 0);mask-image:radial-gradient(circle at 124% 50%,transparent 40%,#fff 0)}.AvatarsList-avatarsList-f30d1cc.AvatarsList-separate-2812e37{gap:8px}.AvatarsList-collapsedAvatars-ef685fc{border-radius:100%;background-color:#d5dee3;background-color:var(--genux-ds-avatar-color-colorPepper20-199280,#d5dee3);color:#3c4348;color:var(--genux-ds-avatar-color-colorPepper100-199280,#3c4348);height:32px;width:32px;display:flex;justify-content:center;align-items:center}
+/*# sourceMappingURL=main.css.map */
+.Apollo-apollo-18f5eeb{border-radius:100%}.Apollo-icon-b892422{display:block;margin:auto}.Apollo-icon-b892422.Apollo-floating-2da76a2>path{fill:#236cff;fill:var(--genux-ds-brand-color-colorLogoIntuit-c35edb)}.Apollo-icon-b892422.Apollo-floating-monochrome-fef4608{fill:#393a3d;fill:var(--genux-ds-brand-color-colorIconPrimary-c35edb,#393a3d)}.Apollo-icon-b892422.Apollo-floating-inverse-b6ff5f3>path{fill:#ffffff;fill:var(--genux-ds-brand-color-colorIconInverse-c35edb)}.Apollo-icon-b892422.Apollo-contained-inverse-6101c65>path{color:#ffffff;color:var(--genux-ds-brand-color-colorIconInverse-c35edb)}.Apollo-icon-b892422.Apollo-contained-eb7acd0>path{color:#236cff;color:var(--genux-ds-brand-color-colorLogoIntuit-c35edb)}.Apollo-creditkarma-30dda62.Apollo-light-2916002,.Apollo-intuitnext-d2ab1e6.Apollo-light-2916002,.Apollo-mint-825d793.Apollo-light-2916002,.Apollo-ttexpress-1772c1c.Apollo-light-2916002,.Apollo-ttfullservice-e453170.Apollo-light-2916002,.Apollo-turbotax-33401d7.Apollo-light-2916002,.Apollo-turbotaxmarketing-ab35cc2.Apollo-light-2916002{--genux-ds-brand-color-colorIconPrimary-c35edb:#21262a}.Apollo-creditkarma-30dda62.Apollo-dark-035f7ba,.Apollo-mint-825d793.Apollo-dark-035f7ba,.Apollo-ttexpress-1772c1c.Apollo-dark-035f7ba,.Apollo-ttfullservice-e453170.Apollo-dark-035f7ba,.Apollo-turbotax-33401d7.Apollo-dark-035f7ba,.Apollo-turbotaxmarketing-ab35cc2.Apollo-dark-035f7ba{--genux-ds-brand-color-colorIconInverse-c35edb:#21262a}:root{--genux-ds-brand-color-colorLogoIntuit-c35edb:#236cff;--genux-ds-brand-color-colorIconInverse-c35edb:#ffffff;--genux-ds-brand-color-colorLogoIntuit-2f7d5a:#236cff;--genux-ds-brand-color-colorIconInverse-2f7d5a:#ffffff}.Apollo-dark-035f7ba{--genux-ds-brand-color-colorIconPrimary-c35edb:#eceef1;--genux-ds-brand-color-colorIconInverse-c35edb:#282828}.Apollo-intuitnext-d2ab1e6.Apollo-dark-035f7ba{--genux-ds-brand-color-colorIconPrimary-c35edb:#f0f4f6;--genux-ds-brand-color-colorIconInverse-c35edb:#000000}.Apollo-mailchimp-dfc577b.Apollo-light-2916002{--genux-ds-brand-color-colorIconPrimary-c35edb:#241c15}.Apollo-quickbookshorizon-36e27a6.Apollo-light-2916002,.Apollo-quickbooksnext-e953878.Apollo-light-2916002{--genux-ds-brand-color-colorIconPrimary-c35edb:#4c555b}.Apollo-quickbookshorizon-36e27a6.Apollo-dark-035f7ba,.Apollo-quickbooksnext-e953878.Apollo-dark-035f7ba{--genux-ds-brand-color-colorIconPrimary-c35edb:#adbac2;--genux-ds-brand-color-colorIconInverse-c35edb:#181c1f}.IntuitWorkAssist-intuitworkassist-787b7de{border-radius:100%}.IntuitWorkAssist-icon-97f51ac{display:block;margin:auto}.IntuitWorkAssist-icon-97f51ac.IntuitWorkAssist-floating-f5405df>path{fill:#236cff;fill:var(--genux-ds-brand-color-colorLogoIntuit-2f7d5a)}.IntuitWorkAssist-icon-97f51ac.IntuitWorkAssist-floating-monochrome-a5ef369{fill:#393a3d;fill:var(--genux-ds-brand-color-colorIconPrimary-2f7d5a,#393a3d)}.IntuitWorkAssist-icon-97f51ac.IntuitWorkAssist-floating-inverse-f287a85>path{fill:#ffffff;fill:var(--genux-ds-brand-color-colorIconInverse-2f7d5a)}.IntuitWorkAssist-icon-97f51ac.IntuitWorkAssist-contained-inverse-8e02a51>path{color:#ffffff;color:var(--genux-ds-brand-color-colorIconInverse-2f7d5a)}.IntuitWorkAssist-icon-97f51ac.IntuitWorkAssist-contained-f50901f>path{color:#236cff;color:var(--genux-ds-brand-color-colorLogoIntuit-2f7d5a)}.IntuitWorkAssist-creditkarma-7e51942.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-intuitnext-9c3dd67.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-mint-1e02295.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-ttexpress-9d959e0.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-ttfullservice-6d1cad3.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-turbotax-94a0f8a.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-turbotaxmarketing-0873242.IntuitWorkAssist-light-5ef63f0{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#21262a}.IntuitWorkAssist-creditkarma-7e51942.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-mint-1e02295.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-ttexpress-9d959e0.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-ttfullservice-6d1cad3.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-turbotax-94a0f8a.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-turbotaxmarketing-0873242.IntuitWorkAssist-dark-cc64072{--genux-ds-brand-color-colorIconInverse-2f7d5a:#21262a}.IntuitWorkAssist-dark-cc64072{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#eceef1;--genux-ds-brand-color-colorIconInverse-2f7d5a:#282828}.IntuitWorkAssist-intuitnext-9c3dd67.IntuitWorkAssist-dark-cc64072{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#f0f4f6;--genux-ds-brand-color-colorIconInverse-2f7d5a:#000000}.IntuitWorkAssist-mailchimp-fc24ed0.IntuitWorkAssist-light-5ef63f0{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#241c15}.IntuitWorkAssist-quickbookshorizon-9f77a04.IntuitWorkAssist-light-5ef63f0,.IntuitWorkAssist-quickbooksnext-a0b3554.IntuitWorkAssist-light-5ef63f0{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#4c555b}.IntuitWorkAssist-quickbookshorizon-9f77a04.IntuitWorkAssist-dark-cc64072,.IntuitWorkAssist-quickbooksnext-a0b3554.IntuitWorkAssist-dark-cc64072{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#adbac2;--genux-ds-brand-color-colorIconInverse-2f7d5a:#181c1f}
+/*# sourceMappingURL=main.css.map */
+.Apollo-apollo-bcac26c{border-radius:100%}.Apollo-icon-83a898d{display:block;margin:auto}.Apollo-icon-83a898d.Apollo-floating-827b9c8>path{fill:#236cff;fill:var(--genux-ds-brand-color-colorLogoIntuit-c35edb)}.Apollo-icon-83a898d.Apollo-floating-monochrome-071b58a{fill:#393a3d;fill:var(--genux-ds-brand-color-colorIconPrimary-c35edb,#393a3d)}.Apollo-icon-83a898d.Apollo-floating-inverse-8b51879>path{fill:#ffffff;fill:var(--genux-ds-brand-color-colorIconInverse-c35edb)}.Apollo-icon-83a898d.Apollo-contained-inverse-42383c8>path{color:#ffffff;color:var(--genux-ds-brand-color-colorIconInverse-c35edb)}.Apollo-icon-83a898d.Apollo-contained-8ccea09>path{color:#236cff;color:var(--genux-ds-brand-color-colorLogoIntuit-c35edb)}.Apollo-creditkarma-57212f5.Apollo-light-f9d39f0,.Apollo-intuitnext-afc9b14.Apollo-light-f9d39f0,.Apollo-mint-4478336.Apollo-light-f9d39f0,.Apollo-ttexpress-68cf48b.Apollo-light-f9d39f0,.Apollo-ttfullservice-d12764e.Apollo-light-f9d39f0,.Apollo-turbotax-503407a.Apollo-light-f9d39f0,.Apollo-turbotaxmarketing-c9ae6a8.Apollo-light-f9d39f0{--genux-ds-brand-color-colorIconPrimary-c35edb:#21262a}.Apollo-creditkarma-57212f5.Apollo-dark-c0deb93,.Apollo-mint-4478336.Apollo-dark-c0deb93,.Apollo-ttexpress-68cf48b.Apollo-dark-c0deb93,.Apollo-ttfullservice-d12764e.Apollo-dark-c0deb93,.Apollo-turbotax-503407a.Apollo-dark-c0deb93,.Apollo-turbotaxmarketing-c9ae6a8.Apollo-dark-c0deb93{--genux-ds-brand-color-colorIconInverse-c35edb:#21262a}:root{--genux-ds-brand-color-colorLogoIntuit-c35edb:#236cff;--genux-ds-brand-color-colorIconInverse-c35edb:#ffffff;--genux-ds-brand-color-colorLogoIntuit-2f7d5a:#236cff;--genux-ds-brand-color-colorIconInverse-2f7d5a:#ffffff}.Apollo-dark-c0deb93{--genux-ds-brand-color-colorIconPrimary-c35edb:#eceef1;--genux-ds-brand-color-colorIconInverse-c35edb:#282828}.Apollo-intuitnext-afc9b14.Apollo-dark-c0deb93{--genux-ds-brand-color-colorIconPrimary-c35edb:#f0f4f6;--genux-ds-brand-color-colorIconInverse-c35edb:#000000}.Apollo-mailchimp-5d2e327.Apollo-light-f9d39f0{--genux-ds-brand-color-colorIconPrimary-c35edb:#241c15}.Apollo-quickbookshorizon-f92249e.Apollo-light-f9d39f0,.Apollo-quickbooksnext-e4e24b9.Apollo-light-f9d39f0{--genux-ds-brand-color-colorIconPrimary-c35edb:#4c555b}.Apollo-quickbookshorizon-f92249e.Apollo-dark-c0deb93,.Apollo-quickbooksnext-e4e24b9.Apollo-dark-c0deb93{--genux-ds-brand-color-colorIconPrimary-c35edb:#adbac2;--genux-ds-brand-color-colorIconInverse-c35edb:#181c1f}.IntuitWorkAssist-intuitworkassist-c9dfabe{border-radius:100%}.IntuitWorkAssist-icon-8d4738f{display:block;margin:auto}.IntuitWorkAssist-icon-8d4738f.IntuitWorkAssist-floating-028c2b5>path{fill:#236cff;fill:var(--genux-ds-brand-color-colorLogoIntuit-2f7d5a)}.IntuitWorkAssist-icon-8d4738f.IntuitWorkAssist-floating-monochrome-88b3666{fill:#393a3d;fill:var(--genux-ds-brand-color-colorIconPrimary-2f7d5a,#393a3d)}.IntuitWorkAssist-icon-8d4738f.IntuitWorkAssist-floating-inverse-8cf7eff>path{fill:#ffffff;fill:var(--genux-ds-brand-color-colorIconInverse-2f7d5a)}.IntuitWorkAssist-icon-8d4738f.IntuitWorkAssist-contained-inverse-c9f5513>path{color:#ffffff;color:var(--genux-ds-brand-color-colorIconInverse-2f7d5a)}.IntuitWorkAssist-icon-8d4738f.IntuitWorkAssist-contained-faa19fb>path{color:#236cff;color:var(--genux-ds-brand-color-colorLogoIntuit-2f7d5a)}.IntuitWorkAssist-creditkarma-fc7b897.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-intuitnext-8522b5b.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-mint-5d3aba5.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-ttexpress-2c90d74.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-ttfullservice-9c8bb24.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-turbotax-6216f92.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-turbotaxmarketing-0e47dc9.IntuitWorkAssist-light-1316b7d{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#21262a}.IntuitWorkAssist-creditkarma-fc7b897.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-mint-5d3aba5.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-ttexpress-2c90d74.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-ttfullservice-9c8bb24.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-turbotax-6216f92.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-turbotaxmarketing-0e47dc9.IntuitWorkAssist-dark-818aab7{--genux-ds-brand-color-colorIconInverse-2f7d5a:#21262a}.IntuitWorkAssist-dark-818aab7{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#eceef1;--genux-ds-brand-color-colorIconInverse-2f7d5a:#282828}.IntuitWorkAssist-intuitnext-8522b5b.IntuitWorkAssist-dark-818aab7{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#f0f4f6;--genux-ds-brand-color-colorIconInverse-2f7d5a:#000000}.IntuitWorkAssist-mailchimp-6a29b83.IntuitWorkAssist-light-1316b7d{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#241c15}.IntuitWorkAssist-quickbookshorizon-7886d1d.IntuitWorkAssist-light-1316b7d,.IntuitWorkAssist-quickbooksnext-8b89648.IntuitWorkAssist-light-1316b7d{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#4c555b}.IntuitWorkAssist-quickbookshorizon-7886d1d.IntuitWorkAssist-dark-818aab7,.IntuitWorkAssist-quickbooksnext-8b89648.IntuitWorkAssist-dark-818aab7{--genux-ds-brand-color-colorIconPrimary-2f7d5a:#adbac2;--genux-ds-brand-color-colorIconInverse-2f7d5a:#181c1f}
+/*# sourceMappingURL=main.css.map */
+.AnimatedBrand-animated-brand-e77f381{width:32px;height:32px}
+/*# sourceMappingURL=main.css.map */
+.Brand-apollo-39f116a{background:conic-gradient(from 212deg at 64.91% 52.66%,#236cff 86.13692164421082deg,#3492ef 138.86959075927734deg,#00d0e0 205.98077774047852deg,#236cff 298.04412603378296deg);min-width:32px;min-height:32px;border-radius:100%}
+/*# sourceMappingURL=main.css.map */
+.Drawer-wrapper-2a097ee{--animation-duration:500ms;--animation-curve:cubic-bezier(0.35, 0, 0.25, 1);color:#393a3d;color:var(--genux-ds-drawer-color-colorTextPrimary-82acbb,#393a3d);background-color:#fff;background-color:var(--genux-ds-drawer-color-colorPageBackgroundPrimary-82acbb,#fff);height:100%;display:flex;flex-direction:row;box-sizing:border-box;opacity:1}.Drawer-wrapper-2a097ee.Drawer-small-71a5a6a{--open-width:384px}.Drawer-wrapper-2a097ee.Drawer-medium-af0c3b5{--open-width:576px}.Drawer-wrapper-2a097ee.Drawer-large-85fcf86{--open-width:752px}@media only screen and (max-width:479px){.Drawer-wrapper-2a097ee.Drawer-large-85fcf86,.Drawer-wrapper-2a097ee.Drawer-medium-af0c3b5,.Drawer-wrapper-2a097ee.Drawer-small-71a5a6a{--open-width:calc(100% - 20px)}}@media only screen and (min-width:480px){.Drawer-wrapper-2a097ee.Drawer-large-85fcf86,.Drawer-wrapper-2a097ee.Drawer-medium-af0c3b5,.Drawer-wrapper-2a097ee.Drawer-small-71a5a6a{--open-width:384px}}@media only screen and (min-width:768px){.Drawer-wrapper-2a097ee.Drawer-small-71a5a6a{--open-width:384px}.Drawer-wrapper-2a097ee.Drawer-large-85fcf86,.Drawer-wrapper-2a097ee.Drawer-medium-af0c3b5{--open-width:576px}}@media only screen and (min-width:1024px){.Drawer-wrapper-2a097ee.Drawer-small-71a5a6a{--open-width:384px}.Drawer-wrapper-2a097ee.Drawer-medium-af0c3b5{--open-width:576px}.Drawer-wrapper-2a097ee.Drawer-large-85fcf86{--open-width:752px}}.Drawer-drawer-3f1dab1.Drawer-right-755d133{border-left:1px solid #c3ced5;border-left:1px solid var(--genux-ds-drawer-color-colorPepper30-82acbb);transform-origin:right}.Drawer-drawer-3f1dab1.Drawer-left-44c9f23{border-right:1px solid #c3ced5;border-right:1px solid var(--genux-ds-drawer-color-colorPepper30-82acbb);transform-origin:left}.Drawer-drawer-3f1dab1{display:flex;flex-direction:column;height:100%;width:0;opacity:1;transition:all var(--animation-duration) var(--animation-curve);overflow:hidden}.Drawer-drawer-3f1dab1.Drawer-entered-d8b247c,.Drawer-drawer-3f1dab1.Drawer-entering-e7a0c63,.Drawer-drawer-3f1dab1>*{width:var(--open-width)}@media screen and (prefers-reduced-motion:reduce){.Drawer-drawer-3f1dab1{transition:none}}.Drawer-navigation-d15483f.Drawer-right-755d133{border-left:1px solid #c3ced5;border-left:1px solid var(--genux-ds-drawer-color-colorPepper30-82acbb)}.Drawer-navigation-d15483f.Drawer-left-44c9f23{border-right:1px solid #c3ced5;border-right:1px solid var(--genux-ds-drawer-color-colorPepper30-82acbb)}.Drawer-navigation-d15483f{height:100%}.Drawer-creditkarma-652aad6.Drawer-light-64d3e01{--genux-ds-drawer-color-colorTextPrimary-82acbb:#000000}:root{--genux-ds-drawer-color-colorPepper30-82acbb:#c3ced5}.Drawer-dark-1ab784f{--genux-ds-drawer-color-colorTextPrimary-82acbb:#eceef1;--genux-ds-drawer-color-colorPageBackgroundPrimary-82acbb:#282828}.Drawer-intuitnext-b1944f0.Drawer-light-64d3e01,.Drawer-mint-bc0c4f7.Drawer-light-64d3e01,.Drawer-quickbookshorizon-82153d6.Drawer-light-64d3e01,.Drawer-quickbooksnext-e50ffca.Drawer-light-64d3e01,.Drawer-ttexpress-60e0436.Drawer-light-64d3e01,.Drawer-ttfullservice-9d36a59.Drawer-light-64d3e01,.Drawer-turbotax-f4c897b.Drawer-light-64d3e01,.Drawer-turbotaxmarketing-124c28c.Drawer-light-64d3e01{--genux-ds-drawer-color-colorTextPrimary-82acbb:#21262a}.Drawer-intuitnext-b1944f0.Drawer-dark-1ab784f,.Drawer-quickbookshorizon-82153d6.Drawer-dark-1ab784f,.Drawer-quickbooksnext-e50ffca.Drawer-dark-1ab784f{--genux-ds-drawer-color-colorTextPrimary-82acbb:#f0f4f6;--genux-ds-drawer-color-colorPageBackgroundPrimary-82acbb:#181c1f}.Drawer-mailchimp-9dc6a78.Drawer-light-64d3e01{--genux-ds-drawer-color-colorTextPrimary-82acbb:#241c15}.Drawer-mailchimp-9dc6a78.Drawer-dark-1ab784f{--genux-ds-drawer-color-colorTextPrimary-82acbb:#ffffff;--genux-ds-drawer-color-colorPageBackgroundPrimary-82acbb:#241c15}.Drawer-ttexpress-60e0436.Drawer-dark-1ab784f{--genux-ds-drawer-color-colorTextPrimary-82acbb:#ffffff;--genux-ds-drawer-color-colorPageBackgroundPrimary-82acbb:#00254a}.DrawerHeader-header-41b27b7{display:flex;align-items:center;padding:16px 12px 16px 16px;box-sizing:border-box;border-bottom:1px solid #c3ced5;border-bottom:1px solid var(--genux-ds-drawer-color-colorPepper30-6c0555,#c3ced5);width:100%}.DrawerHeader-right-ae8d7e6{display:flex;gap:4px;margin-left:auto}.DrawerHeader-badge-53845fe{margin-left:8px;margin-left:var(--genux-ds-drawer-size-size2-6c0555,8px)}.DrawerFooter-footer-f68ada2{box-sizing:border-box;margin-top:auto;width:100%}.DrawerFooter-footer-f68ada2.DrawerFooter-bordered-b155d15{border-top:1px solid #c3ced5;border-top:1px solid var(--genux-ds-drawer-color-colorPepper30-b6a1fb,#c3ced5)}.DrawerFooter-footer-f68ada2.DrawerFooter-hasLeftOrRightContent-b58633d{display:flex;align-items:center;justify-content:space-between;background:#f0f4f6;background:var(--genux-ds-drawer-color-colorPepper0-b6a1fb,#f0f4f6);padding:16px}.DrawerFooter-right-2c73c3f{margin-left:auto}.DrawerFooter-disclaimer-a4245de{padding:8px;text-align:center;background:#f4f5f8;background:var(--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb,#f4f5f8);color:#6b6c72;color:var(--genux-ds-drawer-color-colorTextSecondary-b6a1fb,#6b6c72);box-sizing:border-box;line-height:16px}.DrawerFooter-creditkarma-ba06c92.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#f0f4f6;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#55595b}.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#525358;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#e3e5e8}.DrawerFooter-intuitnext-1a4907b.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#f0f4f6;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#3c4348}.DrawerFooter-intuitnext-1a4907b.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#21262a;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#e2e9ed}.DrawerFooter-mailchimp-dd6ddb5.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#f6f6f4;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:rgba(36, 28, 21,  0.65)}.DrawerFooter-mailchimp-dd6ddb5.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorTextSecondary-b6a1fb:rgba(255, 255, 255,  0.5)}.DrawerFooter-mint-8bad935.DrawerFooter-light-25b875c,.DrawerFooter-ttexpress-43cde84.DrawerFooter-light-25b875c,.DrawerFooter-ttfullservice-823ad7a.DrawerFooter-light-25b875c,.DrawerFooter-turbotax-4c2d1e4.DrawerFooter-light-25b875c,.DrawerFooter-turbotaxmarketing-7ee5bd9.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#f0f4f6;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#5d686f}.DrawerFooter-quickbooks-fecc3b2.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#eceef1}.DrawerFooter-quickbooks-fecc3b2.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#babec5}.DrawerFooter-quickbookshorizon-ce66ff0.DrawerFooter-light-25b875c,.DrawerFooter-quickbooksnext-11210d7.DrawerFooter-light-25b875c{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#f0f4f6;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#4c555b}.DrawerFooter-quickbookshorizon-ce66ff0.DrawerFooter-dark-a869abf,.DrawerFooter-quickbooksnext-11210d7.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorContainerBackgroundSecondary-b6a1fb:#3c4348;--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#adbac2}.DrawerFooter-ttexpress-43cde84.DrawerFooter-dark-a869abf{--genux-ds-drawer-color-colorTextSecondary-b6a1fb:#d1dee9}.ChatHeader-headerCenter-d4a1e84{margin-left:auto}.ChatHeader-headerTitle-7ca5a0e{margin-left:8px}.DrawerSeparator-separator-9720281{width:100%;padding:1px 0 0;background-color:#c3ced5;background-color:var(--genux-ds-drawer-color-colorPepper30-cceeef,#c3ced5)}.DrawerContent-content-23af578{padding:0 16px;box-sizing:border-box;display:flex;flex-direction:column;overflow-y:auto;width:100%;flex-grow:1}.DrawerContent-alignToBottom-f2d5945{margin-top:auto}.DrawerNavigation-navigation-2b74b9a{padding:12px;box-sizing:border-box;height:100%;display:flex;flex-direction:column;gap:12px;overflow-y:auto;width:100%;min-width:-moz-fit-content;min-width:fit-content}.DrawerNavigation-navigation-2b74b9a>*{margin:0 auto}
+/*# sourceMappingURL=main.css.map */
+.pbSheetSelectContent {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.Badge-badge-eaf17b8{display:flex;align-items:center;gap:6px;border:1px solid #0077c5;border:1px solid var(--genux-ds-badge-color-colorLinkText-a4f35b,#0077c5);border-radius:4px;border-radius:var(--genux-ds-badge-radius-radius20-a4f35b,4px);background-color:#f4f9ff;background-color:var(--genux-ds-badge-color-colorBlueberry0-a4f35b,#f4f9ff);color:#393a3d;color:var(--genux-ds-badge-color-colorTextPrimary-a4f35b,#393a3d);padding:0 4px}.Badge-creditkarma-66dcc08.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#008600;--genux-ds-badge-color-colorTextPrimary-a4f35b:#000000}.Badge-dark-fcd53b1{--genux-ds-badge-color-colorLinkText-a4f35b:#34bfff;--genux-ds-badge-color-colorTextPrimary-a4f35b:#eceef1}.Badge-intuitnext-04309de.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#2b77cc;--genux-ds-badge-color-colorTextPrimary-a4f35b:#21262a}.Badge-intuitnext-04309de.Badge-dark-fcd53b1{--genux-ds-badge-color-colorLinkText-a4f35b:#3492ef;--genux-ds-badge-color-colorTextPrimary-a4f35b:#f0f4f6}.Badge-mailchimp-f3f6b08.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#007c89;--genux-ds-badge-color-colorTextPrimary-a4f35b:#241c15}.Badge-mailchimp-f3f6b08.Badge-dark-fcd53b1,.Badge-ttexpress-c357e2c.Badge-dark-fcd53b1{--genux-ds-badge-color-colorTextPrimary-a4f35b:#ffffff}.Badge-mint-0710eba.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#1b8381;--genux-ds-badge-color-colorTextPrimary-a4f35b:#21262a}.Badge-quickbookshorizon-5ecd3c2.Badge-light-8f936de,.Badge-quickbooksnext-ae0edca.Badge-light-8f936de,.Badge-ttexpress-c357e2c.Badge-light-8f936de,.Badge-turbotax-b0cca9b.Badge-light-8f936de,.Badge-turbotaxmarketing-b7303a2.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#205ea3;--genux-ds-badge-color-colorTextPrimary-a4f35b:#21262a}.Badge-quickbookshorizon-5ecd3c2.Badge-dark-fcd53b1,.Badge-quickbooksnext-ae0edca.Badge-dark-fcd53b1{--genux-ds-badge-color-colorLinkText-a4f35b:#5dabff;--genux-ds-badge-color-colorTextPrimary-a4f35b:#f0f4f6}.Badge-ttfullservice-e1bb611.Badge-light-8f936de{--genux-ds-badge-color-colorLinkText-a4f35b:#d52b1e;--genux-ds-badge-color-colorTextPrimary-a4f35b:#21262a}
+/*# sourceMappingURL=main.css.map */
+@keyframes Card-scaleAnimation-a6d29fa{0%{scale:.8}100%{scale:1}}@keyframes Card-opacityAnimation-8c8b87c{0%{opacity:0}100%{opacity:1}}.Card-card-dbc9c1c{--scale-animation-curve:cubic-bezier(0.15, 1.4, 0.25, 1);--opacity-animation-curve:cubic-bezier(0.35, 0, 0.5, 1);border:1px solid #c3ced5;border-radius:8px;border-radius:var(--genux-ds-card-radius-radiusLarge-cbe2b2,8px);display:flex;flex-direction:column;align-items:flex-start;gap:12px;gap:var(--genux-ds-card-size-size3-cbe2b2,12px)}.Card-card-dbc9c1c.Card-animate-844352c{opacity:0;scale:.8;animation:Card-scaleAnimation-a6d29fa .6s var(--scale-animation-curve) forwards,Card-opacityAnimation-8c8b87c .25s var(--opacity-animation-curve) forwards}@media screen and (prefers-reduced-motion:reduce){.Card-card-dbc9c1c.Card-animate-844352c{animation:none;opacity:1;scale:1}}.Card-card-dbc9c1c.Card-fullWidth-22a8024{width:100%}.Card-card-dbc9c1c.Card-gradientBorder-c3e6122{background:linear-gradient(#ffffff,#ffffff) padding-box,conic-gradient(from 150deg at 34.72% 28.57%,#5dabff 0,#236cff 40.21153271198273deg,#38e8f6 212.00538396835327deg,#5dabff 320.3948664665222deg) border-box;background:linear-gradient(var(--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2),var(--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2)) padding-box,conic-gradient(from 150deg at 34.72% 28.57%,var(--genux-ds-card-color-colorBlueberry50-cbe2b2) 0,var(--genux-ds-card-color-colorLogoIntuit-cbe2b2,#236cff) 40.21153271198273deg,var(--genux-ds-card-color-colorAgave40-cbe2b2,#38e8f6) 212.00538396835327deg,var(--genux-ds-card-color-colorBlueberry50-cbe2b2) 320.3948664665222deg) border-box;border:2px solid transparent;box-shadow:0 6px 24px 0 rgba(0,0,0,.2);box-shadow:var(--genux-ds-card-elevation-elevation4-cbe2b2,0 6px 24px 0 rgba(0,0,0,.2))}.Card-creditkarma-8b00027.Card-light-0fe355c,.Card-quickbookshorizon-cbcee5c.Card-light-0fe355c,.Card-quickbooksnext-d3de8f5.Card-light-0fe355c,.Card-ttfullservice-3c3b761.Card-light-0fe355c,.Card-turbotax-67b22b0.Card-light-0fe355c,.Card-turbotaxmarketing-b463199.Card-light-0fe355c{--genux-ds-card-elevation-elevation4-cbe2b2:0px 6px 24px 0px rgba(76, 85, 91,  0.2)}:root{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#ffffff;--genux-ds-card-color-colorBlueberry50-cbe2b2:#5dabff;--genux-ds-card-size-size4-0729f1:16px;--genux-ds-card-color-colorPepper120-6e9d57:#21262a;--genux-ds-card-color-colorLinkText-6e9d57:#0077c5;--genux-ds-card-size-size4-e65b1a:16px;--genux-ds-card-size-size4-0c647f:16px;--genux-ds-card-size-size4-bfd63b:16px;--genux-ds-card-color-colorPepper80-b8928d:#5d686f}.Card-dark-2d2448c{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#282828}.Card-intuitnext-c1fdaff.Card-dark-2d2448c{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#181c1f}.Card-mailchimp-57f5ae4.Card-light-0fe355c{--genux-ds-card-elevation-elevation4-cbe2b2:0px 6px 24px 0px rgba(36, 28, 21,  0.2)}.Card-mailchimp-57f5ae4.Card-dark-2d2448c{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#241c15}.Card-mint-11fe8e6.Card-light-0fe355c{--genux-ds-card-elevation-elevation4-cbe2b2:0px 6px 24px 0px rgba(133, 157, 173,  0.15)}.Card-mint-11fe8e6.Card-dark-2d2448c{--genux-ds-card-elevation-elevation4-cbe2b2:0px 6px 24px 0px rgba(0, 0, 0,  0.15)}.Card-quickbookshorizon-cbcee5c.Card-dark-2d2448c,.Card-quickbooksnext-d3de8f5.Card-dark-2d2448c{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#181c1f;--genux-ds-card-elevation-elevation4-cbe2b2:0px 6px 24px 0px rgba(76, 85, 91,  0.2)}.Card-ttexpress-20484a2.Card-dark-2d2448c{--genux-ds-card-color-colorPageBackgroundPrimary-cbe2b2:#00254a}.CardActions-cardActions-52ae1a4{display:flex;flex-direction:row-reverse;gap:12px;gap:var(--genux-ds-card-size-size3-37c9b9,12px);width:100%}.CardActions-cardActions-52ae1a4.CardActions-stacked-3d6ce27{flex-direction:column}.CardActions-cardActions-52ae1a4.CardActions-left-align-a1726a2{flex-direction:row}.CardBody-body-c2efbf9{box-sizing:border-box;padding:0 16px 0 16px;padding:0 var(--genux-ds-card-size-size4-0729f1) 0 var(--genux-ds-card-size-size4-0729f1);width:100%}.CardHeader-header-9cae03c{display:flex;align-items:center;justify-content:space-between;min-width:150px}.CardHeader-title-container-0a1dfdd{display:flex;align-items:center;justify-content:space-between}.CardHeader-title-container-0a1dfdd .CardHeader-avatar-b8e24b7{margin-right:8px}.CardHeader-header-title-b23e36f{color:#21262a;color:var(--genux-ds-card-color-colorPepper120-6e9d57)}.CardHeader-rich-title-container-f6234f9{display:flex;align-items:center;justify-content:space-between;border:1px solid #0077c5;border:1px solid var(--genux-ds-card-color-colorLinkText-6e9d57);border-radius:4px;background-color:#f4f9ff;background-color:var(--genux-ds-card-color-colorBlueberry0-6e9d57,#f4f9ff);color:#0077c5;color:var(--genux-ds-card-color-colorLinkText-6e9d57);padding:0 4px}.CardHeader-rich-title-container-f6234f9 .CardHeader-avatar-b8e24b7{margin-right:6px}.CardHeader-close-icon-272e41b{color:#5d686f;color:var(--genux-ds-card-color-colorPepper80-6e9d57,#5d686f)}.CardHeader-close-icon-272e41b:active{color:#21262a;color:var(--genux-ds-card-color-colorPepper120-6e9d57)}.CardHeader-creditkarma-1ec7b16.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#008600}.CardHeader-dark-f4edf78{--genux-ds-card-color-colorLinkText-6e9d57:#34bfff}.CardHeader-intuitnext-a18a648.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#2b77cc}.CardHeader-intuitnext-a18a648.CardHeader-dark-f4edf78{--genux-ds-card-color-colorLinkText-6e9d57:#3492ef}.CardHeader-mailchimp-944aaff.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#007c89}.CardHeader-mint-ecb4ec1.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#1b8381}.CardHeader-quickbookshorizon-3428d57.CardHeader-light-143885b,.CardHeader-quickbooksnext-8df345f.CardHeader-light-143885b,.CardHeader-ttexpress-c253361.CardHeader-light-143885b,.CardHeader-turbotax-374f0f5.CardHeader-light-143885b,.CardHeader-turbotaxmarketing-13d95fe.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#205ea3}.CardHeader-quickbookshorizon-3428d57.CardHeader-dark-f4edf78,.CardHeader-quickbooksnext-8df345f.CardHeader-dark-f4edf78{--genux-ds-card-color-colorLinkText-6e9d57:#5dabff}.CardHeader-ttfullservice-a8ad83b.CardHeader-light-143885b{--genux-ds-card-color-colorLinkText-6e9d57:#d52b1e}.Header-header-19a52a4{box-sizing:border-box;padding:16px 16px 0 16px;padding:var(--genux-ds-card-size-size4-e65b1a) var(--genux-ds-card-size-size4-e65b1a) 0 var(--genux-ds-card-size-size4-e65b1a);width:100%}.IconContainer-icons-6f49ad1{display:flex;gap:4px;gap:var(--genux-ds-card-size-size1-c79249,4px);margin-left:auto}.IconContainer-fill-cb7c1ba{color:#0077c5;color:var(--genux-ds-card-color-colorUiPrimary-c79249,#0077c5)}.IconContainer-creditkarma-819cc32.IconContainer-dark-046faee,.IconContainer-creditkarma-819cc32.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#008600}.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#34bfff}.IconContainer-intuitnext-40813fe.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#2b77cc}.IconContainer-intuitnext-40813fe.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#3492ef}.IconContainer-mailchimp-dfd7de8.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#007c89}.IconContainer-mailchimp-dfd7de8.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#4bc4c2}.IconContainer-mint-575e14a.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#1b8381}.IconContainer-mint-575e14a.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#00cda9}.IconContainer-neutral-5b10429.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#393a3d}.IconContainer-neutral-5b10429.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#eceef1}.IconContainer-quickbooks-aa9fd08.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#2ca01c}.IconContainer-quickbooks-aa9fd08.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#53b700}.IconContainer-quickbookshorizon-ee2719c.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#003c42}.IconContainer-quickbookshorizon-ee2719c.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#bee3e7}.IconContainer-quickbooksnext-77eaaa9.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#00892e}.IconContainer-quickbooksnext-77eaaa9.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#00a63b}.IconContainer-ttexpress-34f2991.IconContainer-light-a76abfe,.IconContainer-turbotax-7a1831c.IconContainer-light-a76abfe,.IconContainer-turbotaxmarketing-e65fb88.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#205ea3}.IconContainer-ttexpress-34f2991.IconContainer-dark-046faee{--genux-ds-card-color-colorUiPrimary-c79249:#ffffff}.IconContainer-ttfullservice-3a3394e.IconContainer-light-a76abfe{--genux-ds-card-color-colorUiPrimary-c79249:#d52b1e}.Footer-footer-a75e17f{box-sizing:border-box;padding:0 16px 16px 16px;padding:0 var(--genux-ds-card-size-size4-0c647f) var(--genux-ds-card-size-size4-0c647f) var(--genux-ds-card-size-size4-0c647f);width:100%}.LinkContainer-linkContainer-75cad55{display:flex;gap:8px;flex-wrap:wrap}.LinkContainer-show-more-button-c88d8d2{font-family:inherit;-webkit-text-decoration:none;-webkit-text-decoration:var(--genux-ds-card-link-linkTextDefaultDecoration-5e790d,none);text-decoration:none;text-decoration:var(--genux-ds-card-link-linkTextDefaultDecoration-5e790d,none);color:#0077c5;color:var(--genux-ds-card-link-linkTextDefaultColor-5e790d,#0077c5);cursor:pointer;border:none}.LinkContainer-show-more-button-c88d8d2.LinkContainer-hidden-ba5a98c{visibility:hidden;height:0}.LinkContainer-show-more-button-c88d8d2:focus,.LinkContainer-show-more-button-c88d8d2:hover{text-decoration:underline}.LinkContainer-rich-link-affffb5{background-color:#e0edff;background-color:var(--genux-ds-card-color-colorBlueberry10-5e790d,#e0edff);border-radius:4px;width:-moz-fit-content;width:fit-content;padding:0 4px;display:inline-flex;align-items:center}.LinkContainer-rich-link-affffb5:active{color:#17497f;color:var(--genux-ds-card-color-colorBlueberry90-5e790d,#17497f)}.LinkContainer-rich-link-affffb5:visited{background-color:#f1ebfb}.LinkContainer-creditkarma-73592e9.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:rgba(0, 134, 0,  1)}.LinkContainer-creditkarma-73592e9.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:none;--genux-ds-card-link-linkTextDefaultColor-5e790d:rgba(0, 134, 0,  1)}.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:underline;--genux-ds-card-link-linkTextDefaultColor-5e790d:#34bfff}.LinkContainer-intuitnext-9c14c4c.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:#2b77cc}.LinkContainer-intuitnext-9c14c4c.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultColor-5e790d:#3492ef}.LinkContainer-mailchimp-2091032.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:#007c89}.LinkContainer-mint-c964658.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:#1b8381}.LinkContainer-mint-c964658.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:none;--genux-ds-card-link-linkTextDefaultColor-5e790d:#1b8381}.LinkContainer-quickbookshorizon-09a67d6.LinkContainer-light-508c819,.LinkContainer-quickbooksnext-8c92720.LinkContainer-light-508c819,.LinkContainer-ttexpress-6204243.LinkContainer-light-508c819,.LinkContainer-turbotax-cf42e49.LinkContainer-light-508c819,.LinkContainer-turbotaxmarketing-76aadc0.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:#205ea3}.LinkContainer-quickbookshorizon-09a67d6.LinkContainer-dark-7432d39,.LinkContainer-quickbooksnext-8c92720.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultColor-5e790d:#5dabff}.LinkContainer-ttexpress-6204243.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:none;--genux-ds-card-link-linkTextDefaultColor-5e790d:#ffffff}.LinkContainer-ttfullservice-b478325.LinkContainer-light-508c819{--genux-ds-card-link-linkTextDefaultColor-5e790d:#037c8f}.LinkContainer-ttfullservice-b478325.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:none;--genux-ds-card-link-linkTextDefaultColor-5e790d:#037c8f}.LinkContainer-turbotax-cf42e49.LinkContainer-dark-7432d39,.LinkContainer-turbotaxmarketing-76aadc0.LinkContainer-dark-7432d39{--genux-ds-card-link-linkTextDefaultDecoration-5e790d:none}.CardFooter-disclaimer-d6eca72{text-align:center;color:#6b6c72;color:var(--genux-ds-card-color-colorTextSecondary-bfd63b,#6b6c72);line-height:16px;width:-moz-min-content;width:min-content;min-width:100%;padding-top:4px;padding-top:var(--genux-ds-card-size-size1-bfd63b,4px)}.CardFooter-disclaimer-d6eca72.CardFooter-addPadding-c9da693{padding-top:16px;padding-top:var(--genux-ds-card-size-size4-bfd63b)}.CardFooter-learn-more-text-4eba969{color:#3c4348;color:var(--genux-ds-card-color-colorPepper100-bfd63b,#3c4348)}.CardFooter-divider-4db31ae{border-top:1px solid #c3ced5;border-top:1px solid var(--genux-ds-card-color-colorPepper30-bfd63b,#c3ced5);padding-bottom:8px;padding-bottom:var(--genux-ds-card-size-size2-bfd63b,8px)}.CardFooter-container-d50b582{flex-basis:100%;display:flex;justify-content:space-between;padding-bottom:16px;padding-bottom:var(--genux-ds-card-size-size4-bfd63b)}.CardFooter-creditkarma-065b360.CardFooter-light-ecb06a4{--genux-ds-card-color-colorTextSecondary-bfd63b:#55595b}.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:#e3e5e8}.CardFooter-intuitnext-d77e11a.CardFooter-light-ecb06a4{--genux-ds-card-color-colorTextSecondary-bfd63b:#3c4348}.CardFooter-intuitnext-d77e11a.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:#e2e9ed}.CardFooter-mailchimp-99bec33.CardFooter-light-ecb06a4{--genux-ds-card-color-colorTextSecondary-bfd63b:rgba(36, 28, 21,  0.65)}.CardFooter-mailchimp-99bec33.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:rgba(255, 255, 255,  0.5)}.CardFooter-mint-c7a9296.CardFooter-light-ecb06a4,.CardFooter-ttexpress-17dc194.CardFooter-light-ecb06a4,.CardFooter-ttfullservice-f5ba518.CardFooter-light-ecb06a4,.CardFooter-turbotax-2cf0d0b.CardFooter-light-ecb06a4,.CardFooter-turbotaxmarketing-f523b9e.CardFooter-light-ecb06a4{--genux-ds-card-color-colorTextSecondary-bfd63b:#5d686f}.CardFooter-quickbooks-5f53516.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:#babec5}.CardFooter-quickbookshorizon-8f3b93e.CardFooter-light-ecb06a4,.CardFooter-quickbooksnext-3df4183.CardFooter-light-ecb06a4{--genux-ds-card-color-colorTextSecondary-bfd63b:#4c555b}.CardFooter-quickbookshorizon-8f3b93e.CardFooter-dark-937c967,.CardFooter-quickbooksnext-3df4183.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:#adbac2}.CardFooter-ttexpress-17dc194.CardFooter-dark-937c967{--genux-ds-card-color-colorTextSecondary-bfd63b:#d1dee9}.GeneratedText-generated-text-8849839{color:#3c4348;color:var(--genux-ds-card-color-colorPepper100-3cb1ca,#3c4348);font-weight:500;font-weight:var(--genux-ds-card-font-fontWeight3-3cb1ca,500)}.ContentPlaceholder-contentPlaceholder-037f7c9{padding:60px 20px;border:1px dashed #5d686f;border:1px dashed var(--genux-ds-card-color-colorPepper80-b8928d);color:#5d686f;color:var(--genux-ds-card-color-colorPepper80-b8928d);background-color:#f4f5f8;background-color:var(--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d,#f4f5f8);border-radius:12px;display:flex;justify-content:center;align-items:center}.ContentPlaceholder-creditkarma-dc6216b.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-intuitnext-6f68171.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-mint-f3ddbae.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-quickbookshorizon-a801575.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-quickbooksnext-881cdee.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-ttexpress-471b0ba.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-ttfullservice-fb3a2b5.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-turbotax-2878e5d.ContentPlaceholder-light-7a141d3,.ContentPlaceholder-turbotaxmarketing-cf0fc7a.ContentPlaceholder-light-7a141d3{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#f0f4f6}.ContentPlaceholder-dark-981519f{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#525358}.ContentPlaceholder-intuitnext-6f68171.ContentPlaceholder-dark-981519f{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#21262a}.ContentPlaceholder-mailchimp-cd2adf7.ContentPlaceholder-light-7a141d3{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#f6f6f4}.ContentPlaceholder-quickbooks-ae4e9e5.ContentPlaceholder-light-7a141d3{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#eceef1}.ContentPlaceholder-quickbookshorizon-a801575.ContentPlaceholder-dark-981519f,.ContentPlaceholder-quickbooksnext-881cdee.ContentPlaceholder-dark-981519f{--genux-ds-card-color-colorContainerBackgroundSecondary-b8928d:#3c4348}
+/*# sourceMappingURL=main.css.map */
+.UserFeedback-feedback-e3738f8{display:flex;align-items:center;color:#5d686f;color:var(--genux-ds-user-feedback-color-colorPepper80-fea2cf,#5d686f);gap:8px;gap:var(--genux-ds-user-feedback-size-size2-fea2cf,8px)}.UserFeedback-icons-3bb3b60{display:flex;gap:4px;gap:var(--genux-ds-user-feedback-size-size1-fea2cf)}.UserFeedback-noLabel-9a6c910{margin-right:0}.UserFeedback-hasLabel-3221406{margin-right:4px;margin-right:var(--genux-ds-user-feedback-size-size1-fea2cf)}.UserFeedback-thumbsLabel-8ff6a07{margin-left:0}:root{--genux-ds-user-feedback-size-size1-fea2cf:4px}.FeedbackButton-feedback-b229285{color:#5d686f;color:var(--genux-ds-user-feedback-color-colorPepper80-f945c0,#5d686f)}.FeedbackButton-feedback-b229285.FeedbackButton-selected-b278594{color:#0077c5;color:var(--genux-ds-user-feedback-color-colorUiPrimary-f945c0,#0077c5);opacity:1}.FeedbackButton-creditkarma-b70b7bc.FeedbackButton-dark-b7cee95,.FeedbackButton-creditkarma-b70b7bc.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#008600}.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#34bfff}.FeedbackButton-intuitnext-987257e.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#2b77cc}.FeedbackButton-intuitnext-987257e.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#3492ef}.FeedbackButton-mailchimp-70de7a3.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#007c89}.FeedbackButton-mailchimp-70de7a3.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#4bc4c2}.FeedbackButton-mint-c06c0e3.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#1b8381}.FeedbackButton-mint-c06c0e3.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#00cda9}.FeedbackButton-neutral-3edb9e5.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#393a3d}.FeedbackButton-neutral-3edb9e5.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#eceef1}.FeedbackButton-quickbooks-cb7182c.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#2ca01c}.FeedbackButton-quickbooks-cb7182c.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#53b700}.FeedbackButton-quickbookshorizon-6d4b656.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#003c42}.FeedbackButton-quickbookshorizon-6d4b656.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#bee3e7}.FeedbackButton-quickbooksnext-6df8cdb.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#00892e}.FeedbackButton-quickbooksnext-6df8cdb.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#00a63b}.FeedbackButton-ttexpress-d3843d7.FeedbackButton-light-207a4f6,.FeedbackButton-turbotax-66ebcd9.FeedbackButton-light-207a4f6,.FeedbackButton-turbotaxmarketing-30bb30f.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#205ea3}.FeedbackButton-ttexpress-d3843d7.FeedbackButton-dark-b7cee95{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#ffffff}.FeedbackButton-ttfullservice-4f60b1c.FeedbackButton-light-207a4f6{--genux-ds-user-feedback-color-colorUiPrimary-f945c0:#d52b1e}
+/*# sourceMappingURL=main.css.map */
+.pbAutofillPanelSummaryContent {
+  font-size: 1.6rem;
+}
+
+.pbAutofillPanelSummaryHeader {
+  font-weight: var(--font-weight-component-bold);
+}
+
+.pbAutofillPanelSummarySubHeader {
+  font-size: var(--font-size-component-medium);
+}
+
+.pbSummaryList {
+  margin-top: 10px;
+}
+
+.pbSummaryListItem {
+  margin: 6px 0px;
+}
+
+.pbFeedbackComponent {
+  display: flex;
+  justify-content: end;
+  margin-top: 15px;
+}
+
+.pbReviewCard {
+  margin: 20px 0px;
+}
+
+.pbReviewCardBody {
+  padding-bottom: 15px;
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.agent-skeleton-loader-page-root {
+  width: 100%;
+  height: 100%;
+  padding-left: 20px;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-page-background-primary);
+}
+
+.agent-skeleton-loader-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.agent-skeleton-loader-header-left {
+  display: flex;
+  gap: 11px;
+}
+
+.agent-skeleton-loader-header-container {
+  width: 165px;
+  height: 36px;
+}
+
+.agent-skeleton-loader-table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+}
+
+.agent-skeleton-loader-table-row {
+  display: flex;
+  align-items: center;
+}
+
+.agent-skeleton-loader-cell {
+  height: 20px;
+}
+
+
+.navIconLeft {
+  cursor: pointer;
+  padding: 2px;
+  margin-right: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-action-passive-focus);
+}
+
+.navIconRight {
+  cursor: pointer;
+  padding: 2px;
+  border-radius: var(--radius-full); /* (SemanticContextMatchOnly) */
+  background: var(--color-action-passive-focus);
+}
+
+.navIconContainer {
+  margin-top: 16px;
+}
+
+.popoverActionsContainer {
+  display: flex;
+  place-self: flex-end;
+}
+
+.popoverActionsContainerPartialMatch {
+  display: flex;
+  place-self: flex-end;
+  margin-top: -28px;
+}
+
+.popoverActionSecondary {
+  margin-right: 18px;
+}
+
+.popoverBodyContainer {
+  height: 108px;
+}
+
+.pbValidateNoMatchText {
+  margin-top: 8px;
+}
+
+.popoverBodyContainer {
+  height: 108px;
+}
+
+.truncate {
+font-weight: var(--font-weight-component-semibold);
+}
+
+.pbErrorStatesContainer {
+  background-color: var(--color-page-background-primary);
+  margin-top: 16px;
+}
+
+.budget-upload-modal-content {
+  margin-top: 40px;
+}
+
+.budget-upload-modal-icon {
+  border-radius: var(--radius-full); /* (SemanticContextMatchOnly) */
+  width: 54px;
+  height: 54px;
+  background: var(--color-container-background-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+}
+
+.budget-upload-loader-heading {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-large);
+  word-break: break-word;
+}
+
+.budget-upload-loader-content {
+  margin: 16px 0px;
+  font-size: var(--font-size-action-medium);
+}
+
+.budget-upload-progress-info {
+  font-size: var(--font-size-action-medium);
+}
+
+.budget-upload-progress-bar-container {
+  border-radius: var(--radius-container-overlay);
+  margin: 52px auto 40px auto;
+  width: 400px;
+  background-color: var(--color-page-background-primary);
+}
+
+.budget-upload-progress-bar-loading {
+  width: 100%;
+  min-width: 0;
+  display: block;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.budget-upload-progress-bar-loading > div {
+  width: 100%;
+}
+
+.budget-upload-horizontal-line {
+  height: 1px;
+  background-color: var(--color-divider-tertiary);
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.budget-upload-progress-bar {
+  background: var(--color-progress-indicator);
+  height: 100%;
+  border-radius: var(--radius-small);
+  transition: width 0.3s;
+}
+
+.budget-upload-modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.budget-upload-cancel-btn {
+  margin-right: 24px;
+}
+
+.budget-upload-back-btn {
+  background: var(--color-action-standard);
+  color: var(--color-text-inverse);
+  border: none;
+  border-radius: var(--radius-action);
+  font-weight: bold; /* NoTokenFound */
+  cursor: pointer;
+  padding: 8px 16px;
+}
+
+.cancel-upload-modal-content {
+  background: var(--color-background-primary);
+  border-radius: var(--radius-x-large);
+  max-width: 90vw;
+  padding: 40px 40px 24px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cancel-upload-modal-icon {
+  border-radius: var(--radius-full);
+  width: 54px;
+  height: 54px;
+  background: var(--color-container-background-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+}
+
+.cancel-upload-modal-title {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: var(--font-size-action-large);
+  font-weight: var(--font-weight-component-bold);
+}
+
+.cancel-upload-modal-desc {
+  font-size: var(--font-size-action-small);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.cancel-upload-modal-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-divider-tertiary);
+  margin: 40px 0px 0px 0px;
+}
+
+.cancel-upload-modal-btn {
+  min-width: 120px;
+} 
+
+.file-upload-toast {
+  position: fixed;
+  right: 0px;
+  bottom: 0px;
+  background: var(--color-page-background-primary);
+  border: 1px solid var(--color-divider-primary);
+  border-radius: var(--radius-container-overlay); /* SemanticContextMatchOnly */
+  z-index: 100;
+  padding: 0;
+  border-radius: var(--radius-x-large) var(--radius-none) var(--radius-none) var(--radius-none); /* SemanticContextMatchOnly */
+  width: 310px;
+}
+
+.file-upload-toast-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 16px 8px 16px;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-medium);
+}
+
+.file-upload-toast-spinner {
+  width: 24px;
+  height: 24px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.file-upload-toast-title {
+  flex: 1 1;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-small);
+  margin-left: 8px;
+}
+
+.file-upload-toast-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.file-upload-toast-toggle svg {
+  display: block;
+}
+
+.file-upload-toast-divider {
+  height: 2px;
+  background: var(--color-divider-tertiary);
+  margin: 0 0 0 0;
+  width: 100%;
+}
+
+.file-upload-toast-body {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  color: var(--color-text-secondary);
+}
+
+.file-upload-toast-filename {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-action-small);
+  margin-left: 12px;
+  word-break: break-word;
+}
+
+.assign-phase-action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.assign-phase-container {
+  display: flex;
+  width: 100%;
+}
+
+
+/*# sourceMappingURL=300.41ca59e1bd778b58.css.map*/

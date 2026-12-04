@@ -1,0 +1,7 @@
+/*!
+ * money-wallet-center-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.moneybar-container{width:auto;margin-right:8.5rem}.moneybar-container .mimo-moneybar{display:flex;width:auto}.moneybar-container .mimo-moneybar .bar{height:3.2rem}.moneybar-container .mimo-moneybar .bar:first-child{border-radius:var(--radius-table) 0px 0px var(--radius-table)}.moneybar-container .mimo-moneybar .bar:last-child{border-radius:var(--radius-none) var(--radius-table) var(--radius-table) var(--radius-none)}.moneybar-container .moneybar-legend{display:flex;padding-top:3rem;flex-direction:row;align-items:flex-start}.moneybar-container .moneybar-legend .label-group{margin-right:4.6rem}.moneybar-container .moneybar-legend .label-group .legend{display:flex;font-size:1.2rem;font-weight:var(--font-weight-component-semibold);color:var(--color-text-secondary);line-height:1.6rem;align-items:center;flex-grow:0}.moneybar-container .moneybar-legend .label-group .legend .legend-label{display:flex;height:1.6rem;width:1.6rem;margin-right:.6rem;border-radius:var(--radius-x-small)}.moneybar-container .moneybar-legend .label-group .legend-value{display:flex;padding-top:1rem;font-size:1.6rem;font-weight:var(--font-weight-component-semibold);color:var(--color-text-secondary);line-height:1.6rem;display:flex;align-items:center;flex-grow:0}
+
+/*# sourceMappingURL=2943.50293a039caa2f9f.css.map*/

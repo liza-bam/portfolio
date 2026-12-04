@@ -1,0 +1,207 @@
+.sales-widgets-ui.rethinkFTUModal .ftuHeader {
+  text-align: left;
+  padding: 0 0 0 40px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuHeader > h1 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  margin-right: 26px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSubtext {
+  margin: 16px 0 0 0;
+}
+.sales-widgets-ui.rethinkFTUModal .mainImage {
+  margin-bottom: 16px;
+  width: 100px;
+  height: 100px;
+}
+.sales-widgets-ui.rethinkFTUModal .illo-utility-calender {
+  background-image: url("https://c.navattic.com/nv_static/6f3a79b87caa86a458a1c59a4c9e49e1153a40893b80f36f0dcb26b94eedfd4d");
+}
+.sales-widgets-ui.rethinkFTUModal .get_paid {
+  background-image: url("https://c.navattic.com/nv_static/b5d7ba8bae22a91fab7daee1007c57f46ddf14f521cea703150fe479c0b2e989");
+}
+.sales-widgets-ui.rethinkFTUModal .pencilLayout {
+  background-image: url("https://c.navattic.com/nv_static/3c90881f49887e3bf20570877f99620e1a8cb996e4e8c52ae74fdcf2241c403d");
+}
+.sales-widgets-ui.rethinkFTUModal .illo-utility-send-invoice {
+  background-image: url("https://c.navattic.com/nv_static/c008bcc77801014c8a1c7c79d2631686b72986611ff3dccee61729de95ee72c3");
+}
+.sales-widgets-ui.rethinkFTUModal .illo-utility-receive-payment {
+  background-image: url("https://c.navattic.com/nv_static/efb9d9c230d9f02875adce475d6c03ec86d19bef5486e7b2bd84c767723a9f4e");
+}
+.sales-widgets-ui.rethinkFTUModal .time {
+  background-image: url("https://c.navattic.com/nv_static/f06f94e14fc709bfdc7eb277726140e31e20944e9d39a397a0c70d06cca6580d");
+}
+.sales-widgets-ui.rethinkFTUModal .convert {
+  background-image: url("https://c.navattic.com/nv_static/06734bd800fed422ed3a909c249afac70423643ea82966925104a3ed20e9a8ad");
+}
+.sales-widgets-ui.rethinkFTUModal .create_estimate {
+  background-image: url("https://c.navattic.com/nv_static/9fc28dd9dd231bd8a4b01e50b04f6bb058b952a698d9dfd8b42bd13bab19e742");
+}
+.sales-widgets-ui.rethinkFTUModal .hand_gesture_money {
+  background-image: url("https://c.navattic.com/nv_static/53308cee95c1865ff088e27f997bfd88ee358cb6134a4803bd235f3c990a3f5e");
+}
+.sales-widgets-ui.rethinkFTUModal .imageMainText {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.sales-widgets-ui.rethinkFTUModal .imageSubText {
+  display: block;
+  font-size: 16px;
+  padding-right: 20px;
+  font-weight: 400;
+  line-height: 24px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList.subscription {
+  display: flex;
+  margin: 0 20px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList.subscription .mainImage {
+  margin: auto;
+  margin-bottom: 16px;
+  width: 140px;
+  height: 110px;
+  background-repeat: no-repeat;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList.subscription .imageSubText {
+  padding: 0 10px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .rectangleDivider0 {
+  background-color: #00a6a4;
+  border-radius: 4px;
+  padding: 1px;
+  width: 100px;
+  position: absolute;
+  margin-top: 52px;
+  margin-left: 170px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .rectangleDivider1 {
+  background-color: #00a6a4;
+  border-radius: 4px;
+  padding: 1px;
+  width: 100px;
+  position: absolute;
+  margin-top: 52px;
+  margin-left: 420px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer {
+  /* Make the color extend to the edge of the modal. 40px comes from the ids-ts/modal's default margin */
+  margin: 40px -40px 0px;
+  display: flex;
+  align-items: center;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList {
+  list-style: none;
+  margin: 0 40px;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-auto-flow: column;
+  align-items: flex-start;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionListItem {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  flex-direction: column;
+  z-index: 1;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionListItem:last-child .ftuImageWrapper::after {
+  display: none;
+}
+.sales-widgets-ui.rethinkFTUModal .goToFormBtn {
+  margin-right: 16px;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuFooter.footerBtnsAlignRight > div {
+  justify-content: flex-end;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuFooterLink {
+  display: block !important;
+  margin-right: auto;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuFooterLink .link {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  vertical-align: middle;
+}
+.sales-widgets-ui.rethinkFTUModal .ftuFooterLink .playVideoImage {
+  margin-right: 8px;
+}
+@media (max-width: 768px) {
+  .sales-widgets-ui.rethinkFTUModal {
+    max-height: 1051px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuHeader {
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 16px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuTitle {
+    padding: 0;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSubtext {
+    margin: 8px 10px 0 16px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuContent {
+    max-height: none;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuContent > span {
+    margin: 0;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuImageWrapper {
+    width: 318px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuImageWrapper .imageMainText,
+  .sales-widgets-ui.rethinkFTUModal .ftuImageWrapper .imageSubText {
+    text-align: center;
+    padding: 0;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer {
+    background-color: var(--white);
+    margin: 0;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList {
+    margin: 0;
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    display: block;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList .mainImage {
+    margin: 20px 0 20px 100px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuFooterLink {
+    text-align: center;
+  }
+  .sales-widgets-ui.rethinkFTUModal .footerBtns {
+    display: flex !important;
+    flex-direction: column-reverse;
+  }
+  .sales-widgets-ui.rethinkFTUModal .footerBtns .goToFormBtn {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer {
+    display: block;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList.subscription {
+    display: contents;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .ftuSectionList.subscription .mainImage {
+    margin: auto;
+    width: 140px;
+    height: 110px;
+    background-repeat: no-repeat;
+  }
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .rectangleDivider0,
+  .sales-widgets-ui.rethinkFTUModal .ftuSectionContainer .rectangleDivider1 {
+    display: none;
+  }
+}

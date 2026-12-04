@@ -1,0 +1,447 @@
+.vulcan-invoices-moneybar {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  min-height: 150px;
+}
+.tile-container .vulcan-invoices-moneybar {
+  position: absolute;
+}
+.vulcan-invoices-moneybar > div {
+  padding: 20px;
+}
+.vulcan-invoices-moneybar .clickable {
+  cursor: pointer;
+}
+.vulcan-invoices-moneybar .serviceError {
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  padding: 40px 20px 20px;
+}
+.vulcan-invoices-moneybar .serviceErrorShoeImg {
+  background-image: url("https://c.navattic.com/nv_static/a1879e509ea5d8eeb58b727f2d7922204c9c5e242308b71d2125285718fa7369");
+  background-position: center;
+  height: 85px;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+.vulcan-invoices-moneybar .serviceErrorHeader {
+  padding-top: 20px;
+  font-size: 1.9rem;
+  /* NoTokenFound */
+  font-weight: var(--font-weight-component-semibold);
+}
+.vulcan-invoices-moneybar .serviceErrorMessage {
+  padding-top: 5px;
+  font-size: 1.4rem;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .minorServiceError {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+.vulcan-invoices-moneybar .minorServiceError::before {
+  content: "⚠️";
+  font-size: var(--font-size-component-large);
+  line-height: 20px;
+  font-weight: var(--font-weight-component-semibold);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort {
+  box-sizing: border-box;
+  display: inline-block;
+  animation: 1.4s linear vulcan-indeterminate-short-rotation;
+  will-change: transform;
+  animation-iteration-count: infinite;
+  position: relative;
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort svg {
+  width: 100%;
+  height: 100%;
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__outerContainer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__outerContainer:nth-of-type(2) {
+  transform: rotate(90deg);
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__outerContainer:nth-of-type(3) {
+  transform: rotate(180deg);
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__outerContainer:nth-of-type(4) {
+  transform: rotate(270deg);
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__innerContainer {
+  width: 100%;
+  height: 100%;
+  animation: vulcan-indeterminate-short-circle-translate-up 1.4s cubic-bezier(0.46, 0.03, 0.52, 0.96) infinite;
+  will-change: transform;
+}
+.vulcan-invoices-moneybar .vulcan-idsIndeterminateShort .circularSpinner__circle {
+  position: absolute;
+  fill: var(--color-ui-primary);
+  animation: vulcan-indeterminate-short-circle-transforms 1.4s cubic-bezier(0.46, 0.03, 0.52, 0.96) infinite;
+  will-change: transform;
+  animation-iteration-count: infinite;
+}
+@keyframes vulcan-indeterminate-short-circle-transforms {
+  8% {
+    transform: scale(1);
+    fill: var(--color-ui-primary);
+  }
+  50% {
+    transform: scale(0.6);
+    fill: var(--color-data-primary-100);
+  }
+  56% {
+    transform: scale(0.6);
+    fill: var(--color-data-primary-100);
+  }
+  100% {
+    transform: scale(1);
+    fill: var(--color-ui-primary);
+  }
+}
+@keyframes vulcan-indeterminate-short-rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  8% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(470deg);
+  }
+}
+@keyframes vulcan-indeterminate-short-circle-translate-up {
+  8% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-42%);
+  }
+  56% {
+    transform: translateY(-42%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.vulcan-invoices-moneybar a.ids-link {
+  color: var(--color-link-text, #0365AC);
+}
+.vulcan-invoices-moneybar a.ids-link:active {
+  color: var(--color-link-text-active, #055393);
+}
+.vulcan-invoices-moneybar a.ids-link:focus {
+  color: var(--color-link-text-focus, #0365AC);
+}
+.vulcan-invoices-moneybar a.ids-link:hover {
+  color: var(--color-link-text-hover, #055393);
+}
+.vulcan-invoices-moneybar a.ids-link:visited {
+  color: var(--color-link-text-visited, #7A3DD8);
+}
+@keyframes spin {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.vulcan-invoices-moneybar .title {
+  display: none;
+}
+.vulcan-invoices-moneybar .circle-alert::before {
+  display: none !important;
+}
+.vulcan-invoices-moneybar.show-title .title {
+  display: block;
+  margin-top: 0;
+}
+.vulcan-invoices-moneybar.dashboard {
+  display: block;
+}
+.vulcan-invoices-moneybar.dashboard .title,
+.vulcan-invoices-moneybar.dashboard .title-anchor {
+  font-size: var(--font-size-component-small);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-component-bold);
+  letter-spacing: 0.5px;
+}
+.vulcan-invoices-moneybar.dashboard .title-anchor {
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+.vulcan-invoices-moneybar.dashboard .moneybar.vertical {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 250px;
+}
+.vulcan-invoices-moneybar.dashboard .moneybar.vertical > section {
+  margin: 5px 0 0;
+}
+.vulcan-invoices-moneybar .refreshing {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 25px;
+  /* NoTokenFound */
+  line-height: 25px;
+  /* NoTokenFound */
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  color: var(--color-ui-neutral);
+  animation: spin 2s infinite linear;
+}
+.vulcan-invoices-moneybar .refreshing::before {
+  content: "↻";
+  vertical-align: 2px;
+}
+.vulcan-invoices-moneybar .loading-spinner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 100% !important;
+}
+.vulcan-invoices-moneybar .loading-spinner > * {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  left: calc(50% - 64px / 2);
+  top: calc(50% - 64px / 2);
+}
+.vulcan-invoices-moneybar .moneybar {
+  user-select: none;
+  -webkit-user-select: none;
+  position: relative;
+}
+.vulcan-invoices-moneybar .moneybar .attention {
+  margin: 14px 0 0;
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-bold);
+  color: var(--color-ui-negative-active);
+  fill: var(--color-ui-negative-active);
+}
+.vulcan-invoices-moneybar .moneybar .attention .label-before {
+  display: none;
+}
+.vulcan-invoices-moneybar .moneybar .attention .label-after {
+  text-transform: lowercase;
+}
+.vulcan-invoices-moneybar .moneybar .attention .circle-alert {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  vertical-align: -3px;
+  margin-right: 8px;
+}
+.vulcan-invoices-moneybar .moneybar .attention .amount {
+  font-weight: var(--font-weight-component-semibold);
+  margin-right: 6px;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group {
+  white-space: nowrap;
+  margin: 22px 0;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-group-header {
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-bold);
+  color: var(--color-text-primary);
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-group-header span {
+  margin-right: 0.333em;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-group-header .secondary {
+  font-weight: var(--font-weight-component);
+  margin-left: 15px;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section {
+  display: inline-block;
+  box-sizing: border-box;
+  margin-top: 14px;
+  width: 50%;
+  position: relative;
+  padding-top: 50px;
+  transition: width 0.25s linear, opacity 0.25s linear;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section .text {
+  position: absolute;
+  top: 0;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section .money-bar-cta {
+  padding-left: 10px;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section-left {
+  text-align: left;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section-left .text {
+  left: 0;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section-right {
+  text-align: right;
+}
+.vulcan-invoices-moneybar .moneybar .moneybar-group .moneybar-section-right .text {
+  right: 0;
+}
+.vulcan-invoices-moneybar .moneybar .bar {
+  width: 100%;
+  height: 24px;
+  background: var(--color-data-neutral-400);
+  border-left: 1px solid var(--color-page-background-primary);
+  border-radius: var(--radius-small);
+  transition: transform 0.1s linear;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .moneybar.filtersEnabled .bar:hover,
+.vulcan-invoices-moneybar .moneybar .bar.selected,
+.vulcan-invoices-moneybar .moneybar .bar:focus {
+  cursor: pointer;
+  transform: scaleY(1.3);
+  transform-origin: bottom;
+  box-shadow: inset 0 -5px 0;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .moneybar.filtersEnabled .attention:hover,
+.vulcan-invoices-moneybar .moneybar .attention.selected {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.vulcan-invoices-moneybar .moneybar .text {
+  padding-bottom: 5px;
+}
+.vulcan-invoices-moneybar .moneybar .text .amount {
+  font-size: var(--font-size-component-large);
+  font-weight: var(--font-weight-heading);
+}
+.vulcan-invoices-moneybar .moneybar .text .label {
+  font-size: var(--font-size-component-small);
+  line-height: 14px;
+  /* NoTokenFound */
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-component);
+  padding-top: 4px;
+  padding-bottom: 2px;
+}
+.vulcan-invoices-moneybar .moneybar .overdue .bar {
+  background: var(--color-data-attention-200);
+  color: var(--color-data-attention-400);
+}
+.vulcan-invoices-moneybar .moneybar .not-due-yet .bar {
+  background: var(--color-data-neutral-100);
+  opacity: 0.6;
+  color: var(--color-data-neutral-200);
+}
+.vulcan-invoices-moneybar .moneybar .paid-not-deposited .bar {
+  background: var(--color-data-positive-100);
+  color: var(--color-data-positive-200);
+}
+.vulcan-invoices-moneybar .moneybar .deposited .bar {
+  background: var(--color-data-positive-300);
+  color: var(--color-data-positive-400);
+}
+.vulcan-invoices-moneybar .moneybar.horizontal {
+  display: flex;
+  align-items: center;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .moneybar-group {
+  box-sizing: border-box;
+  width: 50%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  margin: 0 18px;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .moneybar-group .text .amount {
+  font-size: var(--font-size-component-large);
+  font-weight: var(--font-weight-heading);
+  padding-bottom: 4px;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .moneybar-group .text .label {
+  color: var(--color-text-primary);
+  font-size: 13px;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .moneybar.horizontal .moneybar-section {
+  margin-top: 20px;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal .bar {
+  margin-top: 10px;
+  height: 22px;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .attention {
+  white-space: nowrap;
+  padding-left: 40px;
+  margin: 0 10px 0 -10px;
+  height: 100%;
+  position: relative;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .attention .circle-alert {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  width: 32px;
+  height: 32px;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .attention .label-before {
+  display: block;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal > .attention .label-after {
+  display: none;
+}
+.vulcan-invoices-moneybar .moneybar.horizontal .create-invoice-cta {
+  display: none;
+}
+.vulcan-invoices-moneybar .moneybar .create-invoice-cta {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-action-small);
+  line-height: 20px;
+  /* NoTokenFound */
+}
+.vulcan-invoices-moneybar .moneybar.isZeroState .moneybar-section {
+  padding-top: 0;
+}
+.vulcan-invoices-moneybar .moneybar.isZeroState .moneybar-section .text {
+  position: static;
+}
+.vulcan-invoices-moneybar .needs-attention .vertical .moneybar-group .moneybar-section {
+  margin-top: 6px;
+}
+.vulcan-invoices-moneybar .no-access {
+  margin: 60px 0 0 27px;
+  color: var(--color-text-primary);
+  position: relative;
+  line-height: normal;
+}
+.vulcan-invoices-moneybar .no-access .circle-alert {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: -27px;
+  top: -2px;
+  fill: var(--color-ui-attention);
+}
+.vulcan-invoices-moneybar .no-access h4 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+.vulcan-invoices-moneybar .no-access p {
+  margin-top: 10px;
+}

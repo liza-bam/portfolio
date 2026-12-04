@@ -1,0 +1,418 @@
+/*!
+ * forecasting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.forecast-setup-trowser {
+  max-width: none;
+  max-width: initial;
+}
+
+.forecast-setup-trowser section {
+  max-width: none;
+  max-width: initial;
+}
+
+.forecast-setup-trowser [class*='Trowser-sectionContent'] {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.forecast-setup-trowser [class*='TrowserHeader-header'] {
+  height: 56px;
+  background-color: var(--color-container-background-primary);
+}
+
+.divLoader {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.forecast-setup-section {
+  display: flex;
+  flex-direction: row;
+  align-items: left;
+  justify-content: left;
+  width: 1520px;
+  margin: 35px 20px 40px 20px;
+}
+
+.forecast-setup-user-selection {
+  display: flex;
+  flex-direction: column;
+  width: 1020px;
+}
+
+.forecast-setup-label {
+  padding-top: 7px;
+  color: var(--color-ui-tertiary-active);
+}
+
+.forecast-format-label {
+  padding-top: 35px;
+  color: var(--color-ui-tertiary-active);
+}
+
+.forecast-setup-header {
+  font-family: var(--font-family-heading);
+  font-style: normal;
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-heading-3);
+  color: var(--color-text-primary);
+  margin-left: 300px !important;
+}
+
+.forecast-setup-subheader {
+  font-family: var(--font-family-heading);
+  font-style: normal;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  margin-left: 300px;
+  display: flex;
+}
+
+.forecast-setup-time-subheader {
+  font-family: var(--font-family-component);
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-input-label);
+  color: var(--color-text-primary);
+  margin-left: 300px;
+  margin-top: 15px;
+  display: flex;
+}
+.forecast-setup-using-subheader {
+  font-family: var(--font-family-heading);
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  margin-left: 300px;
+  margin-top: 25px;
+  display: flex;
+}
+
+.forecast-setup-time-dropdown {
+  font-style: normal;
+  font-weight: var(--font-weight-input-text) !important;
+  font-size: var(--font-size-input-text-x-small) !important;
+  margin-left: 98px;
+  height: 36px;
+}
+.forecast-setup-using-dropdown {
+  font-style: normal;
+  font-weight: var(--font-weight-input-text) !important;
+  font-size: var(--font-size-input-text-x-small) !important;
+  margin-left: 81px;
+  height: 36px;
+}
+
+.p {
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+svg.forecast-setup-circle-icon {
+  margin-top: 10px !important;
+}
+
+.forecast-setup-dropdown ul {
+  font-family: var(--font-family-component);
+  text-overflow: ellipsis;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-medium);
+  color: var(--color-gray-100);
+}
+
+.forecast-setup-checkbox-container {
+  display: flex !important;
+  -moz-column-gap: 10px !important;
+       column-gap: 10px !important;
+}
+
+.forecast-rule-container {
+  display: flex !important;
+  -moz-column-gap: 10px !important;
+       column-gap: 10px !important;
+}
+
+.rule-delete-icon {
+  margin-top: 5px !important;
+  vertical-align: middle !important;
+}
+
+.forecast-rule-container p {
+  font-family: var(--font-family-body) !important;
+  font-weight: var(--font-weight-body) !important;
+  font-size: var(--font-size-body-2) !important;
+}
+
+.forecast-setup-type-subheader {
+  font-family: var(--font-family-heading);
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  color: var(--color-ui-tertiary-active);
+  margin-left: 300px;
+  margin-top: 20px;
+  display: flex;
+}
+.forecast-setup-actuals-from-subheader, .forecast-setup-budget-options-subheader {
+  font-family: var(--font-family-component);
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-input-label);
+  color: var(--color-ui-tertiary-active);
+  margin-left: 300px;
+  margin-top: 10px;
+  display: flex;
+}
+.forecast-setup-actuals-from-dropdown {
+  font-style: normal;
+  font-weight: var(--font-weight-input-text) !important;
+  font-size: var(--font-size-input-text-x-small) !important;
+  margin-left: 68px;
+  height: 36px;
+}
+.forecast-setup-budget-options-dropdown {
+  font-style: normal;
+  font-weight: var(--font-weight-component-semibold) !important;
+  font-size: var(--font-size-input-text-x-small) !important;
+  margin-left: 132px;
+  height: 36px;
+}
+
+.forecast-radio-group {
+  font-family: var(--font-family-component) !important;
+  font-style: normal;
+  font-weight: var(--font-weight-component-semibold) !important;
+  font-size: var(--font-size-input-text-x-small) !important;
+  margin-left: 116px;
+}
+
+.separator {
+  border-top: 1px solid var(--color-divider-tertiary);
+  margin-top: 20px;
+  margin-left: 300px;
+}
+
+.separator:before {
+  content: '';
+  display: block;
+  margin-left: 30px;
+  background-color: var(--color-divider-tertiary);
+  border-radius: var(--radius-full);
+  margin: -10px auto 0;
+}
+
+.forecast-rules-header {
+  font-family: var(--font-family-heading) !important;
+  font-style: normal;
+  font-weight: var(--font-weight-heading) !important;
+  font-size: var(--font-size-component-medium);
+  margin-left: 300px;
+}
+.forecast-setup-step-note {
+  margin-left: 300px;
+}
+
+.forecast-setup-summary {
+  margin-top: 7.2%;
+  margin-left: 1.5%;
+  width: 500px;
+}
+
+.rules-summary-card {
+  width: 350px;
+  margin-left: 23px;
+  height: -moz-fit-content !important;
+  height: fit-content !important;
+}
+
+.rules-summary-card-img > svg {
+  width: 20px;
+  height: 26px;
+  padding-top: 9px;
+}
+
+.rule-summary-header {
+  font-style: normal;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-medium);
+  margin-left:4px;
+}
+
+.rule-summary-text {
+  font-style: normal;
+  font-weight: var(--font-weight-body-semibold);
+  font-size: var(--font-size-body-3);
+  color: var(--color-text-primary);
+}
+
+.rule-summary-text-dark {
+  font-weight: var(--font-weight-component-bold);
+}
+
+.forecastSetup-tooltip-text {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.forecast-setup-rules-tooltip-icon{
+  top: 5px;
+  position: relative;
+}
+.forecast-setup-rules-tooltip-icon > svg {
+  margin-left: 5px;
+  margin-top: 15px;
+  align-self: baseline;
+}
+.rule-summary-see-examples-button {
+  margin-left: 474px;
+  width:-moz-max-content;
+  width:max-content;
+}
+
+.rule-summary-text > p {
+  margin-top: 2px !important;
+  margin-bottom: 2px !important;
+}
+
+.forecast-setup-rules-container{
+  margin-top:0;
+}
+
+.papWidget {
+  margin-left: 7px;
+  margin-top: 3px;
+}
+
+.papWidget span {
+  font-weight: var(--font-weight-body-semibold);
+  text-decoration: none !important;
+}
+.papWidget a {
+  text-decoration: none;
+}
+
+.badgeContent {
+  padding-left: 5px;
+}
+
+.toastMessageContainer > [class*='Badge-badge'] {
+  align-items: flex-start;
+}
+
+.toastMessageContainer > [class*='Badge-badge'] > [class*='Badge-value'] {
+  padding-top: 2px;
+}
+
+.forecastPapWidget {
+  margin-left: 7px;
+}
+
+.forecastPapWidget span {
+  font-weight: var(--font-weight-body-semibold);
+  text-decoration: none !important;
+}
+.forecastPapWidget a {
+  text-decoration: none;
+}
+.forecastPapWidget, .forecastPapWidget * {
+  display: inline !important;
+}
+
+.forecast-setup-format-subheader {
+  font-family: var(--font-family-component);
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  margin-left: 300px;
+  display: flex;
+}
+
+.forecast-entity-type-ahead-spinner{
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+.forecast-subdivided-for-drop-down {
+  margin-left: 23px;
+}
+
+.forecast-format-selector-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  margin-top: 5px
+}
+
+.forecast-format-selector-subheader {
+  font-family: var(--font-family-component);
+  font-style: normal;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-small);
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.forecast-format-selector-subheader > span{
+  min-width: 120px;
+}
+
+.forecast-format-selector-radio-group {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-left: 74px;
+  padding-top: 10px;
+}
+
+.forecast-subdivided-by {
+  display:flex;
+  margin-left: 180px;
+}
+
+.forecast-setup-format-tooltip-icon{
+  top: 2px;
+  position: relative;
+}
+.forecast-setup-format-tooltip-icon > svg {
+  margin-right: 15px;
+  margin-left: -16px;
+}
+
+.forecast-entity-type-ahead-spinner{
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+.subdiv-forecast-guidance-tooltip {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start; 
+  margin-left: 335px;
+}
+
+.forecast-subdivided-for-drop-down input + div {
+  border-left: none !important;
+}
+
+.forecast-setup-time-dropdown .idsTSTextField, 
+.forecast-setup-using-dropdown .idsTSTextField,
+.forecast-setup-actuals-from-dropdown .idsTSTextField {
+  width: 431px !important;
+}
+
+
+
+/*# sourceMappingURL=8046.711f1da63e245b32.css.map*/

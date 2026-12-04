@@ -1,0 +1,9 @@
+/*!
+ * analytics-dashboard-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.dashboard-period-filter-menu{width:188px;max-height:300px}.dashboard-period-filter-menu span{font-size:var(--font-size-component-x-small) !important;line-height:20px}
+.trowser-container [class*=Trowser-sectionContent]{padding:0px 16px 0px 0px !important}
+.analytics-dashboard-toast-message [data-testid=toastMessage]{box-shadow:none !important}
+
+/*# sourceMappingURL=9557.cb8af93bc136cbb2.css.map*/

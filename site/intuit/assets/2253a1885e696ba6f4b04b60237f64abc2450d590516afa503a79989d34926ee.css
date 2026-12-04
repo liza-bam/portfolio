@@ -1,0 +1,4928 @@
+/*!
+ * sales-forms-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.txp-capability-patch-font-color-22IIn {
+  color: var(--color-text-inverse);
+}
+
+.txp-capability-trowserFooter-ZGkDa {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  text-align: right;
+  flex-wrap: wrap;
+  height: auto;
+}
+
+.txp-capability-trowserFooter-ZGkDa .txp-capability-actionButton-ziMXF {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+.txp-capability-trowserFooter-ZGkDa .txp-capability-centerActions-l9zOD {
+    font-weight: var(--font-weight-heading);
+    font-size: var(--font-size-action-small);
+    display: contents;
+    margin-left: 0px;
+  }
+
+.txp-capability-trowserFooter-ZGkDa .txp-capability-gpuAction-N9Bky {
+    margin-left: auto;
+    margin-right: 10px;
+  }
+
+:is(.txp-capability-trowserFooter-ZGkDa .txp-capability-gpuAction-N9Bky) button {
+      color: var(--color-action-standard) !important;
+    }
+
+@media only screen and (max-width: 320px) {
+  .txp-capability-trowserFooter-ZGkDa.txp-capability-sendModeFooter-9AF53 {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+    grid-row-gap: 16px;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 470px) {
+    .txp-capability-trowserFooter-ZGkDa .txp-capability-gpuAction-N9Bky {
+      display: none;
+    }
+  :scope .txp-capability-actionButton-ziMXF {
+    justify-content: space-between;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    align-items: center;
+  }
+}
+
+@media only screen and (max-width: 912px) {
+  .txp-capability-trowserFooter-ZGkDa .txp-capability-actionButton-ziMXF {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 471px) and (max-width: 520px) {
+    .txp-capability-trowserFooter-ZGkDa .txp-capability-gpuAction-N9Bky {
+      margin-left: calc(-50vw);
+    }
+    .txp-capability-trowserFooter-ZGkDa div.txp-capability-actionButton-ziMXF.txp-capability-sendModeFooter-9AF53 {
+      width: 20%;
+    }
+}
+
+@media only screen and (min-width: 521px) and (max-width: 630px) {
+    .txp-capability-trowserFooter-ZGkDa .txp-capability-gpuAction-N9Bky {
+      margin-left: calc(-10vw - 130px);
+    }
+
+    .txp-capability-trowserFooter-ZGkDa div.txp-capability-actionButton-ziMXF.txp-capability-sendModeFooter-9AF53 {
+      width: 20%;
+    }
+}
+
+.txp-capability-shortcutKey-v8RTa {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-action-x-small);
+  padding-left: 10px;
+}
+
+.txp-capability-shortcutKey-v8RTa.txp-capability-showShortcut-oVGRN {
+    opacity: 1;
+  }
+
+.txp-capability-shortcutKey-v8RTa:not(.txp-capability-showShortcut-oVGRN) {
+    opacity: 0;
+  }
+
+.txp-capability-saveMenuItem-Qklqu {
+  width: auto;
+}
+
+.txp-capability-saveMenuItem-Qklqu  > li {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+.txp-capability-defaultActionButton-2AoFQ {
+  margin-left: 0px;
+}
+
+.txp-capability-otherActionsLink-Q8MV7 {
+  font-weight: var(--font-weight-component-bold);
+  padding-left: 16px;
+  padding-right: 16px;
+  font-size: var(--font-size-action-medium);
+}
+
+.txp-capability-otherActionsLink-Q8MV7:hover {
+  background-color: var(--color-action-complementary-subtle-hover);
+  text-decoration: none;
+  background-clip: border-box;
+  border-radius: var(--radius-container-overlay);
+}
+
+.txp-capability-otherActionsLink-Q8MV7:hover:not {
+  background-color: unset;
+}
+
+.txp-capability-shippingWidgetMenuItem-KjWh- {
+  padding: 0;
+}
+
+.txp-capability-makeRecurringModalContent-7-ypn {
+  margin-bottom: 20px;
+}
+.txp-capability-makeRecurringModalTitle-UwyUo h1 {
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+}
+
+.txp-capability-txnDetails-cYujR {
+  grid-area: txnDetails;
+  background: var(--primary-theme-background-color, rgba(201, 0, 122, 0.08));
+  padding-bottom: 24px;
+
+  /*  This extends the background color all the way to the edge while keeping the content offset */
+  margin-left: calc(-1 * 16px);
+  margin-right: calc(-1 * 16px);
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-txnDetails-cYujR {
+    /*  This extends the background color all the way to the edge while keeping the content offset */
+    margin-left: calc(-1 * 40px);
+    margin-right: calc(-1 * 40px);
+    padding-left: 40px;
+    padding-right: 40px;
+}
+  }
+
+.txp-capability-txnDetailsIsLegacyTemplateSelected-oBPKK {
+  /* TODO: use design token after issue has been resolved */
+  /* background: var(--color-container-background-accent); */
+  background: var(--color-container-background-accent);
+}
+
+/*  Temporary Layout Styles (until new scalable txnDetails design https://jira.intuit.com/browse/INVC-3758) */
+
+.txp-capability-txnDetailsGrid-aViFN {
+  display: grid;
+  grid-auto-flow: column;
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+
+  grid-template-columns: minmax(160px, 1fr) 1fr 1fr;
+  grid-template-areas:
+    'bill-to mini-fields estimate-details'
+    'editUserButton . .';
+}
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-areaShippingDetails-iELz6 {
+    grid-column: shipping-details;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-areaEstimateDetails-UvtyD {
+    grid-column: estimate-details;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-areaMiniFields-MIErO {
+    grid-column: mini-fields;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+    display: block;
+    text-align: left;
+    grid-column: shippingInfoLink;
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-shippingInfoLinkButton-fSgUS {
+    display: none;
+    text-align: left;
+    padding-top: 8px;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-editUserButton-wWCbd:focus {
+    margin-top: 0;
+    outline: none;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-locationOfSaleCol-pa2sy {
+    grid-column: ship-from;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-col1-iDMcG {
+    grid-column: bill-to;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-shipTo-GE1rY {
+    grid-column: ship-to;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-editUserButton-wWCbd {
+    grid-column: editUserButton;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-editUserButtonInline-Es0ZU {
+    display: none;
+  }
+
+/* reserved for custom fields */
+
+/* custom fields should be shown below editCustomer button and across all columns */
+
+/* override: center the widget horizontally on the form header */
+
+:is(.txp-capability-txnDetailsGrid-aViFN .txp-capability-customFieldsForm-8A4Pd) [class^='ReadAndWriteCustomFieldStyles__RethinkCustomFieldsForm'] {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      justify-content: center;
+      -moz-column-gap: 20px;
+           column-gap: 20px;
+    }
+
+.txp-capability-txnDetailsGrid-aViFN .txp-capability-customFieldsForm-8A4Pd {
+
+    grid-row-gap: 20px;
+    grid-column: 1/6;
+    grid-row: -1;
+  }
+
+.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+      grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+      grid-template-areas: 'bill-to mini-fields .' 'editUserButton . .';
+    }
+
+.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+        grid-column: 1/4;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+        display: block;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+        display: none;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+        margin-top: -20px;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to ship-from mini-fields .'
+          'editUserButton shippingInfoLink . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/5;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to . .'
+          'editUserButton . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/4;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to ship-from .'
+            'editUserButton shippingInfoLink .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) 1fr 1fr 1fr;
+        grid-template-areas:
+          'bill-to mini-fields estimate-details .'
+          'editUserButton . . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/5;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-from mini-fields estimate-details'
+            'editUserButton shippingInfoLink . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/5;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) 1fr 1fr 1fr;
+          grid-template-areas:
+            'bill-to estimate-details . .'
+            'editUserButton . . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/5;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+            grid-template-areas:
+              'bill-to ship-from estimate-details'
+              'editUserButton shippingInfoLink .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-from mini-fields .'
+            'editUserButton shippingInfoLink . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+        display: block;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-shippingInfoLinkButton-fSgUS {
+        display: none;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-editUserButton-wWCbd {
+        margin-top: -20px;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to ship-to shipping-details mini-fields'
+          'editUserButton . . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/5;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+          grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-to ship-from shipping-details mini-fields'
+            'editUserButton shippingInfoLink . . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/6;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-to shipping-details mini-fields estimate-details'
+            'editUserButton . . . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/6;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'shipping-details mini-fields estimate-details'
+              'editUserButton . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+            grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+            grid-template-areas:
+              'bill-to ship-to shipping-details estimate-details'
+              'editUserButton . . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr 1fr;
+              grid-template-areas:
+                'bill-to ship-to ship-from shipping-details estimate-details'
+                'editUserButton shippingInfoLink . . .';
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/6;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: block;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: none;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-editUserButton-wWCbd {
+                margin-top: -20px;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-to shipping-details'
+            'editUserButton . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/5;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr;
+            grid-template-areas:
+              'bill-to ship-to ship-from shipping-details'
+              'editUserButton shippingInfoLink . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to ship-to mini-fields .'
+          'editUserButton . . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showCustomizationPanel-I1eGJ) {
+          grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-to ship-from mini-fields .'
+            'editUserButton shippingInfoLink . . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) {
+      grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+      grid-template-areas:
+        'bill-to mini-fields .'
+        'editUserButton . .';
+    }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+        grid-column: 1/4;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+        display: block;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+        display: none;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ:not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+        margin-top: -20px;
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+        grid-template-areas:
+          'bill-to ship-from mini-fields'
+          'editUserButton shippingInfoLink .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/4;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to . .'
+          'editUserButton . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/4;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to ship-from .'
+            'editUserButton shippingInfoLink .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to mini-fields estimate-details'
+          'editUserButton . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/4;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-from mini-fields estimate-details'
+            'editUserButton shippingInfoLink . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/5;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to estimate-details'
+            'editUserButton .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+            grid-template-areas:
+              'bill-to ship-from estimate-details'
+              'editUserButton shippingInfoLink .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to ship-from mini-fields'
+            'editUserButton shippingInfoLink .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to ship-to shipping-details mini-fields'
+          'editUserButton . . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/5;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw .txp-capability-editUserButton-wWCbd {
+          margin-top: -20px;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK {
+          grid-template-columns: repeat(3, minmax(110px, 1fr));
+          grid-template-areas:
+            'bill-to ship-to ship-from'
+            'shipping-details mini-fields .'
+            'editUserButton . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+            margin-top: 0px;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+            display: none;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+            display: block;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+            display: none !important;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButtonInline-Es0ZU {
+            margin-top: 15px;
+            display: block;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 {
+          grid-template-columns: repeat(3, minmax(110px, 1fr));
+          grid-template-areas:
+            'bill-to ship-to shipping-details'
+            'mini-fields estimate-details .'
+            'editUserButton . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 .txp-capability-editUserButton-wWCbd {
+            margin-top: 0px;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'shipping-details mini-fields estimate-details'
+              'editUserButton . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o {
+            grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+            grid-template-areas:
+              'bill-to ship-to shipping-details estimate-details'
+              'editUserButton . . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK {
+              grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr 1fr;
+              grid-template-areas:
+                'bill-to ship-to ship-from shipping-details estimate-details'
+                'editUserButton shippingInfoLink . . .';
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/6;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: block;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: none;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+                margin-top: -20px;
+              }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to ship-to shipping-details .'
+            'editUserButton . . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/5;
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK {
+            grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr;
+            grid-template-areas:
+              'bill-to ship-to ship-from shipping-details'
+              'editUserButton shippingInfoLink . .';
+          }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/5;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: block;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: none;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg {
+        grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+        grid-template-areas:
+          'bill-to ship-to mini-fields'
+          'editUserButton . .';
+      }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg .txp-capability-editUserButton-wWCbd {
+          margin-top: -20px;
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK {
+          grid-template-columns: repeat(3, minmax(110px, 1fr)) 1fr;
+          grid-template-areas:
+            'bill-to ship-to ship-from mini-fields'
+            'editUserButton shippingInfoLink . .';
+        }
+
+.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+            margin-top: -20px;
+          }
+
+@media only screen and (min-width: 1024px) and (max-width: 1440px) {
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-from mini-fields'
+              'estimate-details . .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: block;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: none;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-from'
+              'mini-fields estimate-details .'
+              'editUserButton .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+        .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw {
+          grid-template-columns: repeat(2, minmax(110px, 1fr)) 1fr;
+          grid-template-areas:
+            'bill-to ship-to shipping-details'
+            'mini-fields . .'
+            'editUserButton . .';
+        }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw .txp-capability-editUserButton-wWCbd {
+            margin-top: 0px;
+          }
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to shipping-details'
+                'estimate-details . .'
+                'editUserButton . .';
+            }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-editUserButton-wWCbd {
+                margin-top: 0px;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK {
+                grid-template-columns: repeat(3, minmax(110px, 1fr));
+                grid-template-areas:
+                  'bill-to ship-to ship-from'
+                  'shipping-details estimate-details .'
+                  'editUserButton . .';
+              }
+
+                .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+                  grid-column: 1/4;
+                }
+
+                .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                  display: none;
+                }
+
+                .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+                  display: block;
+                }
+
+                .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+                  margin-top: 0px;
+                }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to shipping-details'
+              'editUserButton . .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to ship-from'
+                'shipping-details . .'
+                'editUserButton . .';
+            }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: none;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: block;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-editUserButton-wWCbd {
+                margin-top: 0px;
+              }
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'mini-fields estimate-details .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+  }
+
+@media only screen and (min-width: 1024px) and (max-width: 1175px) {
+        .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to mini-fields .'
+            'editUserButton estimate-details .';
+        }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) {
+            grid-column-gap: 60px;
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-from .'
+              'estimate-details mini-fields .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK {
+            grid-column-gap: 60px;
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'shipping-details mini-fields .'
+              'editUserButton . .';
+          }
+
+          .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 {
+            grid-column-gap: 60px;
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to .'
+              'mini-fields shipping-details .'
+              'editUserButton estimate-details .';
+          }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9 .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+
+            .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to ship-from'
+                'shipping-details mini-fields .'
+                'editUserButton estimate-details .';
+            }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: none;
+              }
+
+              .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: block;
+              }
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+      :is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+        grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+        grid-template-areas:
+          'bill-to mini-fields .'
+          'editUserButton . .';
+      }
+
+        :is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+          grid-column: 1/4;
+        }
+
+        .txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to ship-from mini-fields'
+            'editUserButton shippingInfoLink .';
+        }
+
+          .txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+            display: block;
+          }
+
+          .txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+            display: none;
+          }
+
+          .txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+            margin-top: -20px;
+          }
+
+        .txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas: 'bill-to . .' 'editUserButton . .';
+        }
+
+          .txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+            grid-template-areas:
+              'bill-to ship-from .'
+              'editUserButton shippingInfoLink .';
+          }
+
+            .txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: block;
+            }
+
+            .txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: none;
+            }
+
+            .txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+
+        .txp-capability-showEstimateDetails-hKpF9:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+          grid-template-areas:
+            'bill-to mini-fields estimate-details'
+            'editUserButton . .';
+        }
+
+          .txp-capability-showEstimateDetails-hKpF9:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-from mini-fields'
+              'estimate-details . .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+
+          .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: minmax(110px, 1fr) 1fr 1fr;
+            grid-template-areas:
+              'bill-to estimate-details'
+              'editUserButton .';
+          }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-from estimate-details'
+                'editUserButton shippingInfoLink .';
+            }
+
+              .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: block;
+              }
+
+              .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: none;
+              }
+
+              .txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9,.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) .txp-capability-editUserButton-wWCbd {
+                margin-top: -20px;
+              }
+
+        .txp-capability-subscription-d9sLg:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to mini-fields .'
+            'editUserButton . .';
+        }
+
+          .txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)):not(.txp-capability-showShipTo-3ZltI) {
+            grid-template-columns: repeat(2, minmax(110px, 1fr)) 1fr;
+            grid-template-areas:
+              'bill-to ship-from mini-fields'
+              'editUserButton shippingInfoLink . . .';
+          }
+        .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+          grid-template-columns: repeat(3, minmax(110px, 1fr));
+          grid-template-areas:
+            'bill-to ship-to shipping-details'
+            'mini-fields . .'
+            'editUserButton . .';
+        }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+            grid-column: 1/4;
+          }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+            margin-top: 0px;
+          }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'shipping-details mini-fields .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to shipping-details'
+              'mini-fields estimate-details .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to ship-from'
+                'shipping-details mini-fields estimate-details'
+                'editUserButton . .';
+            }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: none;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: block;
+              }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to shipping-details'
+                'estimate-details . .'
+                'editUserButton . .';
+            }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+                margin-top: 0px;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+                grid-template-columns: repeat(3, minmax(110px, 1fr));
+                grid-template-areas:
+                  'bill-to ship-to ship-from'
+                  'shipping-details estimate-details .'
+                  'editUserButton . .';
+              }
+
+                .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+                  grid-column: 1/4;
+                }
+
+                .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                  display: none;
+                }
+
+                .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-shippingInfoLinkButton-fSgUS {
+                  display: block;
+                }
+
+                .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-showEstimateDetails-hKpF9.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+                  margin-top: 0px;
+                }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to shipping-details'
+              'editUserButton . .';
+          }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+              grid-column: 1/4;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+              margin-top: -20px;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+              grid-template-columns: repeat(3, minmax(110px, 1fr));
+              grid-template-areas:
+                'bill-to ship-to ship-from'
+                'shipping-details . .'
+                'editUserButton . .';
+            }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-customFieldsForm-8A4Pd {
+                grid-column: 1/4;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+                margin-top: 0px;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+                display: none;
+              }
+
+              .txp-capability-showShipTo-3ZltI.txp-capability-showShippingDetails-5C4Iw.txp-capability-hideEstimateGeneralDetails-Mc\+5o.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-shippingInfoLinkButton-fSgUS {
+                display: block;
+              }
+
+        .txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+          grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) 1fr;
+          grid-template-areas:
+            'bill-to ship-to mini-fields'
+            'editUserButton . .';
+        }
+
+          .txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) {
+            grid-template-columns: repeat(3, minmax(110px, 1fr));
+            grid-template-areas:
+              'bill-to ship-to ship-from'
+              'mini-fields . .'
+              'editUserButton . .';
+          }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-editUserButton-wWCbd {
+              margin-top: 0px;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+              display: none;
+            }
+
+            .txp-capability-showShipTo-3ZltI.txp-capability-subscription-d9sLg.txp-capability-locationOfSaleEnabled-pQrSK:is(.txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ,.txp-capability-txnDetailsGrid-aViFN:not(.txp-capability-showCustomizationPanel-I1eGJ)) .txp-capability-shippingInfoLinkButton-fSgUS {
+              display: block;
+            }
+  }
+
+@media only screen and (max-width: 767px) {
+
+.txp-capability-txnDetailsGrid-aViFN {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 100% !important;
+    grid-row-gap: 0;
+}
+
+    .txp-capability-txnDetailsGrid-aViFN .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+      display: none !important;
+    }
+
+    .txp-capability-txnDetailsGrid-aViFN .txp-capability-shippingInfoLinkButton-fSgUS {
+      display: block !important;
+    }
+
+    .txp-capability-txnDetailsGrid-aViFN .txp-capability-editUserButton-wWCbd {
+      margin-top: 0px !important;
+    }
+
+    .txp-capability-txnDetailsGrid-aViFN .txp-capability-locationOfSaleCol-pa2sy,.txp-capability-txnDetailsGrid-aViFN .txp-capability-col1-iDMcG,.txp-capability-txnDetailsGrid-aViFN .txp-capability-shipTo-GE1rY {
+      padding: 4px 0;
+    }
+
+.txp-capability-txnDetailsGrid-aViFN {
+
+    grid-template-areas:
+      'bill-to'
+      'ship-to'
+      'ship-from'
+      'shipping-details'
+      'mini-fields'
+      'estimate-details'
+      'editUserButton' !important;
+}
+
+    .txp-capability-txnDetailsGrid-aViFN .txp-capability-customFieldsForm-8A4Pd {
+      padding-top: 10px;
+      grid-column: 1;
+
+      /* widget style override: on mobile, each custom field will be the full width of the screen */
+    }
+      :is(.txp-capability-txnDetailsGrid-aViFN .txp-capability-customFieldsForm-8A4Pd) [class^='ReadAndWriteCustomFieldStyles__RethinkCustomFieldsForm'] {
+        display: flex;
+        flex-direction: column;
+      }
+  }
+
+@media only screen and (max-width: 1340px) {
+    .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-editUserButton-wWCbd {
+        display: none;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-editUserButtonInline-Es0ZU {
+        display: block;
+        margin-top: 20px;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+        display: none !important;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-shippingInfoLinkButton-fSgUS {
+        margin-top: 10px;
+        display: block !important;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-customFieldsForm-8A4Pd {
+        flex-basis: 100%;
+      }
+}
+
+@media only screen and (max-width: 1580px) {
+    .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-editUserButton-wWCbd {
+        display: none;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-editUserButtonInline-Es0ZU {
+        display: block;
+        margin-top: 20px;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-txnDetailsShipingInfoLinkButton-ozMV9 {
+        display: none;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-shippingInfoLinkButton-fSgUS {
+        margin-top: 10px;
+        display: block;
+      }
+
+      .txp-capability-txnDetailsGrid-aViFN.txp-capability-showCustomizationPanel-I1eGJ.txp-capability-showCustomerDetails-Y5w\+g .txp-capability-customFieldsForm-8A4Pd {
+        flex-basis: 100%;
+      }
+}
+
+.txp-capability-CustomerAddressPlaceholder-NX42h {
+  padding-top: 2px;
+}
+.txp-capability-CustomerAddressPlaceholder-NX42h .txp-capability-line-7pQDT {
+    height: 10px;
+    border-radius: var(--radius-large);
+    background-color: var(--color-container-background-neutral);
+  }
+.txp-capability-CustomerAddressPlaceholder-NX42h .txp-capability-line1-vNGOM {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+.txp-capability-CustomerAddressPlaceholder-NX42h .txp-capability-line2-SlzIJ {
+    width: 85%;
+    margin-bottom: 12px;
+  }
+.txp-capability-CustomerAddressPlaceholder-NX42h .txp-capability-line3-YeRuR {
+    width: 65%;
+  }
+
+/* Mini fields should be full size/width on mobile, condensed on desktop */
+/*  Style reset on the inputs and labels */
+.txp-capability-miniFieldTheme-jaIb4 input,.txp-capability-miniFieldTheme-jaIb4 label {
+    font-weight: inherit;
+  }
+.txp-capability-miniFieldTheme-jaIb4 span[class*='Typography-body-3'] {
+    font-size: 1em;
+  }
+@media only screen and (min-width: 48em) {
+    .txp-capability-miniFieldTheme-jaIb4 input {
+      height: 24px !important;
+      padding: 3px !important;
+    }
+
+    /*  These styles put the label on the side */
+    .txp-capability-miniFieldTheme-jaIb4.txp-capability-labeledField-Uz9p4 label {
+      display: grid;
+      grid-template-columns: 40% max-content;
+      align-items: center;
+    }
+
+      :is(.txp-capability-miniFieldTheme-jaIb4.txp-capability-labeledField-Uz9p4 label) [class*='StyledTextField__InputWrapper'] {
+        width: auto;
+      }
+
+      :is(.txp-capability-miniFieldTheme-jaIb4.txp-capability-labeledField-Uz9p4 label) input {
+        margin-left: 8px !important;
+        /*  132px is set as the width so that "Due on recipt" (the longest string so far) can fit inside at 14px font size */
+        width: 132px !important;
+      }
+
+      /*  Quickfill Ghost Text */
+      :is(.txp-capability-miniFieldTheme-jaIb4.txp-capability-labeledField-Uz9p4 label) span[class*='StyledTextField__GhostTextWrapper-'] {
+        /*  Offset the ghost text as much as the input */
+        margin-left: 8px;
+      }
+
+    /*  **** Component Specific Overrides Below **** */
+    /*  @ids/text-field wrapper div */
+    .txp-capability-miniFieldTheme-jaIb4 [class*='StyledTextField__InputWrapper-'],.txp-capability-miniFieldTheme-jaIb4 [class*='TextField-TFInputWrapper-'] {
+      margin-top: 0px !important;
+    }
+
+    /*  @ids-ts/text-field input element */
+      /* Center the placeholder in the minified field */
+      :is(.txp-capability-miniFieldTheme-jaIb4 [class*='TextField-TFInput'])::-moz-placeholder {
+        line-height: 16px;
+      }
+      :is(.txp-capability-miniFieldTheme-jaIb4 [class*='TextField-TFInput'])::placeholder {
+        line-height: 16px;
+      }
+
+    /*  Quickfill Chevron */
+    .txp-capability-miniFieldTheme-jaIb4 [class*='StyledDropdownTypeahead__IconBox-'] {
+      font-size: 1em !important;
+      height: 22px;
+      padding-top: 4px;
+      width: 28px;
+      padding-left: 6px;
+    }
+
+    /*  Quickfill Input */
+    .txp-capability-miniFieldTheme-jaIb4 input[id*='idsDropdownTypeaheadTextField'] {
+      /*  Reduce the extra padding to accomadate for the smaller dropdown icon box */
+      padding-right: 28px !important;
+    }
+
+    /*  Date Picker Calendar Icon */
+    .txp-capability-miniFieldTheme-jaIb4 [class*='DatePicker-calendarIconButton-'] {
+      /*  Center the calendar icon in the new minified field */
+      margin: 0px 2px 2px 2px !important;
+      display: flex;
+      /* this style applies to firefox only */
+      @-moz-document url-prefix() {
+        margin: -4px 2px 2px 2px !important;
+      }
+    }
+      :is(.txp-capability-miniFieldTheme-jaIb4 [class*='DatePicker-calendarIconButton-']) svg {
+        width: 24px;
+      }
+    /*  Apply specific styles for the Date Picker Calendar Icon in Firefox browser */
+    @supports (-moz-appearance: none) {
+        :is(.txp-capability-miniFieldTheme-jaIb4 [class*='DatePicker-calendarIconButton-']) svg {
+          height: unset;
+        }
+    }
+
+    /*  Date Picker Input Padding */
+    .txp-capability-miniFieldTheme-jaIb4 input[id*='IDSDatePickerInput'] {
+      /*  Reduce the extra padding to accomadate for the smaller calendarIcon */
+      padding-right: 22px !important;
+    }
+    .txp-capability-miniFieldTheme-jaIb4 input[id*='IDSDatePickerInput'][type='date'] {
+      /*  The native date picker doesn't need the extra padding as it doesn't use our custom calendar icon */
+      padding-right: 0px !important;
+    }
+  }
+/*  Style reset on the Quickfill Ghost Text */
+@media only screen and (min-width: 48em) {
+.txp-capability-miniFieldTheme-jaIb4 span[class*='StyledTextField__GhostTextWrapper-'] {
+      /*  Get the ghost text to sit behind the input text */
+      height: 24px;
+      padding: 2px 3px !important;
+      top: 0px;
+  }
+    }
+
+.txp-capability-shipToAddress-PD6jx {
+  line-height: 1.5em;
+}
+
+.txp-capability-shipToAddress-PD6jx p {
+    font-weight: var(--font-weight-component-bold);
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-shipToAddress-PD6jx {
+    padding: 4px 0;
+    min-height: 80px;
+}
+  }
+
+.txp-capability-shipToHeading-sCxKu {
+  display: flex;
+}
+
+.txp-capability-shipToToolTip-reI7o {
+  margin-left: 5px;
+}
+
+/* Container for horizontal layout */
+.txp-capability-termsContainer-bWt4E {
+  display: grid;
+  grid-template-columns: 40% max-content;
+  align-items: center;
+}
+/* Override InfoLink wrapper padding to prevent shifting when toggling autopay */
+.txp-capability-termsContainer-bWt4E [class*='InfoLink-infoLinkWrapper'] {
+  padding: 0 !important;
+}
+/* Label styles */
+.txp-capability-termsLabel-1e428 {
+  line-height: 1.2;
+  color: var(--color-text-secondary) !important;
+  white-space: nowrap;
+  justify-self: start;
+}
+.txp-capability-termsFieldContainer-hy0c\+ {
+  width: 132px;
+  margin-left: 8px;
+}
+.txp-capability-termsField-Fqt\+q {
+  /* QBDS dropdown field has a width of fit-content, this causes the terms field dropdown
+       to not align with other fields on the form (invoice date, due date, etc.) */
+  width: 100% !important;
+
+  /* QBDS Dropdown changes the font-family of the quickfill dropdown, this causes the terms field 
+       font-family to not match the font selected by the company. */
+  font-family: inherit !important;
+
+  /* Padding on input to prevent the terms iput from running into chevron */
+}
+:is(.txp-capability-termsField-Fqt\+q [class*='TextField-TFInputWrapper']) input[class*='TextField-TFInput-'] {
+      padding-right: 35px !important;
+    }
+/* Rethink terms dropdown isn't as tall as the ids-quickfill-dropdown
+     we need to manually override the dropdown icon styles to match the rethink height */
+.txp-capability-termsField-Fqt\+q [class^='DropdownTypeahead-iconBox'] {
+    color: var(--color-icon-secondary);
+    padding: 1px 4px;
+    height: 22px;
+  }
+@media only screen and (max-width: 767px) {
+    .txp-capability-termsField-Fqt\+q [class^='DropdownTypeahead-iconBox'] {
+      height: 34px;
+    }
+  }
+
+
+  @media only screen and (min-width: 48em) {
+    .txp-capability-referenceContainer-qNRgq {
+    display: grid;
+    grid-template-columns: 40% max-content;
+    align-items: center;
+}
+  }
+.txp-capability-referenceContainer-qNRgq .txp-capability-referenceValue-KUz4U {
+    padding-top: 6px;
+    padding-left: 12px;
+  }
+@media only screen and (min-width: 48em) {
+    .txp-capability-referenceContainer-qNRgq .txp-capability-referenceValue-KUz4U {
+      width: 140px;
+      padding-top: 0;
+  }
+    }
+
+.txp-capability-locationOfSaleAddress-h4433 {
+  line-height: var(--line-height-body);
+}
+
+.txp-capability-locationOfSaleAddress-h4433 p {
+    font-weight: var(--font-weight-component-bold);
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-locationOfSaleAddress-h4433 {
+    padding: 4px 0;
+    min-height: 80px;
+}
+  }
+
+.txp-capability-locationOfSaleHeading-UI2pl {
+  display: flex;
+}
+
+.txp-capability-totals-wPDS8 {
+  grid-area: totals;
+  display: flex;
+  flex-direction: column;
+  grid-row-gap: 8px;
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+}.txp-capability-totals-wPDS8 label {
+    font-weight: inherit;
+  }.txp-capability-totals-wPDS8 p {
+    margin: 0px;
+    /*  Add padding to align p text with input field text (i.e. Discount, Shipping) */
+    padding-right: 11px;
+  }.txp-capability-totals-wPDS8 .txp-capability-totalsHeader-AQHqu {
+    font-weight: var(--font-weight-component-bold);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e3e5e8;
+  }/*  Ensure each row in the totals section is a consistent height and the contents are centered */.txp-capability-totals-wPDS8 > * {
+    display: flex;
+    min-height: 36px;
+  }.txp-capability-totals-wPDS8 .txp-capability-editTotalRow-V0gsI {
+    padding: 10px 11px 10px 0;
+    text-align: right;
+    display: inline-block;
+  }@media only screen and (min-width: 30em) {.txp-capability-totals-wPDS8 {
+    max-width: 384px;
+    justify-self: right;
+}
+  }/*  The text field input's padding goes from 10px to 8px at this breakpoint *//*  We need to adjust the non-input totals padding to account for this */@media only screen and (min-width: 577px) {
+    .txp-capability-totals-wPDS8 p {
+      padding-right: 9px;
+    }
+  }@media only screen and (min-width: 48em) {
+    .txp-capability-totals-wPDS8 p {
+      padding-right: 4px;
+    }
+
+    .txp-capability-totals-wPDS8 > * {
+      min-height: 24px;
+    }
+
+    .txp-capability-totals-wPDS8 .txp-capability-editTotalRow-V0gsI {
+      padding: 10px 4px 10px 0;
+    }
+  }.txp-capability-lightComponents-rBdUj .txp-capability-totals-wPDS8 {
+    border-bottom: 1px solid undefined
+}.txp-capability-dark-HO-gw .txp-capability-totals-wPDS8 {
+    border-bottom: 1px solid #e3e5e8
+}.txp-capability-darkComponents-Gz3Am .txp-capability-totals-wPDS8 {
+    border-bottom: 1px solid undefined
+}
+
+.txp-capability-subtotalRow-3GFa0 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-taxBreakDownContainer-N1ImI {
+  display: flex;
+  flex-direction: column;
+}
+
+.txp-capability-taxItemRow-DqfO1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-taxField-7Po1o {
+  text-align: right;
+  max-width: 100px;
+}
+
+.txp-capability-taxField-7Po1o input {
+    text-align: right;
+  }
+
+.txp-capability-switch-rZIoc {
+  position: relative;
+  display: inline-block;
+  width: 66px;
+  height: 26px;
+}
+
+.txp-capability-input-suMjn {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.txp-capability-input-suMjn:checked + .txp-capability-slider-S34J8:before {
+  transform: translateX(27px);
+}
+
+.txp-capability-input-suMjn:focus + .txp-capability-slider-S34J8:before {
+  border-radius: var(--radius-content-control);
+  border: 2px solid var(--color-input-border-primary-focus);
+  background: var(--primitives-white, #fff);
+}
+
+.txp-capability-slider-S34J8 {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--color-track-secondary);
+  border-radius: var(--radius-full);
+}
+
+.txp-capability-slider-S34J8:before {
+  position: absolute;
+  content: '';
+  height: 20px;
+  width: 32px;
+  left: 3px;
+  top: 3px;
+  background-color: var(--color-container-background-primary);
+  transition: transform 0.4s;
+  border-radius: var(--radius-full);
+}
+
+.txp-capability-percent-7sIdG:before {
+  content: '%';
+  cursor: pointer;
+  position: absolute;
+  font-weight: var(--font-weight-component-bold);
+  left: 13px;
+  bottom: -1px;
+  color: var(--color-text-primary);
+}
+
+.txp-capability-currencySymbol-flpYV:before {
+  content: attr(data-content);
+  cursor: pointer;
+  position: absolute;
+  font-weight: var(--font-weight-component-bold);
+  right: 15px;
+  top: -1px;
+  color: var(--color-text-primary);
+}
+
+.txp-capability-shippingRow-ecW8H {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-shippingField-7gpIp {
+  text-align: right;
+  max-width: 100px;
+}
+
+.txp-capability-shippingField-7gpIp input {
+    text-align: right;
+  }
+
+.txp-capability-shippingFieldLabel-E9fYI {
+  width: 94px;
+}
+
+.txp-capability-shippingChildrenField-WdqVp {
+  display: flex;
+}
+
+.txp-capability-totalRow--Dch0 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  font-weight: var(--font-weight-component-bold);
+  line-height: 20px; /* NoTokenFound */
+  padding-top: 16px;
+  margin-top: 5px;
+}
+
+.txp-capability-recurringTotalRow-K8AuV {
+  line-height: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-recurringTaxWrapper-aTV1C {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  grid-row-gap: 8px;
+}
+
+.txp-capability-recurringTaxRow-iLSUI {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-recurringTaxFieldWrapper-XqEWJ {
+  display: flex;
+}
+
+.txp-capability-recurringTaxWarningIcon-qPm-s {
+  margin-right: 10px;
+}
+
+.txp-capability-lightComponents-35GcE .txp-capability-recurringTotalRow-K8AuV {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-dark-FiPGG .txp-capability-recurringTotalRow-K8AuV {
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-darkComponents-V0b7g .txp-capability-recurringTotalRow-K8AuV {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-totalRow-yNa2R {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  font-weight: var(--font-weight-component-bold);
+  line-height: 20px;
+}
+
+.txp-capability-lessCis-C9lMS {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  line-height: 20px;
+}
+
+.txp-capability-cisField-lCOg6 {
+    width: 100%;
+    max-width: 100px;
+}
+
+.txp-capability-cisField-lCOg6 input {
+      text-align: right;
+    }
+.txp-capability-paymentLinksContainer-fMopS {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.txp-capability-paymentsRow-xqFSF {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-salesTaxWrapper-zEXon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  grid-row-gap: 8px;
+}
+
+.txp-capability-salesTaxRow-\+d7Od {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-labelAndPapWrapper-Lkl9f {
+  align-items: center;
+  display: flex;
+  width: 100%;
+}
+
+.txp-capability-salesTaxFieldLabel-8OFc\+ {
+  padding-right: 8px;
+}
+
+.txp-capability-salesTaxFieldWrapper-SXI15 {
+  display: flex;
+}
+
+.txp-capability-salesTaxWarningIcon-OanjH {
+  margin-right: 10px;
+}
+
+.indirect-taxCode-widget {
+  display: block;
+}
+
+.total-taxCode-dropdown {
+  padding-right: 4px;
+}
+
+@media only screen and (max-width: 768px) {
+  .total-taxCode-dropdown {
+    padding-right: 9px;
+  }
+}
+
+.txp-capability-gratuityRow-1IiPe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-gratuityField-pg58L {
+  text-align: right;
+  max-width: 100px;
+}
+
+.txp-capability-gratuityField-pg58L input {
+    text-align: right;
+  }
+
+.txp-capability-gratuityFieldLabel-tG9H\+ {
+  width: 94px;
+}
+
+.txp-capability-shippingTaxCodeDropdownField-hNfuS {
+  padding-right: 10px;
+}
+
+@media only screen and (min-width: 768px) {
+    .txp-capability-shippingTaxCodeDropdownField-hNfuS input + div {
+      background-color: var(--color-input-background-primary) !important;
+      height: 92%;
+    }
+}
+
+.txp-capability-invoiceDepositRow-vBu\+N {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-invoiceDepositTotalsField-\+zMvK {
+  text-align: right;
+  max-width: 100px;
+}
+
+.txp-capability-invoiceDepositTotalsField-\+zMvK input {
+    text-align: end;
+  }
+
+.txp-capability-invoiceDepositLink-UQ25g {
+  color: var(--color-link-text);
+  font-family: var(--font-family-body);
+  display: flex;
+  white-space: nowrap;
+
+  /* Center the optional iconComp with the text */
+}
+
+.txp-capability-invoiceDepositLink-UQ25g span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+.txp-capability-totalRow-xCUFF {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: var(--font-size-component-x-small);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 20px;
+  padding-top: 16px;
+  margin-top: 5px;
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-totalRow-xCUFF label {
+  font-size: var(--font-size-component-x-small);
+}
+
+.txp-capability-lightComponents-9Iwal .txp-capability-totalRow-xCUFF {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-dark-aGKwg .txp-capability-totalRow-xCUFF {
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-darkComponents-V62oh .txp-capability-totalRow-xCUFF {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-totalRow-eQTJ9 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: var(--font-size-component-x-small);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 20px;
+  padding-top: 16px;
+  margin-top: 5px;
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-totalRow-eQTJ9 label {
+  font-size: var(--font-size-component-x-small);
+}
+
+.txp-capability-lightComponents-rNqB1 .txp-capability-totalRow-eQTJ9 {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-dark-rTIP1 .txp-capability-totalRow-eQTJ9 {
+  border-top: 1px solid #e3e5e8;
+}
+
+.txp-capability-darkComponents-48I6n .txp-capability-totalRow-eQTJ9 {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-button-OxVYh {
+  padding-right: 4px;
+  width: -moz-fit-content;
+  width: fit-content;
+  align-self: end;
+}
+
+.txp-capability-formTitleContainer-zlkBx {
+  grid-area: formTitle;
+  font-size: 1.75em; /* (NoTokenFound) */
+  display: flex;
+  /* var(--primary--theme-color) is the color the user has picked for their form customization */
+  color: var(--primary-theme-color, #c9007a);
+}
+
+.txp-capability-formTitleContainer-zlkBx.txp-capability-classicFormTitleContainer-y6ZbR {
+    margin: 0px;
+  }
+
+.txp-capability-title-Nejg4 {
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-heading-4);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-right: 10px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.txp-capability-title-Nejg4.txp-capability-classicTitle-xM7VY {
+    font-size: var(--font-size-component-medium);
+  }
+
+.txp-capability-sbformTitleContainer-g7tRo {
+  align-items: inherit;
+}
+
+.txp-capability-sbtitle-r2hUL.txp-capability-sbclassicTitle-akA3V {
+    font-size: var(--font-size-component-medium);
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+
+.txp-capability-lightComponents-BaIpq .txp-capability-formTitleContainer-zlkBx {
+  color: var(--primary-theme-color, undefined)
+}
+
+.txp-capability-dark-5OuIu .txp-capability-formTitleContainer-zlkBx {
+  color: var(--primary-theme-color, #ff88ec)
+}
+
+.txp-capability-darkComponents-zyQzR .txp-capability-formTitleContainer-zlkBx {
+  color: var(--primary-theme-color, undefined)
+}
+
+.txp-capability-subscriptionBadge-K9xom {
+  background: #108000;
+  border-radius: var(--radius-small);
+  height: 20px;
+  margin-top: 10px;
+}
+.txp-capability-subscriptionActiveBadge-r1ln1 {
+  background: #108000;
+}
+.txp-capability-subscriptionCancelledBadge-Uvasl,
+.txp-capability-subscriptionCompletedBadge-OAApV {
+  background: #6b6c72;
+}
+.txp-capability-subscriptionPendingBadge-soZMJ,
+.txp-capability-subscriptionExpiredBadge-jEV1i {
+  background: #ff6a00;
+}
+.txp-capability-subscriptionErrorBadge-hLZ3l {
+  background: #d52b1e;
+}
+.txp-capability-subscriptionBadgeText-KFSRk {
+  color: var(--color-text-inverse);
+  padding: 2px 8px;
+  font-size: var(--font-size-component-x-small);
+  line-height: 16px;
+  font-weight: var(--font-weight-component-bold);
+  text-align: center;
+}
+.txp-capability-dark-neY24 .txp-capability-subscriptionBadge-K9xom {
+  background: #108000;
+}
+.txp-capability-dark-neY24 .txp-capability-subscriptionActiveBadge-r1ln1 {
+  background: #108000;
+}
+.txp-capability-dark-neY24 .txp-capability-subscriptionCancelledBadge-Uvasl,.txp-capability-dark-neY24 .txp-capability-subscriptionCompletedBadge-OAApV {
+  background: #6b6c72;
+}
+.txp-capability-dark-neY24 .txp-capability-subscriptionPendingBadge-soZMJ,.txp-capability-dark-neY24 .txp-capability-subscriptionExpiredBadge-jEV1i {
+  background: #ff6a00;
+}
+.txp-capability-dark-neY24 .txp-capability-subscriptionErrorBadge-hLZ3l {
+  background: #d52b1e;
+}
+
+.txp-capability-popover-8XtuT {
+  width: auto;
+}
+
+.txp-capability-popover-8XtuT.txp-capability-showRIorRP-xM66J div:has(.txp-capability-popoverTitle-41M6A) {
+      display: flex;
+    }
+
+.txp-capability-popover-8XtuT.txp-capability-showRIorRP-xM66J [aria-label='Close'] {
+      height: -moz-min-content;
+      height: min-content;
+      align-items: flex-start;
+      position: relative;
+      top: auto;
+      right: auto;
+      margin: 0;
+    }
+
+.txp-capability-linkedTxnButton-U0Uvd {
+  font-size: var(--font-size-action-medium);
+  font-weight: var(--font-weight-component-bold);
+  line-height: 24px;
+}
+
+.txp-capability-linkedTxnButton-U0Uvd.txp-capability-classicLinkedTxn-jAWaL {
+    font-size: var(--font-size-action-small);
+  }
+
+.txp-capability-popoverTitle-41M6A {
+  visibility: hidden;
+  margin-bottom: 0 !important;
+}
+
+.txp-capability-popoverTitle-41M6A.txp-capability-showRIorRP-xM66J {
+    display: none;
+  }
+
+.txp-capability-linkedTxnLink-e9Hma {
+  color: var(--color-link-text);
+  text-decoration: none;
+}
+
+.txp-capability-linkedTxnLink-e9Hma:hover {
+    text-decoration: underline;
+  }
+
+.txp-capability-linkedTxnList-oTWye {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.txp-capability-linkedTxnList-oTWye strong {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-alignRight-Ye3OX {
+  text-align: right;
+}
+
+.txp-capability-link-a3zA7 {
+  font-weight: var(--font-weight-component);
+}
+
+.txp-capability-link-a3zA7:focus {
+    outline-width: 2px;
+    outline-style: auto;
+    outline-color: -webkit-focus-ring-color;
+    box-shadow: unset;
+  }
+
+.txp-capability-RILink-NZQ9\+ {
+  font-weight: var(--font-weight-component-bold);
+}
+
+.txp-capability-paddingRight-Uq4ZK {
+  padding-right: 20px;
+}
+
+.txp-capability-LinkedTxnsTable-Nnnzj > tr:first-child > td {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-LinkedTxnsTable-Nnnzj td {
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    font-size: var(--font-size-component-small);
+    line-height: 20px;
+  }
+
+.txp-capability-removeBtn-ihzCH {
+  padding-right: 4px;
+}
+
+.txp-capability-linkedTxnAction-cP37n {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.txp-capability-projectBudgetLink-LmNrI {
+  padding: 0;
+}
+
+.txp-capability-changeOrderLink-gc726 {
+  padding: 0;
+}
+
+.txp-capability-estimateLink-FzDv5 {
+  padding: 0;
+}
+
+.txp-capability-ccBccButton-chkYI {
+  line-height: 20px;
+  margin-left: -4px;
+  text-align: left;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.txp-capability-emailFields-OmXNs {
+  /* important is needed to override the default width */
+  width: auto !important;
+}
+
+
+  /* Text area is rendered by a widget and class is used to target the text area */
+
+.txp-capability-paymentMethod-qMofx [class*='preview-payment-options'] {
+    font-family: inherit;
+  }
+
+.txp-capability-paymentMethod-qMofx div[class*='payment-instructions'] {
+    margin-top: 12px;
+    padding-right: 0px;
+
+    /* hide payment instructions label */
+  }
+
+:is(.txp-capability-paymentMethod-qMofx div[class*='payment-instructions']) span {
+      display: none;
+    }
+
+:is(.txp-capability-paymentMethod-qMofx div[class*='payment-instructions']) textarea {
+      font-size: var(--font-size-input-text-small);
+    }
+
+:is(:is(.txp-capability-paymentMethod-qMofx div[class*='payment-instructions']) textarea)::-moz-placeholder {
+        font-size: var(--font-size-input-text-small);
+      }
+
+:is(:is(.txp-capability-paymentMethod-qMofx div[class*='payment-instructions']) textarea)::placeholder {
+        font-size: var(--font-size-input-text-small);
+      }
+
+.txp-capability-paymentTitle-xtllB {
+  font-size: 1em;
+  font-weight: var(--font-weight-component-bold) !important;
+}
+
+.txp-capability-paymentTitleArea-ln1TC {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.txp-capability-paymentMethod-qMofx div[class='card-icons'] {
+    margin-left: 6px;
+  }
+
+.txp-capability-editPaymentsButton-rvZei {
+  margin-left: 6px;
+}
+
+.txp-capability-editPaymentsButton-rvZei.txp-capability-disabled-l5Cr\+ {
+    pointer-events: none;
+    color: var(--color-text-disabled);
+    opacity: 0.5;
+  }
+
+.txp-capability-paymentTitleSectionArea-31hzS {
+    display: block;
+}
+
+.txp-capability-cofEnabledPaymentTitleSectionArea-Uhz5z {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+  
+  .txp-capability-memoField-4mmb8 label {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-memoField-4mmb8 > * {
+    /*  overwrite "fit content" from ids */
+    width: auto !important;
+  }
+
+.txp-capability-cofEnabledMemoField-74Fz4 [class*='Typography-body-3'] {
+        font-weight: var(--font-weight-component) !important;
+    }
+
+.txp-capability-cofEnabledMemoField-74Fz4 [class*='MemoField-noteToCustomer-'] {
+        margin-top: 0px;
+    }
+
+.txp-capability-cofEnabledMemoField-74Fz4 > * {
+        /*  overwrite "fit content" from ids */
+        width: auto !important;
+    }
+
+
+  .txp-capability-privateMemoField-e2KrI label {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-idsTSTextarea-RIFIi {
+    /*  overwrite "fit content" from ids */
+    width: auto !important;
+}
+
+.txp-capability-cofEnabledPrivateMemoField-KRIWR [class*='Typography-body-3'] {
+        font-weight: var(--font-weight-component) !important;
+    }
+
+
+  .txp-capability-privateCustomerMemoField-OXYnr label {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-idsTSTextarea-aeew7 {
+    /*  overwrite "fit content" from ids */
+    width: auto !important;
+}
+
+.txp-capability-cofEnabledPrivateCustomerMemoField-YSxZG [class*='Typography-body-3'] {
+        font-weight: var(--font-weight-component) !important;
+    }
+
+
+  /** 
+     * There's scss that adds maring to the right side of buttons on the grid
+     * This margin pushes the dropdown arrow of the split button to the right
+     * This rule specifically removes that margin
+     */
+.txp-capability-newLineButton-p6TIb > button[class*='Button-quickbooks-'] {
+    margin-right: 0px;
+  }
+
+.txp-capability-billableCheckbox-RUBdg {
+  /* need to override ids here so that the box lines up with the rest of the fields on the line*/
+  align-self: center;
+}
+.txp-capability-billableCheckbox-RUBdg [class*='idsTSCheckbox'] {
+    margin-top: 0;
+  }
+.txp-capability-billableCheckbox-RUBdg [class*='Checkbox-labelWrapper'] {
+    margin-bottom: 0 !important;
+  }
+
+
+  /* @ids-ts/text-field input element */
+.txp-capability-lineAmount-R7Xmt [class*='TextField-TFInput'] {
+    text-align: left;
+  }
+@media only screen and (min-width: 48em) {
+    .txp-capability-lineAmount-R7Xmt [class*='TextField-TFInput'] {
+      text-align: right;
+  }
+    }
+
+.txp-capability-disableDragWrapper-o6Sbw {
+  display: contents;
+}
+
+/* CSS for linked icon tooltip */
+.txp-capability-LinkedIconTooltip-cG6dk {
+  font-size: var(--font-size-component-small);
+}
+.txp-capability-LinkedIconTooltip-cG6dk .txp-capability-label-00Jzb {
+    font-weight: var(--font-weight-component-bold);
+    padding-right: 5px;
+  }
+
+.txp-capability-taxableCheckbox-1Dpx0 {
+  /* need to override ids here so that the box lines up with the rest of the fields on the line*/
+  align-self: center;
+}
+.txp-capability-taxableCheckbox-1Dpx0 [class*='idsTSCheckbox'] {
+    margin-top: 0;
+  }
+.txp-capability-taxableCheckbox-1Dpx0 [class*='Checkbox-labelWrapper'] {
+    margin-bottom: 0 !important;
+  }
+
+
+  @media only screen and (min-width: 48em) {
+
+.txp-capability-rateType-LIqSj {
+    flex: 1 0 120px;
+}
+  }
+
+@media only screen and (min-width: 48em) {
+    /* @ids-ts/text-field input element */
+    .txp-capability-quantity-mv7SG [class*='TextField-TFInput'] {
+      text-align: right;
+    }
+  }
+
+@media only screen and (min-width: 48em) {
+    /* @ids-ts/text-field input element */
+    .txp-capability-rate-8bCh1 [class*='TextField-TFInput'] {
+      text-align: right;
+    }
+  }
+
+.txp-capability-x-htQAR {
+  flex: 0 0 1em;
+  margin: 0 5px;
+  padding-left: 2px;
+  padding-top: 8px;
+}
+
+.txp-capability-equals-givh2 {
+  flex: 0 0 1em;
+  padding-left: 8px;
+  padding-top: 8px;
+  display: none;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-equals-givh2 {
+    display: block;
+}
+  }
+
+.txp-capability-rateTypeContainer-E4xfU {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-rateTypeContainer-E4xfU {
+    padding: 0 5px;
+    flex-direction: row;
+}
+  }
+
+.txp-capability-quantityRateContainer-kmimK {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-quantityRateContainer-kmimK {
+    padding-left: 10px;
+    margin-top: 0;
+}
+  }
+
+.txp-capability-anomalyMarkupWrapper-bcJWO {
+  position: relative;
+}
+
+.txp-capability-oneTimeCheckbox-JpYqx {
+  /* need to override ids here so that the box lines up with the rest of the fields on the line*/
+  align-self: center;
+}
+.txp-capability-oneTimeCheckbox-JpYqx [class*='idsTSCheckbox'] {
+    margin-top: 0;
+  }
+.txp-capability-oneTimeCheckbox-JpYqx [class*='Checkbox-labelWrapper'] {
+    margin-bottom: 0 !important;
+  }
+
+.txp-capability-progressField-M1LCR {
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+}
+.txp-capability-progressInput-rZktL {
+  width: 70px;
+}
+.txp-capability-progressInput-rZktL input {
+    text-align: right;
+  }
+.txp-capability-progressInput-rZktL [class*='InlineValidationMessage-ivm-message-'] {
+    white-space: nowrap;
+  }
+.txp-capability-progressToggle-UGSuU {
+  margin-left: 5px;
+  margin-right: 5px;
+  line-height: 28px;
+}
+
+.txp-capability-convertedCheckmark-FpVte {
+  text-align: center;
+  padding-top: 8px !important;
+}
+
+.txp-capability-progressAmount-UM3HA {
+  text-align: right;
+  padding: 12px !important;
+}
+
+@media only screen and (max-width: 767px) {
+  .txp-capability-convertedCheckmark-FpVte {
+    width: 10% !important;
+  }
+  .txp-capability-progressAmount-UM3HA {
+    text-align: left;
+    width: 35% !important;
+    margin-right: 3%;
+    padding: 8px 8px 0 8px !important;
+  }
+}
+
+
+  .txp-capability-txpServiceDate-jeWgO [class*='TextField-TFLabelWrapper-'] {
+    display: flex;
+    align-items: center;
+    color: var(--color-input-label);
+  }
+:is(.txp-capability-txpServiceDate-jeWgO [class*='TextField-TFLabelWrapper-']) > span {
+      padding: 3px 9px 0;
+      font-size: 1em;
+    }
+:is(.txp-capability-txpServiceDate-jeWgO [class*='TextField-TFLabelWrapper-']) > div {
+      flex-grow: 1;
+    }
+@media only screen and (min-width: 48em) {
+    :is(.txp-capability-txpServiceDate-jeWgO [class*='TextField-TFLabelWrapper-']) > div {
+        max-width: 134px;
+    }
+      }
+
+.txp-capability-txpSkuNumber-SI8Jh {
+  margin-left: 11px;
+}
+@media only screen and (min-width: 48em) {
+  .txp-capability-txpSkuNumber-SI8Jh {
+    margin-left: 9px;
+    display: flex;
+    align-items: center;
+}
+  }
+
+.txp-capability-deleteButtonMobile-T392L {
+  display: flex;
+  border: 2px solid #d52b1e;
+  border-radius: 18px;
+  justify-self: left;
+}
+
+.txp-capability-deleteButton-\+qo79 {
+  display: flex;
+  align-self: start;
+  justify-content: center;
+  margin-top: 12px;
+  stroke: #6b6c72;
+}
+
+.txp-capability-deleteButtonBlurred-io5IF {
+  opacity: 0.1;
+}
+
+.txp-capability-lightComponents-W0VcV .txp-capability-deleteButtonMobile-T392L {
+  border: 2px solid undefined;
+}
+
+.txp-capability-dark-voGaH .txp-capability-deleteButtonMobile-T392L {
+  border: 2px solid #ff8979;
+}
+
+.txp-capability-darkComponents-ya\+6U .txp-capability-deleteButtonMobile-T392L {
+  border: 2px solid undefined;
+}
+
+.txp-capability-dark-voGaH .txp-capability-deleteButton-\+qo79 {
+  stroke: #babec5;
+}
+
+.txp-capability-achConvenienceFeePageMessage-w\+qHe {
+  margin: 20px;
+}
+
+.txp-capability-achConvenienceFeePageMessageContents-C4jfC {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-column-gap-xx-small);
+}
+
+.txp-capability-achConvenienceFeePageMessageContents-C4jfC p {
+    margin: 0;
+  }
+
+.txp-capability-achConvenienceFeePageMessageContents-C4jfC span {
+    padding-top: var(--space-column-gap-x-small);
+  }
+
+.txp-capability-dark-0BAK9 .txp-capability-achConvenienceFeePageMessage-w\+qHe {
+  margin: 20px;
+}
+
+.txp-capability-optOutMessageTextArea-aaTrb {
+  margin-top: 16px;
+  /* We need the !important here because there is a hardcoded width: fit-content on the TextArea */
+  width: 100% !important;
+}
+
+.txp-capability-optOutMessageCheckboxGroup-fRU3M {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+/* overwrite the max-height: 200 on small screens so the entire content shows */
+
+@media only screen and (max-width: 415px) {
+
+.txp-capability-optOutFeedbackModalContent-rWkgD {
+    max-height: unset;
+}
+  }
+
+.txp-capability-optOutAuthorizationModuleIcon-wsuPV {
+  margin-bottom: 25px;
+}
+
+.txp-capability-aiButtonWithBadge-ajy-b {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+  .txp-capability-SubscriptionErrorMessage-eBzdX div[class^='qbdsPageMessage'] {
+    align-items: center;
+  }
+.txp-capability-SubscriptionErrorMessage-eBzdX div:has( + div) {
+    margin-bottom: 20px;
+  }
+
+.txp-capability-centerIndicator-FYhG6 {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.txp-capability-pceSummary-LAqtQ {
+  display: flex;
+  border-bottom: 1px solid #d4d7dc;
+  /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+  background-color: var(--color-container-background-primary);
+  position: absolute;
+  width: 100%;
+  top: 110px;
+  z-index: 1;
+  overflow: hidden;
+  overflow-x: auto;
+  height: 40px;
+  padding-left: 16px;
+  left: 0px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-pceSummary-LAqtQ {
+    height: 52px;
+    padding-left: 28px;
+}
+  }
+
+.txp-capability-columns-KTfuZ {
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  height: inherit;
+  white-space: nowrap;
+  margin-right: 16px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-columns-KTfuZ {
+    margin-right: 24px;
+}
+  }
+
+.txp-capability-summaryLabel-TFscd {
+  font-weight: var(--font-weight-display);
+  margin-right: 6px;
+  white-space: nowrap;
+}
+
+.txp-capability-lightComponents-5IssN .txp-capability-pceSummary-LAqtQ {
+  border-bottom: 1px solid undefined
+}
+
+.txp-capability-dark-Xggiw .txp-capability-pceSummary-LAqtQ {
+  border-bottom: 1px solid #8d9096
+}
+
+.txp-capability-darkComponents-VSIs1 .txp-capability-pceSummary-LAqtQ {
+  border-bottom: 1px solid undefined
+}
+
+.txp-capability-tabs-s2Erh {
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  /*  allow content to grow & shrink so it can go over the customization panel */
+  flex: 1 1 auto;
+
+  /*  vvv Style overrides for the @ids-ts/tabs component Below vvv */
+  /*  Tabs component top level div (tabs doesn't forward className to it's top level div) */
+}
+
+.txp-capability-tabs-s2Erh > * {
+    width: 100%;
+  }
+
+/*  Styles for the list of tab selector buttons */
+
+.txp-capability-tabs-s2Erh [class*='Tabs-tabsList-'] {
+    left: 0;
+    width: 100%;
+    height: 47px;
+    background-color: #ffffff;
+    position: absolute; /*  Make tabs stay in place, even when you scroll */
+    top: 70px; /*  Place tabs under the trowser header */
+    border-bottom: 1px solid #d4d7dc;
+    overflow: hidden;
+  }
+
+/*  Styles for the contents of each tab */
+
+.txp-capability-tabs-s2Erh [class*='Tabs-tabPanel-'] {
+    height: 100%;
+    padding-top: 47px; /*  Put padding over the area that TabsList takes up */
+    overflow: auto;
+    margin: 3px; /* Puts a slight margin to allow for tabbing focus border to be visible */
+  }
+
+.txp-capability-summaryBarArea-r5ikK [class*='Tabs-tabPanel-'] {
+    /*  Put padding over the area that TabsList and summary bar takes up */
+    padding-top: calc(47px + 40px);
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-summaryBarArea-r5ikK [class*='Tabs-tabPanel-'] {
+      padding-top: calc(47px + 52px);
+  }
+    }
+
+/*  Style overrides for the IDS Tab component */
+
+.txp-capability-tab-jhicN {
+  height: 47px;
+  min-width: 50px;
+  border-radius: var(--radius-none);
+  padding-top: 6px;
+}
+
+.txp-capability-tab-jhicN.txp-capability-editTabIcon--M657:before {
+      content: url("data:image/svg+xml,%3Csvg width%3D%2224%22 height%3D%2224%22 viewBox%3D%220 0 24 24%22 fill%3D%22none%22 xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath fill-rule%3D%22evenodd%22 clip-rule%3D%22evenodd%22 d%3D%22M19.4939 7.38863L18.7859 8.09462L17.3729 6.67863L15.9609 5.26162L16.6699 4.55562C16.8569 4.36862 17.1079 4.26562 17.3749 4.26562H17.3769C17.6459 4.26662 17.8959 4.36962 18.0839 4.55762L19.4959 5.97362C19.8849 6.36462 19.8839 6.99863 19.4939 7.38863ZM8.8709 17.9796L7.4589 16.5626L6.0469 15.1466L14.5449 6.67362L15.9569 8.09062L17.3689 9.50663L8.8709 17.9796ZM5.1719 17.1016L6.8329 18.7676L6.9139 18.8486L4.5869 19.4266L5.1719 17.1016ZM20.9119 4.56163L19.4999 3.14663C18.9359 2.57963 18.1829 2.26763 17.3799 2.26562H17.3749C16.5739 2.26562 15.8219 2.57662 15.2579 3.13962L3.9269 14.4366C3.9259 14.4376 3.9259 14.4386 3.9249 14.4406C3.8419 14.5226 3.7809 14.6226 3.7309 14.7306C3.7179 14.7586 3.7079 14.7856 3.6979 14.8146C3.6869 14.8446 3.6709 14.8696 3.6629 14.9006L2.2409 20.5556C2.1549 20.8956 2.2539 21.2566 2.5019 21.5056C2.6919 21.6956 2.9479 21.7996 3.2099 21.7996C3.2899 21.7996 3.3709 21.7896 3.4519 21.7696L9.1099 20.3646C9.1439 20.3556 9.1729 20.3386 9.2039 20.3266C9.2319 20.3166 9.2579 20.3076 9.2849 20.2956C9.3909 20.2456 9.4899 20.1846 9.5709 20.1036C9.5729 20.1026 9.5739 20.1026 9.5749 20.1016L20.9059 8.80462C22.0769 7.63662 22.0799 5.73362 20.9119 4.56163Z%22 fill%3D%22%23393A3D%22%2F%3E%3C%2Fsvg%3E");
+    }
+
+.txp-capability-tab-jhicN.txp-capability-previewEmailTabIcon-66ztF:before {
+      content: url("data:image/svg+xml,%3Csvg width%3D%2221%22 height%3D%2217%22 viewBox%3D%220 0 21 17%22 fill%3D%22none%22 xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath d%3D%22M17.85 0H3.15C2.31457 0 1.51335 0.335825 0.922614 0.933597C0.331874 1.53137 0 2.34212 0 3.1875V13.8125C0 14.6579 0.331874 15.4686 0.922614 16.0664C1.51335 16.6642 2.31457 17 3.15 17H17.85C18.6854 17 19.4866 16.6642 20.0774 16.0664C20.6681 15.4686 21 14.6579 21 13.8125V3.1875C21 2.34212 20.6681 1.53137 20.0774 0.933597C19.4866 0.335825 18.6854 0 17.85 0ZM3.15 2.125H17.85C18.1285 2.125 18.3955 2.23694 18.5925 2.4362C18.7894 2.63546 18.9 2.90571 18.9 3.1875V4.54644L10.8318 7.26856C10.6163 7.34025 10.3837 7.34025 10.1682 7.26856L2.1 4.54644V3.1875C2.1 2.90571 2.21062 2.63546 2.40754 2.4362C2.60445 2.23694 2.87152 2.125 3.15 2.125ZM17.85 14.875H3.15C2.87152 14.875 2.60445 14.7631 2.40754 14.5638C2.21062 14.3645 2.1 14.0943 2.1 13.8125V6.78619L9.50355 9.28413C10.1512 9.50132 10.8509 9.50132 11.4985 9.28413L18.9 6.78619V13.8125C18.9 14.0943 18.7894 14.3645 18.5925 14.5638C18.3955 14.7631 18.1285 14.875 17.85 14.875Z%22 fill%3D%22%238D9096%22%2F%3E%3C%2Fsvg%3E");
+    }
+
+.txp-capability-tab-jhicN.txp-capability-previewPdfTabIcon-833A7:before {
+      content: url("data:image/svg+xml,%3Csvg width%3D%2224%22 height%3D%2224%22 viewBox%3D%220 0 24 24%22 fill%3D%22none%22 xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath d%3D%22M20.991 9C20.9926 8.86925 20.9684 8.73946 20.9197 8.61812C20.8709 8.49678 20.7986 8.38628 20.707 8.293L14.707 2.293C14.6138 2.20131 14.5033 2.12907 14.3819 2.08049C14.2605 2.0319 14.1307 2.00794 14 2.01V2H6C5.20435 2 4.44129 2.31607 3.87868 2.87868C3.31607 3.44129 3 4.20435 3 5V19C3 19.7956 3.31607 20.5587 3.87868 21.1213C4.44129 21.6839 5.20435 22 6 22H18C18.7956 22 19.5587 21.6839 20.1213 21.1213C20.6839 20.5587 21 19.7956 21 19V9H20.991ZM15 5.414L17.586 8H16C15.7348 8 15.4804 7.89464 15.2929 7.70711C15.1054 7.51957 15 7.26522 15 7V5.414ZM18 20H6C5.73478 20 5.48043 19.8946 5.29289 19.7071C5.10536 19.5196 5 19.2652 5 19V5C5 4.73478 5.10536 4.48043 5.29289 4.29289C5.48043 4.10536 5.73478 4 6 4H13V7C13 7.79565 13.3161 8.55871 13.8787 9.12132C14.4413 9.68393 15.2044 10 16 10H19V19C19 19.2652 18.8946 19.5196 18.7071 19.7071C18.5196 19.8946 18.2652 20 18 20Z%22 fill%3D%22%238D9096%22%2F%3E%3C%2Fsvg%3E");
+    }
+
+.txp-capability-tab-jhicN [class*='Tabs-tabHighlight-'] {
+    justify-content: center;
+  }
+
+/*  reset content fill on larger screens */
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-tab-jhicN {
+    min-width: 100px;
+    padding-top: 0px;
+}
+    .txp-capability-tab-jhicN:before {
+      content: unset;
+    }
+  }
+
+.txp-capability-additionalTabs-wMn4E {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  display: flex;
+  background-color: var(--color-container-background-primary);
+  padding: 5px 5px;
+  height: 100%;
+}
+
+/**
+ * Force override the ids button's default color
+ */
+
+.txp-capability-additionalTabs-wMn4E button {
+  color: var(--color-text-secondary) !important;
+}
+
+.txp-capability-body-Yuy95 {
+  height: 100%;
+  overflow: auto; /*  contents inside will scroll as necessary */
+  /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+  background: #ffffff; /*  Make the extra area of the body under the form white */
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-body-Yuy95 {
+    background: none; /*  We want the default gray background on large screens */
+}
+  }
+
+.txp-capability-body-Yuy95 {
+  position: relative;
+}
+
+.txp-capability-pageContainer-A08JQ {
+  padding: 20px;
+  top: 0;
+  z-index: 1;
+  position: static;
+}
+
+.txp-capability-pageSpacing-BBG93 {
+  /* temporary until stack message has been implemented */
+  margin-top: -10px;
+  padding: 0 20px 20px 20px;
+}
+
+.txp-capability-multicurrencyLink-rEg6P {
+  color: var(--color-ui-info);
+  line-height: 20px; /* NoTokenFound */
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-small);
+}
+
+.txp-capability-multicurrencyLink-rEg6P:hover {
+    color: var(--color-link-text-hover);
+  }
+
+.txp-capability-lightComponents-Q77lV .txp-capability-tabs-s2Erh {
+    border-bottom: 1px solid undefined
+}
+
+.txp-capability-dark-RdZeh .txp-capability-tabs-s2Erh {
+    background-color: #282828;
+    border-bottom: 1px solid #8d9096
+}
+
+.txp-capability-darkComponents-iPjWk .txp-capability-tabs-s2Erh {
+    border-bottom: 1px solid undefined
+}
+
+.txp-capability-dark-RdZeh .txp-capability-body-Yuy95 {
+  background: #ffffff;
+}
+
+.txp-capability-formTitle-sL97c {
+  grid-area: txnQuickNavControl;
+  font-size: var(--font-size-action-medium);
+  margin-left: 10px;
+  margin-right: 10px;
+  font-weight: var(--font-weight-component-semibold);
+  align-self: center;
+}
+
+.txp-capability-txnQuickNavControl-Wq7F3 {
+  grid-area: txnQuickNavControl;
+  position: absolute;
+  left: 42%;
+  padding: 10px 10px;
+  display: flex;
+  color: var(--color-text-secondary);
+  height: 100%;
+}
+
+.txp-capability-quicknavIcon-lzqwJ {
+  color: var(--color-icon-secondary);
+}
+
+.txp-capability-voidTransactionInfoMessage-H9p52 {
+  padding: 20px;
+  position: static;
+  top: 0;
+  z-index: 1;
+}
+
+.txp-capability-SubscriptionInfoMessage-uUj7Q {
+  margin: 20px;
+}
+.txp-capability-SubscriptionInfoMessage-uUj7Q span[class*='PageMessage-hasTitle']:has(button) {
+    margin-top: 0px;
+  }
+.txp-capability-SubscriptionInfoMessage-uUj7Q svg[class*='PageMessage-icon'] {
+    margin-top: 1px;
+  }
+.txp-capability-SubscriptionInfoMessage-uUj7Q .txp-capability-RItoRPLink-\+0gKe {
+    color: var(--color-link-text);
+    padding: 0px;
+  }
+.txp-capability-SubscriptionInfoMessage-uUj7Q .txp-capability-RItoRPInfoMessage-WePsu {
+    display: flex;
+    flex-direction: column;
+  }
+.txp-capability-SubscriptionInfoMessage-uUj7Q .txp-capability-RItoRPAlreadyConverted-gHdcB {
+    font-weight: var(--font-weight-component-bold);
+    line-height: 20px;
+    color: var(--color-text-negative);
+  }
+
+
+  .txp-capability-CancelModalHeader-pP3Yq header {
+    padding-bottom: 0px !important;
+  }
+.txp-capability-CancelModalContent-HYNye p {
+    margin: 6px 0px 0px 0px;
+  }
+
+.txp-capability-tryRPPageMessage-kkIkj {
+  margin: 20px;
+}
+
+.txp-capability-tryRPLink-D7qtR span {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-action-small);
+  color: var(--color-link-text);
+}
+
+.txp-capability-paymentSignupPageMessage-UR7El {
+  margin: var(--space-column-gap-medium);
+}
+
+.txp-capability-paymentSignupPageMessage-UR7El svg[class*='PageMessage-icon'] {
+    margin-top: 4px;
+  }
+
+.txp-capability-paymentSignupPageMessage-UR7El button[class*='PageMessage-closeIconControl'] {
+    margin-top: 4px;
+  }
+
+.txp-capability-paymentSignupPageMessageContents-SqRXa {
+  display: inline-block;
+}
+
+.txp-capability-paymentsSuspendedStatePageMessage-wUo\+R {
+  margin: var(--space-column-gap-medium);
+}
+
+.txp-capability-paymentsSuspendedStatePageMessage-wUo\+R svg[class*='PageMessage-icon'] {
+    margin-top: 5px;
+  }
+
+.txp-capability-paymentsSuspendedStatePageMessage-wUo\+R button[class*='PageMessage-closeIconControl'] {
+    margin-top: 5px;
+  }
+
+.txp-capability-paymentsSuspendedStatePageMessageContents-0-Ztg {
+  margin-top: 5px;
+  display: inline-block;
+}
+
+.txp-capability-autoPayPLMMessage-pNWbc {
+  margin: 20px;
+}
+
+.txp-capability-highlightedText-GFSMW {
+  color: #393a3d;
+  font-weight: 600;
+}
+
+.txp-capability-requireAutopayLink-5-XRc span {
+  font-weight: 400;
+  font-size: 14px;
+  color: #0365ac;
+}
+
+/*
+    The rethink form has 2 main views: Mobile and PDF
+    This file handles all the padding and margins around the perimeter of the form.
+    If your component needs to add something to the space around the form taken up by the padding, just use a negative margin
+*/
+
+.txp-capability-editTab-IFfd9 {
+  /* The transaction body should always render white.
+    If we use colorBgPrimary the transaction body would render black in dark mode */
+  background: #ffffff;
+  font-family: var(--template-style-font, Avenir Next forINTUIT, Avenir, Helvetica, Arial, sans-serif);
+  padding: 20px 16px;
+  display: grid;
+  container: editTab / inline-size;
+
+  grid-template-areas:
+    'header'
+    'subheader'
+    'txnDetails'
+    'tagsArea'
+    'taxMode'
+    'recurringSchedule'
+    'lines'
+    'totals'
+    'msgs';
+  -moz-column-gap: 20px;
+       column-gap: 20px; /*  Places a buffer between all the cells of 20 */
+}
+
+.txp-capability-editTab-IFfd9 tr[data-rbd-draggable-id] {
+    top: auto !important;
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-editTab-IFfd9 {
+    margin: 20px;
+    border: 1px solid #d4d7dc;
+    box-shadow: 0 0 20px #d4d7dc;
+
+    padding: 40px 40px 60px 40px;
+
+    /* This grid requires all areas below to be rendered. They can still be empty.
+        Otherwise the layout will break. */
+    grid-template-areas:
+      'header       header       header      header'
+      'subheader    subheader    subheader   subheader'
+      'txnDetails   txnDetails   txnDetails  txnDetails'
+      'tagsArea     tagsArea     tagsArea    tagsArea'
+      'taxMode      taxMode      taxMode     taxMode'
+      'recurringSchedule recurringSchedule recurringSchedule recurringSchedule'
+      'lines        lines        lines       lines'
+      'msgs         msgs         totals      totals';
+
+    /* The below allows the 4-column grid to stretch slightly when necessary, but at the minimum,
+        each column takes up 20% of the page. We can reduce that to make the grid more "flexible"*/
+    grid-template-columns: repeat(4, minmax(20%, 1fr));
+}
+  }
+
+@media (max-width: 768px) {
+  .txp-capability-editTab-IFfd9 {
+    padding-bottom: var(--space-container-padding-x-large);
+  }
+}
+
+@media (max-width: 480px) {
+  .txp-capability-editTab-IFfd9 {
+    padding-bottom: var(--space-container-padding-xxx-large);
+  }
+}
+
+.txp-capability-lightComponents-\+MSU4 .txp-capability-editTab-IFfd9 {
+    border: 1px solid undefined;
+    box-shadow: 0 0 20px undefined
+}
+
+.txp-capability-dark-3hBez .txp-capability-editTab-IFfd9 {
+  background: #ffffff;
+    border: 1px solid #8d9096;
+    box-shadow: 0 0 20px #d4d7dc
+}
+
+.txp-capability-darkComponents-KfnCd .txp-capability-editTab-IFfd9 {
+    border: 1px solid undefined;
+    box-shadow: 0 0 20px undefined
+}
+
+.txp-capability-previewComponent-0lh6n {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+  overflow: auto;
+}
+
+.txp-capability-previewSection-EfuL9 {
+  display: grid;
+  height: 100%;
+}.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA {
+    margin: auto;
+  }:is(.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA) .txp-capability-icon-3eB\+5 {
+      width: 20%;
+      height: auto;
+      margin: auto;
+      margin-bottom: 31px;
+    }:is(.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA) .txp-capability-previewHeader-aSzBY {
+      color: var(--color-text-primary);
+      font-weight: var(--font-weight-heading);
+      font-size: var(--font-size-heading-5);
+      line-height: 32px;
+      margin-bottom: 9px;
+      text-align: center;
+    }:is(.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA) .txp-capability-previewContent-1z2Or {
+      color: #393a3d;
+      font-weight: var(--font-weight-component);
+      font-size: var(--font-size-body-3);
+      line-height: 20px; /* NoTokenFound */
+
+      text-align: center;
+    }:is(:is(.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA) .txp-capability-previewContent-1z2Or) .txp-capability-actionLink-RAuMf {
+        color: var(--color-action-special-use);
+        text-decoration: none;
+        font-weight: var(--font-weight-component-semibold);
+        font-size: var(--font-size-action-small);
+      }:is(:is(:is(.txp-capability-previewSection-EfuL9 .txp-capability-previewBody-1FrKA) .txp-capability-previewContent-1z2Or) .txp-capability-actionLink-RAuMf):hover {
+          color: var(--color-action-special-use-hover);
+        }.txp-capability-dark-brzih .txp-capability-previewSection-EfuL9 {
+      color: #eceef1
+}
+
+.txp-capability-emailTab-tzOVm {
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+@media only screen and (min-width: 48em) {
+  .txp-capability-emailTab-tzOVm {
+    margin: 20px auto;
+    /* Subtract the height of the margin in order to prevent overflow */
+    height: calc(100% - 40px);
+}
+  }
+
+.txp-capability-pdfTab-DQ-gR {
+  height: 100%;
+  width: 100%;
+  max-width: 984px;
+}.txp-capability-pdfTab-DQ-gR .txp-capability-preview-nmmUM {
+    background: #ffffff;
+  }@media only screen and (min-width: 48em) {.txp-capability-pdfTab-DQ-gR {
+    margin: 20px auto;
+    /* Subtract the height of the margin in order to prevent overflow */
+    height: calc(100% - 40px);
+}
+
+    .txp-capability-pdfTab-DQ-gR .txp-capability-preview-nmmUM {
+      border: 1px solid #d4d7dc;
+      box-shadow: 0 0 20px var(--color-shadow);
+    }
+  }.txp-capability-lightComponents-z7-Yq .txp-capability-pdfTab-DQ-gR {
+      border: 1px solid undefined
+}.txp-capability-dark-VVAut .txp-capability-pdfTab-DQ-gR {
+    background: #282828;
+      border: 1px solid #8d9096
+}.txp-capability-darkComponents-hsitA .txp-capability-pdfTab-DQ-gR {
+      border: 1px solid undefined
+}
+
+.txp-capability-receiptTab-aTVE9 {
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+@media only screen and (min-width: 48em) {
+  .txp-capability-receiptTab-aTVE9 {
+    margin: 20px auto;
+    /* Subtract the height of the margin in order to prevent overflow */
+    height: calc(100% - 40px);
+}
+  }
+
+.txp-capability-cpView-t0436 {
+  position: relative;
+  border: none;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.txp-capability-widgetError-D3AdA {
+  padding: 20px;
+}
+
+.txp-capability-wrapper-QbEUP {
+  margin: 20px 40px;
+  display: grid;
+  place-items: center;
+}
+
+.txp-capability-container-vd624 {
+  width: 100%;
+  max-width: 1200px; /* Prevent the preview from getting too large on extra-wide screens*/
+  height: 750px;
+  box-shadow: var(--elevation-level-3) var(--color-shadow);
+}
+
+.txp-capability-seeDemoButton-WAEi- {
+  min-width: 48px;
+}
+
+
+  @media only screen and (min-width: 64em) {
+    .txp-capability-onboardingFTUModal-U7SJT [class*='Modal-wrapper'] {
+      width: 900px;
+    }
+  }
+
+.txp-capability-settingToggle-A53oh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.txp-capability-settingToggle-A53oh label {
+    font-weight: var(--font-weight-input-label);
+  }
+
+.txp-capability-settingToggle-A53oh:last-child {
+  margin-bottom: 0;
+}
+
+.txp-capability-labelAndTooltip-lUyRN {
+  display: flex;
+  align-items: center;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-input-label);
+  line-height: 20px;
+  gap: 10px;
+}
+
+.txp-capability-labelAndTooltip-lUyRN span {
+    margin-right: 0.5em;
+  }
+
+.txp-capability-modernToggleLabel-hc1R- {
+  border-bottom: 1px dotted;
+  cursor: pointer;
+}
+
+.txp-capability-recurringInvoiceHeader-KghzO {
+  display: flex;
+  justify-content: space-between;
+  line-height: 36px;
+  font-weight: var(--font-weight-component-semibold);
+  margin-bottom: 8px;
+}
+
+.txp-capability-recurringInvoiceToggle-RTUmL {
+  display: flex;
+  justify-content: space-between;
+  height: 44px;
+  align-items: center;
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.txp-capability-recurringIntervalConfirmation-VZrXK {
+  background-color: var(--color-container-background-secondary);
+  padding: 16px;
+  margin: 10px 0 20px 0;
+  line-height: 20px;
+}
+
+.txp-capability-recurringTitle-kmgtY {
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-bold);
+  margin: 10px 0 0 0;
+}
+
+.txp-capability-recurringInvoiceToggleText-IWqwO {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.txp-capability-recurringInvoiceToggleTextDotted-3sqOE {
+  border-bottom: 1px dotted;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.txp-capability-dark-lShwp .txp-capability-recurringInvoiceHeader-KghzO {
+  line-height: 36px;
+}
+
+.txp-capability-dark-lShwp .txp-capability-recurringInvoiceToggle-RTUmL {
+  height: 44px;
+}
+
+.txp-capability-dark-lShwp .txp-capability-recurringIntervalConfirmation-VZrXK {
+  line-height: 20px;
+}
+
+.txp-capability-cancelRecurringModalContent-VhW2X {
+  margin-bottom: 20px;
+}
+.txp-capability-cancelRecurringModalTitle-yDgOY h1 {
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+}
+
+.txp-capability-leaveConfirmationModalContent-uU\+QJ {
+  margin-bottom: 20px;
+}
+.txp-capability-leaveConfirmationModalTitle-4oOKt h1 {
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+}
+
+.txp-capability-subscriptionHeader-\+WMd7 {
+  display: flex;
+  justify-content: space-between;
+  line-height: 36px;
+  font-weight: var(--font-weight-component-semibold);
+  margin-bottom: 8px;
+}
+
+.txp-capability-subscriptionToggle-cDuwh {
+  display: flex;
+  justify-content: space-between;
+  height: 44px;
+  align-items: center;
+  font-weight: var(--font-weight-input-text);
+}
+
+.txp-capability-subscriptionConfirmation-Lf4Pk {
+  background-color: var(--color-container-background-secondary);
+  padding: 16px;
+  margin: 10px 0 20px 0;
+  line-height: var(--line-height-body);
+}
+
+.txp-capability-subscriptionTitle-Hd3W- {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-bold);
+  margin: 10px 0 0 0;
+  gap: 10px;
+}
+
+.txp-capability-subscriptionToggleText-iXVU0 {
+  border-bottom: 1px dotted;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.txp-capability-dark-U2cK7 .txp-capability-subscriptionHeader-\+WMd7 {
+  line-height: 36px;
+}
+
+.txp-capability-dark-U2cK7 .txp-capability-subscriptionToggle-cDuwh {
+  height: 44px;
+}
+
+.txp-capability-editDefaultSettingsContainer-xt1E4 {
+  padding: 10px 0;
+  font-size: var(--font-size-action-small);
+}
+
+.txp-capability-widgetError-m6DtA {
+  color: var(--color-text-negative);
+}
+
+.txp-capability-paymentsWarningMessage-7i0Cp {
+  padding: 16px;
+}
+
+.txp-capability-paymentsWarningMessage-7i0Cp [class*='PageMessage-message'] {
+    font-size: var(--font-size-component-x-small);
+  }
+
+.txp-capability-paymentsTitleRow-R1ZPk {
+  display: flex;
+  justify-content: space-between;
+}
+
+.txp-capability-paymentsMethod-Pcamx {
+  /* Height of widget when payments is not yet enabled:*/
+  min-height: 85px;
+}
+
+.txp-capability-paymentDetailsContainer-rHuwG {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.txp-capability-paymentDetailsTitle-kkkkc {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  line-height: 24px;
+  margin-top: 0;
+}
+
+.txp-capability-paymentSetup-7ILfe {
+  display: flex;
+  flex-direction: column;
+}
+.txp-capability-paymentSetup-7ILfe ul {
+    padding-inline-start: 18px;
+  }
+.txp-capability-paymentSetup-7ILfe a {
+    font-weight: var(--font-weight-component-semibold);
+  }
+.txp-capability-paymentSetupImage-mYRDy {
+  /* position: absolute; */
+  align-self: center;
+}
+.txp-capability-paymentSetupImage-mYRDy img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+.txp-capability-imageStatus-uyNvu {
+  align-self: center;
+}
+.txp-capability-paymentStatus-o4oHI {
+  line-height: 20px;
+  font-weight: var(--font-weight-component-semibold);
+  color: var(--color-text-secondary);
+
+  /* short term fix for hover on link */
+}
+.txp-capability-paymentStatus-o4oHI a:hover {
+    color: var(--color-link-text-hover);
+  }
+.txp-capability-info-b28Vb {
+  width: 20px;
+  /* height: 40px; */
+}
+
+.txp-capability-automatically_suggested_transactions-6RBGN {
+  margin-top: 26px;
+}
+
+
+  .txp-capability-postTaxSettingCheckbox-K1IIy [class*='Checkbox-spanWrapper'] {
+    font-size: var(--font-size-input-label);
+  }
+
+.txp-capability-designSectionLabel-M31bL {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  line-height: 24px;
+  margin: 12px 0;
+  text-transform: capitalize;
+}
+
+.txp-capability-seperator-WnTFI {
+  border-bottom: solid 0.5px #d4d7dc;
+}
+
+.txp-capability-fontPicker-cDGQo {
+  width: 100%;
+}
+
+.txp-capability-discountFeeTitle-CufbQ {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  line-height: 24px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.txp-capability-addTopSpacing-Hj9br {
+  margin-top: 24px;
+}
+
+.txp-capability-printAndSendLater-rwVe3 {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  line-height: 24px;
+  margin-top: 0;
+}
+
+.txp-capability-printAndSendLaterView-EMg\+w {
+  display: flex;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.txp-capability-printAndSendLaterToolTipText-Xguh7 {
+  font-size: var(--font-size-component-small);
+}
+
+.txp-capability-printAndSendLaterToolTip-gqDRY {
+  margin-left: 8px;
+}
+
+.txp-capability-printerFriendlyWrapper-WwdbG {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.txp-capability-lightComponents-HPGIk .txp-capability-seperator-WnTFI {
+  border-bottom: solid 0.5px undefined;
+}
+
+.txp-capability-dark-3TmuQ .txp-capability-seperator-WnTFI {
+  border-bottom: solid 0.5px #8d9096;
+}
+
+.txp-capability-darkComponents-7wRya .txp-capability-seperator-WnTFI {
+  border-bottom: solid 0.5px undefined;
+}
+
+.txp-capability-templateSettingsComponent-yDOoK {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.txp-capability-templateHeader-yn0Qi {
+  display: flex;
+  width: 100%;
+  padding-bottom: 10px;
+  justify-content: space-between;
+}
+
+.txp-capability-templateList-HPUWU {
+  width: 100%;
+  margin-top: 19px;
+  margin-bottom: 19px;
+}
+
+.txp-capability-titleAndPapWrapper-1NiPR {
+  display: flex;
+}
+
+.txp-capability-templateTitle-C7Hyc {
+  flex-grow: 3;
+  align-items: center;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  line-height: 24px;
+  margin-right: 8px;
+}
+
+.txp-capability-templateLink-Ykb23 {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  color: var(--color-link-text);
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-action-small);
+  line-height: 20px;
+  text-decoration: none;
+  text-align: right;
+}
+
+.txp-capability-templateLink-Ykb23:hover {
+    color: var(--color-action-special-use-hover);
+  }
+
+.txp-capability-templateItem-vvLGk {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.txp-capability-modernSection-49--m {
+  border-bottom: 0.5px solid var(--color-container-border-tertiary);
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.txp-capability-title-YpklE {
+  padding-right: 36px !important;
+}
+
+.txp-capability-removeClassicListSpacing-yFQXD {
+  margin-bottom: 0;
+}
+
+.txp-capability-removeClassicListSpacing-yFQXD label:last-child {
+    margin-bottom: 0;
+  }
+
+.txp-capability-renameFieldsSettingsComponent-c\+Zya {
+  padding-top: 14px;
+  border-top: solid 0.5px #d4d7dc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-renameFieldsTitle-BmpI1 {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-bold);
+}
+
+.txp-capability-manageLink-tMdGn {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.txp-capability-renameFieldsContainer-Iq-lF {
+  margin-bottom: 15px;
+}
+
+.txp-capability-lightComponents-O02t3 .txp-capability-renameFieldsSettingsComponent-c\+Zya {
+  border-top: solid 0.5px undefined;
+}
+
+.txp-capability-dark-UB82t .txp-capability-renameFieldsSettingsComponent-c\+Zya {
+  border-top: solid 0.5px #8d9096;
+}
+
+.txp-capability-darkComponents-nhcqd .txp-capability-renameFieldsSettingsComponent-c\+Zya {
+  border-top: solid 0.5px undefined;
+}
+
+.txp-capability-messageSpacing-PBnV7 {
+  margin-bottom: 10px;
+}
+
+.txp-capability-detailPanel-bJ4We {
+  position: relative;
+  padding: 20px;
+  border-top: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.txp-capability-statusTracker-RXlbK {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.txp-capability-statusStep-w\+W56 {
+  opacity: 0.5;
+  display: flex;
+}
+
+.txp-capability-statusStepCompleted-r7vZb {
+  opacity: 1;
+}
+
+.txp-capability-statusMarker-wMUmL {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.txp-capability-line-ht\+JU {
+  content: '';
+  display: block;
+  width: 1px;
+  align-items: center;
+  min-height: 40px;
+  margin: 12px 10px;
+  background-color: #babec5;
+  flex-grow: 1;
+}
+
+.txp-capability-circle-gie4K {
+  content: '';
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid gray;
+}
+
+.txp-capability-circle-gie4K .txp-capability-completed-\+ip99 {
+    z-index: 1;
+    top: 1px;
+    background-color: #2ca01c;
+    border: 4px solid white;
+  }
+
+.txp-capability-circleCompleted-Bhgvt {
+  z-index: 1;
+  top: 1px;
+  background-color: #2ca01c;
+  border: 4px solid #d0f39b;
+}
+
+.txp-capability-statusInfo-5lJDv {
+  margin-left: 15px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.txp-capability-statusTitle-ClJ10 {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #393a3d;
+}
+
+.txp-capability-statusEventInfo-4zM6F {
+  color: #6b6c72;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  margin-bottom: 5px;
+}
+
+.txp-capability-statusDetails-wH737:not(:only-child)::before {
+  content: ' | ';
+}
+
+.txp-capability-statusDetails-wH737 {
+  white-space: nowrap;
+}
+
+.txp-capability-paymentCollectionTitle-goFlA {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.txp-capability-requireAutopayToggleWrapper-JfKWa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.txp-capability-requireAutopayLabelWrapper-mkbsG {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.txp-capability-requireAutopayLabel-4uiQW {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary, #393A3D);
+  border-bottom: 1px dotted;
+}
+
+.txp-capability-requireAutopayTooltip-lOibR {
+  width: 365px !important;
+  max-width: 365px !important;
+  background-color: var(--color-container-background-complementary, #393a3d);
+  color: white;
+  border-radius: 6px;
+  line-height: 1.3;
+}
+
+.txp-capability-requireAutopayTooltip-lOibR [class*="Tooltip-truncate"] {
+  width: 100% !important;
+  max-width: 360px !important;
+  white-space: pre-line !important;
+}
+
+.txp-capability-scheduledPageMessage-r--HU {
+  margin-top: 10px;
+  color: var(--color-text-secondary, #4C555B);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 130%;
+}
+
+.txp-capability-separator-7-aZi {
+  border: 0.5px solid var(--color-divider-tertiary, #e0e0e0);
+  margin-top: 24.5px;
+  margin-bottom: 24px;
+}
+
+
+  .sales-forms-txns-panel .transactions-panel-card-list {
+    padding: 0;
+    /* 50px - top offset and 320px - bottom offset so that scrollbar will not hide */
+    height: calc(100vh - 50px - 320px);
+    overflow-y: auto;
+  }
+
+@media only screen and (max-width: 470px) {
+    .sales-forms-txns-panel .transactions-panel-card-list {
+      /* 50px - top offset and 420px - bottom offset so that scrollbar will not hide */
+      height: calc(100vh - 50px - 420px);
+    }
+  }
+
+.sales-forms-txns-panel .flexible-transactions-panel-card-list {
+    padding: 0;
+  }
+
+.sales-forms-txns-panel .transaction-header-circle {
+    color: var(--color-ui-completed);
+  }
+
+.sales-forms-txns-panel .add-atmost-one-estimate-page-message {
+    margin: 16px 0;
+  }
+
+.sales-forms-txns-panel .transactions-panel-card {
+    border: 1px solid var(--color-container-border-tertiary);
+    border-radius: var(--radius-content-control);
+    /* Elevation/02 - Lifted */
+    box-shadow: var(--elevation-level-2) var(--color-shadow);
+    padding: 20px;
+    margin-top: 20px;
+    list-style: none;
+  }
+
+.sales-forms-txns-panel .hover {
+    cursor: pointer;
+  }
+
+/* Creating the illusion of a stacked card*/
+
+.sales-forms-txns-panel .transactions-panel-card.grouped-by-time-card::after {
+    content: ' ';
+    position: absolute;
+    height: 8px;
+    z-index: -1;
+    margin-top: 20px;
+    margin-left: -20px;
+    box-shadow: var(--elevation-level-2) var(--color-shadow);
+    border-bottom-right-radius: var(--radius-content-control);
+    border-bottom-left-radius: var(--radius-content-control);
+    border: 1px solid var(--color-container-border-tertiary);
+    width: 100%;
+    background: var(--color-container-background-primary);
+  }
+
+.sales-forms-txns-panel .transactions-panel-card.grouped-by-time-card {
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+.sales-forms-txns-panel .transactions-panel-card.is-applied {
+    border-color: var(--color-focus-indicator);
+    box-shadow: none;
+  }
+
+.sales-forms-txns-panel .co-txn-loader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 0;
+  }
+
+.sales-forms-txns-panel .co-txn-card-header-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+:is(.sales-forms-txns-panel .co-txn-card-header-wrapper) .highlight-icon {
+      color: var(--color-selection-indicator);
+    }
+
+:is(.sales-forms-txns-panel .co-txn-card-header-wrapper) .header-row {
+      flex: 2;
+    }
+
+.sales-forms-txns-panel .transactions-panel-card .header-row {
+    display: flex;
+    justify-content: space-between;
+    height: 28px; /* gives a set height to all header-rows whether they have the newWindow icon or not*/
+  }
+
+.sales-forms-txns-panel .transactions-panel-card .details-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    -moz-column-gap: 8px;
+         column-gap: 8px;
+    row-gap: 4px;
+  }
+
+:is(.sales-forms-txns-panel .transactions-panel-card .details-row) .label {
+      color: var(--color-text-secondary);
+      grid-column-start: 1;
+    }
+
+.sales-forms-txns-panel .transactions-panel-card .estimate-paid-badge {
+    margin-top: 4px;
+    justify-content: left;
+  }
+
+.sales-forms-txns-panel .transactions-panel-card .transaction-title-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+.sales-forms-txns-panel .transactions-panel-card .transaction-title {
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-small);
+    margin: 0px;
+    /* text should fit in 2 lines and show an ellipsis if it overflows*/
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+.sales-forms-txns-panel .transactions-panel-card .title-new-design {
+    -webkit-line-clamp: 1;
+    line-height: var(--line-height-body);
+  }
+
+.sales-forms-txns-panel .transactions-panel-card .transaction-link {
+    color: var(--color-icon-secondary);
+    display: flex;
+    align-items: center;
+
+    /* The IDS Icon is wrapped in a span that needs to have its height set explicity,
+    just use the element selector because the classname goes to the child SVG and we want
+    to target the wrapper  */
+    /* When :has() is supported this can be replaced with & span:has(.icon) */
+  }
+
+:is(.sales-forms-txns-panel .transactions-panel-card .transaction-link) span,:is(.sales-forms-txns-panel .transactions-panel-card .transaction-link) .icon {
+      width: 20px;
+      height: 20px;
+    }
+
+.sales-forms-txns-panel .txns-panel-notes-row {
+    /* text should fit in 2 lines and show an ellipsis if it overflows*/
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+:is(.sales-forms-txns-panel .add-remove-button):focus {
+      outline-style: auto;
+      outline-width: 5px;
+    }
+
+.disabled:is(.sales-forms-txns-panel .add-remove-button) {
+      pointer-events: none;
+      color: var(--color-text-disabled); /* SemanticContextMatchOnly */
+    }
+
+.sales-forms-txns-panel .no-txns-available {
+    padding-top: 20px;
+  }
+
+.sales-forms-txns-panel .txn-filter-section {
+    display: flex;
+    flex-wrap: wrap;
+    -moz-column-gap: 20px;
+         column-gap: 20px;
+    row-gap: 12px;
+    justify-content: start;
+  }
+
+:is(.sales-forms-txns-panel .txn-filter-section) .filterLabelWithIcon {
+      display: flex;
+      align-items: center;
+    }
+
+:is(.sales-forms-txns-panel .txn-filter-section) .txns-panel-filter {
+      padding: unset;
+      height: 24px;
+    }
+
+:is(.sales-forms-txns-panel .txn-filter-section) .txns-panel-filter-icon {
+      border: none;
+      font-size: var(--font-size-action-medium);
+      color: var(--color-icon-secondary);
+      justify-content: start;
+    }
+
+:is(:is(.sales-forms-txns-panel .txn-filter-section) .txns-panel-filter-icon):hover {
+        background-color: transparent;
+      }
+
+:is(:is(.sales-forms-txns-panel .txn-filter-section) .txns-panel-filter-icon):focus {
+        outline: none;
+      }
+
+.sales-forms-txns-panel .txn-filter-section {
+
+    justify-content: space-between;
+  }
+
+:is(.sales-forms-txns-panel .txn-filter-section) .products-filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      -moz-column-gap: 20px;
+           column-gap: 20px;
+      row-gap: 12px;
+      justify-content: flex-start;
+    }
+
+.txn-filter-custom-date:is(.sales-forms-txns-panel .txn-filter-section) {
+      justify-content: end;
+    }
+
+.txn-filter-custom-date:is(.sales-forms-txns-panel .txn-filter-section) :first-child {
+        margin-right: auto;
+      }
+
+:is(.txn-filter-custom-date:is(.sales-forms-txns-panel .txn-filter-section) :first-child) [class^='Button-label-'] {
+          margin-right: unset;
+        }
+
+.sales-forms-txns-panel .txn-filter-divider {
+    flex-basis: 100%;
+    height: 0;
+  }
+
+:is(.sales-forms-txns-panel .txns-panel-chip):focus {
+      /* needed to override the default chip focus styling */
+      --cgds-chip-main-focusColor-6006ca: #0077c5;
+    }
+
+:is(.sales-forms-txns-panel .txns-panel-chip) [class^='Chip-header-'] {
+      font-weight: var(--font-weight-component-bold);
+      font-size: var(--font-size-action-x-small); /* SemanticContextMatchOnly */
+    }
+
+.sales-forms-txns-panel .customDate {
+    font-size: 11.5px;
+  }
+
+.sales-forms-txns-panel .txns_panel_header {
+    align-items: center;
+    display: flex;
+  }
+
+:is(.sales-forms-txns-panel .txns_panel_header) h3 {
+      line-height: 28px;
+      font-size: var(--font-size-heading-6);
+      margin-top: 12px;
+      margin-bottom: 8px;
+      margin-left: 16px;
+      font-weight: 600;
+    }
+
+:is(.sales-forms-txns-panel .txns_panel_header) .arrow {
+      width: 16px;
+      height: 20px;
+      color: var(--color-icon-secondary);
+    }
+
+.sales-forms-txns-panel .txns_panel_header_h3 {
+    font-size: var(--font-size-heading-5);
+  }
+
+.sales-forms-txns-panel .txns_panel_subtitle {
+    margin-bottom: 20px;
+    margin-top: 0px;
+    line-height: 20px;
+  }
+
+.sales-forms-txns-panel .filter-button-chevron-down {
+    width: 16px;
+    height: 16px;
+  }
+
+.sales-forms-txns-panel .add-all-button {
+    margin-right: end;
+    align-self: end;
+  }
+
+.sales-forms-txns-panel .change_order_linked_transactions_header {
+    line-height: 28px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    margin-left: 15px;
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-medium);
+  }
+
+.sales-forms-txns-panel .change_order_products_and_services_header {
+    line-height: 24px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-medium);
+  }
+
+.txns-panel-filter-popover-action-buttons {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: space-between;
+}
+
+.txns-panel-group-time-label {
+  color: var(--color-text-primary);
+}
+
+.txns-panel-filter-option {
+  margin-bottom: 16px;
+}
+
+.txns-panel-custom-date-filter-option {
+  margin-bottom: 16px;
+}
+
+.show-all-btn-wrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.txn_panel_divider {
+  height: 1px;
+  margin: 3rem 0 1rem;
+  background-color: var(--color-divider-tertiary);
+}
+
+.dark .sales-forms-txns-panel {
+      font-weight: 600
+}
+
+.sales-forms-deposit-panel {
+  margin-bottom: 60px;
+}
+.sales-forms-deposit-panel .deposit-panel-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-component-gap-medium);
+    margin-bottom: var(--space-container-padding-large);
+  }
+:is(.sales-forms-deposit-panel .deposit-panel-header) h6 {
+      font-weight: var(--font-weight-component-bold);
+    }
+:is(.sales-forms-deposit-panel .deposit-panel-header) .back-arrow {
+      width: 16px;
+      height: 20px;
+      color: var(--color-icon-secondary);
+    }
+:is(.sales-forms-deposit-panel .chargeRecordRadioBtns) [class*='descriptionText'] {
+      color: var(--color-text-primary);
+    }
+.sales-forms-deposit-panel .chargeRecordRadioBtns {
+    padding-bottom: var(--space-column-gap-large);
+    margin-bottom: var(--space-column-gap-large);
+    padding-left: 0px;
+    border-bottom: solid 1px var(--color-container-border-secondary);
+  }
+.sales-forms-deposit-panel .spacer-y-12 {
+    margin-top: 12px;
+  }
+/* Extends the deposit account and payment method quickfills to full width */
+.sales-forms-deposit-panel :is([data-cy='quickfill-account'],[data-cy='quickfill-payment']) .quickfill {
+    width: 100%;
+  }
+.sales-forms-deposit-panel .payments-components {
+    display: grid;
+    grid-gap: 20px;
+    justify-items: stretch;
+  }
+
+.txp-capability-button-dtS7u {
+  margin-top: var(--space-component-gap-small);
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.txp-capability-panelContainer-iz2ts {
+  position: absolute;
+  inset: 0;
+}
+.txp-capability-headerSection-uqmIT {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  height: 56px;
+  inset: 0;
+  box-shadow: var(--elevation-level-1) var(--color-shadow);
+}
+.txp-capability-headerSection-uqmIT .txp-capability-closeBtn-4jaS3 {
+    display: flex;
+    align-items: center;
+    padding-right: var(--space-container-padding-medium);
+  }
+.txp-capability-headerSection-uqmIT .txp-capability-leftHeaderSection-KZUaw {
+    display: flex;
+    align-items: center;
+    padding-left: var(--space-container-padding-medium);
+  }
+:is(.txp-capability-headerSection-uqmIT .txp-capability-leftHeaderSection-KZUaw) .txp-capability-customizationTitle-XfoW9 {
+      font-weight: var(--font-weight-body-semibold);
+      font-size: var(--font-size-body-1);
+      line-height: var(--line-height-body);
+    }
+
+.txp-capability-contentWrapper-cJZV0 {
+  margin-top: 56px;
+  padding: var(--space-container-padding-medium);
+  height: calc(100% - 56px);
+  overflow-y: auto;
+}
+
+.txp-capability-contentWrapper-cJZV0 .txp-capability-errorMessage-r6tI4 {
+    margin-top: var(--space-container-padding-medium);
+    line-height: var(--line-height-body);
+  }
+
+.txp-capability-attachmentPanelCardList-5-trh {
+  padding: 0;
+}
+
+@media only screen and (max-width: 470px) {
+  :scope .txp-capability-attachmentPanelCardList-5-trh {
+    height: calc(100vh - 310px);
+  }
+}
+
+.txp-capability-attachmentPanelLoader-tanqE [class*='Dots-wrapper'] {
+    width: 100%;
+    height: 200px;
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 {
+  border: 1px solid var(--color-container-border-tertiary);
+  border-radius: var(--radius-action);
+  box-shadow: var(--elevation-level-2) var(--color-shadow);
+  padding: var(--space-container-padding-medium);
+  margin-top: var(--space-container-padding-medium);
+  list-style: none;
+  position: relative;
+}
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-addButton-ciayr {
+    position: absolute;
+    right: var(--space-container-padding-medium);
+    bottom: var(--space-container-padding-medium);
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-headerRow-t-LFb {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-column-gap-xx-small);
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-attachmentTitle-Bc4b8 {
+    width: calc(100% - 20px);
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-action-small);
+    margin: 0px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-cardTemplateImage-ZMfEi {
+    margin-top: var(--space-column-gap-xx-small);
+    cursor: pointer;
+    width: 100px;
+    height: 52px;
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-label-fWEev {
+    font-size: var(--font-size-body-4);
+  }
+
+.txp-capability-attachmentPanelCard-4RAb4 .txp-capability-hover-ci5z2 {
+    cursor: pointer;
+  }
+
+.txp-capability-iconColor-YwH5z {
+  color: var(--color-action-complementary);
+}
+
+
+  .txp-capability-showExistingTrowser-ODAKB [class*='Trowser-sectionContent'] {
+    height: 100%;
+  }
+.txp-capability-showExistingTrowser-ODAKB header[class*='TrowserHeader-header'] {
+    padding-left: 0;
+  }
+.txp-capability-showExistingTrowser-ODAKB .txp-capability-imagePreview-37BqC {
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    width: auto;
+  }
+
+.txp-capability-attachmentFilterContainer-hi1ML {
+  display: flex;
+  gap: 16px;
+}
+/* !important is used for button properties to show as dropdown */
+.txp-capability-dateFilterBtn-p2IQ6 {
+  margin-top: var(--space-component-gap-small);
+  width: 164px;
+  border: 1px solid var(--color-input-border-primary);
+  justify-content: space-between;
+}
+.txp-capability-dateFilterBtn-p2IQ6 span,.txp-capability-dateFilterBtn-p2IQ6[class] span {
+    padding-left: var(--space-component-stack-padding-xx-small);
+    font-weight: var(--font-weight-body-semibold);
+  }
+.txp-capability-dateFilterBtn-p2IQ6 .txp-capability-filterButtonChevronDown-2YRQs {
+    color: var(--color-icon-secondary);
+  }
+.txp-capability-dateFilterBtn-p2IQ6:hover {
+  background-color: var(--color-container-background-primary) !important;
+  box-shadow: 0 0 0 var(--space-component-gap-x-small) rgba(161, 161, 161, 0.25);
+  border-color: var(--color-input-border-primary-hover);
+}
+.txp-capability-dateFilterBtn-p2IQ6:focus {
+  outline-color: var(--color-input-border-primary-focus) !important;
+}
+.txp-capability-attachmentSelectedLink-Rx6WD input[class*='TextField-TFInput'] {
+  font-weight: var(--font-weight-body-semibold);
+  font-size: var(--font-size-action-medium) !important;
+}
+li.txp-capability-attachmentLinkOptions-GVIT2 span {
+  font-weight: var(--font-weight-body-semibold);
+}
+.txp-capability-filterPopoverContent-FyEaH {
+  width: 85%;
+  left: 13%;
+}
+.txp-capability-attachmentFilterPopoverActionButtons-hGyq- {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--space-column-gap-medium);
+}
+:is(.txp-capability-linkStatusChip-qBrMq,.txp-capability-dateRangeChip-S0Ts-) span {
+        font-weight: var(--font-weight-body-semibold);
+    }
+.txp-capability-dateRangeChip-S0Ts- {
+    margin-bottom: var(--space-component-gap-small);
+}
+.txp-capability-attachmentChipsContainer-v-M0x {
+    margin-top: 14px;
+    margin-bottom: 10px;
+}
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-filterPopoverContent-FyEaH {
+    width: 80%;
+    left: 10%;
+  }
+
+  .txp-capability-attachmentFilterPopoverActionButtons-hGyq- {
+    flex-direction: column;
+  }
+  .txp-capability-applyButton-QIWf8 {
+    margin-top: var(--space-row-gap-x-small);
+    margin-bottom: var(--space-row-gap-x-small);
+  }
+}
+
+.txp-capability-dateRangeFilterContainer-bk9PB {
+  display: flex;
+  gap: var(--space-column-gap-small);
+  padding-bottom: var(--space-container-padding-x-large);
+}
+
+.txp-capability-attachmentSelectedDate-zU7Zj input {
+    font-weight: var(--font-weight-body-semibold);
+  }
+
+li.txp-capability-attachmentDateOptions-33Cfw span {
+  font-weight: var(--font-weight-body-semibold);
+}
+
+.txp-capability-customDates-qdtLh input {
+    font-weight: var(--font-weight-body-semibold);
+    font-size: var(--font-size-input-text);
+  }
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-dateRangeFilterContainer-bk9PB {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+
+    /* Override the ids max height */
+@media only screen and (max-width: 415px) {
+    .txp-capability-switchbackConfirmationModal-Fgd\+2 .txp-capability-switchbackConfirmationModalContent-T6Si9 {
+      max-height: unset;
+  }
+    }
+.txp-capability-switchbackConfirmationModal-Fgd\+2 .txp-capability-switchbackContentBody-LAHM2 {
+    margin-bottom: 20px;
+  }
+:is(.txp-capability-switchbackConfirmationModal-Fgd\+2 .txp-capability-switchbackContentBody-LAHM2) ul {
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
+.txp-capability-switchbackConfirmationModal-Fgd\+2 .txp-capability-switchbackHeader-gaAVU {
+    padding: 0 20px;
+    margin: 0 20px 20px;
+  }
+.txp-capability-switchbackConfirmationModal-Fgd\+2 .txp-capability-switchbackWarning-0ft5P {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-optOutButton-EME4t {
+  min-width: 48px;
+}
+
+.txp-capability-onlineFeeNotificationModal-isb-T {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-container-padding-xx-large);
+}
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalHeader-a47qJ {
+    display: flex;
+    padding-top: var(--space-container-padding-xx-large);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-container-padding-medium);
+    align-self: stretch;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-headerWrapper'] {
+    padding-top: unset;
+    text-align: unset;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-largeImage'] {
+    margin-bottom: unset;
+    width: 80px;
+    height: 80px;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-innerContainer'] {
+    text-align: unset;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-actionsWrapper'] {
+    flex: unset;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='InfoLink-infoLinkText']:focus-visible {
+    outline: auto;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T [class*='LinkButton-linkButton']:focus-visible {
+    outline: auto;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalAlertIcon-Vw-4y {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-container-padding-xx-small);
+    align-self: stretch;
+    color: var(--color-ui-attention);
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalTitle-nEEsQ {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-container-padding-xxx-small);
+    align-self: stretch;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-heading-4);
+    font-style: normal;
+    font-weight: var(--font-weight-display);
+    line-height: 36px;
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalSubTitle-a3Jb1 {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-component-x-large);
+    font-style: normal;
+    font-weight: var(--font-weight-component-bold);
+    line-height: var(--space-container-padding-x-large);
+    padding-top: var(--space-container-padding-small);
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalTitleSeparator-LwXNF {
+    border: 0.5px solid var(--color-divider-tertiary);
+    margin: var(--space-container-padding-xx-small) var(--space-container-padding-xx-large);
+  }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalContent-qaZEv {
+    display: flex;
+    padding: 0px var(--space-container-padding-xx-large);
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-component-medium);
+    font-style: normal;
+    font-weight: var(--font-weight-component);
+    line-height: var(--space-container-padding-large);
+  }
+
+:is(.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalContent-qaZEv) .txp-capability-onlineFeeNotificationModalContentlearnMoreLink-OLbOG {
+      color: var(--color-link-text);
+      font-size: var(--font-size-component-medium);
+      font-style: normal;
+      font-weight: var(--font-weight-component-semibold);
+      line-height: var(--space-container-padding-large);
+      text-decoration: none;
+    }
+
+:is(.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalContent-qaZEv) .txp-capability-onlineFeeNotificationModalContentCompleteSetupTooltip-8O\+v1 > span {
+      color: var(--color-text-primary) !important;
+    }
+
+:is(.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalContent-qaZEv) .txp-capability-onlineFeeNotificationModalContentCompleteSetupTooltip-8O\+v1:hover > span {
+      color: var(--color-text-primary) !important;
+    }
+
+:is(.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalContent-qaZEv) .txp-capability-onlineFeeNotificationModalContentList-\+QlOm {
+      font-weight: var(--font-weight-component-bold);
+    }
+
+.txp-capability-onlineFeeNotificationModal-isb-T .txp-capability-onlineFeeNotificationModalActions-oTSh2 {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    justify-content: flex-end;
+    gap: var(--space-container-padding-small);
+    flex: 1 0 0;
+  }
+
+@media only screen and (max-width: 607px) {
+    .txp-capability-onlineFeeNotificationModal-isb-T[class*='Modal-mediumWrapper'][class*='Modal-wrapper'] {
+      width: calc(100vw - 32px);
+      max-height: calc(100% - 32px);
+      margin: var(--space-container-padding-small);
+      align-items: flex-end;
+      gap: var(--space-container-padding-small);
+    }
+
+    .txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-positionHelper'] {
+      min-height: unset;
+    }
+
+    .txp-capability-onlineFeeNotificationModal-isb-T [class*='Modal-centeredCta'] {
+      flex-direction: unset;
+      align-items: flex-end;
+      gap: var(--space-container-padding-small);
+    }
+  }
+
+@media only screen and (min-width: 608px) {
+    .txp-capability-onlineFeeNotificationModal-isb-T[class*='Modal-mediumWrapper'] {
+      width: 752px;
+    }
+  }
+
+.txp-capability-onlineFeeNotificationModalContentCompleteSetupTooltipContent-xbeB5 {
+  padding-left: var(--space-container-padding-medium);
+  margin-left: 0;
+}
+
+.txp-capability-onlineFeeNotificationModalTrowserTronSubHeader-y8Dvt {
+  margin-top: var(--space-container-padding-x-small);
+}
+
+.txp-capability-onlineFeeNotificationModalTrowserTronSubHeaderlearnMoreLink-iHNLO {
+  color: var(--color-link-text);
+  text-decoration: none !important;
+  font-size: var(--font-size-component-large);
+  font-style: normal;
+  font-weight: var(--font-weight-component-semibold);
+  line-height: var(--font-size-heading-5);
+}
+
+.txp-capability-onlineFeeNotificationModalTitleIcon-hQK8n {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-column-gap-xx-small);
+}
+
+svg.txp-capability-onlineFeeNotificationModalTitleIcon-hQK8n {
+    width: 80px;
+    height: 80px;
+  }
+
+.txp-capability-refundModalContent-KUfWa {
+  font-size: 19px;
+  line-height: 24px;
+  text-align: left;
+  left: 15px;
+}
+
+.txp-capability-confirmExclamation-Ixcqn {
+  height: 80px;
+  width: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 20px;
+  color: var(--color-ui-attention);
+}
+
+.txp-capability-headerMessage-6oMiG h1 {
+  text-align: left;
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+  line-height: var(--line-height-heading);
+}
+
+.txp-capability-contentGeneral-dhW63 {
+  margin-bottom: 30px;
+}
+
+.txp-capability-contentTip-vNVxk {
+  margin-top: 30px;
+  margin-bottom: 35px;
+}
+
+.txp-capability-customerPaysTheFee-jcBS0 {
+  font-weight: var(--font-weight-component-bold);
+}
+
+.txp-capability-solidDivider-YH-0V {
+  border-top: 1px solid var(--color-divider-secondary);
+}
+
+.txp-capability-linkButtonReviewSettings-2Y0eD {
+  font-size: var(--font-size-action-medium);
+}
+
+.txp-capability-list-AF8F1 {
+  padding-left: 20px;
+}
+
+.txp-capability-templateMessageContainer-OkDam {
+  background: #f4f5f8;
+  border-radius: var(--radius-small);
+  padding: 13px 16px;
+  margin-bottom: 20px;
+}
+
+.txp-capability-templateMessage-ryE87 {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  line-height: 20px;
+  margin: 0;
+}
+
+.txp-capability-switchLink-\+R4PC {
+  color: var(--color-ui-info);
+  line-height: 20px;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-small);
+}
+
+.txp-capability-switchLink-\+R4PC:hover {
+    color: var(--color-link-text-hover);
+  }
+
+.txp-capability-switchLink-\+R4PC:focus {
+    outline-style: auto;
+    outline-width: 2px;
+  }
+
+.txp-capability-dark-6IHWE .txp-capability-templateMessageContainer-OkDam {
+  background: #393a3d;
+}
+
+.txp-capability-modalContent-xDCKm {
+  padding-bottom: 2rem;
+}
+
+tags {
+  grid-column: 1 / 3; /*  Take up the space beneath the address fields */
+  grid-row: unset;
+  width: 500px;
+}
+.txp-capability-tagsLabel-IVfp8 {
+  position: absolute;
+  height: 20px;
+  font-style: normal;
+  font-weight: var(--font-weight-input-label);
+  font-size: var(--font-size-input-label);
+  line-height: 20px;
+  color: var(--color-input-label);
+}
+.txp-capability-tagsSection-jsVDJ [data-automation-id='tag-typeahead-manage-tags'] strong {
+  font-size: var(--font-size-component-small);
+  font-family: var(--font-family-component);
+}
+.txp-capability-tagsSection-jsVDJ [class*='TypeaheadContainer__TagsDiv'] {
+  border: 1px solid var(--color-input-border-primary) !important;
+}
+:is(.txp-capability-tagsSection-jsVDJ [class*='TypeaheadContainer__TagsDiv']):hover {
+    box-shadow: 0 0 0 2px rgb(161 161 161 / 25%) !important;
+    border-color: var(--color-focus-indicator) !important;
+  }
+:is(.txp-capability-tagsSection-jsVDJ [class*='TypeaheadContainer__TagsDiv']):focus-within {
+    box-shadow: rgb(44 160 28 / 50%) 0px 0px 0px 2px !important;
+    border-radius: var(--radius-content-control) !important; /* (SemanticContextMatchOnly) */
+  }
+.txp-capability-tagsSection-jsVDJ a {
+  margin-bottom: auto;
+}
+:is(.txp-capability-tagsSection-jsVDJ a):focus {
+    /* need to override css coming from IDS Link component */
+    box-shadow: none !important;
+    outline: 5px auto -webkit-focus-ring-color !important;
+  }
+
+.txp-capability-recurringScheduleWidget-LDyYL {
+    /* Full width within the EditTabContent grid */
+    grid-area: recurringSchedule;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    /* Responsive design */
+}
+@media only screen and (min-width: 48em) {
+    .txp-capability-recurringScheduleWidget-LDyYL {
+        /* Desktop: full width across all 4 columns */
+        grid-column: 1 / -1;
+}
+    }
+@media (max-width: 768px) {
+    .txp-capability-recurringScheduleWidget-LDyYL {
+        /* Mobile: full width with proper spacing */
+        margin-bottom: 16px;
+}
+    }
+.txp-capability-stsInfoMessageDiv-lKT28 {
+  width: 667px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+}
+
+.txp-capability-renameField-DE9uX {
+  margin-bottom: 20px;
+}
+
+.txp-capability-spacerY24-rIZJ8 {
+  margin-bottom: 24px;
+}
+
+.txp-capability-copyInfoMessage-SloMA {
+  margin: 20px;
+}
+
+.txp-capability-preferredPaymentPageMessage-vG4fv {
+  margin: var(--space-column-gap-medium);
+}
+
+.txp-capability-iconImage-JKsyo {
+  color: var(--color-icon-accent);
+  padding: var(--space-container-padding-small);
+  border-radius: var(--radius-full);
+  background: var(--color-container-background-accent);
+  /* need !important to override inline styles from ids :/ */
+  width: var(--space-x-large) !important;
+  height: var(--space-x-large) !important;
+}
+
+.txp-capability-rethinkEInvoiceInfoMessage-2hZsV {
+    margin: 20px;
+}
+
+/*# sourceMappingURL=optimized-src-3b4bfd-18cbe089.9abdcbb8a89db32b.css.map*/

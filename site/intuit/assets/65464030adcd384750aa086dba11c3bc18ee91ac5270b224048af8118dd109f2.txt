@@ -1,0 +1,10 @@
+/*!
+ * qbo-contacts-v2
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.ConfirmationModalDialog-modalActionWrapper-3e89269{display:flex;justify-content:space-between;width:100%;padding:12px 40px 36px}.ConfirmationModalDialog-modalIconContainer-d7678d1{background:var(--color-container-background-accent);width:64px;height:64px;justify-self:center;display:flex;justify-content:center;align-items:center;border-radius:var(--radius-full);margin-bottom:8px}.ConfirmationModalDialog-modalTextContainer-1647bb4{padding-left:12px}
+/*# sourceMappingURL=main.css.map */
+.ConsentSection-column-9586999{width:100%;display:flex;flex-direction:column;padding:10px;flex:1 1;gap:8px}.ConsentFormControls-row-2ffe3ff{display:flex;flex-direction:row;flex-wrap:wrap;width:100%;gap:4px}.ConsentFormControls-column-970a0d6{width:100%;display:flex;flex-direction:column;padding:10px;flex:1 1;gap:8px}.ConsentFormControls-borderedBox-c717a1d{border:1px solid var(--color-container-border-tertiary);padding:16px;gap:8px}.ConsentFormControls-consentHeader-08e9e40{color:var(--color-text-primary);font-size:medium}.ConsentFormControls-textContainer-552cc59{padding-left:8px;font-size:small}.ConsentFormControls-textDescriptionContainer-b1d02ff{padding-left:8px;font-size:small;white-space:normal;overflow-wrap:break-word}.ConsentFormControls-textDescriptionContainer-b1d02ff *{display:contents}.ConsentFormControls-textHeaderComponent-abf79ba{font-size:medium;padding:0 0 8px 8px}.ConsentFormControls-checkboxContainer-8fce245{padding-top:10px}.ConsentFormControls-checkboxContainer-8fce245 span{margin:0}.ConsentFormControls-contactsCTAContainer-4c0e71f{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px 20px 38px}.ConsentFormControls-modalActionWrapper-f2e4faa{display:flex;justify-content:space-between;width:100%;padding:12px 40px 36px}
+/*# sourceMappingURL=main.css.map */
+
+/*# sourceMappingURL=600.b25c0adb27394df0.css.map*/

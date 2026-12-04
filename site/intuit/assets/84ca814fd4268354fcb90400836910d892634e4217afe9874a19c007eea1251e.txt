@@ -1,0 +1,8 @@
+/*!
+ * vep-collab-smlk-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.IconContainer-visually-hidden-a3676fc:not(:focus):not(:active){clip:rect(0 0 0 0);clip-path:inset(50%);height:1px;overflow:hidden;position:absolute;white-space:nowrap;width:1px}
+/*# sourceMappingURL=main.css.map */
+
+/*# sourceMappingURL=90500.3f2d49cc8ba71cd0.css.map*/

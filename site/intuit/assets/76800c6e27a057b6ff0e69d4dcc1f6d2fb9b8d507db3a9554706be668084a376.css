@@ -1,0 +1,48 @@
+/*!
+ * gpu-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.bAnsyCuw1\+0lByF8ePJXqg\=\= {
+  background-color: var(--color-container-background-primary);
+  opacity: 1;
+  width: calc(100% - 4px);
+  height: calc(100% - 44px);
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin-left: 2px;
+  margin-top: 40px;
+  padding: 0px 20px 20px 20px;
+}
+
+.bkEFXGH1CItXgSD0gyM9Vg\=\=,
+._1DE-6ix\+JX2dy1Zk6v0R2g\=\= {
+  animation: xQO7oeBuZspNZMD6M\+yEWA\=\= 1.5s linear infinite;
+}
+
+.bkEFXGH1CItXgSD0gyM9Vg\=\= {
+  background-color: var(--color-container-background-quaternary);
+  height: 20px;
+  width: 62.5%;
+  margin-top: 20px;
+}
+
+._1DE-6ix\+JX2dy1Zk6v0R2g\=\= {
+  background-color: var(--color-container-background-quaternary);
+  height: 200px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+@keyframes xQO7oeBuZspNZMD6M\+yEWA\=\= {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+
+/*# sourceMappingURL=957.e43ed01ed2a82b1e.css.map*/

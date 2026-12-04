@@ -1,0 +1,7 @@
+/*!
+ * multi-entity-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+body{margin:0px !important}.child-link{margin-top:0 !important;display:flex}.text-field-me{margin:0 11px 0 0 !important}.col-xs,.col-xs-1{padding-right:15px;padding-left:15px}.text-field-me:last-child{display:none}.tree{margin:0;padding:0}.tree:not(:empty):before,.tree:not(:empty):after,.tree ul:not(:empty):before,.tree ul:not(:empty):after,.tree li:not(:empty):before,.tree li:not(:empty):after{display:block;position:absolute;content:""}.tree ul,.tree li{position:relative;margin:0;padding:0}.tree li{list-style:none}.tree li>div{color:var(--color-text-primary);display:inline-block}.tree.cascade li:before{border-left:1px solid var(--color-divider-primary);height:100%;width:0;top:0;left:18px}.tree.cascade li:after{border-top:1px solid var(--color-ui-neutral);width:12px;left:18px;top:48px;width:20.5px}.tree.cascade li:last-child:before{border-radius:var(--radius-small);height:48px;top:0}.tree.cascade>li:first-child:before{top:24px}.tree.cascade>li:only-child{margin-left:0}.tree.cascade>li:only-child:before,.tree.cascade>li:only-child:after{content:none}
+
+/*# sourceMappingURL=8670.cb4d00178c30931fc2182c489989.css.map*/

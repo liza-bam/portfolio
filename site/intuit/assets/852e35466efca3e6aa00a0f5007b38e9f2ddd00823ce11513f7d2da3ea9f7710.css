@@ -1,0 +1,505 @@
+/*!
+ * forecasting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+:root {
+  --dashboard-explainability-context-panel-width: 455px;
+}
+
+.manageForecastDashboard {
+  background-color: var(--color-container-background-primary);
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  overflow-y: scroll;
+  min-height: 100%;
+}
+
+.manageForecastDashboard.dashboardFullWidth {
+  width: 100%;
+}
+
+.manageForecastDashboard.dashboardWithContextPanel {
+  width: calc(100% - 455px);
+  width: calc(100% - var(--dashboard-explainability-context-panel-width));
+}
+
+.manageForecastHeader {
+  flex:none;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+}
+
+.manageForecastBetaTag {
+  margin-left: 15px;
+}
+
+.manageForecastTitleWrapper {
+  flex-grow: 1;
+  margin-left: 10px;
+}
+
+.forecastHeader {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: row;
+  margin: 20px 20px 20px 20px;
+}
+
+.titleWrapper {
+  flex: 1 1;
+}
+
+.forecastHeaderTitle {
+  display: flex;
+  flex-direction: row;
+  justify-items: flex-start;
+  align-items: center;
+}
+
+.manageForecastTitle {
+  font-style: normal;
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-component-bold);
+  font-size: 16px;
+  color: var(--color-text-secondary);  
+}
+
+.manageForecastTableWrapper {
+  background-color: var(--color-page-background-primary);
+  margin: 0 20px;
+  height: 90%;
+  overflow-y: auto;
+  overflow-x: auto;
+  margin-bottom: 2px;
+  min-height: 90%;
+}
+
+.forecastHeaderActions {
+  display: flex;
+  gap: 12px;
+  flex: 0 0 auto;
+  align-self: center;
+}
+
+.headerActionButton {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-medium);
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.tableCell {
+  padding: 1em;
+}
+
+.headerRow {
+  vertical-align: middle;
+  text-align: right !important;
+}
+
+.header-name {
+  width: 30%;
+}
+
+.header-type {
+  width: 20%;
+}
+
+.header-modified {
+  width: 22%;
+}
+
+.header-action {
+  width: 350px;
+}
+
+.dataRow {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  border-bottom: solid 2px var(--color-divider-tertiary);
+  cursor: pointer;
+}
+
+.dataRow:last-child {
+  border-bottom: none;
+}
+
+.dataRow:hover, .dataRow:focus {
+  background-color: var(--color-container-background-secondary);
+}
+
+.tableRowCell {
+  vertical-align: top;
+}
+
+.tableCell {
+  padding: 1em;
+}
+
+.table {
+  width: 100%;
+  line-height: 20px;
+  border-collapse: collapse;
+}
+
+.learnForecastBannerInfoIcon {
+  display: flex;
+  align-items: baseline;
+  margin-right: 10px;
+}
+
+
+.learnForecastBannerCloseIcon {
+  margin-right: 22px;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.learnForecastBannerCloseIcon:hover, .learnForecastBannerCloseIcon:focus {
+  transform: scale(1.2);
+}
+
+.learnForecastBannerText {
+  font-family: var(--font-family-body);
+  font-style: normal;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  line-height: 20px;
+  color: var(--color-gray-100);
+}
+
+.forecastNameContainer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+
+.tableForecastName {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  display: block;
+  flex: 0 0 80%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.primaryBadgeContainer {
+  flex: 0 0 20%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.tableForecastDuration {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  display: block;
+  margin-top: 10px;
+}
+
+.tableCell-type {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-medium);
+  line-height: 20px;
+}
+
+.tableCell-modified {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-medium);
+  line-height: 20px;
+}
+
+.tableCell-action {
+  text-align: right;
+  font-size: var(--font-size-action-x-small);
+}
+
+th {
+  text-transform: none;
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-bold);
+}
+
+th.header-action {
+  text-align: right;
+  padding-right: 40px;
+}
+
+.tableForecastStatus {
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-medium);
+  display: block;
+  word-break: break-all;
+}
+
+
+.tableSecondaryText {
+  font-style: normal;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-medium);
+  display: block;
+  margin-top: 10px;
+}
+
+td .tableCellAction {
+  text-align: right;
+  padding-left: 30px;
+}
+
+.actionMenuItem > li {
+  padding: 5px;
+}
+
+.roleLink {
+  margin-right: 23px;
+}
+
+.manageForecastDivLoader {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.manageForecastFooter {
+  align-items: center;
+  vertical-align: middle;
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: var(--color-text-secondary);
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  height: 30px;
+  background: var(--color-container-background-secondary);
+  box-shadow: var(--elevation-level-3) var(--color-shadow);
+  z-index: 201;
+  padding: 0 20px;
+}
+.manageFooterIcon {
+  margin-left:20px;
+  display: flex;
+  margin-right: 4px;
+  vertical-align: bottom;
+}
+
+.manageFooterContent {
+  display: flex;
+  align-items: center;
+  flex: 1 1;
+}
+
+.manageFooterCloseButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  transition: color 0.2s ease;
+}
+
+.manageFooterCloseButton:hover {
+  color: var(--color-text-secondary);
+  background-color: var(--color-container-background-secondary);
+}
+
+.stickyHeader{
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background-color: var(--color-container-background-secondary);
+}
+
+.tableBodyZeroStateMessage{
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 24px;
+  text-align: center !important;
+}
+
+.messageBody{
+  display: flex;
+  justify-content: space-between;
+  flex: 1 1;
+}
+.messageTitle{
+  font-style: normal;
+  font-weight: var(--font-weight-heading);
+  font-size: 18px;
+  margin-bottom: 2px;
+  color: var(--color-text-primary);
+}
+
+.messageWrapper{
+  box-sizing: border-box;
+  display: flex;
+  margin-top: 20px;
+  background: var(--color-container-background-primary);
+  border-radius: var(--radius-large);
+  justify-content: flex-start;
+  align-items: center;
+}
+.pageMessage {
+  border-color: transparent !important;
+  width: 100%;
+  padding: 16px;
+  box-shadow: var(--elevation-level-1) var(--color-shadow); /* (SemanticContextMatchOnly) */
+}
+.pageMessage > svg{
+  display: none;
+}
+.messageIcon{
+  padding: 5px 30px 5px 35px;
+}
+.messageBox{
+  box-sizing: border-box;
+  width:100%;
+  display: flex;
+  justify-content:flex-start;
+  align-items: center;
+}
+
+.forecastPapWidget {
+  margin-left: 7px;
+}
+
+.forecastPapWidget span {
+  font-weight: var(--font-weight-body-semibold);
+  text-decoration: none !important;
+}
+.forecastPapWidget a {
+  text-decoration: none;
+}
+.forecastPapWidget, .forecastPapWidget * {
+  display: inline !important;
+}
+
+.messageWithBadge {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.messageWithBadge > div > div > div > span {
+  font-size: var(--font-size-component-x-small);
+}
+.deleteModalHeader {
+  padding-bottom: 0 !important;
+}
+
+.deleteModalContent {
+  padding-bottom: 18px;
+}
+
+.customRoleDashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.customRoleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-page-background-secondary);
+}
+
+.customRoleText {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: var(--color-text-primary);
+}
+
+.customRoleTextHeader {
+  text-align: center;
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+  line-height: 32px;
+}
+
+.customRoleTextDetail {
+  margin-top: 8px;
+  text-align: center;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-body);
+  line-height: 24px;
+  width: 480px;
+}
+
+.customRolePapWidget {
+  margin: 10px auto;
+}
+
+.customRolePapWidget span {
+  font-weight: var(--font-weight-body-semibold);
+  text-decoration: none !important;
+}
+.customRolePapWidget a {
+  text-decoration: none;
+}
+
+.subdividedMessageWrapper{
+  box-sizing: border-box;
+  display: flex;
+  margin-top: 20px;
+  background: var(--color-container-background-primary);
+  border: 1px solid var(--color-container-border-tertiary);
+  border-radius: var(--radius-large);
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.subdivMessageContent{
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-body-3);
+}
+
+.subdivMessageContentLink > span{
+  color: var(--color-ui-info) !important;
+  font-size: var(--font-size-component-small) !important;
+  font-weight: var(--font-weight-component-semibold) !important;
+}
+
+.dashboard-pagination-wrapper {
+    background-color: var(--color-page-background-primary);
+    padding: 18px 10px;
+    margin: 0 20px;
+    height: 90%;
+    margin-bottom: 10px;
+    /* padding-bottom: 30px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding-right: 40px;
+  }
+
+.pageCount {
+    font-size: var(--font-size-component-small);
+    font-style: normal;
+    font-weight: var(--font-weight-component);
+    line-height: 24px;
+    align-self: center;
+}
+
+
+/*# sourceMappingURL=6866.a4f3690e532ee70d.css.map*/

@@ -1,0 +1,1754 @@
+/*!
+ * sales-forms-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+@import url(https://c.navattic.com/nv_static/107c35649a6da674d37f12cacc5e341cfe65ba800bcf1c7d0e586dad9079038f);
+.txp-capability-fakeTrowser-lLTzI {
+  width: 100%;
+  /*  we overlay the load screen above the actual form so when the loading */
+  /*  screen ends, the form is fully rendered underneath. */
+  position: absolute;
+  background: #f4f5f8;
+  z-index: 2;
+  opacity: 1;
+  height: 100%;
+  overflow: scroll;
+  display: flex;
+  flex-direction: column;
+  top: 0;
+}.txp-capability-fakeTrowser-lLTzI.txp-capability-fadeOut-8rD72 {
+    visibility: hidden;
+    opacity: 0;
+    /* This is higher than the timer found in code because timeouts are minimum timers. 
+           Thus, we have a longer animation for the cases where the main thread is busy and results in a longer
+           timeout */
+    transition: visibility 1000ms, opacity 1000ms ease-out;
+  }.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeHeader-BRJ6y {
+    flex: 0 0 calc(70px + 47px);
+    /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+    background-color: var(--color-container-background-primary);
+    border-bottom: 1px solid #d4d7dc;
+  }.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeFooter-uh8pn {
+    flex: 0 0 60px;
+    /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+    background-color: var(--color-container-background-primary);
+    border-top: 1px solid #d4d7dc;
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    bottom: 0;
+  }.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d {
+    /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+    height: 100%;
+    background: #ffffff;
+    margin: 20px;
+    border: 1px solid #d4d7dc;
+    box-shadow: 0 0 20px #d4d7dc;
+    padding: 40px 40px 60px 40px;
+  }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-shine-oUhno {
+      animation-duration: 1s;
+      animation-fill-mode: forwards;
+      animation-iteration-count: infinite;
+      animation-name: txp-capability-move-animation-rvWQc;
+      @keyframes txp-capability-move-animation-rvWQc {
+    0% {
+      background-position: -468px 0;
+    }
+
+    100% {
+      background-position: 468px 0;
+    }
+  }
+      animation-timing-function: linear;
+      background: #f4f5f8;
+      background-image: -webkit-linear-gradient(
+    left,
+    #f4f5f8 0%,
+    #eceef1 20%,
+    #f4f5f8 40%,
+    #f4f5f8 100%
+  );
+      background-size: 1000px 104px;
+      position: relative;
+      margin-top: 30px;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-line-KP-ia {
+      height: 30px;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-title-serCo {
+      width: 120px;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-companyName-fT-aT {
+      width: 225px;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-payments-KO9db {
+      display: flex;
+      justify-content: space-between;
+    }:is(:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-payments-KO9db) .txp-capability-left-dkBSZ {
+        width: 60%;
+      }:is(:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-payments-KO9db) .txp-capability-right-lfdhA {
+        width: 150px;
+      }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-colorBar-Pv1KP {
+      width: 100%;
+      height: 200px;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-message-ECR-q,:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-companyAddress-Q3WyP {
+      width: 25%;
+    }:is(.txp-capability-fakeTrowser-lLTzI .txp-capability-fakeForm-0hQ\+d) .txp-capability-total-w1CUw {
+      width: 225px;
+      align-self: flex-end;
+    }.txp-capability-lightComponents-kLq6c .txp-capability-fakeTrowser-lLTzI {
+    border-bottom: 1px solid undefined;
+    border-top: 1px solid undefined;
+    border: 1px solid undefined;
+    box-shadow: 0 0 20px undefined
+}.txp-capability-dark--ervL .txp-capability-fakeTrowser-lLTzI {
+  background: #393a3d;
+    border-bottom: 1px solid #8d9096;
+    border-top: 1px solid #8d9096;
+    background: #ffffff;
+    border: 1px solid #8d9096;
+    box-shadow: 0 0 20px #d4d7dc;
+      background: #393a3d
+}.txp-capability-darkComponents-W2DWE .txp-capability-fakeTrowser-lLTzI {
+    border-bottom: 1px solid undefined;
+    border-top: 1px solid undefined;
+    border: 1px solid undefined;
+    box-shadow: 0 0 20px undefined
+}
+
+
+/* Load in 3rd party fonts for customization options. If we ever have more than like 5, we might want to look into dynamic loading */
+.txp-capability-rethinkLayout-nalxa {
+  /* All fonts will come from this base font size */
+  font-size: var(--font-size-component-medium);
+}
+@media only screen and (min-width: 48em) {
+.txp-capability-rethinkLayout-nalxa {
+    /* All fonts will come from this base font size */
+    font-size: var(--font-size-component-small);
+}
+  }
+.txp-capability-rethinkLayout-nalxa {
+
+  /* This is the default font color for the form */
+  color: var(--color-text-primary);
+
+  /*  this element is parent to the tabs + customization panel and should thus be a flexbox */
+  /*  container so they can be beside each other, dynamically growing and shrinking in size */
+}
+.txp-capability-rethinkLayout-nalxa [class*='Trowser-sectionContent'] {
+    display: flex;
+  }
+/*
+       Style resets on components inside the layout Below this comment
+       Use this area for global Harmony/Legacy-shell css overrides
+       as well as global ids/ids-ts overrides
+       vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+    */
+/* @ids/dropdown wrapper divs used inside quickfills */
+/* TODO: Edit these selectors once quickfills are upgraded to @ids-ts */
+.txp-capability-rethinkLayout-nalxa [class*='StyledDropdownTypeahead__Wrapper'],.txp-capability-rethinkLayout-nalxa [class*='StyledDropdownTypeahead__TextFieldWrapper'],.txp-capability-rethinkLayout-nalxa [class*='StyledTextField__TextFieldWrapper'],.txp-capability-rethinkLayout-nalxa [class*='StyledTextField__InputWrapper'],.txp-capability-rethinkLayout-nalxa [class*='Dropdown-dropdownContainer-'] {
+    width: 100%;
+  }
+/*  @ids-ts/text-field wrapper div */
+.txp-capability-rethinkLayout-nalxa [class*='TextField-TextFieldWrapper'] {
+    /* We need the !important because width: fit-content is applied as an element style in @ids-ts components */
+    width: 100% !important;
+  }
+/*  Normalize input font weights */
+.txp-capability-rethinkLayout-nalxa input,.txp-capability-rethinkLayout-nalxa textarea {
+    font-weight: 400;
+  }
+/*  Normalize input font size + colors + family */
+.txp-capability-rethinkLayout-nalxa [class*='TextField-TextFieldWrapper-'],.txp-capability-rethinkLayout-nalxa [class*='TextField-TFInputWrapper-'],.txp-capability-rethinkLayout-nalxa [class*='TextArea-ta-label'] {
+    font-family: inherit;
+  }
+.txp-capability-rethinkLayout-nalxa input,.txp-capability-rethinkLayout-nalxa label,.txp-capability-rethinkLayout-nalxa textarea {
+    color: inherit;
+    font-size: var(--font-size-input-text-small);
+  }
+.txp-capability-rethinkLayout-nalxa textarea::-moz-placeholder {
+    font-size: var(--font-size-input-text-small);
+  }
+.txp-capability-rethinkLayout-nalxa textarea::placeholder {
+    font-size: var(--font-size-input-text-small);
+  }
+.txp-capability-rethinkLayout-nalxa [class*='TextArea-ta-text-area-input'] {
+    font-size: var(--font-size-input-text-small);
+  }
+/* Add vertical resize for text area input fields */
+:is(.txp-capability-rethinkLayout-nalxa [class*='memoField'],.txp-capability-rethinkLayout-nalxa [class*='cofEnabledMemoField'],.txp-capability-rethinkLayout-nalxa [class*='privateMemo'],.txp-capability-rethinkLayout-nalxa [class*='privateCustomerMemo']) [class*='TextArea-ta-text-area-input'] {
+      resize: vertical;
+      min-height: 72px;
+      height: 72px;
+    }
+/* @ids-ts/text-field input element */
+.txp-capability-rethinkLayout-nalxa [class*='TextField-TFInput'],.txp-capability-rethinkLayout-nalxa [class*='StyledTextField__Input'] {
+    /* The IDS and IDS-ts text field sets it's font size with a !important, so we need to override that */
+    font-size: var(--font-size-input-text-small) !important;
+  }
+/* Button style overrides */
+:is(.txp-capability-rethinkLayout-nalxa button,.txp-capability-rethinkLayout-nalxa div[role='button']):focus {
+      /* Harmony style override */
+      outline-width: 2px;
+      outline-style: auto;
+      outline-color: Highlight;
+      outline-color: -webkit-focus-ring-color;
+      box-shadow: unset;
+    }
+.txp-capability-rethinkLayout-nalxa button[class*='DatePicker-calendarIconButton'] {
+    border-radius: var(--radius-none);
+    height: 50%;
+  }
+/* Link style overrides */
+:is(.txp-capability-rethinkLayout-nalxa a):focus {
+      /* harmony style override */
+      outline-offset: 2px;
+    }
+/* @ids-ts/split-button style overrides */
+.txp-capability-rethinkLayout-nalxa [class*='SplitButton-buttonWrapper-'] {
+    /* Override harmony defaults to fix the border radius on @ids-ts/split-button */
+    border-top-right-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+    border-bottom-right-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+  }
+:is(.txp-capability-rethinkLayout-nalxa [class*='SplitButton-buttonWrapper-']):focus {
+      outline: none;
+    }
+[class*='Button-focus']:is(.txp-capability-rethinkLayout-nalxa [class*='SplitButton-buttonWrapper-']):focus:not(:active):before {
+        border-top-right-radius: var(--radius-none);
+        border-bottom-right-radius: var(--radius-none);
+        z-index: 1;
+      }
+.txp-capability-rethinkLayout-nalxa [class*='SplitButton-downButtonWrapper-'] {
+    border-top-left-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+    border-bottom-left-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+  }
+:is(.txp-capability-rethinkLayout-nalxa [class*='SplitButton-downButtonWrapper-']):focus {
+      outline: none;
+    }
+[class*='Button-focus']:is(.txp-capability-rethinkLayout-nalxa [class*='SplitButton-downButtonWrapper-']):focus:not(:active):before {
+        border-top-left-radius: var(--radius-none);
+        border-bottom-left-radius: var(--radius-none);
+        z-index: 1;
+      }
+/* this css changes is related only to authz readonly field*/
+/* important is used as for read only we don’t want any other rule to have precedence*/
+:is(.txp-capability-rethinkLayout-nalxa [class*='ReadOnly-readOnlyField']) label {
+      color: var(--color-text-primary);
+    }
+:is(:is(.txp-capability-rethinkLayout-nalxa [class*='ReadOnly-readOnlyField']) [class*='TextField-TFInput']) input:-moz-read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        color: var(--color-text-primary) !important;
+        border-color: var(--color-input-border-readonly) !important;
+      }
+:is(:is(.txp-capability-rethinkLayout-nalxa [class*='ReadOnly-readOnlyField']) [class*='TextField-TFInput']) input:read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        color: var(--color-text-primary) !important;
+        border-color: var(--color-input-border-readonly) !important;
+      }
+.txp-capability-rethinkLayout-nalxa footer[class*='TrowserFooter-footer'] {
+    padding-left: 20px;
+    padding-right: 20px;
+    height: auto !important;
+    z-index: 13;
+  }
+/* css from: https://www.figma.com/file/xTXlulJj7F0HpYqwbIF9HI/Workflows-MVP-Web-Designs?node-id=2013%3A9310 */
+.txp-capability-rethinkNewBadge-FrMwP {
+  background: #c9007a;
+  border-radius: var(--radius-small);
+  position: sticky;
+  height: 20px;
+  margin-left: 20px;
+  top: 25px;
+  padding: 2px 8px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.txp-capability-rethinkNewBadgeText-hFvUW {
+  color: var(--color-text-inverse);
+  padding: 2px 8px;
+  font-size: var(--font-size-component-x-small);
+  line-height: 16px;
+  font-weight: var(--font-weight-component-bold);
+  text-align: center;
+}
+/* Rethink uses a dark gray for the 'Add New' text in dropdowns
+   override this at the top-level to prevent having to add this to the css
+   for every component using quickfills */
+[class*='DropdownTypeahead-addNewTextContainer'] {
+  color: var(--color-text-primary);
+}
+.txp-capability-manageInDocuSignText--XeOj {
+  color: inherit;
+  margin-top: 7%;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-action-medium);
+  cursor: pointer;
+}
+@media only screen and (max-width: 470px) {
+    .txp-capability-rethinkLayout-nalxa footer[class*='TrowserFooter-footer'] {
+      height: auto !important;
+      z-index: 13;
+    }
+}
+.txp-capability-dark-8rSbc .txp-capability-rethinkLayout-nalxa {
+    font-weight: 400
+}
+.txp-capability-dark-8rSbc .txp-capability-rethinkNewBadge-FrMwP {
+  background: #ff88ec;
+}
+
+.txp-capability-actionButton-D5KDX {
+  margin-left: 10px;
+}
+
+.txp-capability-centerFooterButtonsContainer-vTG7i {
+  flex-grow: 1;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.txp-capability-centerFooterButtonsContainer-vTG7i [class*='Button-priority-tertiary'] {
+    color: var(--color-action-standard);
+  }
+
+.txp-capability-centerFooterButtonsContainer-vTG7i [class*='Button-priority-tertiary']:hover {
+    background: var(--color-action-passive-subtle-hover) !important;
+  }
+
+.txp-capability-makeRecurringButton-zNOmU {
+  outline: 0;
+  display: inline-block;
+  height: 40px;
+  padding: 0 16px;
+  line-height: 34px;
+
+  cursor: pointer;
+  background: transparent;
+  box-shadow: none;
+}
+
+.txp-capability-makeRecurringButton-zNOmU [class*='LinkButton'] {
+    color: var(--color-action-standard) !important;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    height: 35px;
+    padding: 0 16px;
+    line-height: 35px;
+    font-size: 16px;
+  }
+
+.txp-capability-makeRecurringButton-zNOmU [class*='LinkButton']:hover {
+    background: var(--color-action-passive-subtle-hover) !important;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
+.txp-capability-maipMessage-6LvYT {
+  background-color: var(--color-container-background-secondary);
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-small);
+  line-height: 18px;
+  text-align: left;
+  border-radius: var(--radius-container-overlay); /* (SemanticContextMatchOnly) */
+  color: var(--color-text-primary);
+}
+
+.txp-capability-maipContent-gFUdH {
+  margin: 16px;
+}
+
+.txp-capability-maipNote-8Ludi {
+  font-weight: var(--font-weight-heading);
+}
+
+.txp-capability-papWrapper-qNVhc {
+  display: inline-block;
+  padding: 0 4px;
+}
+
+.txp-capability-item-SN2M9 {
+  margin-top: 8px;
+  transition: transform 0.5s;
+}
+
+.txp-capability-swapContainer-PAjm2 {
+  position: relative;
+  width: 100%;
+}
+
+.txp-capability-swapContainer-PAjm2 .txp-capability-switchPosition-erqTG {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    line-height: 40px;
+    left: -50px;
+    top: 30px;
+  }
+
+@media (max-width: 1370px) and (min-width: 768px) {
+    .txp-capability-swapContainer-PAjm2 .txp-capability-switchPosition-erqTG.txp-capability-isPanelOpen-ZOXhb {
+      left: -30px;
+    }
+  }
+
+@media (max-width: 960px) and (min-width: 768px) {
+    .txp-capability-swapContainer-PAjm2 .txp-capability-switchPosition-erqTG.txp-capability-isPanelClose-Ln5Vw {
+      left: -30px;
+    }
+  }
+
+.txp-capability-fallbackDiscountAndSalexTaxSwapContainer-lTW06 {
+  display: flex;
+  flex-direction: column;
+  grid-row-gap: 8px;
+  width: 100%;
+}
+
+.txp-capability-statusBadge-oRlMJ {
+  /* harmony styles are interfering with the h1 above, this centers the badge*/
+  font-weight: var(--font-weight-component-bold);
+  border: 1px solid #d4d7dc;
+  border-radius: var(--radius-small);
+  height: 24px;
+  box-shadow: 0 0 3px #d4d7dc;
+  padding: 1px 10px 0;
+}.txp-capability-statusBadge-oRlMJ div[class*='Badge-value-'] {
+    height: 10px;
+    width: 10px;
+  }.txp-capability-statusBadge-oRlMJ div[class*='Badge-label-'] {
+    font-weight: var(--font-weight-component-semibold);
+  }:is(.txp-capability-statusBadge-oRlMJ div[class*='Badge-success-']) div[class*='Badge-value-'] {
+      box-shadow: 0 0 0 2px rgba(44, 160, 28, 0.35);
+      background-color: var(--color-data-primary) !important; /* (SemanticContextMatchOnly) */
+    }:is(.txp-capability-statusBadge-oRlMJ div[class*='Badge-warning-']) div[class*='Badge-value-'] {
+      box-shadow: 0 0 0 2px rgba(255, 202, 0, 0.35);
+    }.txp-capability-lightComponents-9nhpK .txp-capability-statusBadge-oRlMJ {
+  border: 1px solid undefined;
+  box-shadow: 0 0 3px undefined
+}.txp-capability-dark-Oh58D .txp-capability-statusBadge-oRlMJ {
+  border: 1px solid #8d9096;
+  box-shadow: 0 0 3px #8d9096
+}.txp-capability-darkComponents-RVWW6 .txp-capability-statusBadge-oRlMJ {
+  border: 1px solid undefined;
+  box-shadow: 0 0 3px undefined
+}
+
+.txp-capability-header-1IS-8 {
+  grid-area: header;
+  display: grid;
+  grid-template-areas:
+    'formTitle'
+    'companyInfo'
+    'balanceInfo'
+    'logo';
+}
+
+.txp-capability-header-1IS-8.txp-capability-hasLinkedTxns-cAJUg {
+    grid-template-areas:
+      'formTitle'
+      'linkedTxn'
+      'companyInfo'
+      'balanceInfo'
+      'logo';
+  }
+
+.txp-capability-header-1IS-8 {
+
+  gap: 10px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-header-1IS-8 {
+    grid-template-columns: repeat(2, auto);
+    grid-template-areas:
+      'formTitle balanceInfo'
+      'companyInfo logo'
+      'companyInfo logo';
+}
+
+    .txp-capability-header-1IS-8.txp-capability-hasLinkedTxns-cAJUg {
+      grid-template-areas:
+        'formTitle balanceInfo'
+        'linkedTxn logo'
+        'companyInfo logo';
+    }
+  }
+
+.txp-capability-balanceInfo-rMYeP {
+  grid-area: balanceInfo;
+}
+
+.txp-capability-balanceInfo-rMYeP p {
+    margin: var(--space-component-inline-padding-xxx-small);
+    color: var(--color-text-secondary);
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-balanceInfo-rMYeP p {
+      text-align: right;
+  }
+    }
+
+:is(.txp-capability-balanceInfo-rMYeP p) span {
+      color: var(--color-text-primary);
+      font-weight: var(--font-weight-body-bold);
+    }
+
+.txp-capability-balanceInfoPlaceholder-9n5Xf {
+  grid-area: balanceInfo;
+  visibility: hidden;
+}
+
+.txp-capability-companyInfo-KJ2gG {
+  grid-area: companyInfo;
+  margin-top: 4px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-companyInfo-KJ2gG {
+    margin-top: 0;
+}
+  }
+
+.txp-capability-logo-yIq6e {
+  grid-area: logo;
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-logo-yIq6e {
+    justify-content: flex-end;
+}
+  }
+
+.txp-capability-logo-yIq6e img {
+    filter: grayscale(var(--logo-grayscale));
+  }
+
+.txp-capability-formTitle-JJ4lq {
+  grid-area: formTitle;
+  justify-content: flex-start;
+  display: flex;
+  align-items: center;
+
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+.txp-capability-formTitle-JJ4lq h1 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+  }
+
+.txp-capability-formTitle-JJ4lq.txp-capability-isRItoRP-mJ4jw {
+    grid-column: 1 / span 2; /* spans full width */
+  }
+
+.txp-capability-subHeader-C6tF3 {
+  grid-area: subheader;
+  background: var(--primary-theme-background-color, rgba(201, 0, 122, 0.08));
+  display: grid;
+  padding-top: 24px;
+  padding-bottom: 12px;
+  margin-top: 24px;
+
+  /*  This extends the background color all the way to the edge while keeping the content offset */
+  margin-left: calc(-1 * 16px);
+  margin-right: calc(-1 * 16px);
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-subHeader-C6tF3 {
+    /* Aligns the subheader columns with TxnDetails columns*/
+    grid-template-columns: 25% auto;
+    /*  This extends the background color all the way to the edge while keeping the content offset */
+    margin-left: calc(-1 * 40px);
+    margin-right: calc(-1 * 40px);
+    padding-left: 40px;
+    padding-right: 40px;
+}
+  }
+
+.txp-capability-subHeaderIsLegacyTemplateSelected-VXIh5 {
+  background: var(--color-container-background-accent);
+}
+
+.txp-capability-docuSignButton-nftAz {
+  padding-top: 20px;
+  position: absolute;
+  padding-left: 140px;
+}
+
+.txp-capability-docuSignButton-nftAz.txp-capability-classicDocuSign-DtrvN {
+    position: unset;
+    padding: unset;
+  }
+
+.txp-capability-docuSignButton-nftAz.txp-capability-classicDocuSign-DtrvN span {
+      font-size: var(--font-size-action-small);
+    }
+
+.txp-capability-docuSignButton-nftAz.txp-capability-classicDocuSign-DtrvN:not(:empty) {
+      grid-area: linkedTxn;
+    }
+
+.txp-capability-docuSignButton-nftAz.txp-capability-docSignInvisible-C1nAm {
+    display: none;
+  }
+
+.txp-capability-messages-y4syH {
+  grid-area: msgs;
+  flex-direction: column;
+  margin-top: 32px;
+}
+
+@media only screen and (min-width: 30em) {
+
+.txp-capability-messages-y4syH {
+    max-width: 420px;
+}
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-messages-y4syH {
+    margin-top: 0px;
+}
+  }
+
+/* Overriding styles to fix grey border below Attachments header 
+    when no attachments are present*/
+
+.txp-capability-messages-y4syH [class^='TransactionAttachmentDropper-attachmentHeaderContainer'] {
+    border: 0;
+  }
+
+.txp-capability-cofEnabledAttachmentsHeader-v-2\+Q [class^='TransactionAttachmentDropper-attachmentsHeader-'] {
+        font-weight: var(--font-weight-component) !important;
+        font-family: var(--font-family-body) !important;
+    }
+
+/* Overriding styles to put grey border below Attachments header
+    when attachments are present*/
+
+.txp-capability-hasAttachments-mGdXO [class^='TransactionAttachmentDropper-attachmentHeaderContainer'] {
+    border-bottom: 1px solid var(--color-divider-secondary);
+  }
+
+.txp-capability-showExistingAttachmentButtonLink-4tGIG {
+  text-align: center;
+  margin-top: var(--space-column-gap-x-small);
+}
+
+/* Overriding styles to fix the issue with TransactionAttachmentDropper-selectAllAttachments */
+
+[class^='TransactionAttachmentDropper-selectAllAttachments'] {
+  height: 100% !important;
+}
+
+/* Overriding styles to fix the issue with removeButton padding */
+
+[class^='removeButton'] button {
+  padding-right: 0px !important;
+}
+
+.txp-capability-notesTitle-UuIKo {
+  font-weight: var(--font-weight-body-bold);
+  font-size: var(--font-size-body-2);
+}
+
+.txp-capability-separator-XX61S {
+  margin-top: var(--space-column-gap-small);
+  border: 0.5px solid var(--color-container-border-secondary);
+  margin-bottom: var(--space-column-gap-small);
+}
+
+.txp-capability-gridWrapper-PzWG0 {
+  margin: 24px 0;
+  grid-area: lines;
+  grid-template-areas:
+    'lineItems lineItems lineItems lineItems'
+    'lineItemsButton lineItemsButton lineItemsButton lineItemsButton';
+
+  /* IDS OVERRIDES */
+}
+
+.txp-capability-gridWrapper-PzWG0 [class*='NewLineManager-newLineButton'] {
+    background: transparent;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='TextArea-ta-text-area-input'] {
+    overflow: hidden;
+    padding: 4px;
+    min-height: 36px !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O) [class*='TextArea-ta-label']::after,:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O) [class*='TextArea-ta-text-area-input'] {
+      align-content: center;
+      overflow: hidden;
+      padding: 4px;
+      min-height: 36px !important;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O) [class*='TextArea-ta-text-area-input'] {
+      border: 1px solid #8d9096;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O) [class*='TextArea-ta-text-area-input']:hover {
+      border: 1px solid var(--color-ui-secondary);
+    }
+
+/* to override ids table */
+
+@media only screen and (min-width: 769px) {
+      :is(.txp-capability-gridWrapper-PzWG0 tr:not(:hover):not(:focus-within)) [class*='TextArea-ta-text-area-input']:-moz-read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        border-color: var(--color-input-border-readonly) !important; /* (SemanticContextMatchOnly) */
+      }
+      :is(.txp-capability-gridWrapper-PzWG0 tr:not(:hover):not(:focus-within)) [class*='TextArea-ta-text-area-input']:read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        border-color: var(--color-input-border-readonly) !important; /* (SemanticContextMatchOnly) */
+      }
+        :is(:is(.txp-capability-gridWrapper-PzWG0 tr:not(:hover):not(:focus-within)) [class*='TextField-TFInput']) input:-moz-read-only {
+          background-color: var(--color-input-background-readonly) !important;
+          border-color: var(--color-input-border-readonly) !important; /* (SemanticContextMatchOnly) */
+        }
+        :is(:is(.txp-capability-gridWrapper-PzWG0 tr:not(:hover):not(:focus-within)) [class*='TextField-TFInput']) input:read-only {
+          background-color: var(--color-input-background-readonly) !important;
+          border-color: var(--color-input-border-readonly) !important; /* (SemanticContextMatchOnly) */
+        }
+      :is(.txp-capability-gridWrapper-PzWG0 tr:not(:hover):not(:focus-within)) [class*='IconControl-iconControlButton-'] {
+        opacity: 1;
+        color: #8d9096; /* (NoTokenFound) Original value: @theme color.colorNeutralAlt */
+      }
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='IconControl-iconControlButton-'][aria-label='More Options'] {
+    opacity: 1;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='Button-quickbooks-'] {
+    border-width: 1px;
+    margin-right: 8px;
+    border-color: var(--color-action-passive) !important;
+    border-radius: var(--radius-action);
+    background-color: var(--color-action-passive);
+    color: var(--color-text-primary);
+    font-size: 1.2rem;
+    height: 24px;
+    min-height: 0;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='Button-quickbooks-']:hover {
+    background-color: var(--color-action-passive-hover) !important;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='Checkbox-labelWrapper-'] {
+    margin-bottom: 0 !important;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='Table-scrollWrapper'] {
+    overflow-y: hidden;
+  }
+
+.txp-capability-gridWrapper-PzWG0 table {
+    border-bottom: 2px solid #d4d7dc;
+  }
+
+:is(:is(.txp-capability-gridWrapper-PzWG0 table) [class*='Table-header-']) [class*='Table-cell-'] {
+        padding: 8px 10px 6px 6px;
+        font-weight: var(--font-weight-component-bold);
+        text-transform: initial;
+      }
+
+:is(.txp-capability-gridWrapper-PzWG0 table) [class*='Table-cell-'] {
+      padding: 0 2px 0 2px;
+    }
+
+:is(:is(.txp-capability-gridWrapper-PzWG0 table) tbody) td {
+        vertical-align: top;
+      }
+
+:is(.txp-capability-gridWrapper-PzWG0 table) th {
+      font-size: var(--font-size-component-small);
+    }
+
+.txp-capability-gridWrapper-PzWG0 [class*='DropdownTypeahead-wrapper'] {
+    width: auto;
+  }
+
+.txp-capability-gridWrapper-PzWG0 [class*='DropdownTypeahead-iconBox'] {
+    display: none;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:hover [class*='DropdownTypeahead-iconBox'] {
+    display: block;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:focus-within [class*='DropdownTypeahead-iconBox'] {
+    display: block;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 [class*='TextField-TFInput']) input::-moz-placeholder {
+      opacity: 0;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 [class*='TextField-TFInput']) input::placeholder {
+      opacity: 0;
+    }
+
+.txp-capability-gridWrapper-PzWG0 [class*='TextField-TFInput'] {
+    text-overflow: ellipsis;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 tr:hover [class*='TextField-TFInput']) input:focus::-moz-placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 tr:hover [class*='TextField-TFInput']) input:focus::placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 tr:focus-within [class*='TextField-TFInput']) input:focus::-moz-placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 tr:focus-within [class*='TextField-TFInput']) input:focus::placeholder {
+      opacity: 1;
+    }
+
+/* END OF IDS OVERRIDES */
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-GeneralPCEItemTableCol-qhrdY {
+    min-width: 67px;
+    width: 5%;
+    white-space: pre;
+    text-align: center;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-CostEstimateMarkup-362SX {
+    min-width: 64px;
+    width: 3%;
+    white-space: pre;
+    text-align: center;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillable-Yuugg {
+    width: 42px;
+    text-align: center;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillableInput-M1oSf {
+    text-align: center;
+    margin: none !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillableInput-M1oSf) div {
+      padding-top: 6px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemAddLineIconCell-BtByO {
+    min-width: 12px;
+    width: 12px;
+  }
+
+@media only screen and (max-width: 870px) {
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemAddLineIconCell-BtByO {
+      margin-right: 20px;
+      width: 30px;
+  }
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemAddLineIconCell-BtByO) .txp-capability-ItemAddLineIcon-DzF7D {
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+
+:is(:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemAddLineIconCell-BtByO) .txp-capability-ItemAddLineIcon-DzF7D) svg {
+        vertical-align: inherit;
+        color: var(--color-icon-accent);
+      }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDragIcon-U6goK {
+    width: 8px;
+    text-align: right;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDragIcon-U6goK) div {
+      padding-top: 8px;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDragIcon-U6goK) svg {
+      vertical-align: inherit;
+      color: var(--color-icon-secondary); /* (SemanticContextMatchOnly) */
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemNo-EBqUG {
+    width: 33px;
+    padding-right: 6px !important;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemNoInput-VjvxK {
+    padding-right: 6px !important;
+    padding-bottom: 3px !important;
+    text-align: right;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemNoInput-VjvxK) div {
+      padding-top: 8px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDate-0EAf- {
+    width: 124px;
+    min-width: 70px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemProductService-FYfZf {
+    width: 144px;
+    /* todo: flex */
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemSKU-Z2rAG {
+    width: 80px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemClassificationCode-8tKyd {
+    width: 144px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemRevRec-NzZyp {
+    text-align: center;
+    width: 350px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemSKUInput-AgGTs {
+    padding-top: 12px !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemSKUInput-AgGTs) span {
+      overflow-wrap: anywhere;
+      font-size: var(--font-size-component-small);
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemClassificationCodeInput-DaplL {
+    padding-top: 12px !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemClassificationCodeInput-DaplL) span {
+      overflow-wrap: anywhere;
+      font-size: 14px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescription-\+gzkJ {
+    width: 363px;
+    /* todo: text wrap and truncate*/
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O {
+    padding-bottom: 7px !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDescriptionInputV3-oQR2O) [class*='TextArea-ta'] {
+      margin-top: 0;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemClass-WnhZG {
+    width: 147px;
+    /* todo: text wrap and truncate*/
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemQty-oMpJy {
+    width: 70px;
+    min-width: 35px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemRate-QyVOv {
+    width: 110px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemAmount-AEqas {
+    width: 110px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tbody .txp-capability-ItemTaxAmount-y1KrS {
+    padding-top: 12px !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 tbody .txp-capability-ItemTaxAmount-y1KrS) span {
+      overflow-wrap: anywhere;
+      font-size: 14px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemProgressAmount-hFM1e {
+    width: 80px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemProgressCheckMark-SvSr- {
+    width: 42px;
+    text-align: center;
+  }
+
+/* assigning a fixed width which is maximum width of cell with maximum value rendered with toggle in due col
+    Note: this change is done to fix the jittery experience of table
+    JIRA: https://jira.intuit.com/browse/INVC-21133 */
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemProgressDue-SRUFG {
+    width: 300px;
+    text-align: left;
+    /* when the manage drawer is opened this media query gets applied and the css gets overriden from ids,
+        so !important has to be used to fix this */
+  }
+
+@media only screen and (min-width: 769px) {
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemProgressDue-SRUFG {
+      min-width: 250px !important;
+  }
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTax-6SuOz {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemSalesTax-mYGZ3 {
+    width: 200px;
+    text-align: left;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInput-Gx4oP {
+    text-align: center;
+    margin: none !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInput-Gx4oP) div {
+      padding-top: 6px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOneTimeFeeInput-FzXTZ {
+    text-align: center;
+    margin: none !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOneTimeFeeInput-FzXTZ) div {
+      padding-top: 6px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInputPCE-fGDAC {
+    text-align: center;
+    margin: none !important;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInputPCE-fGDAC) div {
+      padding-top: 6px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemLink-PxWv9 {
+    width: 24px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOption-rUW1P {
+    width: 42px;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-RightAlignedInputField-kCAHE) input {
+      text-align: right;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-salesConstructionCell-0uv-e {
+    text-align: right;
+      
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemQtyInput-yIFVC) input {
+      text-align: right;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemRateInput-yxtbj) input {
+      text-align: right;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemQtyInputPCE-q9tPR) input {
+      text-align: right;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemRateInputPCE-dU-Gf) input {
+      text-align: right;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemLinkedIcon-ufOe1 {
+    text-align: center;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemLinkedIcon-ufOe1) [class*='txp-capability-linked'] {
+      display: inline-block;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemLinkedIcon-ufOe1) a {
+      color: var(--color-text-secondary);
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDeleteButton-C9FYw {
+    width: 46px;
+    padding-bottom: 7px !important;
+    text-align: center;
+    vertical-align: top;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDeleteButton-C9FYw) button {
+      display: inline-block;
+      margin-top: 0;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDeleteButton-C9FYw) [class*='TrashCanButton-deleteButton-'] {
+      stroke: var(--color-action-complementary);
+      background: none;
+      border: none;
+    }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDeleteButton-C9FYw) [class*='TrashCanButton-deleteButton-']:focus {
+      /* As table styles are getting overridden hence using important*/
+      stroke: var(--color-action-negative) !important;
+      border: none;
+      outline: none;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOptionButton-2M0hM {
+    width: 46px;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOptionButton-2M0hM) [class*='IconControl-iconControlButton-'] {
+      display: flex;
+      margin: auto;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-productService-BNbs0 {
+    margin-top: 10px;
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-medium);
+    line-height: 24px;
+    margin-bottom: 10px;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-bundleItemBold-Y3aNd) [class^='idsF TextField-TFInput'] {
+      font-weight: var(--font-weight-component-bold) !important;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-bundledChildBackground-O9Uq9 {
+    background-color: var(--color-container-background-secondary) !important; /* (SemanticContextMatchOnly) */
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-expansionBoxBackground-2OrZT {
+    background-color: var(--color-container-background-secondary) !important; /* (SemanticContextMatchOnly) */
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-bottomBorderless-g5GLK {
+    border-bottom: 0px !important;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-hiddenLabel-aP2zU {
+    margin-left: 9px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-emptyLine-X\+bir {
+    opacity: 0;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:hover .txp-capability-emptyLine-X\+bir {
+    opacity: 1;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:focus-within .txp-capability-emptyLine-X\+bir {
+    opacity: 1;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-revrecLineItem-XS7Nh {
+    height: 100%;
+    position: relative;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-percent-7JRt2 {
+    display: block;
+    margin-right: 3px;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:hover .txp-capability-percent-7JRt2 {
+    display: none;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:focus-within .txp-capability-percent-7JRt2 {
+    display: none;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-focusContent-ztmJc {
+    display: none;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:hover .txp-capability-focusContent-ztmJc {
+    display: block;
+  }
+
+.txp-capability-gridWrapper-PzWG0 tr:focus-within .txp-capability-focusContent-ztmJc {
+    display: block;
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-isMarkupLineItemHidden-FS4bD {
+    margin-left: 4px;
+  }
+
+/* mobile device */
+
+@media only screen and (max-width: 767px) {
+    .txp-capability-gridWrapper-PzWG0 td {
+      margin-bottom: 5px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDragIcon-U6goK {
+      text-align: left;
+      width: 30%;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemNoInput-VjvxK::before {
+      display: none;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemNoInput-VjvxK {
+      text-align: left;
+      width: 30%;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillableInput-M1oSf {
+      width: 25%;
+      margin-top: 10px;
+      display: flex;
+      justify-content: start;
+      flex-direction: row-reverse;
+    }
+      :is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillableInput-M1oSf) div {
+        padding-top: 0;
+        width: auto;
+      }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemBillableInput-M1oSf::before {
+      width: auto;
+      margin-left: 10px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInput-Gx4oP {
+      margin-top: 10px;
+      display: flex;
+      justify-content: start;
+      flex-direction: row-reverse;
+    }
+      :is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInput-Gx4oP) div {
+        padding-top: 0;
+        width: auto;
+      }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInput-Gx4oP::before {
+      width: auto;
+      margin-left: 10px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInputPCE-fGDAC {
+      width: 20%;
+      margin-top: 10px;
+      display: flex;
+      justify-content: start;
+      flex-direction: row-reverse;
+    }
+      :is(.txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInputPCE-fGDAC) div {
+        padding-top: 0;
+        width: auto;
+      }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemTaxInputPCE-fGDAC::before {
+      width: auto;
+      margin-left: 10px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemOptionButton-2M0hM {
+      width: auto;
+      position: absolute;
+      right: 0;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemQtyInput-yIFVC {
+      width: 25%;
+      margin-right: 5%;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemRateInput-yxtbj {
+      width: 70%;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemSKUInput-AgGTs {
+      line-height: 36px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemClassificationCodeInput-DaplL {
+      line-height: 36px;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemDeleteButton-C9FYw {
+      position: absolute;
+      right: 0;
+    }
+    .txp-capability-gridWrapper-PzWG0 .txp-capability-ItemLinkedIcon-ufOe1 {
+      text-align: left;
+    }
+  }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-subtotalLabel-Fky8y {
+    text-align: right;
+    vertical-align: middle;
+    font-weight: var(--font-weight-component-bold);
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-subtotalLabel-Fky8y) > span {
+      /* We need to provide our own padding to align the subtotal amount with the rest of the amounts */
+      padding-right: 8px;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-subtotalAmount-spS4w {
+    text-align: right;
+    vertical-align: middle;
+  }
+
+:is(.txp-capability-gridWrapper-PzWG0 .txp-capability-subtotalAmount-spS4w) > span {
+      /* We need to provide our own padding to align the subtotal amount with the rest of the amounts */
+      padding-right: 8px;
+      text-wrap: nowrap;
+    }
+
+.txp-capability-gridWrapper-PzWG0 .txp-capability-productTableFooter-qkLs8 {
+    width: 100%;
+    padding: 16px;
+    border-bottom: 2px solid #d4d7dc;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-component-gap-medium);
+  }
+
+.txp-capability-gridWrapper-PzWG0 th {
+    border-right: 1px solid #d4d7dc;
+  }
+
+.txp-capability-gridWrapper-PzWG0 td {
+    border-right: 1px dotted #d4d7dc;
+  }
+
+.txp-capability-delayLoadWrapper-lSxNq {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.txp-capability-textArea-bP\+qj textarea {
+    margin-top: 0;
+    min-height: 36px !important;
+
+    /* Style fixes for firefox */
+  }
+
+:is(.txp-capability-textArea-bP\+qj textarea)::-moz-placeholder {
+      line-height: inherit;
+    }
+
+:is(.txp-capability-textArea-bP\+qj textarea)::placeholder {
+      line-height: inherit;
+    }
+
+@media only screen and (max-width: 767px) {
+
+.txp-capability-isBundle-VtlUQ {
+    transform: translateY(-10px) !important;
+}
+  }
+
+.txp-capability-newLineManager-uWTh9 span {
+    font-size: var(--font-size-action-medium);
+    font-weight: var(--font-weight-component-semibold);
+  }
+
+.txp-capability-newLineManager-uWTh9 button {
+    margin-top: var(--space-component-gap-medium);
+  }
+
+.txp-capability-resizer-Ao38x {
+  height: calc(100% + 18px);
+}
+
+.txp-capability-rethinkItemsTable-WQI3H {
+  width: 100% !important;
+}
+
+.txp-capability-lightComponents-\+nddc .txp-capability-gridWrapper-PzWG0 {
+      border: 1px solid undefined;
+    border-bottom: 2px solid undefined;
+    border-bottom: 2px solid undefined;
+    border-right: 1px solid undefined;
+    border-right: 1px dotted undefined
+}
+
+.txp-capability-dark-4pKl- .txp-capability-gridWrapper-PzWG0 {
+      border: 1px solid #8d9096;
+    border-bottom: 2px solid #8d9096;
+      font-size: 14px;
+      font-size: 14px;
+      padding-right: 8px;
+      padding-right: 8px;
+    padding: 16px;
+    border-bottom: 2px solid #8d9096;
+    border-right: 1px solid #8d9096;
+    border-right: 1px dotted #8d9096
+}
+
+.txp-capability-darkComponents-WVsp5 .txp-capability-gridWrapper-PzWG0 {
+      border: 1px solid undefined;
+    border-bottom: 2px solid undefined;
+    border-bottom: 2px solid undefined;
+    border-right: 1px solid undefined;
+    border-right: 1px dotted undefined
+}
+
+.txp-capability-itemsTable-mRvMT {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin-bottom: 1rem !important;
+}
+
+.txp-capability-itemsTable-mRvMT tr {
+  border-bottom: 1px solid var(--color-divider-tertiary) !important;
+}
+
+.txp-capability-itemsTable-mRvMT [class*='ItemAddLineIcon'] {
+  min-width: 24px !important;
+  width: 24px !important;
+}
+
+.txp-capability-itemsTable-mRvMT td,
+.txp-capability-itemsTable-mRvMT th {
+  padding: 0.5rem !important;
+}
+
+.txp-capability-itemsTable-mRvMT thead tr {
+  background-color: var(--color-container-background-tertiary);
+  font-weight: var(--font-weight-component-bold);
+  border-bottom: 2px solid var(--color-divider-secondary) !important;
+  background-color: var(--color-container-background-primary) !important;
+}
+
+.txp-capability-itemsTable-mRvMT [data-drag-handle] {
+  /* cursor: move !important; */
+  opacity: 0 !important;
+  transition: opacity 0.2s ease-in-out !important;
+}
+
+.txp-capability-itemsTable-mRvMT tr:hover [data-drag-handle] {
+  opacity: 1 !important;
+}
+
+.txp-capability-taxRateLabelBox-9Btck {
+  margin-top: 6px;
+  margin-left: 2px;
+}
+
+.txp-capability-taxRateLabel-u0SH\+ {
+  font-style: normal;
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-bold);
+  color: var(--color-text-secondary);
+}
+
+a.txp-capability-taxRateLabel-u0SH\+:hover {
+  color: var(--color-text-secondary);
+}
+
+.txp-capability-expansionBox-y-Qt- {
+  width: 100%;
+  background-color: var(--color-container-background-secondary);
+}
+
+.txp-capability-productInformationBox-qd\+2N {
+  margin: 20px;
+}
+
+.txp-capability-itemNameBox-MAJN5 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.txp-capability-itemName-pPEwt {
+  font-style: normal;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-semibold);
+  margin-bottom: 3px;
+  /* color: @theme color.colorTextSecondary; */
+}
+
+.txp-capability-taxCategoryBox-ZOnfg {
+  display: flex;
+}
+
+.txp-capability-taxCategoryLabel-epH7k {
+  font-style: normal;
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-component-bold);
+  /* color: @theme color.colorTextSecondary; */
+}
+
+.txp-capability-taxCategory-oWSQJ {
+  font-style: normal;
+  font-size: var(--font-size-component-small);
+  margin-left: 5px;
+  font-weight: var(--font-weight-component-semibold);
+  /* color: @theme color.colorTextSecondary; */
+}
+
+.txp-capability-editLabel-kGi0L {
+  font-style: normal;
+  font-size: var(--font-size-action-small);
+  font-weight: var(--font-weight-component-bold);
+  margin-left: 10px;
+  color: var(--color-action-special-use);
+}
+
+.txp-capability-infoBadge-rvBcI {
+  margin-left: 6px;
+  color: var(--color-text-secondary);
+}
+
+.txp-capability-seeTaxBreakdownBox-T\+XGx {
+  display: flex;
+  margin-top: 20px;
+}
+
+.txp-capability-breakdownLabel-5ZD0M {
+  font-style: normal;
+  font-size: var(--font-size-action-small);
+  color: var(--color-action-special-use);
+}
+
+.txp-capability-seeTheBreakdownText-tITjm {
+  font-style: normal;
+  font-size: var(--font-size-action-small);
+  font-weight: var(--font-weight-component-bold);
+  /* color: @theme color.colorTextSecondary; */
+}
+
+.txp-capability-assignTaxCategoryBox-Eya7N {
+  display: flex;
+  margin-top: 5px;
+}
+
+.txp-capability-assignTaxCategoryText-Fwu9m {
+  font-style: normal;
+  font-size: var(--font-size-component-small);
+}
+
+.txp-capability-multicurrencyContainer-9cbKJ {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.txp-capability-multicurrencyTitle-bwIRL {
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-small);
+  line-height: 20px;
+  margin-top: 0;
+}
+
+.txp-capability-customizePanelContents-Wzp-r {
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.txp-capability-seperator-pbZ5h {
+  border: 0.5px solid #d4d7dc;
+  margin-top: 24.5px;
+  margin-bottom: 24px;
+}
+
+.txp-capability-removeTopSpacing-FQHa7 {
+  margin-top: 0px;
+}
+
+.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItem-wrapper'] {
+    margin-bottom: 30px;
+    box-shadow: var(--elevation-level-1) var(--color-shadow);
+    border: 1px solid var(--color-container-border-tertiary);
+  }
+
+.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItemBody-contentWrapper'] {
+    padding: 15px 20px 28px 20px !important;
+  }
+
+.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItemHeader-signifierLabelWithTitle'] {
+    margin-top: 5px;
+  }
+
+.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItemHeader-wrapper'] {
+    border-bottom: 1px solid #d4d7dc;
+  }
+
+.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItemBody-expanded'] {
+    margin-bottom: 0px;
+    scrollbar-width: none;
+  }
+
+:is(.txp-capability-customisePanelAccordion-0q0Uj [class*='AccordionItemHeader-button']):focus {
+      outline-style: none !important;
+    }
+
+.txp-capability-lightComponents-9mFaj .txp-capability-seperator-pbZ5h {
+  border: 0.5px solid undefined;
+}
+
+.txp-capability-dark-yUVuA .txp-capability-seperator-pbZ5h {
+  border: 0.5px solid #8d9096;
+}
+
+.txp-capability-darkComponents-jhMll .txp-capability-seperator-pbZ5h {
+  border: 0.5px solid undefined;
+}
+
+.txp-capability-lightComponents-9mFaj .txp-capability-customisePanelAccordion-0q0Uj {
+    border-bottom: 1px solid undefined
+}
+
+.txp-capability-dark-yUVuA .txp-capability-customisePanelAccordion-0q0Uj {
+    border-bottom: 1px solid #8d9096
+}
+
+.txp-capability-darkComponents-jhMll .txp-capability-customisePanelAccordion-0q0Uj {
+    border-bottom: 1px solid undefined
+}
+
+.txp-capability-container-nXJWt {
+  grid-area: tagsArea;
+  padding-top: 25px;
+}
+
+.txp-capability-location-1WWO4 [class^='DropdownTypeahead-wrapper'] {
+    width: auto !important;
+  }
+
+.txp-capability-location-1WWO4 label {
+  color: var(--color-input-label);
+  font-size: var(--font-size-input-label);
+  display: inline-block;
+}
+
+:is(.txp-capability-location-1WWO4 label) [class^='TextField-TFInputWrapper'] {
+    margin-top: 0px !important;
+  }
+
+:is(.txp-capability-location-1WWO4 label) [class^='idsF TextField-TFInput'] {
+    height: 33px !important;
+  }
+
+:is(.txp-capability-location-1WWO4 label) [class^='DropdownTypeahead-iconBox'] {
+    padding-top: 6px !important;
+    height: 31px !important;
+  }
+
+.txp-capability-txnMoreDetails-FG5w9 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  grid-area: tagsArea;
+  gap: 19px;
+  margin-top: 19px;
+  align-items: center;
+}
+
+.txp-capability-txnMoreDetails-FG5w9 > div {
+  flex: 1 0 45%;
+}
+
+.txp-capability-txnMoreDetails3-yEJAv > div:first-child,
+.txp-capability-txnMoreDetails1-NvFra > div:first-child {
+  flex: 0 1 100%;
+  align-items: center;
+}
+
+.txp-capability-class-WupBT {
+  margin-top: 24px;
+}
+
+.txp-capability-class-WupBT [class^='DropdownTypeahead-wrapper'] {
+    width: auto !important;
+  }
+
+.txp-capability-class-WupBT label {
+  color: var(--color-input-label);
+  font-size: var(--font-size-input-label);
+  display: inline-block;
+  margin-top: 3px;
+}
+
+:is(.txp-capability-class-WupBT label) [class^='TextField-TFInputWrapper'] {
+    margin-top: 0px !important;
+  }
+
+:is(.txp-capability-class-WupBT label) [class^='idsF TextField-TFInput'] {
+    height: 33px !important;
+  }
+
+:is(.txp-capability-class-WupBT label) [class^='DropdownTypeahead-iconBox'] {
+    padding-top: 6px !important;
+    height: 31px !important;
+  }
+
+@media only screen and (max-width: 600px) {
+  .txp-capability-txnMoreDetails-FG5w9 > div {
+    flex: 1 0 100%;
+    align-items: center;
+  }
+}
+
+.txp-capability-maipRefundAlertModal-6gi4y {
+  display: flex;
+  flex-direction: column;
+  align-items: normal;
+  border-radius: var(--radius-large);
+}
+
+.txp-capability-maipRefundAlertModalHeader-11MFg h1 {
+  /* width: 496px; */
+  font-size: var(--font-size-heading-5) !important;
+  font-style: normal;
+  font-weight: var(--font-weight-heading);
+  line-height: 32px;
+}
+
+.txp-capability-maipRefundAlertModalDivider-On3oO {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.txp-capability-maipRefundAlertModalDivider-On3oO hr {
+    width: 496px;
+    height: 1px;
+    background: var(--Semantics-Light-Divider-border-divider-darker, var(--color-divider-secondary));
+  }
+
+.txp-capability-maipRefundAlertModalActions-YGVZd {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0px;
+  align-items: center;
+  gap: 16px;
+  align-self: stretch;
+}
+
+.txp-capability-maipRefundAlertModalContentLink-93UzB {
+  display: ruby;
+}
+
+
+/*# sourceMappingURL=optimized-src-3b4bfd-ede713f7.92197c3a22db0526.css.map*/

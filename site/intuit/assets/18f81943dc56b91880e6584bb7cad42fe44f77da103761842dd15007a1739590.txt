@@ -1,0 +1,7 @@
+/*!
+ * integrations-datain-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.copyLinkOption,.accountSettingsOption{display:flex;gap:8px;gap:var(--space-component-gap-medium, 8px);align-items:"center"}
+
+/*# sourceMappingURL=8895.c81034811f157b8a.css.map*/

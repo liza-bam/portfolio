@@ -1,0 +1,9 @@
+/*!
+ * crb-core
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+[class*=DatePicker-calendarIconButton]{display:flex;justify-content:flex-end}[class*=DatePicker-calendarIconButton]:focus{box-shadow:none}.filterby-rowcontainer .qbdsDatePicker [class*=TextField-TextFieldWrapper]{width:inherit !important}.filterby-rowcontainer:has(.qbdsDateRangePicker){line-height:normal;margin-bottom:3px;margin-top:3px;display:flex;flex-basis:content;flex-direction:column;gap:10px;align-items:flex-start;justify-content:flex-start;flex:1 1;width:100%}.filterby-rowcontainer:has(.qbdsDateRangePicker) [class*=CustomDateRangeComponent__DateRangePicker]{width:89.5%;margin-left:0px !important}.filterby-rowcontainer:has(.qbdsDateRangePicker) [class*=CustomDateRangeComponent__DateRangePicker] .qbdsDateRangePicker{width:100%;flex-direction:column}.filterby-rowcontainer:has(.qbdsDateRangePicker) [class*=CustomDateRangeComponent__DateRangePicker] .qbdsDateRangePicker>div>div{width:100% !important}.filterby-rowcontainer:has(.qbdsDateRangePicker) [class*=CustomDateRangeComponent__DateRangePicker] .qbdsDateRangePicker>div:nth-child(2){padding-left:0px !important;padding-top:8px !important}.save_add_to_pc_modal hr{margin-top:16px}
+.pivot-selection [class*=Button-size-small]{height:24px}.pivot-selection .idsDropdownTextField{width:100%}.pivot-selection [class*=stack-selection-dropdown]{width:319px}
+.print-pdf-modal{padding:0}.print-pdf-modal [class*=idsTSModalDialog]{width:80vw !important}.print-pdf-modal [class*=idsTSDropdown]{width:90% !important;max-width:500px}
+
+/*# sourceMappingURL=6962.5385887d556b49d9.css.map*/

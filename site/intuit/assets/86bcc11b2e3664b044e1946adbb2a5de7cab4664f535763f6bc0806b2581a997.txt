@@ -1,0 +1,7 @@
+/*!
+ * accounting-automation-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.VsI2skl7YGSQEZ0CjCE3Sw\=\= [class*=TableView-tableHeaderLabelNoControls]{text-transform:none !important;font-size:var(--font-size-component-small)}.VsI2skl7YGSQEZ0CjCE3Sw\=\= [class*=Tray-container]{display:flex;justify-content:center}.TVtQdlfcuW6Jc5H\+TN7TrQ\=\={color:#d52b1e}@media(max-width: 1400px){.arUwjQxEcEfpAmef8sqFQg\=\={max-width:900px}}@media(min-width: 1400px){.arUwjQxEcEfpAmef8sqFQg\=\={max-width:1200px}}
+
+/*# sourceMappingURL=3114.3f8bb19a6c2d2ab2.css.map*/

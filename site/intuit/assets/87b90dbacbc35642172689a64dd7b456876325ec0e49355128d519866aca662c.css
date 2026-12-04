@@ -1,0 +1,76 @@
+/*!
+ * dfy-project-agent-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.OFA02z7XakNJ2xwEdwVtuQ\=\= {
+  /* margin-top: 20px; */
+}
+
+.\+xe92kTiuDx0CxsOvQgNUw\=\= {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 20px;
+  border-radius: var(--radius-x-large) !important;
+  box-shadow: var(--elevation-level-1) rgba(0, 0, 0, 0.2) !important;
+}
+
+.NUYFoVCZFf5bwNik4Y0u0g\=\= {
+  display: flex;
+  align-items: center;
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+}
+
+._0N1GiYV26mpfdjGHv67ItQ\=\= {
+  width: 100%;
+  padding-right: 12px;
+  padding-top: 0px;
+}
+
+.zW-E7gGIgRuzuOpWMSOjwg\=\= {
+  table[class*='inlineEditDataGrid']
+    td[class*='inlineEditCell-comfortable']
+    input:not([type='checkbox']) {
+    padding-right: 35px !important;
+  }
+}
+
+.NaOsX2pmjPRzIth0WhtDQw\=\= {
+  padding: 0px;
+
+  &:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    text-decoration: none;
+  }
+}
+
+.I4Tj0dveuHu78rMTuStz1Q\=\= {
+  margin: auto;
+  inset: 0px;
+  position: fixed;
+}
+
+.UOHcgpZLi5NV2HZ9Tt5Z-Q\=\= {
+  border-radius: var(--radius-large);
+  border: 1px solid #7cbcff;
+  background: var(--color-container-background-primary);
+}
+
+._7E0uIzdKHKNFAL8fh0wm2Q\=\= {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-body-3);
+  font-style: normal;
+  font-weight: var(--font-weight-body);
+  line-height: 20px;
+}
+
+.AnimatedBrand-animated-brand-431429a{width:32px;height:32px}
+/*# sourceMappingURL=main.css.map */
+.Greeting-greeting-wrapper-c93feca{color:#21262a;color:var(--genux-ds-greeting-color-colorPepper120-d3b213,#21262a)}.Greeting-greeting-wrapper-c93feca h1:not(:last-child),.Greeting-greeting-wrapper-c93feca h2:not(:last-child),.Greeting-greeting-wrapper-c93feca h3:not(:last-child){margin-bottom:4px}.AnimatedGreeting-firstTextWrapper-55d8838{display:flex;position:relative;overflow:hidden}.AnimatedGreeting-invisible-5aac299{opacity:0}@keyframes AnimatedLogo-fadeIn-5f99442{from{opacity:0}to{opacity:1}}@keyframes AnimatedLogo-fadeOut-e52c201{from{opacity:1}to{opacity:0}}.AnimatedLogo-wrapper-c1b44c4{animation:.5s linear forwards AnimatedLogo-fadeIn-5f99442;transition:left .3s linear;left:0;position:absolute}.AnimatedLogo-logo-30f15ce{width:56px;height:56px}.AnimatedLogo-loading-463909c{left:50%;transform:translateX(-50%)}.AnimatedLogo-follow-text-c20c728{transition:transform var(--typing-animation-speed) linear;animation:.3s linear forwards AnimatedLogo-fadeOut-e52c201}.AnimatedLogo-invisible-15f9dab{display:none}@keyframes AnimatedGreetingText-fadeIn-0c920d3{0%{transform:scale(0) translateY(-10px);opacity:0}1%{opacity:1}100%{transform:scale(1) translateY(0)}}@keyframes AnimatedGreetingText-fadeInAlt-d4f551d{0%{transform:scale(0) translateY(-10px);opacity:0}1%{opacity:1}100%{transform:scale(1) translateY(0)}}.AnimatedGreetingText-inline-5cf4780{display:inline-block;white-space:pre-wrap}.AnimatedGreetingText-animating-bfa6b5e{opacity:0;animation:AnimatedGreetingText-fadeIn-0c920d3 var(--typing-animation-speed) linear forwards;transform-origin:center bottom}.AnimatedGreetingText-animating-bfa6b5e.AnimatedGreetingText-alt-98fee1d{animation-name:AnimatedGreetingText-fadeInAlt-d4f551d}.AnimatedGreetingText-invisible-bb46f1d{opacity:0}
+/*# sourceMappingURL=main.css.map */
+
+/*# sourceMappingURL=8894.687473a6b74f9412.css.map*/

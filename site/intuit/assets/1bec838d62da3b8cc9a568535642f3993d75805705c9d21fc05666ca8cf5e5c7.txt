@@ -1,0 +1,7 @@
+/*!
+ * marketing-ipd-tsa-widgets
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.marketing-ipd-tsa-widgets .mc-dismiss{cursor:pointer;width:24px;height:24px;border-radius:50%;z-index:4;padding:4px 4px;padding:var(--space-component-inline-padding, 4px) var(--spacie-component-stack-padding, 4px);background-color:#ffffff;background-color:var(--color-action-standard-subtle, #ffffff);border:1px solid #d5dee3;border:1px solid var(--color-container-border-secondary, #d5dee3);border-radius:6px;border-radius:var(--radius-action, 6px);display:flex;align-items:center;justify-content:center}.marketing-ipd-tsa-widgets .mc-dismiss svg{width:16px;height:16px;color:#21262a;color:var(--color-icon-primary, #21262a)}.marketing-ipd-tsa-widgets .mc-dismiss:hover{background-color:#f0f4f6;background-color:var(--color-action-standard-subtle-hover, #f0f4f6)}.marketing-ipd-tsa-widgets .mc-dismiss:focus{background-color:#f0f4f6;background-color:var(--color-action-standard-subtle-focus, #f0f4f6);outline:2px solid #017e89;outline:2px solid var(--color-ui-primary, #017e89);outline-offset:1px}.marketing-ipd-tsa-widgets .mc-dismiss:active{background-color:#e2e9ed;background-color:var(--color-action-standard-subtle-active, #e2e9ed)}
+
+/*# sourceMappingURL=29545.06c89dc9687000f051ae725b8cce.css.map*/

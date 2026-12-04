@@ -1,0 +1,191 @@
+/*!
+ * budgeting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.toastMessageContainer {
+  display: flex;
+}
+
+.toastValidationMessage {
+  display: flex;
+  margin-left: 8px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.toastCloseIcon {
+  width: 20px;
+}
+
+.errorMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.errorImage {
+  height: 141px;
+  width: 138px;
+}
+
+.errorText {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: var(--color-ui-tertiary-active);
+}
+
+.errorTextHeader {
+  text-align: center;
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-heading);
+  line-height: 32px;
+}
+
+.errorTextDetail {
+  margin-top: 8px;
+  text-align: center;
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-body);
+}
+
+.dataGridWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.fpaDataGrid {
+  height: auto;
+  width: 100%;
+}
+
+.addNewLineBtn {
+  margin-top: 5px;
+  margin-left: auto;
+}
+
+.footerContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px
+}
+
+.addNewLineBtnMargin {
+  margin-bottom: -30px;
+}
+
+.addNewLineBtnFooter{
+  margin-top: 10px;
+}
+
+.divLoader {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.exportModalHeader {
+  font-size: 22px;
+  align-self: flex-start;
+  text-align: left;
+  font-weight: var(--font-weight-heading);
+}
+
+.exportModalSubtitle {
+  font-size: var(--font-size-component-small);
+  align-self: flex-start;
+  text-align: left;
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.exportPDFBody {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-container-background-secondary);
+}
+
+.budgetExportPDFSettings {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 450px;
+  height: 100%;
+  padding: 35px;
+  flex-grow: 0;
+  gap: 20px;
+}
+
+.budgetExportPDFSettingsLabel {
+  font-size: var(--font-size-input-label);
+  align-self: flex-start;
+  text-align: left;
+  font-weight: var(--font-weight-component-bold);
+}
+
+.budgetExportPDFPreview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  flex: 1 1;
+  min-width: 450px;
+  min-height: 450px;
+}
+
+.exportPDFDivider {
+  margin-top: 20px;
+  margin-bottom: 0px;
+  border: 0.5px solid var(--color-divider-tertiary);
+}
+
+.exportPDFCloseButton {
+  align-self: flex-end;
+  flex: 1 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.exportPDFButtons {
+  display: flex;
+  flex: 1 1;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.exportPDFIframe {
+  width: 876px;
+  height: 593px;
+}
+
+.exportPrintPDF {
+  width: 0px;
+  height: 0px;
+}
+
+.exportPrintIframe {
+  width: 0px;
+  height: 0px;
+}
+
+
+/*# sourceMappingURL=6009.7f115f188df62b11.css.map*/

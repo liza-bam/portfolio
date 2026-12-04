@@ -1,0 +1,616 @@
+.payment-activation-button {
+  display: inline;
+}
+.payment-activation-button.getSetUpLink {
+  min-width: 0px;
+  background-color: var(--color-action-standard-subtle);
+  /* (SemanticContextAndValueMatch) */
+  border: none;
+  color: var(--color-link-text);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 4px;
+  padding: 0;
+  margin-left: 2px;
+}
+.payment-activation-button.getSetUpLink:hover {
+  color: var(--color-link-text-hover);
+  /* (SemanticContextAndValueMatch) */
+  background: transparent;
+}
+.payment-activation-button.getSetUpLink:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+}
+.payment-method-icons {
+  display: flex;
+  margin-top: 9px;
+  padding: 0 0 5px 8px;
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.payment-method-prediction-container .payment-method-icons {
+  display: inline-flex;
+}
+.payment-method-icons.disabled {
+  opacity: 0.5;
+}
+.payment-method-icons * {
+  width: 25px;
+  height: 15px;
+  margin-right: 15px;
+  transform: scale(1.6);
+  flex-shrink: 3;
+}
+.payment-method-icons *.disabled {
+  opacity: 0.5;
+}
+.payment-method-icons *:first-child {
+  margin-left: 0px;
+}
+.payment-method-icons .visa-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -24px -17px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .mastercard-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -50px -17px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .amex-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -100px -17px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .discover-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -75px -17px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .applepay-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: 1px -22px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .jcb-icon {
+  background: url("https://c.navattic.com/nv_static/e47862c9f737f74b1e844776d2495211fae13d1ce42e919dc5af266924329dc8") no-repeat 0 0 transparent;
+  background-position-y: center;
+  background-size: cover;
+  width: 25px;
+  height: 14px;
+  margin-left: -3px;
+}
+.payment-method-icons .jcb-icon.all-icons {
+  margin-left: -2px;
+}
+.payment-method-icons .bank-ach-icon {
+  background: url("https://c.navattic.com/nv_static/546983ade3991feba168827985306d2edcd1140b80afcaacbd14071f213a5e92") no-repeat 0 0 transparent;
+  background-size: 25px 15px;
+  width: 25px;
+  background-position-y: 0px;
+  background-position-x: 0px;
+  flex-shrink: 2;
+}
+.payment-method-icons .paypal-icon {
+  background: url("https://c.navattic.com/nv_static/67d555238cab90030dc08b35a08629ae31a408acc996f31b2072d0a40687b658") no-repeat 0 0 transparent;
+  background-size: 1px -22px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .paypal-icon.all-icons {
+  margin-left: 2px;
+}
+.payment-method-icons .venmo-icon {
+  background: url("https://c.navattic.com/nv_static/67d555238cab90030dc08b35a08629ae31a408acc996f31b2072d0a40687b658") no-repeat 0 0 transparent;
+  background-position: -25px -17px;
+  width: 30px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .venmo-icon.all-icons {
+  margin-top: 10px;
+}
+.payment-method-icons .venmo-icon.no-margin {
+  margin-top: 0;
+}
+.payment-method-icons.icons-hidden {
+  display: none;
+  margin-top: 0px;
+}
+.payment-method-prediction-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.linkButton {
+  background: none;
+  border: none;
+  color: var(--color-ui-info);
+  padding: 0;
+  font-weight: var(--font-weight-headline-5);
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.linkButton:hover {
+  color: var(--color-link-text-active);
+  text-decoration: underline;
+}
+.linkButton:focus {
+  outline-offset: 2px;
+}
+.edit-payment-options-container .payment-toggle-wrapper {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  grid-template-areas: "title prediction" "icons icons";
+  align-items: center;
+}
+.edit-payment-options-container .payment-toggle-wrapper:has(input[role="switch"]) {
+  grid-template-areas: "title title" "icons prediction";
+}
+.edit-payment-options-container .payment-toggle-wrapper:has(input[role="switch"]):has(.payment-method-icons > :nth-child(5)) {
+  grid-template-rows: auto auto auto;
+  grid-template-areas: "title title" "icons icons" "prediction prediction";
+}
+.edit-payment-options-container .payment-toggle-wrapper .toggle-field {
+  grid-area: title;
+}
+.edit-payment-options-container .payment-toggle-wrapper .payment-method-icons {
+  grid-area: icons;
+}
+.edit-payment-options-container .payment-toggle-wrapper .payment-prediction-container {
+  grid-area: prediction;
+}
+.edit-payment-options-container .payment-capabilities {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+.edit-payment-options-container .payment-capabilities.non-merchant-prediction {
+  background-color: var(--color-container-background-secondary);
+  padding: var(--space-x-small);
+}
+.edit-payment-options-container .payment-capabilities.payment-capabilities-maip {
+  padding-left: 12px;
+}
+.edit-payment-options-container .payment-capabilities.has-payment-prediction .payment-toggle-wrapper:not(:last-of-type) {
+  padding-bottom: var(--space-component-gap-medium);
+  border-bottom: 1px solid var(--color-divider-tertiary);
+}
+.edit-payment-options-container .ae-page-message {
+  margin-bottom: 15px;
+}
+.edit-payment-options-container .payment-toggle-title {
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .payment-toggle-rate {
+  display: inline-block;
+  font-weight: var(--font-weight-component);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-action-x-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .online_fee_info_header {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  align-self: stretch;
+}
+.edit-payment-options-container .online-fee-info-container {
+  display: flex;
+  width: 304px;
+  height: 60px;
+  padding: 0px 0px 0px 12px;
+  gap: 0px;
+  justify-content: space-between;
+}
+.edit-payment-options-container .online-fee-info-container .online_fee_info_text_on_off {
+  width: 21px;
+  height: 20px;
+  gap: 0px;
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+  text-align: left;
+}
+.edit-payment-options-container .online-fee-info-title {
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+}
+.edit-payment-options-container .online-fee-icon {
+  margin: 3px 0;
+  cursor: pointer;
+}
+.edit-payment-options-container .online-fee-info-body {
+  width: 139px;
+  height: 60px;
+  gap: 4px;
+  opacity: 0px;
+}
+.edit-payment-options-container .online-fee-info-body .online_fee_info_body_text {
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+  text-align: left;
+}
+.edit-payment-options-container .online-fee-info-body .online_fee_info_body_text_disclaimer {
+  font-size: var(--font-size-component-x-small);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 16px;
+  text-align: left;
+}
+.edit-payment-options-container .online-fee-info-how-it-works {
+  color: var(--color-link-text);
+  /* (ReplacementNotRequired) */
+  font-size: var(--font-size-action-x-small);
+  /* (SemanticContextAndValueMatch) */
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 16px;
+}
+.edit-payment-options-container .disabled .payment-toggle-title,
+.edit-payment-options-container .disabled .payment-toggle-rate {
+  color: var(--color-text-disabled);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .tooltip-paypal-disabled {
+  cursor: pointer;
+}
+.edit-payment-options-container .tooltip-paypal-disabled .payments-support-paypal-switch {
+  pointer-events: none;
+}
+.edit-payment-options-container .temp-link {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+.edit-payment-options-container .payment-method-title-maip {
+  flex: 1 0 0;
+  color: var(--color-text-primary);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+}
+.edit-payment-options-container .payment-method-title-badge {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.edit-payment-options-container .panel-payment-title-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.edit-payment-options-container .panel-payment-title-section .payment-method-title {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: -2px;
+  margin-bottom: 0px;
+}
+.edit-payment-options-container .panel-payment-title-section .payment-activation-button.getSetUpLink {
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 16px;
+}
+.edit-payment-options-container .panel-payment-title-section .cof-toggle-field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.edit-payment-options-container .panel-payment-title-section .cof-toggle-field h4 {
+  margin: 0;
+  flex: 1;
+}
+.edit-payment-options-container .paymentSetup {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+}
+.edit-payment-options-container .paymentSetup .status-pending-message {
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+  color: var(--color-text-secondary);
+  /* (SemanticContextAndValueMatch) */
+  margin-bottom: 20px;
+}
+.edit-payment-options-container .subHeader {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+}
+.edit-payment-options-container .info {
+  width: 20px;
+}
+.edit-payment-options-container .toggle-field {
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.edit-payment-options-container .toggle-field#payment-ach-switch,
+.edit-payment-options-container .toggle-field#payment-paypal-switch {
+  flex-wrap: nowrap;
+}
+.edit-payment-options-container .test-maip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.edit-payment-options-container .paypal-onboarding-tnc {
+  margin-top: 10px;
+  line-height: 24px;
+}
+.edit-payment-options-container .gratuity-setting.toggle-field ~ .rpo-online-payments-container {
+  border-top: 1px solid var(--color-divider-tertiary);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .rpo-online-payments {
+  margin-bottom: 11px;
+}
+.edit-payment-options-container .rpo-online-payments.setup-enabled {
+  display: flex;
+  justify-content: space-between;
+}
+.edit-payment-options-container .payment-capabilities > div:last-child {
+  margin-bottom: 20px;
+}
+.edit-payment-options-container .gratuity-setting {
+  margin: 20px 0 15px 0;
+}
+.edit-payment-options-container .gratuity-invoice-setting {
+  margin: 20px 0 0 0;
+}
+.edit-payment-options-container .payment-activation-link {
+  margin: 9px 0px 10px 0px;
+}
+.edit-payment-options-container .rate-text {
+  font-style: normal;
+  font-size: var(--font-size-action-x-small);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+  color: var(--color-text-secondary);
+  /* (SemanticContextAndValueMatch) */
+  position: relative;
+  top: -8px;
+}
+.edit-payment-options-container .rate-text.disabled {
+  opacity: 0.5;
+}
+.edit-payment-options-container .gratuity-setting {
+  justify-content: flex-start;
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .gratuity-setting i.help-icon {
+  margin-left: 2px;
+  font-size: var(--font-size-component-medium);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .gratuity-setting .right-container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: end;
+}
+.edit-payment-options-container .gratuity-setting .right-container a {
+  color: var(--color-link-text);
+  /* (SemanticContextMatchOnly) */
+  padding: 0;
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .gratuity-setting .right-container .icon {
+  width: 36px;
+  height: 16px;
+  object-fit: contain;
+  background-position: 0 0;
+  margin-left: 5px;
+}
+.edit-payment-options-container .gratuity-setting .right-container .on {
+  background: transparent url("https://c.navattic.com/nv_static/da2c97f9140826f4e539be1e50c4958f56cfd6b37631094c890755182202c69d") no-repeat;
+}
+.edit-payment-options-container .gratuity-setting .right-container .off {
+  background: transparent url("https://c.navattic.com/nv_static/4e31c79481180bcc0dff83f0b2969465e262d3885718c84df38eca386ced3ec7") no-repeat;
+}
+.edit-payment-options-container .toggle-field ~ .rpo-online-payments-container .online-payment-info-link {
+  text-align: left;
+}
+.edit-payment-options-container .gratuity-invoice-setting {
+  font-size: var(--font-size-input-label);
+  /* (SemanticContextAndValueMatch) */
+  display: flex;
+}
+.edit-payment-options-container .gratuity-invoice-setting .gratuity-new-badge {
+  display: flex;
+}
+.edit-payment-options-container .gratuity-invoice-setting .gratuity-new-badge .gratuity-label {
+  margin-right: 10px;
+}
+.edit-payment-options-container .gratuity-manage-setting,
+.edit-payment-options-container .gratuity-label {
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+}
+.edit-payment-options-container .deposit-funds-message {
+  display: flex;
+  justify-content: start;
+  margin-bottom: 8px;
+}
+.edit-payment-options-container .payment-prediction {
+  color: var(--color-text-secondary);
+  /* (SemanticContextAndValueMatch) */
+  text-decoration: underline;
+  text-decoration-style: dashed;
+}
+.edit-payment-options-container .payment-prediction-container {
+  display: inline-flex;
+  margin-left: auto;
+}
+.online-fee-confirmation-modal-container .modal-title {
+  font-size: var(--font-size-heading-5);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 32px;
+  font-weight: var(--font-weight-heading);
+  /* (SemanticContextAndValueMatch) */
+  text-align: left;
+  padding-bottom: 0px;
+}
+.online-fee-confirmation-modal-container .modal-title-image {
+  width: 110px;
+  height: 100px;
+  display: block;
+  margin: auto;
+  margin-bottom: 25px;
+  background-position: center;
+  background: transparent url("https://c.navattic.com/nv_static/c2cea28cf379745d74088e31e993bbcdac781ee3d047c352c1ed1122544f7ca6") no-repeat;
+}
+.online-fee-confirmation-modal-container .modal-body-content-second {
+  padding-top: 15px;
+}
+.online-fee-confirmation-modal-container .papWrapper {
+  display: inline-block;
+}
+.online-fee-confirmation-modal-container .modal-body {
+  font-size: var(--font-size-body-2);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 24px;
+  font-weight: var(--font-weight-body);
+  /* (SemanticContextAndValueMatch) */
+  text-align: left;
+  padding-left: 0px;
+}
+.online-fee-confirmation-modal-container .modal-body-bolded {
+  color: var(--color-text-primary);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-component-medium);
+  /* (SemanticContextAndValueMatch) */
+  font-style: normal;
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+}
+.online-fee-confirmation-modal-container hr {
+  margin-left: 6%;
+  margin-right: 6%;
+}
+.error-message-toggle-container .error-message-toggle-content {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--color-text-negative);
+  /* (SemanticContextAndValueMatch) */
+  font-size: 1.3rem;
+}
+.gratuity-settings-modal .gratuity-settings-header {
+  max-height: 40px;
+}
+.gratuity-settings-modal .gratuity-settings-title {
+  font-size: var(--font-size-heading-4);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal p.gratuity-settings-content {
+  margin-top: 0;
+  font-size: var(--font-size-body-2);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal p.gratuity-settings-account-title {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: var(--font-size-component-medium);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal p.gratuity-settings-account-content {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 5px;
+  font-size: var(--font-size-body-2);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-body);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal p.gratuity-settings-switch {
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal h4 {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+  font-size: var(--font-size-component-medium);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal .error-message-container .error-message-header {
+  color: var(--color-text-negative);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-heading-5);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-heading);
+  /* (SemanticContextAndValueMatch) */
+}
+.gratuity-settings-modal .error-message-container .error-message {
+  font-size: 1.3rem;
+}
+.gratuity-settings-modal .page-message {
+  margin-top: 0.5em;
+  margin-right: 15px;
+  margin-bottom: 1rem;
+}
+.gratuity-settings-modal .indeterminate-short-spinner {
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+  margin-bottom: 200px;
+}
+@media screen and (max-width: 450px) {
+  .gratuity-settings-modal .gratuity-settings-header {
+    padding-left: 40px;
+  }
+}
+.cof-tooltip {
+  max-width: 400px;
+}
+.cof-tooltip [class*="Tooltip-truncate-"] {
+  width: 310px !important;
+}

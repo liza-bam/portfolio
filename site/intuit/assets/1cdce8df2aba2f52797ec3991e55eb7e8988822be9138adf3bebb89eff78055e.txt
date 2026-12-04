@@ -1,0 +1,7 @@
+/*!
+ * business-intelligence-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+[class^=Popover-topRow-],[class*=" Popover-topRow-"]{height:0px !important}
+
+/*# sourceMappingURL=810.f065961c23dcb458.css.map*/

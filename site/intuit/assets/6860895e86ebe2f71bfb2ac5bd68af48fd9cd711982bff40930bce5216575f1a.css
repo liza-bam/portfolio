@@ -1,0 +1,74 @@
+/*!
+ * qb-ai-widgets
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.ai-card {
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+  border-radius: 1rem;
+  flex-direction: column;
+  border: 1px solid #53bdfd;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+.ai-card .ai-card-content {
+  flex: 1 1;
+  padding: 1.5rem;
+  position: relative;
+  padding-right: 3.5rem;
+  background-color: #f5fcff;
+}
+.ai-card-close {
+  right: 10px;
+  cursor: pointer;
+  position: absolute;
+}
+.header-text {
+  margin-top: 0px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600 !important;
+}
+.header-percent {
+  color: #a229bc;
+  font-weight: 600 !important;
+}
+.sub-heading-text {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.ai-card-hr {
+  margin-top: 10px;
+}
+.ai-card .ai-card-footer {
+  padding: 1.5rem 1rem;
+}
+.ai-card .ai-card-footer .ai-card-footer-content,
+.ai-card .ai-card-footer .ai-card-footer-buttons {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  margin-bottom: -8px !important;
+}
+.ai-card .ai-card-footer .ai-card-footer-content {
+  margin-top: 10px;
+}
+.ai-card .ai-card-footer .feedback-icons {
+  gap: 5px;
+  display: flex;
+}
+.ai-card .ai-card-footer .feedback-icons-only {
+  margin-left: 460px;
+}
+.ai-card .ai-card-footer .feedback-icons .feedback-icon {
+  cursor: pointer;
+}
+.secondary-btn {
+  background-color: #fff;
+  color: #0077c5 !important;
+  border-color: #0077c5 !important;
+}
+
+
+/*# sourceMappingURL=527.dd5b26a7aaa67561.css.map*/

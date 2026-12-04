@@ -1,0 +1,9 @@
+/*!
+ * forecasting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+div[data-theme="quickbooks"][data-colorscheme="light"] div[style*="position: fixed"][style*="transform: translate3d"] {
+    z-index: 100000 !important;
+  }
+
+/*# sourceMappingURL=964.99293bc4b4d4c3ff.css.map*/

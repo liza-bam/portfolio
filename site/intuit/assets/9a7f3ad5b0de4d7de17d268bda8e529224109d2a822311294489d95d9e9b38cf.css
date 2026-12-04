@@ -1,0 +1,65 @@
+/*!
+ * b2b-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.c-LaUhQ8f0SBIHfB0VWdlA\=\= {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 40px;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-component-medium);
+  gap: 10px;
+}
+
+  @media (max-width: 500px) {.c-LaUhQ8f0SBIHfB0VWdlA\=\= {
+    padding-bottom: 10px;
+    margin-left: -20px
+}
+  }
+
+.ft\+0C-uIvtBmwEUceiETjg\=\= {
+  display: flex;
+  flex-direction: column;
+  padding-top: 16px;
+  color: var(--color-text-secondary);
+  gap: 6px;
+}
+
+@media (max-width: 500px) {
+
+.ft\+0C-uIvtBmwEUceiETjg\=\= {
+    padding-bottom: 10px
+}
+  }
+
+.-F2c4SgMox5fDMcUqmyKUg\=\= {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.T\+oeeNd-RJXp2J9KMZqnxg\=\= {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.B-nczZncyM15lEYnEWNlxw\=\= {
+  padding-left: 5px;
+}
+
+.xxI9KRHUWDCMv4xcm38U4A\=\= {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  width: 300px;
+  word-break: break-all;
+}
+
+.BtwUznEwf23dJEzZuaGdBg\=\= {
+  display: none;
+}
+
+
+/*# sourceMappingURL=6291.6ae84428cfea46b2.css.map*/

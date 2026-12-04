@@ -1,0 +1,782 @@
+/*!
+ * forecasting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.Stack-wrapper-e0d9da5.Stack-even-3151aa4>:not(.Stack-spacer-86d06ec){flex:1 1}
+/*# sourceMappingURL=main.css.map */
+:root {
+  --cell-min-width: 100px;
+  --account-column-width: 220px;
+  --column-highlight-color: #0077C5;
+  --checkbox-column-width: 57px;
+  --view-only-grid-toolbar-width: 270px;
+  --checkbox-header-size: 5px;
+  --view-only-grid-context-panel-width: 475px;
+}
+
+.readOnlyRow {
+  background-color: var(--color-input-background-readonly);
+}
+
+.header {
+  text-align: right;
+  padding: 0 6px;
+  border-right: 1px solid var(--color-container-border-tertiary);
+}
+
+.accountHeader .forecastDetailTableHeaderCellSpan {
+  text-align: left;
+  justify-content: flex-start !important;
+}
+
+.accountHeader .forecastDetailTableHeaderCellSpan .forecastDetailTableWarningIcon {
+  width: 0px !important;
+  max-width: 0px !important;
+}
+
+.headerTitle {
+  padding-left: 10px;
+  font-weight: var(--font-weight-component);
+}
+
+.acctHeaderDiv .forecastDetailTableHeaderCellDiv .forecastDetailTableHeaderCellSpan .headerTitle {
+  font-weight: var(--font-weight-component-bold);
+  padding-left: 0px;
+  max-width: 75px;
+}
+
+.headerMonthly .forecastDataHeaderDiv .forecastDetailTableHeaderCellSpan .headerTitle {
+  max-width: 75px;
+}
+
+.refDataHeader .forecastDataHeaderDiv .forecastDetailTableHeaderCellSpan .headerTitle {
+  max-width: 75px;
+}
+
+.totalDataHeader .forecastDataHeaderDiv .forecastDetailTableHeaderCellSpan .headerTitle {
+  width: 150px;
+}
+
+.forecastDataHeaderDiv .headerTitle {
+white-space: pre-wrap !important;
+align-self: flex-end;
+}
+
+.headerMonthly {
+  text-align: right;
+  padding: 0 10px !important;
+  min-width: 100px;
+  min-width: var(--cell-min-width);
+  max-width: 125px;
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.refDataHeader {
+  text-align: right;
+  background: var(--color-container-background-secondary) !important;
+  padding: 0 10px !important;
+  min-width: 100px;
+  min-width: var(--cell-min-width);
+  max-width: 125px;
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.totalDataHeader {
+  text-align: right;
+  background: var(--color-container-background-secondary) !important;
+  padding: 0 10px !important;
+  min-width: 100px;
+  min-width: var(--cell-min-width);
+  border-right: 1px solid var(--color-divider-primary);
+  border-left: 1px solid var(--color-divider-primary);
+}
+
+.accountHeader {
+  max-width: 220px;
+  width: 220px;
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.actions{
+  padding: 10px;
+  display: inline-table;
+}
+
+.actions-close{
+  padding: 10px;
+  float:right;
+  display: inline-table;
+}
+
+.acctCategory{
+  min-width: 220px;
+  min-width: var(--account-column-width);
+  max-width: 220px;
+  max-width: var(--account-column-width);
+  width: 220px;
+  width: var(--account-column-width);
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.totalReadOnly{
+  background-color: var(--color-container-background-secondary) !important;
+}
+
+.acctCell {
+  height: 38px !important;
+  max-height: 38px !important;
+  min-width: 220px;
+  min-width: var(--account-column-width);
+  max-width: 220px;
+  max-width: var(--account-column-width);
+  width: 220px;
+  width: var(--account-column-width);
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.forecastDetailCell {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+  padding: 0 12px !important;
+  border-right: 1px solid var(--color-divider-tertiary);
+  min-height: 38px !important;
+  max-height: 38px !important;
+  height: 38px !important;
+}
+
+.totalsRowCell {
+  font-weight: var(--font-weight-component-bold) !important;
+}
+
+.forecastDetailCellReadOnly {
+  background-color: var(--color-container-background-primary);
+}
+
+.forecastDetailActiveCellReadOnly {
+  border: 1.5px solid var(--color-ui-info) !important;
+}
+
+.forecastDetailTotalCell {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+  border-right: 1px solid var(--color-divider-tertiary);
+  padding: 0 12px;
+  min-height: 38px !important;
+  max-height: 38px !important;
+  height: 38px !important;
+}
+
+.forecastEditCell {
+  max-height: 38px;
+  float: right;
+  padding-top: 2px !important;
+  width: 100%;
+}
+
+.acctCategoryCell {
+align-items: center;
+white-space: nowrap;
+overflow: hidden;
+width: 100%;
+text-overflow: ellipsis;
+}
+
+.forecastDetailsTableStickyMonthlyCompact .checkboxColumn {
+  padding-left: 15px !important;
+}
+
+.checkboxColumn{
+  width: 5px;
+  text-align: center;
+}
+
+.checkboxHeader{
+  text-align: center;
+  border-bottom-width: 0px !important;
+  }
+
+.headerNoCheckbox{
+  width: 5px;
+  width: var(--checkbox-header-size);
+}
+
+.readOnlyCell {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+}
+
+.cellEditingRow {
+background: var(--color-container-background-secondary) !important;
+border-left: 0px !important;
+border-right: 0px !important;
+}
+
+.accountHeaderIcon{
+  position: relative;
+  top: 0px;
+  cursor:pointer;
+  margin-right: 2px;
+}
+
+.ellipsis {
+width: 100%;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+
+.acctHeaderDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forecastDataHeaderDiv {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.forecastDetailsTable {
+  max-height: calc(100vh - 200px);
+  height: calc(100vh - 200px);
+  margin-bottom: 20px;
+}
+
+.forecastDetailsTable.isSubdivided {
+  max-height: calc(100vh - 275px);
+  height: calc(100vh - 275px);
+  margin-bottom: 20px;
+}
+
+.forecastDetailsNoToolBarTable {
+  max-height: calc(100vh - 230px);
+  height: calc(100vh - 230px);
+}
+
+.forecastDetailsNoToolBarTable table {
+  overflow: scroll !important;
+}
+
+.forecastDetailsTable table{
+  overflow: scroll !important;
+}
+
+@media only screen and (max-width: 770px) {
+  .forecastDetailTable {
+    opacity: 0.99;
+  }
+}
+
+.stickyHeader{
+  padding: 0 4px;
+  height: 52px !important;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background-color: var(--color-container-background-primary);
+}
+
+.forecastDetailsTableStickyMonthlyCompact td:first-child,
+.forecastDetailsTableStickyMonthlyCompact th:first-child
+{
+  position: sticky;
+  left: 0px;
+  z-index: 100;
+  background-color: var(--color-container-background-primary);
+}
+
+.forecastDetailsTableStickyMonthlyCompact th:first-child,
+.forecastDetailsTableStickyMonthlyCompact th:nth-child(2){
+  z-index:300 !important;
+}
+
+.forecastDetailsTableStickyMonthlyCompact td:nth-child(2),
+.forecastDetailsTableStickyMonthlyCompact th:nth-child(2)
+{
+  position: sticky;
+  left: 37px;
+  z-index: 100;
+  background-color: var(--color-container-background-primary);
+}
+
+.forecastDetailsTableStickyMonthly td:first-child,
+.forecastDetailsTableStickyMonthly th:first-child
+{
+position: sticky;
+left: 0px;
+z-index: 100;
+background-color: var(--color-container-background-primary);
+}
+
+.forecastDetailsTableStickyMonthly th:first-child,
+.forecastDetailsTableStickyMonthly th:nth-child(2){
+  z-index:300 !important;
+}
+
+.forecastDetailsTableStickyMonthly td:nth-child(2),
+.forecastDetailsTableStickyMonthly th:nth-child(2)
+{
+  position: sticky;
+  left: 57px;
+  left: var(--checkbox-column-width);
+  z-index: 100;
+  background-color: var(--color-container-background-primary);
+}
+
+.stickyHeaderZIndex {
+  z-index:300 !important;
+}
+
+.forecastDetailSection {
+  width: 100%;
+  background-color: var(--color-container-background-primary);
+  margin-bottom: 0px;
+}
+
+.forecastDetailSectionThreeWay {
+  width: 100%;
+  background-color: var(--color-container-background-primary);
+  margin-bottom: 0px;
+  padding-right: 15px;
+}
+
+.forecastDetailSection .idsTSTabs button:first-of-type{
+  box-shadow: none !important;
+  background: none !important;
+}
+
+.forecastDetailSectionThreeWay .idsTSTabs button:first-of-type{
+  box-shadow: none !important;
+  background: none !important;
+}
+
+.forecastDetailTable {
+  margin-top: -20px;
+  margin-bottom: 0px;
+  background-color: var(--color-container-background-primary);
+}
+
+.forecastViewOnlyTable {
+  background-color: var(--color-page-background-secondary);
+  padding-bottom: 5px;
+}
+
+.resizer {
+  position: relative;
+  right: -5px;
+  width: 10px;
+  height: 51px;
+  cursor: col-resize;
+}
+
+.forecastEditField {
+  max-height: -moz-fit-content !important;
+  max-height: fit-content !important;
+  margin-top: 3px !important;
+}
+
+.forecastEditCell input {
+  max-height: 28px !important;
+  border-color: var(--color-input-border-readonly) !important;
+}
+
+.explainabilityTooltipHeader {
+  font-family: var(--font-family-component);
+  text-align: left;
+  font-weight: var(--font-weight-component-bold) !important;
+  font-size: var(--font-size-component-large);
+}
+
+.tooltipBorder {
+  border-bottom: 4px solid var(--color-container-border-info);
+  border-radius: var(--radius-large); /* SemanticContextMatchOnly */
+  width: 42%;
+  margin: 10px 0 7px 0;
+}
+
+.explainabilityTooltipContent {
+  font-family: var(--font-family-component);
+  text-align: left;
+  font-weight: var(--font-weight-component) !important;
+  font-size: 13px;
+}
+
+.forecastDetailTableHeaderCellDiv {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  width: 100%;
+  align-items: center;
+}
+
+.forecastDetailTableHeaderCellSpan {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.forecastDetailTableBody > tr > [class*='Table-comfortable'] {
+  padding: 0 11px;
+  height: 52px;
+}
+
+.forecastReadonlyTable > .forecastDetailTableBody > tr:first-child > [class*='Table-comfortable'] {
+  padding: 0 2px;
+  height: 52px;
+}
+
+
+.forecastReadonlyTable .checkboxHeader {
+  padding: 0px !important;
+}
+
+.forecastDetailTableBody > tr > [class*='Table-compact'] {
+  padding: 0 4px;
+  height: 38px;
+}
+
+.forecastDetailTableBody > tr td.acctCategory {
+  border-bottom: 1px solid var(--color-container-border-primary) !important;
+}
+
+.table {
+  width: 100%;
+  line-height: 20px;
+  border-collapse: collapse;
+}
+
+.forecastTableWrapper {
+  background-color: var(--color-container-background-primary);
+  overflow-y: auto !important;
+  overflow-x: auto !important;
+}
+
+.tableOptionsWrapper {
+  padding: 1.5em 0px 1.5em 0px;
+  display: flex;
+  flex-direction: row;
+}
+
+.dataRow {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  border-bottom: solid 2px var(--color-divider-tertiary);
+}
+
+.tableCheckbox {
+  display: inline;
+}
+
+.tableRowCell {
+  vertical-align: top;
+}
+
+.tableCell {
+  padding: 1em;
+}
+
+th {
+  text-transform: none;
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-bold);
+}
+
+.refDataCell {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+  background: var(--color-input-background-readonly);
+  padding: 0 12px !important;
+  min-height: 38px !important;
+  max-height: 38px !important;
+  height: 38px !important;
+}
+
+.readOnlyRefCell {
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+  border-right: 1px solid var(--color-divider-tertiary);
+}
+
+.totalDataCell {
+  font-weight: var(--font-weight-component);
+  font-size: 1px;
+  text-align: right;
+  padding: 0 12px;
+  background: var(--color-input-background-readonly);
+  padding: 0 12px;
+}
+
+.readOnlyTotalCell {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-small);
+  text-align: right;
+  border-right: 1px solid var(--color-divider-primary);
+  border-left: 1px solid var(--color-divider-primary);
+}
+
+.gridDisclaimer {
+  background-color: var(--color-page-background-secondary);
+  display: flex;
+  align-items: center;
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: left;
+  bottom: 0;
+  height: 30px;
+  margin-top: 2px;
+}
+
+.gridDisclaimerMargin {
+  margin-left: 20px;
+}
+
+.gridDisclaimerText {
+  cursor: text;
+  padding-top: 5px !important;
+  padding-bottom: 3px !important;
+  border-left: var(--color-ui-neutral) !important;
+}
+.gridDisclaimerText:hover {
+  background-color: var(--color-page-background-secondary) !important;
+}
+
+.forecastReadonlyTable {
+  max-height: calc(100vh - 270px);
+  max-height: calc(100vh - var(--view-only-grid-toolbar-width));
+  height: calc(100vh - 270px);
+  height: calc(100vh - var(--view-only-grid-toolbar-width));
+  margin-left: 20px;
+  margin-right: 20px;
+  width: auto;
+  max-width: calc(100% - 475px);
+  max-width: calc(100% - var(--view-only-grid-context-panel-width));
+}
+
+.forecastReadonlyTable table {
+  overflow: scroll !important;
+}
+
+/* ForecastDetailHeaderFormula Component Styles */
+
+
+.forecast-detail-header-formula-wrapper{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.forecast-detail-header-unbalanced{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.forecast-detail-header-divider{
+  margin-left: 10px;
+}
+
+.forecast-detail-header-formula {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-small);
+  line-height: 1.4;
+}
+
+.forecast-detail-header-term {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+}
+
+.forecast-detail-header-label {
+  font-weight: var(--font-weight-component-bold);
+  white-space: nowrap;
+}
+
+.forecast-detail-header-formula-value {
+  font-weight: var(--font-weight-component-semibold);
+  padding: 2px 6px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.forecast-detail-header-formula-separator {
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-component-medium);
+  margin: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+}
+
+.fpaExportModalHeader {
+    font-size: 22px;
+    align-self: flex-start;
+    text-align: left;
+    font-weight: 700;
+  }
+  
+  .fpaExportPDFBody {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-container-background-secondary);
+  }
+  
+  .fpaExportPDFSettings {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 450px;
+    height: 100%;
+    padding: 35px;
+    flex-grow: 0;
+    gap: 20px;
+  }
+  
+  
+  .fpaExportPDFSettingsLabel {
+    font-size: 14px;
+    align-self: flex-start;
+    text-align: left;
+    font-weight: 600;
+  }
+  
+  .fpaExportPDFPreview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex: 1 1;
+    min-width: 450px;
+    min-height: 450px;
+  }
+  
+  .fpaExportPDFDivider {
+    margin-top: 20px;
+    margin-bottom: 0px;
+    border: 0.5px solid var(--color-divider-tertiary);
+  }
+  
+  .fpaExportPDFCloseButton {
+    align-self: flex-end;
+    flex: 1 1;
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  .fpaExportPDFButtons {
+    display: flex;
+    flex: 1 1;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+  
+  .fpaExportPDFIframe {
+    width: 876px;
+    height: 593px;
+  }
+  
+  .fpaExportPrintPDF {
+    width: 0px;
+    height: 0px;
+  }
+  
+  .fpaExportPrintIframe {
+    width: 0px;
+    height: 0px;
+  }
+  
+.forecastProgressModalContent {
+    width: 496px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 35px 0px;
+  }
+  
+.forecastProgressModalTitleContainer {
+    display: flex;
+    flex-direction: column;
+}
+  
+.forecastProgressModalTitle {
+    font-size: var(--font-size-heading-5);
+    font-style: normal;
+    font-weight: var(--font-weight-heading);
+    line-height: 32px;
+    text-align: center;
+    align-self: center;
+}
+  
+.forecastProgressModalDescription {
+    font-size: var(--font-size-body-2);
+    font-style: normal;
+    font-weight: var(--font-weight-component);
+    line-height: 24px;
+    text-align: center;
+    align-self: center;
+    width: 100%;
+}
+  
+.forecastProgressModalProgressBarContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+  
+.forecastProgressModalProgressBarText {
+    text-align: right;
+    font-size: var(--font-size-component-medium);
+    font-style: normal;
+    font-weight: var(--font-weight-component-bold);
+    margin-top: 10px;
+    line-height: 24px;
+    align-self: flex-end;
+}
+  
+.progressBar {
+    width: 100%;
+    height: 12px;
+    border-radius: var(--radius-medium);
+    border: solid 0.5px var(--color-ui-primary);
+    margin-bottom: 20px;
+}
+  
+.progressBarFilled {
+    height: 12px;
+    border-radius: var(--radius-medium);
+    background-color: var(--color-ui-primary);
+}
+  
+.forecastProgressModalError {
+    align-self: flex-start;
+}
+
+
+/*# sourceMappingURL=4576.8f8bc0ee4dd41940.css.map*/

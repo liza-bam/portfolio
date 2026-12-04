@@ -1,0 +1,2537 @@
+/*!
+ * sales-forms-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.txp-capability-emailButton-OxUpf {
+  margin-left: 10px;
+}
+
+.txp-capability-billToAddress-3Q-c2 {
+  line-height: var(--line-height-body);
+}
+.txp-capability-billToAddress-3Q-c2 p {
+    font-weight: var(--font-weight-component-semibold);
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+@media only screen and (min-width: 48em) {
+  .txp-capability-billToAddress-3Q-c2 {
+    padding: 4px 0;
+    min-height: 80px;
+}
+  }
+
+.txp-capability-discountRow-d835N {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-discountToggle-5HogK {
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-left: 10px;
+}
+
+.txp-capability-discountPercentField-L8joW {
+  margin-left: 10px;
+  /* overriding ids */
+}
+
+.txp-capability-discountPercentField-L8joW[class*='TextField-TextFieldWrapper'] {
+    max-width: 100px;
+  }
+
+.txp-capability-discountPercentField-L8joW input {
+    text-align: left;
+  }
+
+.txp-capability-disabled-QEwVZ {
+  visibility: hidden;
+}
+
+.txp-capability-discountField-4Fv8B {
+  text-align: right;
+  max-width: 120px;
+}
+
+.txp-capability-discountField-4Fv8B input {
+    text-align: right;
+  }
+
+.txp-capability-discountAmountReadOnly-ZMYEO {
+  flex-basis: 30%;
+  text-align: right;
+}
+
+.txp-capability-balanceRow-kw2u6 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  font-weight: var(--font-weight-component-bold);
+  line-height: 20px;
+  padding-top: 16px;
+  margin-top: 5px;
+  border-top: 1px solid #d4d7dc;
+}
+
+.txp-capability-invalidBalance-oCw9Y {
+  color: var(--color-ui-negative);
+}
+
+.txp-capability-lightComponents-FeAWi .txp-capability-balanceRow-kw2u6 {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-dark-BokWN .txp-capability-balanceRow-kw2u6 {
+  border-top: 1px solid #8d9096;
+}
+
+.txp-capability-darkComponents-gwyDM .txp-capability-balanceRow-kw2u6 {
+  border-top: 1px solid undefined;
+}
+
+.txp-capability-editTaxLinkButton-C8ZF0 {
+  font-size: var(--font-size-action-small);
+  padding-right: 11px;
+
+  /*  Match padding with textfields above */
+}
+
+@media only screen and (min-width: 577px) {
+
+.txp-capability-editTaxLinkButton-C8ZF0 {
+    padding-right: 9px;
+}
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-editTaxLinkButton-C8ZF0 {
+    padding-right: 4px;
+}
+  }
+
+.txp-capability-editTaxLinkButtonDisabled-PQlTW {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.general-taxableSubTotal {
+  font-size: var(--font-size-component-medium);
+  display: grid;
+  grid-template-columns: 70% 20%;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  text-align: right;
+  font-weight: var(--font-weight-component-bold);
+  padding: 13px 0;
+}
+
+:is(.general-taxableSubTotal .taxableSubTotalAmount):before {
+      content: ' ';
+      white-space: pre;
+    }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .general-taxableSubTotal {
+    display: grid;
+    grid-template-columns: 82% auto;
+  }
+}
+
+@media only screen and (min-width: 2560px) {
+  .general-taxableSubTotal {
+    display: grid;
+    grid-template-columns: 82% 25%;
+    width: 64%;
+  }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .general-taxableSubTotal {
+    display: grid;
+    grid-template-columns: 50% auto;
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+  .general-taxableSubTotal {
+    display: grid;
+    grid-template-columns: 70% auto;
+  }
+}
+
+.rethink-taxableSubTotal {
+  font-size: var(--font-size-component-small);
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-weight: unset;
+  padding: 0;
+}
+
+.rethink-taxableSubTotal .taxableSubTotalAmount {
+    padding-right: 4px;
+  }
+
+@media only screen and (max-width: 768px) {
+  .rethink-taxableSubTotal {
+    font-size: var(--font-size-component-medium);
+  }
+
+    .rethink-taxableSubTotal .taxableSubTotalAmount {
+      padding-right: 9px;
+    }
+}
+
+.txp-capability-turnOnSalesTaxLink-bqsEJ {
+  margin-left: auto;
+}
+
+.txp-capability-inlineLinkButton-UXuZu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.txp-capability-salesTaxTotalAmount-cw5eL {
+  display: flex;
+  height: 30px;
+  padding-right: 4px;
+  white-space: nowrap;
+}
+
+.txp-capability-salesTaxTotalAmount-cw5eL div {
+    display: flex;
+    justify-items: center;
+  }
+
+.txp-capability-salesTaxTotalAmount-cw5eL [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+.txp-capability-salesTaxWarningIcon-ETvyC {
+  margin-right: 2px;
+}
+
+.txp-capability-loader-\+TrFX {
+  animation: txp-capability-spinnerrotate-eXkN4 4s linear infinite;
+  transform-origin: center center;
+  width: 20px;
+  height: 20px;
+  margin-bottom: 0px;
+  margin-right: 10px;
+}
+
+.txp-capability-circular-tkhWQ {
+  animation: txp-capability-rotate-z-gqE 4s linear infinite;
+  height: 100%;
+  transform-origin: center center;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+
+.txp-capability-track-Azdir {
+  stroke: #f4f5f8;
+}
+
+.txp-capability-path-5chXn {
+  stroke-dasharray: 1, 503;
+  animation: txp-capability-dash-JQbvi 4s cubic-bezier(0.75, 0, 0, 1) infinite, txp-capability-color-qyRdL 4s linear infinite;
+  stroke-linecap: round;
+}
+
+@keyframes txp-capability-spinnerrotate-eXkN4 {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes txp-capability-rotate-z-gqE {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes txp-capability-color-qyRdL {
+  0% {
+    stroke: #2ca01c;
+  }
+
+  50% {
+    stroke: #108000;
+  }
+
+  to {
+    stroke: #108000;
+  }
+}
+
+@keyframes txp-capability-dash-JQbvi {
+  0% {
+    stroke-dasharray: 0, 503;
+    stroke-dashoffset: 0;
+  }
+
+  50% {
+    stroke-dasharray: 317, 503;
+    stroke-dashoffset: 0;
+  }
+
+  to {
+    stroke-dasharray: 317, 503;
+    stroke-dashoffset: -317;
+  }
+}
+
+.txp-capability-verticalCenter-xiqbr {
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (max-width: 768px) {
+  .txp-capability-salesTaxTotalAmount-cw5eL {
+    padding-right: 9px;
+  }
+}
+
+.txp-capability-shippingTax-yvuxB {
+  text-align: left;
+  font-size: var(--font-size-component-x-small);
+  width: 90px;
+}
+
+@media only screen and (max-width: 768px) {
+  .txp-capability-shippingTax-yvuxB {
+    width: 100px;
+  }
+}
+
+.txp-capability-conversionRateRow-VEFrc {
+  display: flex;
+  flex-direction: row-reverse;
+  width: 100%;
+
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-component-bold);
+  line-height: 20px;
+  margin-top: -8px;
+}
+
+.txp-capability-exchangeRateRow-1fwsN {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.txp-capability-labelContainer-4TZRi {
+  display: flex;
+  flex-direction: column;
+  line-height: 20px;
+}
+
+.txp-capability-previousEstimateTotal-YSDGH {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  line-height: 20px;
+  padding-top: 8px;
+}
+
+.txp-capability-depositRow-gwv4o {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-depositField-evoge {
+  text-align: right;
+  max-width: 120px;
+}
+
+.txp-capability-depositField-evoge input {
+    text-align: right;
+  }
+
+.txp-capability-disabled-93m9I {
+  visibility: hidden;
+}
+
+.txp-capability-estimateDepositField-g\+nnt {
+  text-align: right;
+  max-width: 88px;
+}
+
+.txp-capability-estimateDepositField-g\+nnt input {
+    text-align: right;
+  }
+
+.txp-capability-requestDepositRow-igQr8 {
+  padding: 10px 4px 10px 0;
+  text-align: right;
+  width: 100%;
+}
+
+.txp-capability-depositFieldContainer-\+QUBv {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 99%;
+  position: relative;
+}
+
+@media only screen and (min-width: 30em) {
+
+.txp-capability-depositFieldContainer-\+QUBv {
+    width: 100%;
+}
+  }
+
+.txp-capability-deleteDepositButton-x\+kXU {
+  top: -2px;
+  margin-left: 8px;
+}
+
+@media only screen and (min-width: 30em) {
+
+.txp-capability-deleteDepositButton-x\+kXU {
+    top: -5px;
+}
+  }
+
+.txp-capability-depositWarningBadgeForPayment-q\+Zrc {
+  position: absolute;
+  left: -15px;
+  top: 5px;
+  color: var(--color-ui-attention);
+  z-index: 1;
+}
+
+@media only screen and (min-width: 30em) {
+
+.txp-capability-depositWarningBadgeForPayment-q\+Zrc {
+    left: -30px;
+    top: 2px;
+}
+  }
+
+.txp-capability-depositLabelSpacingOnWarning-uVVjz {
+  margin-left: 15px;
+}
+
+@media only screen and (min-width: 30em) {
+
+.txp-capability-depositLabelSpacingOnWarning-uVVjz {
+    margin-left: 0px;
+}
+  }
+
+.txp-capability-depositWarningBadgeBackground-kkYzU {
+  background-color: var(--color-shadow);
+  height: 18px;
+  width: 18px;
+  position: absolute;
+  border-radius: var(--radius-full);
+  top: 3px;
+  left: 3px;
+  z-index: -1;
+}
+
+.txp-capability-plusIcon-KOvcn {
+  vertical-align: sub;
+  padding-right: 5px;
+}
+
+.txp-capability-depositAmountFieldError-o4Hzj input[type='text'] {
+  border: 1px solid #d52b1e !important;
+  border-radius: var(--radius-small) !important;
+}
+
+.txp-capability-depositArea-D\+VEY {
+  display: flex;
+  flex-direction: row;
+}
+
+/* overriding ids */
+
+.txp-capability-estimatePercentField-SiRHV[class*='TextField-TextFieldWrapper'] {
+    max-width: 88px;
+  }
+
+.txp-capability-estimatePercentField-SiRHV div {
+    margin-top: 0;
+  }
+
+.txp-capability-estimatePercentField-SiRHV label [class*='TextField-TFInputWrapper'] input {
+    padding: 6px 36px 6px 6px !important;
+    transition: background 1s ease-in-out !important;
+  }
+
+:is(.txp-capability-rainbowBorder-MUymB label [class*='TextField-TFInputWrapper']) input,:is(.txp-capability-rainbowBorder-MUymB label [class*='TextField-TFInputWrapper']) input:focus,:is(.txp-capability-rainbowBorder-MUymB label [class*='TextField-TFInputWrapper']) input:hover {
+      border: 2px solid transparent !important;
+      border-radius: var(--radius-content-control) !important;
+      background: linear-gradient(var(--color-input-background-primary) 0 0) padding-box,
+        conic-gradient(#00d0e0, #c5ef71, #00a63b, #009eac, #00d0e0, #236cff, #00d0e0) border-box !important;
+    }
+
+.txp-capability-percentageField-sJL3Q [class*='TextField-TFInputWrapper-'] {
+    align-items: center;
+  }
+
+.txp-capability-lightComponents--iBSC .txp-capability-depositAmountFieldError-o4Hzj input[type='text'] {
+  border: 1px solid undefined !important;
+}
+
+.txp-capability-dark-fZe95 .txp-capability-depositAmountFieldError-o4Hzj input[type='text'] {
+  border: 1px solid #ff8979 !important;
+}
+
+.txp-capability-darkComponents-ikLW1 .txp-capability-depositAmountFieldError-o4Hzj input[type='text'] {
+  border: 1px solid undefined !important;
+}
+
+.txp-capability-depositAmountReadOnly-5IWi2 {
+  text-align: right;
+  width: 88px;
+  padding: 6px 0px;
+}
+
+.txp-capability-depositAmountReadOnlyPercent-2i\+uO {
+  width: 88px;
+  padding: 6px 36px 6px 6px;
+}
+
+
+    :is(.txp-capability-depositInsights-m1xC\+ .txp-capability-intuitAssistButton-v6El5) div {
+      width: 24px;
+      height: 24px;
+    }
+
+.txp-capability-depositInsights-m1xC\+ .txp-capability-intuitAssistButton-v6El5 {
+
+    margin-left: -30px;
+    min-width: 0;
+  }
+
+/* Styles to get close to a conic gradient border */
+
+div.txp-capability-qbdsPopover-dXjNd {
+  width: 370px;
+  height: 220px;
+  padding: 20px;
+  border: none !important;
+  border-radius: var(--radius-x-large) !important;
+}
+
+div.txp-capability-qbdsPopover-dXjNd[class*='Popover-topPosition-rightAlignment']:before {
+    /* This is a color that's close to what it would be in the actual conical gradient of the popover border */
+    border-bottom-color: var(--color-container-border-positive) !important;
+    border-right-color: #00a63b85 !important;
+  }
+
+div.txp-capability-qbdsPopover-dXjNd[class*='Popover-bottomPosition-rightAlignment']:before {
+    /* This is a color that's close to what it would be in the actual conical gradient of the popover border */
+    border-bottom-color: var(--color-container-border-positive) !important;
+  }
+
+div.txp-capability-qbdsPopover-dXjNd[class*='Popover-topPosition-rightAlignment']:after {
+    /* This covers the :before border triangle and the border of the actual element */
+    /* Giving the appearance of a caret with a contiguous border */
+    margin-top: -1px;
+  }
+
+div.txp-capability-qbdsPopover-dXjNd[class*='Popover-bottomPosition-rightAlignment']:after {
+    /* This covers the :before border triangle and the border of the actual element */
+    /* Giving the appearance of a caret with a contiguous border */
+    margin-bottom: -1px;
+  }
+
+div.txp-capability-qbdsPopover-dXjNd button[class*='Popover-closeIconControl'] {
+    /* The close X icon gets hidden by the border workarounds */
+    z-index: 1;
+  }
+
+.txp-capability-popoverBorder-uFIGb {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  /* Setting stacking here to bring the padding-box linear gradient "below" the content */
+  z-index: 0;
+  padding: 20px;
+}
+
+.txp-capability-popoverBorder-uFIGb:before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    content: '';
+    background:
+            /* This is to cover the inside and create a "border" */ linear-gradient(
+          var(--color-container-background-primary) 0 0
+        )
+        padding-box,
+      conic-gradient(
+          var(--color-data-secondary-100),
+          #c5ef71,
+          #00a63b,
+          var(--color-data-secondary),
+          var(--color-data-secondary-100),
+          #236cff,
+          var(--color-data-secondary-100)
+        )
+        border-box !important;
+    /* Bring the gradients "below" the actual content */
+    z-index: -1;
+    border: 1px solid transparent !important;
+    border-radius: var(--radius-x-large) !important;
+  }
+
+.txp-capability-popoverBody-Sj1Pz {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.txp-capability-headerTitle-cIAIw {
+  margin-bottom: 0 !important;
+}
+
+.txp-capability-headerTitle-cIAIw span {
+    font-size: var(--font-size-component-medium);
+    line-height: 24px;
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-headerTitle-cIAIw .txp-capability-titleRow-yoyXK {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+
+.txp-capability-popoverContents-1utOe {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.txp-capability-buttonRow-bxZD6 {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.txp-capability-buttonRow-bxZD6 .txp-capability-addDepositButton-Zelaf {
+    border-color: var(--color-action-passive-border); /* SemanticContextMatchOnly */
+  }
+
+.txp-capability-linkPaymentSetupButton-Tf8FD {
+  color: var(--color-text-complementary);
+  text-decoration: underline;
+}
+
+.txp-capability-estimatedFRS-6bdJN {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+.txp-capability-estimatedFRS-6bdJN p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-component-x-small);
+  }
+.txp-capability-estimatedFRS-6bdJN span {
+    padding-right: 4px;
+  }
+
+.txp-capability-companyInfo-Zv2l7 {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-gap: 8px;
+  grid-template-areas:
+    'mainInfo'
+    'secondaryInfo'
+    'companyTIN'
+    'editCompany';
+}
+.txp-capability-companyInfo-Zv2l7 p {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+.txp-capability-companyInfo-Zv2l7 .txp-capability-mainInfo-QPJvx {
+    grid-area: mainInfo;
+  }
+:is(.txp-capability-companyInfo-Zv2l7 .txp-capability-mainInfo-QPJvx) .txp-capability-companyName-qA5WJ {
+      font-weight: var(--font-weight-component-bold);
+    }
+.txp-capability-companyInfo-Zv2l7 .txp-capability-companyBIN-BXN8Q {
+    margin-top: 8px;
+  }
+.txp-capability-companyInfo-Zv2l7 .txp-capability-companyTIN-1c70U {
+    grid-area: companyTIN;
+  }
+.txp-capability-companyInfo-Zv2l7 .txp-capability-secondaryInfo-yEwr8 {
+    grid-area: secondaryInfo;
+  }
+.txp-capability-companyInfo-Zv2l7 .txp-capability-editCompanyButton-pwNWY {
+    grid-area: editCompany;
+    align-self: end;
+  }
+@media only screen and (min-width: 48em) {
+  .txp-capability-companyInfo-Zv2l7 {
+    grid-template-columns: 225px auto;
+    grid-template-areas:
+      'mainInfo     secondaryInfo'
+      'companyTIN   companyTIN'
+      'editCompany  editCompany';
+}
+  }
+
+.txp-capability-customerField-RDqXU {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.txp-capability-customerField-RDqXU [class^='DropdownTypeahead-wrapper'] {
+    font-family: inherit; /* QBDS quickfill provides a font-family, force inherit to respect customers font choice */
+    width: auto; /* QBDS quickfill has a set width. Customer field is longer than this */
+  }
+
+/* @ids-ts/text-field input element */
+
+.txp-capability-customerField-RDqXU [class*='TextField-TFInput'] {
+    /*  Make the text bold */
+    font-weight: var(--font-weight-input-text);
+    /* var(--primary--theme-color) is the color the user has picked for their form customization */
+    color: var(--primary-theme-color, #c9007a) !important;
+  }
+
+:is(.txp-capability-customerField-RDqXU [class*='TextField-TFInput'])::-moz-placeholder {
+      /* var(--primary--theme-color) is the color the user has picked for their form customization */
+      color: var(--primary-theme-color, #c9007a) !important;
+    }
+
+:is(.txp-capability-customerField-RDqXU [class*='TextField-TFInput'])::placeholder {
+      /* var(--primary--theme-color) is the color the user has picked for their form customization */
+      color: var(--primary-theme-color, #c9007a) !important;
+    }
+
+.txp-capability-customerField-RDqXU {
+
+  margin-left: -10px; /*  Aligns input text with the form fields */
+
+  /* Rethink customer dropdown isn't as tall as the ids-quickfill-dropdown
+     we need to manually override the dropdown icon styles to match the rethink height */
+}
+
+.txp-capability-customerField-RDqXU [class^='DropdownTypeahead-iconBox'] {
+    background-color: var(--color-input-background-primary); /* Hides text over flow from the input */
+    color: var(--color-icon-secondary); /* SVG fill is based on color, override company color design color */
+    height: 22px;
+    padding: 1px 6px;
+  }
+
+@media only screen and (max-width: 767px) {
+
+.txp-capability-customerField-RDqXU {
+    margin-left: -4px; /*  Aligns input text with the form fields */
+}
+
+    .txp-capability-customerField-RDqXU [class^='DropdownTypeahead-iconBox'] {
+      height: 34px;
+    }
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-customerField-RDqXU {
+    margin-left: -4px; /*  Aligns input text with the form fields */
+}
+  }
+
+.txp-capability-addCustomerButton-9Y2Br {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.txp-capability-rethinkCustomerContainer-rbUzy {
+  display: grid;
+  grid-template-rows: repeat(3, auto);
+  row-gap: 8px;
+  margin-left: 4px;
+}
+
+.txp-capability-rethinkCcBcc-IxB1F {
+  margin-left: -4px;
+}
+
+.txp-capability-lightComponents-Pfpvx .txp-capability-customerField-RDqXU {
+    color: var(--primary-theme-color, undefined) !important;
+      color: var(--primary-theme-color, undefined) !important
+}
+
+.txp-capability-dark-r4lLv .txp-capability-customerField-RDqXU {
+  gap: 8px;
+    color: var(--primary-theme-color, #ff88ec) !important;
+      color: var(--primary-theme-color, #ff88ec) !important
+}
+
+.txp-capability-darkComponents-xWm9Y .txp-capability-customerField-RDqXU {
+    color: var(--primary-theme-color, undefined) !important;
+      color: var(--primary-theme-color, undefined) !important
+}
+
+
+  .txp-capability-clearAllLinesModal-q9f8t h2 {
+    font-weight: var(--font-weight-heading);
+    font-size: var(--font-size-heading-5);
+  }
+.txp-capability-clearAllLinesModal-q9f8t p {
+    margin-top: 0px;
+  }
+
+.txp-capability-resizer-pv9cD {
+  display: block;
+  position: absolute;
+  background: transparent;
+  width: 3px;
+  margin: -42px 0px 0px -6px;
+}
+
+.txp-capability-resizer-pv9cD:hover {
+  background: var(--color-input-background-secondary);
+  cursor: ew-resize;
+}
+
+.txp-capability-resizer-pv9cD:active {
+  background: var(--color-input-background-secondary);
+  cursor: ew-resize;
+}
+
+.txp-capability-contentWrapper-L0\+ZQ {
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.txp-capability-centeredField-0IyMX {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 6px 0px 0px 8px;
+}
+
+@media only screen and (max-width: 767px) {
+  .txp-capability-view-rsAoh {
+    line-height: 36px;
+  }
+
+  .txp-capability-centeredField-0IyMX {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    height: 100%;
+    padding: 0px;
+  }
+}
+
+.txp-capability-smokeAndMirror_salesForms-MsTkv {
+  background-color: transparent;
+  border-color: transparent;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: left;
+  padding-left: 5px;
+  position: relative;
+  height: 36px;
+  padding-top: 4px;
+  font-size: var(--font-size-action-small);
+  width: 100%;
+}
+
+.txp-capability-smokeAndMirror_salesForms-MsTkv:hover {
+  border: 1px solid var(--color-input-border-primary);
+  border-color: var(--color-input-border-primary-hover);
+  border-radius: var(--radius-table);
+  box-shadow: 0 0 0 2px rgba(161, 161, 161, 0.25);
+  transition-property: border;
+  transition-duration: 0.35s;
+}
+
+.txp-capability-smokeAndMirror_salesForms-MsTkv:focus {
+  border: 2px solid var(--color-input-border-primary);
+  border-color: var(--color-input-border-primary-focus);
+  border-radius: var(--radius-table); /* (SemanticContextMatchOnly) */
+}
+
+.txp-capability-autoPayWarningMessage-eQTxN {
+  margin: 20px;
+}
+
+.txp-capability-customFieldsSettingsComponent-lvcNQ {
+  padding-top: 14px;
+  border-top: solid 0.5px #d4d7dc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.txp-capability-customFieldsTitle-TZTWg {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-bold);
+}
+
+.txp-capability-manageLink-lts4O {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.txp-capability-lightComponents-bJJGn .txp-capability-customFieldsSettingsComponent-lvcNQ {
+  border-top: solid 0.5px undefined;
+}
+
+.txp-capability-dark-5F7cr .txp-capability-customFieldsSettingsComponent-lvcNQ {
+  border-top: solid 0.5px #8d9096;
+}
+
+.txp-capability-darkComponents-UE4Rw .txp-capability-customFieldsSettingsComponent-lvcNQ {
+  border-top: solid 0.5px undefined;
+}
+
+.txp-capability-aePaymentTooltip-uYbi2 {
+  z-index: 2;
+}
+
+.txp-capability-actionsButton--cOT- {
+  height: 24px;
+}
+
+.txp-capability-paymentLabel-CT4cq {
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-medium);
+  margin-right: 4px;
+}
+
+.txp-capability-activityTrackerLink-cbwVV {
+  border-left: 1px solid #6b6c72;
+  padding-left: 12px;
+  margin-left: 10px;
+  margin-top: 2px;
+}
+
+.txp-capability-closeBtn-HVEQL {
+  position: absolute;
+  top: 20px;
+  right: 10px;
+}
+
+.txp-capability-headerSection--u1z7 {
+  display: block;
+  justify-content: space-between;
+}
+
+.txp-capability-customizationTitle-fWykF {
+  width: 100%;
+  height: 28px;
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-heading-6);
+  line-height: 28px;
+  color: var(--color-text-primary);
+}
+
+.txp-capability-customizationSubHeadingSection-YRwWY {
+  margin-top: 10px;
+  line-height: 20px;
+}
+
+.txp-capability-leftHeaderSection-ADy\+A {
+  margin-bottom: 30px;
+}
+
+.txp-capability-panelActions-6WtIA {
+  margin-top: 20px;
+  align-items: center;
+}
+
+.txp-capability-customizationEditSettingsLinkDisabled-DfLpT {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.txp-capability-suggestionTransactionHeader-5BVdv {
+  font-weight: var(--font-weight-heading);
+  margin: 0;
+  text-align: left;
+}
+
+.txp-capability-suggestTransactionActionWrapper-8wqOG {
+  margin-top: 20px;
+}
+
+.txp-capability-lightComponents-c0Rws .txp-capability-activityTrackerLink-cbwVV {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-dark-b9L0N .txp-capability-activityTrackerLink-cbwVV {
+  border-left: 1px solid #babec5;
+}
+
+.txp-capability-darkComponents-4UkYP .txp-capability-activityTrackerLink-cbwVV {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-statusSection-Y7xty {
+  width: 100%;
+  margin-bottom: 20px;
+
+  /*  Harmony style overrides */
+}
+
+.txp-capability-statusSection-Y7xty button {
+    line-height: normal;
+    min-width: unset;
+  }
+
+.txp-capability-statusDropdown-dJtea:not(:last-child) {
+  padding-right: 8px;
+  border-right: 1px solid var(--color-divider-primary);
+  margin-right: 8px;
+}
+
+.txp-capability-linkedInvoiceButton-bJuXk:not(:last-child) {
+  display: block;
+  line-height: 20px;
+  margin-bottom: 8px;
+}
+
+.txp-capability-convertToInvoiceBtn-ruHjw:not(:last-child) {
+  padding: 4px 8px 4px 0;
+  border-right: 1px solid var(--color-action-passive-border);
+  margin-right: 8px;
+}
+
+.txp-capability-noBorderMessage-lTP24 {
+    border: none !important;
+    padding: var(--space-container-padding-small) 0 0 0 !important;
+}
+
+.txp-capability-noBorderMessage-ct46d {
+    border: none !important;
+    padding: var(--space-container-padding-small) 0 0 0 !important;
+    margin-bottom: var(--space-x-small)  !important;
+}
+
+
+
+.txp-capability-progressInvoicingHeader-j-iyd {
+  display: flex;
+  width: 100%;
+  padding-bottom: var(--space-component-inline-padding-large);
+  justify-content: space-between;
+}
+
+.txp-capability-progressInvoicingSettingsComponent-WthKF {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.txp-capability-progressInvoicingFontWeightSemiBold-mcaxi {
+  font-weight: var(--font-weight-body-semibold);
+}
+
+/**
+ * This animation works by using 2 components that animate different things.
+ * The fake panel animates the width, since we cannot animate the width of the form since the form grows dynamically
+ * (we dont want the form to have to know if the panel or open or not)
+ * The real panel animates sliding in and out
+ * We do this so the real panel stays at full width at all times, otherwise the contents would look squished
+ * during the width growing / shrinking in the animation.
+ * So we keep the real panel at full width but off the screen.
+ *
+ * When the animation kicks off, we slide the real panel in as the width of the fake panel squishes the form size
+ * and makes room for the panel
+ */
+
+/*  the fake panel is in the normal document flow as a flex container so it can dictate how much */
+
+/*  horizontal space is needed */
+
+/*  whereas the real panel is positioned absolutely so it can move left & right */
+
+.txp-capability-fakePanel-wQ77U {
+  flex-grow: 0;
+  flex-shrink: 0;
+  transition: flex-basis var(--panel-transition-time, 350ms);
+}
+
+@media only screen and (min-width: 64em) {
+
+.txp-capability-fakePanel-wQ77U.txp-capability-showLeftSidePanel-tCm2G,.txp-capability-fakePanel-wQ77U.txp-capability-showRightSidePanel-\+WNFW {
+      flex-basis: 384px;
+  }
+    }
+
+/*  we only animate width on desktop, on mobile and tablet the panel just slides over the content */
+
+@media only screen and (min-width: 64em) {
+    .txp-capability-fakePanel-wQ77U.txp-capability-hideRightSidePanel-eDL9Z,.txp-capability-fakePanel-wQ77U.txp-capability-hideLeftSidePanel-KQT5P {
+      flex-basis: 0;
+    }
+  }
+
+/*  panel comes in from the right side */
+
+/*  as fake panel width expands */
+
+.txp-capability-sidePanel-9cC4F {
+  position: absolute;
+  overflow-y: scroll;
+  background-color: var(--color-container-background-primary);
+  z-index: 12;
+  /* transitions need to account for both possible transition directions */
+  transition: left var(--panel-transition-time, 350ms),
+    right var(--panel-transition-time, 350ms);
+
+  /*  the panel takes 70% of the width in mobile, but only $sidePanelWidth in every other size */
+  width: 70%;
+}
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-sidePanel-9cC4F {
+    width: 384px;
+    box-shadow: -12px 0 10px -10px #d4d7dc;
+}
+  }
+
+/* Left panel animation */
+
+.txp-capability-sidePanel-9cC4F.txp-capability-showLeftSidePanel-tCm2G {
+    left: 0;
+    visibility: visible;
+  }
+
+.txp-capability-sidePanel-9cC4F.txp-capability-hideLeftSidePanel-KQT5P {
+    /*  mobile */
+    left: -100%;
+  }
+
+@media only screen and (min-width: 64em) {
+
+.txp-capability-sidePanel-9cC4F.txp-capability-hideLeftSidePanel-KQT5P {
+      left: calc(-1 * 384px);
+  }
+    }
+
+/* Right panel animation */
+
+.txp-capability-sidePanel-9cC4F.txp-capability-showRightSidePanel-\+WNFW {
+    right: 0;
+    visibility: visible;
+  }
+
+.txp-capability-sidePanel-9cC4F.txp-capability-hideRightSidePanel-eDL9Z {
+    /*  mobile */
+    right: -100%;
+  }
+
+@media only screen and (min-width: 64em) {
+
+.txp-capability-sidePanel-9cC4F.txp-capability-hideRightSidePanel-eDL9Z {
+      right: calc(-1 * 384px);
+  }
+    }
+
+.txp-capability-sidePanel-9cC4F.txp-capability-closeAnimationComplete-yI0Ll {
+    visibility: hidden;
+  }
+
+/*  on mobile and tablet we show a dark overlay over the form when the panel is open */
+
+.txp-capability-showOverlay-JrZgN {
+  opacity: 1 !important;
+  position: absolute;
+  display: block;
+  width: 100%;
+  left: 0;
+  background-color: var(--color-overlay);
+  z-index: 1;
+  cursor: pointer;
+}
+
+@media only screen and (min-width: 64em) {
+
+.txp-capability-showOverlay-JrZgN {
+    display: none;
+}
+  }
+
+.txp-capability-hideOverlay--9yjI {
+  opacity: 0;
+}
+
+.txp-capability-overlay-azTqd {
+  transition: opacity var(--panel-transition-time, var(--duration-appear-slow)) ease-in-out;
+}
+
+.txp-capability-customizationPanel-mezk1 {
+  margin-top: 47px;
+  height: calc(100% - 70px - 47px - 60px);
+  width: 384px;
+}
+
+.txp-capability-customizationPanelOverlay-9AC5q {
+  margin-top: 47px;
+  height: calc(100% - 70px - 47px - 60px);
+}
+
+.txp-capability-sendWidgetContainer-SQx3c {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-container-background-primary);
+}
+.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR {
+    background-color: var(--color-container-background-primary);
+    padding: 28px;
+  }
+@media only screen and (min-width: 30em) {
+  .txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR {
+      padding: 40px;
+  }
+    }
+.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR {
+    height: 100%;
+  }
+:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-salesWidget-rJTL4 {
+      height: 100%;
+    }
+:is(:is(:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-salesWidget-rJTL4) [class^='sales-delivery-ui email-txn-widget']) section[class^='email-txn'] {
+          height: 100%;
+        }
+:is(:is(:is(:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-salesWidget-rJTL4) [class^='sales-delivery-ui email-txn-widget']) section[class^='email-txn']) main[class^='email-txn-main'] {
+            height: 100% !important;
+          }
+:is(:is(:is(:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-salesWidget-rJTL4) [class^='sales-delivery-ui email-txn-widget']) section[class^='email-txn']) div[class^='email-content'] {
+            overflow-y: auto;
+          }
+:is(:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-salesWidget-rJTL4) [class^='email-message-field'] textarea {
+        font-size: var(--font-size-input-text-small);
+        color: var(--color-text-primary);
+        font-weight: var(--font-weight-input-text);
+      }
+:is(.txp-capability-sendWidgetContainer-SQx3c .txp-capability-sendView-LHXTR) .txp-capability-removeMargin-OlIvN {
+      margin: 0px 0px 20px 0px;
+    }
+
+.txp-capability-autoEnablementCompanyInfoTrowserSuccessMessage-Y6Jz2 {
+  margin: 0 var(--space-column-gap-x-large);
+  margin-top: var(--space-column-gap-x-small);
+}
+
+
+  .txp-capability-saveAndSendModal-E4m3d [class*='Modal-positionHelper'] {
+    width: 100%;
+  }
+
+:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-positionHelper']) [class*='idsTSModalDialog'] {
+      width: 95%;
+    }
+
+:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-buttonSection']) button {
+      border-radius: var(--radius-full);
+      margin-right: 3px;
+      box-shadow: none;
+      border: 1px solid var(--color-action-passive-border);
+      font-size: var(--font-size-action-small);
+    }
+
+.txp-capability-saveAndSendModalCancelButton-hbWII:is(:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-buttonSection']) button) {
+        margin-right: auto;
+      }
+
+[class*='SplitButton-buttonWrapper']:is(:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-buttonSection']) button) {
+        border-radius: var(--radius-full) 0 0 var(--radius-full);
+        margin-right: 0;
+        padding-right: 0;
+      }
+
+[class*='SplitButton-downButtonWrapper']:is(:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-buttonSection']) button) {
+        border-radius: 0 var(--radius-full) var(--radius-full) 0;
+      }
+
+.txp-capability-saveAndSendQueueCloseButton-h2ZDI:is(:is(.txp-capability-saveAndSendModal-E4m3d [class*='Modal-buttonSection']) button) {
+        margin-right: auto;
+        border: 0px;
+      }
+
+.txp-capability-shortcutKey-Y63Ux {
+  color: var(--color-text-primary);
+  font-size: 1.2rem;
+  padding-left: 10px;
+}
+
+.txp-capability-shortcutKey-Y63Ux.txp-capability-showShortcut-nfzgW {
+    opacity: 1;
+  }
+
+.txp-capability-shortcutKey-Y63Ux:not(.txp-capability-showShortcut-nfzgW) {
+    opacity: 0;
+  }
+
+.txp-capability-generalPaymentMethod-asSr3 {
+  grid-area: paymentMethod;
+}
+
+/* setting width for payment method in invoice deposit is needed otherwise the component doesn't take full width */
+
+.txp-capability-invcPaymentMethod-fLEpY {
+  width: 100%;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 350px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+}
+
+@media only screen and (min-width: 351px) and (max-width: 767px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 31vw;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 20vw;
+    }
+
+    .txp-capability-generalPaymentMethod-asSr3 a {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 17vw;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-generalPaymentMethod-asSr3 [class*='TextField-TFInputWrapper-'] {
+      width: 15vw;
+    }
+
+    .txp-capability-generalPaymentMethod-asSr3 a {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+}
+
+.txp-capability-link-JuNGu {
+  padding: 0;
+}
+
+.txp-capability-warningIcon-b\+X9g {
+  margin-bottom: 25px;
+}
+.txp-capability-borderRadius-ipgQF {
+  border-radius: var(--radius-full);
+}
+.txp-capability-modalTitle-iv3ef {
+  width: 75%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 20px;
+  margin-top: -71px;
+}
+.txp-capability-modalContent-McINK {
+  margin-left: 70px;
+}
+.txp-capability-cardModal-k6Wa\+ {
+  padding-bottom: 20px;
+}
+.txp-capability-card-TRio0 {
+  grid-column: 1 / 3;
+  grid-row: unset;
+  width: 500px;
+}
+:is(:is(.txp-capability-card-TRio0 [class*='Form__ResponsiveDiv-']) [class*='Form__InnerDiv-']) [class*='Form__ExpYearDiv-'] {
+        padding-top: 15px;
+      }
+.txp-capability-creditcardEditButtonIcon-hWjmZ {
+  text-align: end;
+  margin-top: 5px;
+  margin-left: 370px;
+  cursor: pointer;
+}
+.txp-capability-creditcardEditIcon-qdwyl {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--color-icon-secondary);
+}
+.txp-capability-creditcardEditButtonText-rr4BU {
+  width: 40%;
+  margin-top: -20px;
+}
+.txp-capability-creditcardAddButtonIcon-W\+F-v {
+  display: flex;
+  color: var(--color-action-special-use);
+  cursor: pointer;
+}
+.txp-capability-creditcardAddIcon-17PTf {
+  text-align: end;
+  margin-top: -20px;
+  margin-left: 425px;
+  color: var(--color-action-special-use);
+}
+.txp-capability-creditcardaddButtonText-a8W85 {
+  margin-top: -16px;
+  color: var(--color-action-special-use);
+}
+.txp-capability-creditcardButtonContainer-A8hEo button:focus {
+  border: 1px solid var(--color-selection-indicator);
+  box-shadow: 0 0 0 2px #e6f4e4;
+}
+
+.txp-capability-checkAuthorizationContent-2M1Cv {
+  width: -moz-max-content;
+  width: max-content;
+  font-family: var(--font-family-component);
+}
+.txp-capability-checkAuthorizationWrapper-3ZgFk {
+  float: left;
+  margin-top: 5px;
+}
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-checkAuthorizationContent-2M1Cv {
+    width: 100%;
+  }
+}
+
+.txp-capability-warningIcon-FFkZo {
+  margin-bottom: 25px;
+}
+.txp-capability-borderRadius-4QmEP {
+  border-radius: var(--radius-full); /* (SemanticContextMatchOnly) */
+}
+.txp-capability-bankDetailsModalTitle-I04N4 {
+  width: 75%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 20px;
+  margin-top: -71px;
+}
+.txp-capability-bankDetailsModalContent-mDLHQ {
+  margin-left: 70px;
+}
+.txp-capability-bankDetailsModal-7t5NA {
+  padding-bottom: 20px;
+}
+.txp-capability-bankdetailsEditButtonIcon-r3XRy {
+  text-align: end;
+  margin-top: 5px;
+  margin-left: 370px;
+  cursor: pointer;
+}
+.txp-capability-bankdetailsEditIcon-LDfQu {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--color-icon-secondary);
+}
+.txp-capability-bankdetailsEditButtonText-PCuJI {
+  width: 40%;
+  margin-top: -20px;
+}
+.txp-capability-bankdetailsAddButtonIcon-DFZbC {
+  display: flex;
+  color: var(--color-action-special-use);
+  cursor: pointer;
+}
+.txp-capability-bankdetailsAddIcon-n4KI- {
+  text-align: end;
+  margin-top: -20px;
+  margin-left: 425px;
+  color: var(--color-icon-accent);
+}
+.txp-capability-bankdetailsAddButtonText-JBv8R {
+  margin-top: -16px;
+  color: var(--color-action-special-use);
+}
+.txp-capability-bankButtonContainer-qCthu button:focus {
+  border: 1px solid var(--color-input-border-primary-focus);
+  box-shadow: 0 0 0 2px #e6f4e4;
+}
+
+.txp-capability-paymentReceiptLink-I0F0b {
+  display: flex;
+  white-space: nowrap;
+  font-size: var(--font-size-action-medium);
+
+  /* Center the optional iconComp with the text */
+}
+.txp-capability-paymentReceiptLink-I0F0b span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+.txp-capability-locationDropdown-2OxYO {
+  margin-top: 0px;
+}
+
+.txp-capability-line-Tc8zm {
+  /* Normal non-css grid styling goes here */
+  padding: 10px 4px 0px;
+  margin-top: -1px;
+  border-top: 1px solid #e3e5e8;
+  border-bottom: 1px solid #e3e5e8;
+  position: relative; /*  for tooltips or other absolutely positioned children */
+  /* This should always render white. If we use colorBgPrimary this would render black in dark mode */
+  background-color: var(--color-container-background-primary); /* prevents see-through during drag and drop */
+}
+
+.txp-capability-line-Tc8zm > * {
+    margin-bottom: 10px;
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-line-Tc8zm > * {
+      padding: 0 5px;
+  }
+    }
+
+.txp-capability-line-Tc8zm {
+
+  /***************** GRID STYLING BELOW ***************/
+
+  /* Creates a grid of 2 columns with generally an unlimited number of rows.*/
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  grid-auto-flow: row;
+
+  /* By default, all children will take up the whole row unless explicitly given a `***Column` class below */
+}
+
+.txp-capability-line-Tc8zm > * {
+    grid-column: 1/4;
+  }
+
+/********************* These are shared styles available for children *********************/
+
+/* Options are things like delete, and done on mobile */
+
+.txp-capability-line-Tc8zm .txp-capability-options-onXZ9 {
+    /* Anything with this class is placed on the implicit ( or invisible ) css grid at the 15th row.
+            It does not exist, but essentially guarantees that this item will be the last element, no matter
+            if there are 2 items in a line, or 13. However, if we ever have more, we probably need to
+            a. redesign the interaction, or b. increase this index. Please don't let b happen */
+    grid-row: 15;
+  }
+
+/* Reserved for the amount field ONLY */
+
+.txp-capability-line-Tc8zm .txp-capability-amount-0plgo {
+    /* Same application as above, but amount always being placed "last" in the list before the options by design */
+    grid-row: 12;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-costAmount-odm7L {
+    grid-column: 1/2;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-costRate-\+YIHV {
+    grid-column: 2/3;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-costEstimateMarkup-njSXY {
+    grid-column: 3/5;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-descriptionAndLinkedIcon-GjjoO {
+    grid-row: 14;
+    grid-column: 1 / span 5;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-txpSkuNumber-ZtYIf {
+    grid-row: 3;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-txpServiceDate-OFwPR {
+    grid-row: 4;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-description-rVg6s {
+    grid-row: 14;
+    flex-grow: 1;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-firstColumn-KW2DF {
+    grid-column: 1/2;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-secColumn-dWNEP {
+    grid-column: 2/4;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-idx--Pfpt {
+    display: none;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-moreOptions-jYA-1 {
+    grid-row: 1;
+    grid-column: 3/3;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-productService-QQKtl {
+    grid-column: 1/3;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-rowClassOne-EUHJb {
+    grid-row: 2;
+    grid-column: 1/5;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-rowClassTwo-AVFGY {
+    grid-row: 2;
+    grid-column: 2/5;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-rowClassThree-j\+FES {
+    grid-row: 2;
+    grid-column: 3/5;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-classContainer-qmOBM {
+    position: relative;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-classFieldLabel-3uj5l {
+    padding-left: 8px;
+    width: auto;
+    height: 20px;
+    font-style: normal;
+    font-weight: var(--font-weight-input-label);
+    font-size: var(--font-size-input-label);
+
+    /*
+        * When both SKU and service fields are enabled the row holding classes gets crammed
+        * We solve this by pushing the the classes label over and allowing more room for the dropdown
+        */
+  }
+
+.txp-capability-skuAndService-1TDim:is(.txp-capability-line-Tc8zm .txp-capability-classFieldLabel-3uj5l) {
+      left: -90px;
+    }
+
+.txp-capability-line-Tc8zm .txp-capability-classLabelWithLine-Y5mJl {
+    color: var(--color-text-secondary);
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-classLabelEmptyLine-pIJ4J {
+    color: var(--color-text-secondary);
+    opacity: 0.5;
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-linkedTransactionLink-X-oVe {
+    color: var(--color-text-secondary);
+    padding: 0;
+  }
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-line-Tc8zm {
+    /************* Desktop Grid ****************/
+    /* primary   ----      rateArea  amount  options   */
+    /* secondary secondary secondary secondary options   */
+    /*      ( all extra fields fill these spaces )       */
+    /*      ( all extra fields fill these spaces )       */
+    grid-template-columns: minmax(245px, 1fr) 330px 1fr 1fr auto 40px;
+    grid-template-rows: auto;
+}
+
+    .txp-capability-line-Tc8zm .txp-capability-primary-8FMAA {
+      grid-row: 1/2;
+      grid-column: 1/2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-rateArea-JIytZ {
+      grid-row: 1/2;
+      grid-column: 2/3;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-quantityRateArea-N5UGt {
+      grid-row: 1/2;
+      grid-column: 3/3;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-amount-0plgo {
+      grid-row: 1/2;
+      grid-column: 3/5;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-taxDropdown-d1zNz {
+      grid-row: 1/2;
+      grid-column: 5/6;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-linked-2U0-p {
+      margin-top: 10px;
+      padding: 0;
+    }
+    .txp-capability-line-Tc8zm .txp-capability-options-onXZ9 {
+      grid-row: 3;
+      grid-column: 6/7;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-taxableCheckbox-zWvZK {
+      grid-column: 5/5;
+      padding: 0;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-oneTimeCheckbox-XBhrs {
+      grid-column: 5/5;
+      padding: 0;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-billableCheckbox-vam5w {
+      grid-column: 6/6;
+      padding: 0;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-moreOptions-jYA-1 {
+      grid-column: 6/7;
+      padding: 0;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-description-rVg6s {
+      flex-grow: 1;
+    }
+    .txp-capability-line-Tc8zm .txp-capability-descriptionAndLinkedIcon-GjjoO {
+      grid-row: 3/4;
+      grid-column: 1 / span 5;
+      display: flex;
+      gap: 10px;
+    }
+    .txp-capability-line-Tc8zm .txp-capability-txpSkuNumber-ZtYIf {
+      grid-row: 2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-columnOneAmdTwo-8PU0e {
+      grid-column: 1/2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-columnTwo-0kheX {
+      grid-column: 2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-txpServiceDate-OFwPR {
+      grid-row: 2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-lineNumber-PP31u {
+      display: block;
+      position: absolute;
+      left: -23px;
+      top: 21px;
+      top: 3px;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-draggable--yw8E {
+      display: block;
+      position: absolute;
+      left: -23px;
+      top: 21px;
+      width: 30px;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-hidden-sO0FQ {
+      display: none;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-handHeldStyle-XQNd0 {
+      grid-row: 4/4;
+      grid-column: 1/2;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-tabletStyle-jiNq5 {
+      grid-row: 4/4;
+      grid-column: 2/4;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-rowClassOne-EUHJb {
+      grid-row: 2;
+      grid-column: 1/5;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-rowClassTwo-AVFGY {
+      grid-row: 2;
+      grid-column: 2/5;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-rowClassThree-j\+FES {
+      grid-row: 2;
+      grid-column: 3/5;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-classContainer-qmOBM {
+      position: relative;
+      padding-top: 3px;
+      display: flex;
+      align-items: center;
+      padding-bottom: 5px;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-classesField-q24bn {
+      font-family: inherit;
+      padding-left: 5px;
+      width: 100%;
+    }
+
+    .txp-capability-line-Tc8zm .txp-capability-classLabel-sePOB {
+      padding-top: 10px;
+      position: absolute;
+      font-style: normal;
+      font-weight: var(--font-weight-input-label);
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+  }
+
+.txp-capability-line-Tc8zm .txp-capability-productServiceQF-JVqki {
+    border-color: var(--color-ui-info) !important;
+  }
+
+[class*='DropdownTypeahead-']:is(.txp-capability-line-Tc8zm .txp-capability-productServiceQF-JVqki) {
+      /* overrides width: fit-content*/
+      width: 100%;
+    }
+
+:is(.txp-capability-line-Tc8zm .txp-capability-productServiceQF-JVqki) [class*='TextField-TFInput-'] {
+      font-weight: var(--font-weight-input-text) !important;
+    }
+
+:is(:is(.txp-capability-line-Tc8zm .txp-capability-productServiceQF-JVqki) [class*='TextField-TFInput-'])::-moz-placeholder {
+        font-weight: var(--font-weight-component);
+      }
+
+:is(:is(.txp-capability-line-Tc8zm .txp-capability-productServiceQF-JVqki) [class*='TextField-TFInput-'])::placeholder {
+        font-weight: var(--font-weight-component);
+      }
+
+/*  @ids-ts/text-field */
+
+:is(.txp-capability-line-Tc8zm .txp-capability-defaultLine-3rqHG) [class*='TextField-TFInput-'] {
+      color: var(--color-input-placeholder-disabled) !important;
+    }
+
+.txp-capability-line-Tc8zm .txp-capability-classDropdownWrapper-WbBwm {
+    display: flex;
+    flex-grow: 1;
+  }
+
+/************* Desktop Grid ****************/
+
+/* primary   ----      rateArea  amount  taxDropdown  options   */
+
+/* secondary secondary secondary secondary options   */
+
+/*      ( all extra fields fill these spaces )       */
+
+/*      ( all extra fields fill these spaces )       */
+
+@media only screen and (min-width: 48em) {
+
+.txp-capability-line-Tc8zm.txp-capability-gridTaxDropdown-DBPoe {
+    /* this should match the grid-template-columns in LineLayout.module.css so the columns are aligned with the lines*/
+    grid-template-columns: minmax(130px, 1fr) minmax(280px, 340px) 1fr minmax(80px, 1fr) minmax(auto, 200px) 40px;
+}
+  }
+
+.txp-capability-lightComponents-6Fh6f .txp-capability-line-Tc8zm {
+  border-top: 1px solid undefined;
+  border-bottom: 1px solid undefined
+}
+
+.txp-capability-dark-1yebj .txp-capability-line-Tc8zm {
+  border-top: 1px solid #e3e5e8;
+  border-bottom: 1px solid #e3e5e8;
+    padding-left: 8px;
+    opacity: 0.5
+}
+
+.txp-capability-darkComponents-Re5\+E .txp-capability-line-Tc8zm {
+  border-top: 1px solid undefined;
+  border-bottom: 1px solid undefined
+}
+
+.txp-capability-field-1IcM\+ {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+/* @ids-ts/text-field input element */
+
+.txp-capability-readMode-vUH1B [class*='TextField-TFInput'],.txp-capability-readMode-vUH1B [class*='TextArea-ta-text-area-input'],.txp-capability-readMode-vUH1B [class*='StyledTextArea__TextAreaInput'],.txp-capability-readMode-vUH1B [class*='StyledTextField__Input'] {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    transition-property: border, background !important;
+    transition-duration: 0.35s !important;
+  }
+
+/* @ids/dropdown icon box used inside the quickfills */
+
+.txp-capability-readMode-vUH1B [class*='StyledDropdownTypeahead__IconBox-'],.txp-capability-readMode-vUH1B [class*='DropdownTypeahead-iconBox-'] {
+    border-color: transparent !important;
+    transition-duration: 0.35s !important;
+  }
+
+/* @ids/dropdown typeahead chevron icon used inside the quickfills */
+
+.txp-capability-readMode-vUH1B [class*='StyledDropdownTypeahead__DownIconWrapper-'],.txp-capability-readMode-vUH1B [class*='DropdownTypeahead-chevronIconWrapper-'],.txp-capability-readMode-vUH1B [class*='IconControl-iconControlButton-'],.txp-capability-readMode-vUH1B [class*='Dropdown-chevronDownIcon-'],.txp-capability-readMode-vUH1B [class*='txp-common-trashcanWrapper'],.txp-capability-readMode-vUH1B [class*='DatePicker-calendarIconButton-'] {
+    opacity: 0;
+    visibility: opacity !important;
+    transition-duration: 0.35s !important;
+  }
+
+/* @ids-ts/text-field input element */
+
+.txp-capability-writeMode-U2S92 [class*='TextField-TFInput'],.txp-capability-writeMode-U2S92 [class*='TextArea-ta-text-area-input'],.txp-capability-writeMode-U2S92 [class*='StyledTextArea__TextAreaInput'],.txp-capability-writeMode-U2S92 [class*='StyledTextField__Input'] {
+    transition-property: border, background !important;
+    transition-duration: 0.35s !important;
+  }
+
+/* @ids/dropdown icon box used inside the quickfills */
+
+.txp-capability-writeMode-U2S92 [class*='StyledDropdownTypeahead__IconBox-'],.txp-capability-writeMode-U2S92 [class*='DropdownTypeahead-iconBox-'] {
+    transition-property: border !important;
+    transition-duration: 0.35s !important;
+  }
+
+/* @ids/dropdown typeahead chevron icon used inside the quickfills */
+
+.txp-capability-writeMode-U2S92 [class*='StyledDropdownTypeahead__DownIconWrapper-'],.txp-capability-writeMode-U2S92 [class*='DropdownTypeahead-chevronIconWrapper-'],.txp-capability-writeMode-U2S92 [class*='Dropdown-chevronDownIcon-'],.txp-capability-writeMode-U2S92 [class*='IconControl-iconControlButton-'],.txp-capability-writeMode-U2S92 [class*='txp-common-trashcanWrapper'],.txp-capability-writeMode-U2S92 [class*='DatePicker-calendarIconButton-'] {
+    opacity: 1;
+    transition-property: opacity !important;
+    transition-duration: 0.35s !important;
+  }
+
+.txp-capability-fieldToSwap-pPf1F {
+  transition: transform 0.5s;
+}
+
+.txp-capability-swapContainer-kSKVP {
+  position: relative;
+}
+
+.txp-capability-swapContainer-kSKVP .txp-capability-switchPosition-\+D3-4 {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    line-height: 40px;
+    left: -50px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+  }
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 423px) {
+    .txp-capability-swapContainer-kSKVP .txp-capability-switchPosition-\+D3-4 {
+      top: -20px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .txp-capability-swapContainer-kSKVP .txp-capability-switchPosition-\+D3-4 {
+      left: 6%;
+      z-index: 1;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-swapContainer-kSKVP .txp-capability-switchPosition-\+D3-4 {
+      left: 38%;
+      z-index: 1;
+    }
+}
+
+.txp-capability-switchPosition-\+D3-4 > button:hover {
+  background-color: unset;
+}
+
+@media only screen and (min-width: 2560px) {
+    .txp-capability-swapContainer-kSKVP .txp-capability-switchPosition-\+D3-4 {
+      z-index: 1;
+    }
+}
+
+.txp-capability-taxItemRow-81OEe {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-taxItemRow-81OEe [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-taxItemRow-81OEe {
+    grid-template-columns: 82% 12%;
+  }
+}
+
+.txp-capability-lessCis-\+hWNl {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-lessCis-\+hWNl [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-lessCis-\+hWNl {
+    grid-template-columns: 82% 12%;
+  }
+}
+
+.txp-capability-achFeeForAeTronOverride-AvGMC {
+  margin-top: var(--space-component-gap-large);
+}
+
+.txp-capability-achFeeForAeLearnMoreLink-crOqh {
+  color: var(--color-link-text);
+  text-decoration: none;
+  font-size: var(--font-size-component-large);
+  font-style: normal;
+  font-weight: var(--font-weight-body-semibold);
+  line-height: var(--line-height-body);
+}
+
+.txp-capability-backToInvoiceBtn-A11eH {
+  min-width: 275px;
+}
+
+
+.txp-capability-paymentsCTAContainer-lEawY {
+  border-radius: var(--space-component-gap-medium);
+  background-color: var(--color-input-background-readonly);
+  padding: var(--space-container-padding-x-large) var(--space-container-padding-medium)
+    var(--space-container-padding-x-large) var(--space-container-padding-medium);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 555px;
+  width: 100%;
+}
+
+.txp-capability-paymentsCTAContainer-lEawY.txp-capability-invcDepositV2-xRDyn {
+  margin-top: var(--space-component-gap-medium);
+  margin-left: var(--space-container-padding-x-large);
+  width: auto;
+  padding: var(--space-container-padding-small) var(--space-container-padding-medium)
+    var(--space-container-padding-small) var(--space-container-padding-medium);
+}
+
+.txp-capability-paymentsCTATitle-hXF6h {
+  font-size: var(--font-size-body-2);
+  font-weight: var(--font-weight-body-bold);
+  line-height: var(--line-height-body);
+}
+
+.txp-capability-paymentsCTADescription-t9hVt {
+  line-height: var(--line-height-component);
+  margin-top: var(--space-component-gap-medium);
+}
+
+.txp-capability-paymentsActivateButton-PhTLY {
+  margin-top: var(--space-container-padding-small);
+}
+
+@media only screen and (max-width: 768px) {
+  .txp-capability-paymentsCTAContainer-lEawY {
+    margin-top: 2rem;
+    max-width: unset;
+  }
+}
+
+.txp-capability-radioButtonContainer-fENM2 {
+  display: flex;
+  flex-direction: column;
+  min-width: 26.4rem;
+  max-width: 31.9rem;
+  width: 100%;
+  padding-left: 0.4rem;
+  padding-top: 0.4rem;
+}
+
+.txp-capability-radioButtonContainer-fENM2 .txp-capability-bottomRadioButton-cxpsT {
+    margin-bottom: 1rem;
+  }
+
+.txp-capability-radioButtonContainer-fENM2 .txp-capability-radioButtonHeader-YAeOX {
+    display: flex;
+    align-items: center;
+    color: var(--color-text-primary, 'black');
+  }
+
+.txp-capability-radioButtonContainer-fENM2 .txp-capability-radioButtonHeader-YAeOX.txp-capability-depositRadioButtonHeader-B5iXY {
+    font-weight: var(--font-weight-body-semibold);
+    color: var(--color-action-complementary);
+    line-height: var(--line-height-component);
+  }
+
+.txp-capability-radioButtonContainer-fENM2 .txp-capability-paymentIconRow-MVjXS {
+    display: flex;
+    padding-left: 3.4rem;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+.txp-capability-radioButtonContainer-fENM2 .txp-capability-verticalLine-p-S7J {
+    border-left: 0.034rem solid var(--color-divider-primary);
+    height: 2.1rem;
+    padding-left: 0.4rem;
+  }
+
+/* Additional styles for invoice deposit */
+
+.txp-capability-radioButtonContainer-fENM2.txp-capability-chargeRecordRadioBtns-Xy\+Yh .txp-capability-topRadioButton-tgS9M {
+    margin-bottom: var(--space-container-padding-medium);
+  }
+
+.txp-capability-radioButtonContainer-fENM2.txp-capability-chargeRecordRadioBtns-Xy\+Yh .txp-capability-bottomRadioButton-cxpsT {
+    margin-bottom: var(--space-component-gap-small);
+  }
+
+.txp-capability-radioButtonContainer-fENM2.txp-capability-chargeRecordRadioBtns-Xy\+Yh .txp-capability-paymentIconRow-MVjXS {
+    padding-left: var(--space-container-padding-x-large);
+  }
+
+.txp-capability-newBadge-agtHw {
+  margin-left: var(--space-component-gap-large);
+}
+
+.txp-capability-balanceLabel-sxXmm {
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 25px;
+  margin-left: 8px;
+  color: var(--color-text-secondary);
+}
+
+.txp-capability-balanceAmount-8DR7B {
+  font-size: var(--font-size-input-text-small);
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.txp-capability-hideCls-gFgLU {
+  display: none;
+}
+
+.txp-capability-showCls-Y-3j1 {
+  display: block;
+  width: 100%;
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-accountQuickfillWrapper-28Mce {
+    grid-area: balanceText;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .txp-capability-accountQuickfillWrapper-28Mce {
+    flex-direction: column;
+  }
+  .txp-capability-balanceLabel-sxXmm {
+    margin-left: 0px;
+  }
+}
+
+.txp-capability-manageButton-bOWgN {
+  min-width: 48px;
+}
+
+/* Class Label Part */
+
+.txp-capability-classContainer-8uos8 {
+  position: relative;
+}
+
+.txp-capability-classLabel-8efQK {
+  position: absolute;
+  width: auto;
+  height: 20px;
+  left: 0px;
+  top: -23px;
+  font-style: normal;
+  font-weight: var(--font-weight-input-label);
+  font-size: var(--font-size-input-label);
+  line-height: 20px;
+  color: var(--color-input-label);
+}
+
+.txp-capability-creditLimitModalContent-St99B {
+  font-size: 19px;
+  line-height: 24px;
+  text-align: center;
+  left: 15px;
+}
+
+.txp-capability-confirmExclamation-zCQqw {
+  height: 80px;
+  width: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 20px;
+  color: var(--color-ui-attention);
+}
+
+
+  .txp-capability-DeleteModal-2ExCW [class*='Modal-headerWrapper'] {
+    padding-bottom: 0px;
+  }
+.txp-capability-DeleteModal-2ExCW p {
+    margin: 6px 0px 0px 0px;
+  }
+
+.txp-capability-taxMode-1Lppc {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.txp-capability-taxModeLabel-\+jE4Q {
+  font-style: normal;
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-input-label);
+  line-height: 20px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  color: var(--color-input-label);
+}
+
+.txp-capability-taxModeDropdown-j2zwu {
+  max-width: 200px;
+}
+
+/****Non Rethink txn CSS****/
+
+.txp-capability-nonRethinkTaxMode-RnBDF {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.txp-capability-nonRethinkTaxModeLabel-B61Br {
+  font-style: normal;
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-input-label);
+  padding: 5px;
+  color: var(--color-input-label);
+}
+
+
+  .txp-capability-confirmationModal-tM8Oh .txp-capability-modalHeader-HTLdM {
+    padding-bottom: var(--space-column-gap-small);
+    text-align: left;
+  }
+.txp-capability-confirmationModal-tM8Oh .txp-capability-modalContent-pIY48 {
+    white-space: pre-wrap;
+  }
+.txp-capability-confirmationModal-tM8Oh .txp-capability-modalActions-Z\+Vrr {
+    margin-top: 0;
+    padding-top: 0;
+  }
+.txp-capability-confirmationModal-tM8Oh [class*='Modal-actionsSectionDivider'] {
+    margin-top: var(--space-column-gap-small);
+    margin-bottom: var(--space-column-gap-x-small);
+    border-top: var(--space-component-gap-x-small) solid var(--color-container-border-secondary);
+  }
+
+.txp-capability-taxAlertOpenSalestax-qsQB6 {
+  font-size: var(--font-size-action-small);
+}
+
+
+  .txp-capability-c2Insights-nPW1v .txp-capability-c2InsightsPopoverButton-jXIqQ {
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+:is(.txp-capability-c2Insights-nPW1v .txp-capability-c2InsightsPopoverButton-jXIqQ) > div > div {
+      height: 32px; /* patches a weird focus ring bulge bug caused by the AnimatedBrand component */
+    }
+
+/* the popover is rendered outside of the wrapper so we can't nest the classes with .c2Insights */
+
+:scope .txp-capability-c2InsightsPopover-CC5ks {
+  width: 450px; /* c2 insight width on Figma */
+  border-radius: var(--radius-container-overlay); /* (SemanticContextMatchOnly) */
+
+  /* IA gradient border */
+  background: linear-gradient(white, white) padding-box padding-box,
+    conic-gradient(
+        from 180deg at 50% 50%,
+        rgb(0, 158, 172) 0deg,
+        rgb(0, 208, 224) 54deg,
+        rgb(35, 108, 255) 126deg,
+        rgb(0, 208, 224) 180deg,
+        rgb(197, 239, 113) 234deg,
+        rgb(0, 166, 59) 306deg,
+        rgb(0, 158, 172) 360deg
+      )
+      border-box border-box;
+  border-color: transparent;
+  border-width: 2px;
+}
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks)::before {
+    border-bottom-color: rgb(
+      35,
+      108,
+      255
+    ) !important; /* We're matching the triangle border to the color of the gradient where the triangle lays */
+    border-left-color: rgb(
+      35,
+      108,
+      255
+    ) !important; /* We're matching the triangle border to the color of the gradient where the triangle lays */
+    right: calc(100% - 7px) !important; /* Thickens the border of the triangle element */
+  }
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) p {
+    margin: 0px;
+    font-weight: var(--font-weight-component-semibold);
+  }
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-loading-r00KC {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 150px;
+  }
+
+:is(:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-loading-r00KC) p {
+      font-weight: var(--font-weight-body-semibold);
+      font-size: var(--font-size-component-medium);
+    }
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-detailsList-pDpKW {
+    margin: 0px;
+    padding: 0px;
+    padding-left: 20px;
+    font-weight: var(--font-weight-component-semibold);
+  }
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-suggestedActions-M2IBg {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+  }
+
+:is(:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-suggestedActions-M2IBg) .txp-capability-suggestedAction-FlcW9 {
+      padding: 8px 0px;
+      font-size: var(--font-size-action-small);
+      display: flex;
+      align-content: center;
+      gap: 8px;
+    }
+
+.txp-capability-completed-NiPDj:is(:is(:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-suggestedActions-M2IBg) .txp-capability-suggestedAction-FlcW9) .txp-capability-checkmark-Fke4g {
+          color: var(--color-ui-positive);
+        }
+
+.txp-capability-completed-NiPDj:is(:is(:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-suggestedActions-M2IBg) .txp-capability-suggestedAction-FlcW9) {
+
+        color: var(--color-text-primary);
+      }
+
+:is(:is(:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-suggestedActions-M2IBg) .txp-capability-suggestedAction-FlcW9):not(:last-of-type) {
+        border-bottom: 1px solid var(--color-divider-tertiary);
+      }
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-popoverFooter-zbL0F {
+    padding-top: 12px;
+  }
+
+/* Correct the positioning of the close button to avoid interference with the header title. */
+
+:is(:scope .txp-capability-c2InsightsPopover-CC5ks) .txp-capability-c2InsightRecurringPaymentHeader-Ewvlz {
+    margin-right: 5px;
+  }
+
+.txp-capability-dark-tlifZ .txp-capability-c2Insights-nPW1v {
+    padding: 4px
+}
+
+.txp-capability-lightComponents-u0WWC :scope .txp-capability-c2InsightsPopover-CC5ks {
+      padding: 8px 0px
+}
+
+.txp-capability-dark-tlifZ :scope .txp-capability-c2InsightsPopover-CC5ks {
+    padding-left: 20px;
+      padding: 8px 0px;
+      gap: 8px;
+    padding-top: 12px
+}
+
+.txp-capability-darkComponents-BlYw5 :scope .txp-capability-c2InsightsPopover-CC5ks {
+      padding: 8px 0px
+}
+
+
+  .txp-capability-aiThumbFeedback-CmOVL .txp-capability-modalTitle-sSWEo {
+    font-size: var(--font-size-component-x-large);
+    font-weight: var(--font-weight-body-semibold);
+  }
+.txp-capability-aiThumbFeedback-CmOVL .txp-capability-modalContent-QJY\+O {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-column-gap-medium);
+    width: 100%;
+    padding: var(--space-component-inline-padding-xxx-small) var(--space-container-padding-xx-large);
+  }
+.txp-capability-responseRecorded-r0HOK:is(.txp-capability-aiThumbFeedback-CmOVL .txp-capability-modalContent-QJY\+O) {
+      font-size: var(--font-size-component-large);
+      color: var(--color-action-complementary);
+      margin-top: var(--space-component-inline-padding-xxx-small);
+      text-align: center;
+      font-weight: var(--font-weight-body-semibold);
+    }
+
+.txp-capability-separator-R8PRJ {
+  background-color: var(--color-divider-tertiary);
+  color: var(--color-divider-tertiary);
+  height: 1px;
+  border: 0;
+  margin: 0 40px;
+}
+
+.txp-capability-modalContainer-y-3FN {
+  padding: 0 0 32px 0;
+}
+
+.txp-capability-buttonRightPad-EhZaM {
+  margin-right: 16px;
+}
+
+.txp-capability-changeOrderPageMessage-tbtY0 {
+  padding: 20px;
+  position: static;
+  top: 0;
+  z-index: 1;
+}
+.txp-capability-papWrapper-oXE0O {
+  display: inline-block;
+  padding: 0 4px;
+}
+
+.txp-capability-warningMessageContainer-vlFVz {
+  padding: 16px 20px;
+}
+
+.txp-capability-priceRulesModal-PqRmD {
+  display: flex;
+}
+.txp-capability-priceRulesModal-PqRmD .txp-capability-modalIconImage-hnVkR {
+    color: var(--color-icon-accent);
+    padding: var(--space-container-padding-small);
+    border-radius: var(--radius-full);
+    background: var(--color-container-background-accent);
+    width: 32px;
+    height: 32px;
+  }
+.txp-capability-priceRulesModal-PqRmD [class*='Modal-title'] {
+    font-weight: var(--font-weight-body-bold);
+  }
+.txp-capability-priceRulesModal-PqRmD [class*='Modal-subtitle'] {
+    font-weight: var(--font-weight-body-bold);
+  }
+.txp-capability-priceRulesModal-PqRmD .txp-capability-ponAccessPoint-\+QxkD {
+    display: inline-block;
+  }
+:is(.txp-capability-priceRulesModal-PqRmD .txp-capability-ponAccessPoint-\+QxkD) span {
+      font-weight: var(--font-weight-body-bold);
+      padding-left: 2px;
+    }
+
+.txp-capability-guidedTourStep-mncyn {
+  /* this prevents the guided tour tooltip from appearing behind the overlay and becoming unclickable */
+  z-index: 200000;
+  /* This prevents the guided tour tooltip from becoming transparent on mobile */
+  background: var(--color-container-background-primary);
+  max-width: 400px;
+  min-width: 400px;
+  padding-right: 35px;
+}
+.txp-capability-guidedTourStep-mncyn[class*='GuidanceTooltip-responsiveWrapper-'] {
+    top: unset;
+    bottom: 0;
+    min-width: unset;
+    width: 100%;
+  }
+
+
+/*# sourceMappingURL=optimized-src-3b4bfd-54daa454.170a9fd74e85119a.css.map*/

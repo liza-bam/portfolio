@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>icons/nav/ic_chevron_down</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M17.293,8.293 L12,13.586 L6.707,8.293 C6.316,7.902 5.684,7.902 5.293,8.293 C4.902,8.684 4.902,9.316 5.293,9.707 L11.293,15.707 C11.488,15.902 11.744,16 12,16 C12.256,16 12.512,15.902 12.707,15.707 L18.707,9.707 C19.098,9.316 19.098,8.684 18.707,8.293 C18.316,7.902 17.684,7.902 17.293,8.293" id="path-1"></path>
+    </defs>
+    <g id="icons/nav/ic_chevron_down" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <mask id="mask-2" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+        <g id="Mask"></g>
+        <g id="Ω/Mixins/Icon-/Default" mask="url(#mask-2)" fill="#6B6C72">
+            <g id="Ω/Mixins/Color-/Gray-02">
+                <rect id="Ω/Mixins/Color/Gray-02" x="0" y="0" width="24" height="24"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,9 @@
+/*!
+ * qbshared-core-search-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.qbshared-core-search-ui{visibility:visible;background-color:var(--color-container-background-primary)}
+.ActionableSearchInfo{padding:25px 0;display:flex;flex-direction:column}.ActionableSearchInfo .textContent{margin:0 30px}.ActionableSearchInfo .textContent .header{font-weight:var(--font-weight-heading);margin-bottom:10px}.ActionableSearchInfo .idsTSButton{min-width:125px;width:-moz-fit-content;width:fit-content;align-self:center}
+.global-search-container[data-open=true] .LinearLoader{position:absolute;overflow:hidden;width:100%;height:0px;background-color:var(--color-progress-indicator);transition:height .2s ease-out}.global-search-container[data-open=true] .LinearLoader[data-loading=true]{height:4px}.global-search-container[data-open=true] .indeterminate{position:relative;width:100%;height:100%}.global-search-container[data-open=true] .indeterminate:before{content:"";position:absolute;height:100%;background:linear-gradient(90deg, var(--color-progress-indicator), #53b700, var(--color-progress-indicator));animation:indeterminate_first 1s infinite ease-in;animation-delay:-0.25s}@keyframes indeterminate_first{0%{left:-100%;width:100%}100%{left:100%;width:100%}}
+
+/*# sourceMappingURL=8609.1df64ea6baf0d3dc.css.map*/

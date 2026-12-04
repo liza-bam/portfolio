@@ -1,0 +1,197 @@
+/*!
+ * smart-forecasting-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.errorMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.errorImage {
+  height: 141px;
+  width: 138px;
+}
+
+.errorText {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: var(--color-text-primary);
+}
+
+.errorTextHeader {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.errorTextDetail {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.explainabilityErrorGridView {
+  margin-top: 35%;
+}
+
+/* Balance Sheet Explainability Styles */
+.bs-explainability-container {
+    font-family: 'Avenir Next forINTUIT';
+    padding: 10px 0;
+    line-height: 1.5;
+  }
+  
+  .bs-explainability-title {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 2;
+    letter-spacing: 0;
+    margin-bottom: 14px;
+    color: var(--color-text-primary);
+  }
+  
+  .bs-section {
+    margin-bottom: 10px;
+  }
+  
+  .bs-section:not(:last-child) {
+    border-bottom: 1px solid var(--color-container-border-secondary);
+  }
+  
+  .bs-section:last-child {
+    padding-bottom: 24px;
+  }
+  
+  .bs-section-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 2.4;
+    letter-spacing: 0;
+    margin-bottom: 6px;
+    color: var(--color-text-primary);
+  }
+  
+  .bs-account-definition {
+    margin-bottom: 20px;
+  }
+  
+  .bs-account-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 2;
+    margin-bottom: px;
+    color: var(--color-text-primary);
+  }
+  
+  .bs-account-description {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: var(--color-text-secondary);
+  }
+  
+  .bs-formula-logic {
+    background-color: var(--color-container-background-info);
+    border: 1px solid var(--color-container-background-info);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 8px;
+  }
+  
+  .bs-formula-logic-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 6px;
+    letter-spacing: 0;
+  }
+  
+  .bs-formula-logic-content {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    font-family: 'Avenir Next forINTUIT';
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+.explainability-forecast-category-table {
+  margin-top: 12px;
+  margin-bottom: 13px;
+  font-weight: 400;
+  font-family: 'Avenir Next forINTUIT';
+  font-size: 14px;
+  font-style: normal;
+  line-height: 0px;
+}
+
+.explainability-forecast-category-border-cell {
+  text-align: left;
+  border: 1px solid var(--color-container-border-secondary);
+  width: 39%;
+  font-size: 14px !important;
+}
+
+.explainability-forecast-total-border-cell {
+  text-align: right;
+  border: 1px solid var(--color-container-border-secondary);
+  width: 61%;
+  font-size: 14px !important;
+}
+
+.explainability-forecast-total-row {
+  background: rgba(235, 249, 255, 1);
+  font-weight: 600;
+}
+
+.explainability-headers {
+  font-weight: 400;
+  line-height: 24px;
+  font-size: 16px;
+}
+
+.explainabilityContent {
+  font-family: 'Avenir Next forINTUIT';
+  text-align: left;
+  font-weight: 400;
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+
+.explainabilityTitle {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+}
+.explainabilityList {
+  margin-bottom: 10px;
+  padding-left: 25px;
+}
+
+.explainabilityLoader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+
+/*# sourceMappingURL=760.d982d0874e345c42965ba0fc0c3f.css.map*/

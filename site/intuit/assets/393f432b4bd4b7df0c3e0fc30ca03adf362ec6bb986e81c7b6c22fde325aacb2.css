@@ -1,0 +1,23 @@
+.email-eligibility-modal header {
+  padding-bottom: 0px !important;
+}
+.email-eligibility-modal h1 {
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-heading-5);
+  line-height: 32px;
+  text-align: left;
+}
+.email-eligibility-modal .indeterminate-short-spinner {
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+  margin-bottom: 200px;
+}
+.email-eligibility-modal .content-container p {
+  font-weight: var(--font-weight-body);
+  font-size: var(--font-size-body-2);
+  line-height: 24px;
+}
+.email-eligibility-modal .actions-container {
+  padding-top: 0px;
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>icons/nav/ic_chevron_up</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M12.70725,8.29325 C12.31625,7.90225 11.68425,7.90225 11.29325,8.29325 L5.29325,14.29325 C4.90225,14.68425 4.90225,15.31625 5.29325,15.70725 C5.68425,16.09825 6.31625,16.09825 6.70725,15.70725 L12.00025,10.41425 L17.29325,15.70725 C17.48825,15.90225 17.74425,16.00025 18.00025,16.00025 C18.25625,16.00025 18.51225,15.90225 18.70725,15.70725 C19.09825,15.31625 19.09825,14.68425 18.70725,14.29325 L12.70725,8.29325 Z" id="path-1"></path>
+    </defs>
+    <g id="icons/nav/ic_chevron_up" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <mask id="mask-2" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+        <g id="Mask"></g>
+        <g id="Ω/Mixins/Icon-/Default" mask="url(#mask-2)" fill="#6B6C72">
+            <g id="Ω/Mixins/Color-/Gray-02">
+                <rect id="Ω/Mixins/Color/Gray-02" x="0" y="0" width="24" height="24"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

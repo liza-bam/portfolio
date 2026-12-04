@@ -1,0 +1,168 @@
+.simple-txn-table {
+  --gray0: #000000;
+  --gray1: #393a3d;
+  --gray2: #6b6c72;
+  --gray3: #8d9096;
+  --gray4: #babec5;
+  --gray5: #d4d7dc;
+  --gray6: #e3e5e8;
+  --gray7: #eceef1;
+  --gray8: #f4f5f8;
+  --gray9: #ffffff;
+  --focus-color: #2ca01c;
+  background-color: var(--gray9);
+  min-width: 100%;
+  border-collapse: separate;
+}
+.dark-mode .simple-txn-table {
+  --gray0: #ffffff;
+  --gray1: #f4f5f8;
+  --gray2: #eceef1;
+  --gray3: #e3e5e8;
+  --gray4: #d4d7dc;
+  --gray5: #babec5;
+  --gray6: #8d9096;
+  --gray7: #6b6c72;
+  --gray8: #393a3d;
+  --gray9: #000000;
+}
+.simple-txn-table > thead > tr > th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background-color: var(--gray9);
+  border-bottom-width: 2px;
+}
+.simple-txn-table th,
+.simple-txn-table td {
+  border-bottom: 1px solid var(--gray5);
+  padding: 12px;
+  white-space: nowrap;
+}
+.simple-txn-table > tfoot > tr > td {
+  z-index: 2;
+  background-color: var(--gray8);
+  border-bottom: 0px;
+  border-top: 1px solid var(--gray5);
+  font-weight: 600;
+}
+@media screen and (min-height: 640px) {
+  .simple-txn-table > tfoot > tr > td {
+    position: sticky;
+    bottom: 35px;
+  }
+}
+.simple-txn-table th.sortable {
+  cursor: pointer;
+}
+.simple-txn-table th::after,
+.simple-txn-table th::before {
+  display: none;
+  width: 20px;
+  text-align: center;
+  font-size: 10px;
+  line-height: 10px;
+  content: "";
+}
+.simple-txn-table th.sortable.column-align-start::after {
+  display: inline-block;
+}
+.simple-txn-table th.sortable.column-align-end::before {
+  display: inline-block;
+}
+.simple-txn-table th.sorted-asc::after,
+.simple-txn-table th.sortable:not(.sorted)[data-default-sort="asc"]:hover::after,
+.simple-txn-table th.sorted-asc::before,
+.simple-txn-table th.sortable:not(.sorted)[data-default-sort="asc"]:hover::before {
+  content: "▲";
+}
+.simple-txn-table th.sorted-desc::after,
+.simple-txn-table th.sortable:not(.sorted):hover::after,
+.simple-txn-table th.sorted-desc::before,
+.simple-txn-table th.sortable:not(.sorted):hover::before {
+  content: "▼";
+}
+.simple-txn-table th:focus[data-a11yfocus="true"] {
+  box-shadow: inset 0 0 0 2px var(--focus-color);
+}
+.simple-txn-table tr.row-checked > td {
+  background-color: var(--gray7);
+}
+.simple-txn-table tr.selectable:hover,
+.simple-txn-table tr.selectable.hover {
+  cursor: pointer;
+  background-color: var(--gray8);
+}
+.simple-txn-table tr.selectable[data-a11yfocus="true"]:focus {
+  box-shadow: inset 0 0 2px 2px var(--focus-color);
+}
+.simple-txn-table .column-align-end {
+  text-align: right;
+}
+.simple-table-pagination-control {
+  background-color: var(--gray9);
+  text-align: right;
+  padding: 1rem 0;
+  color: var(--gray1);
+  font-size: 1.4rem;
+  line-height: 1.4rem;
+}
+@media screen and (min-height: 640px) {
+  .simple-table-pagination-control {
+    position: sticky;
+    bottom: 0;
+  }
+}
+.simple-table-pagination-control > * {
+  padding: 0.8rem 1.5rem;
+}
+@media screen and (max-width: 640px) {
+  .simple-table-pagination-control {
+    text-align: center;
+  }
+  .simple-table-pagination-control .table-first-page-button {
+    margin-left: -38px;
+    margin-right: -15px;
+  }
+  .simple-table-pagination-control .table-last-page-button {
+    margin-right: -38px;
+    margin-left: -15px;
+  }
+}
+@media screen and (max-width: 450px) {
+  .simple-table-pagination-control {
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+  }
+  .simple-table-pagination-control > * {
+    padding: 0.8rem 1rem;
+  }
+}
+.simple-table-pagination-control button {
+  background: none;
+  border: 0;
+  font-weight: 600;
+  border-radius: 2rem;
+  height: auto;
+  font-size: inherit;
+  line-height: inherit;
+}
+.simple-table-pagination-control button:not(:disabled):hover {
+  cursor: pointer;
+  background: var(--gray6);
+}
+.simple-table-pagination-control button:not(:disabled):focus {
+  box-shadow: inset 0 0 0 3px var(--gray7);
+}
+.simple-table-pagination-control button:disabled:hover {
+  background: none;
+}
+.simple-table-pagination-control button:disabled {
+  opacity: 0.4;
+}
+@media screen and (min-height: 640px) {
+  .qbse-widget-container .sales-list-ui .sales-table-section .simple-table-pagination-control {
+    position: sticky;
+    bottom: -20px;
+  }
+}

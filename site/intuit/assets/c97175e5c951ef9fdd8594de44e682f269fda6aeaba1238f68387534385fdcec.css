@@ -1,0 +1,85 @@
+/*!
+ * input-to-action-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+._6tdp3IlcjOa9CDKBExNKCQ\=\= {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 12px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.QVKMWsbDCimPv-BgwFr-Cw\=\= {
+  padding: 0px;
+}
+
+.qio3X2iaeQWitI-RlJWJ3g\=\= {
+  /* sometimes the payments-agent package has a padding at the bottom, */
+  /* and sometimes it doesn't, depending on which suggestion it's showing */
+  /* so probably this should be played with, or the padding should be removed from the agent app */
+  margin-top: 12px;
+}
+
+.-LdZQGEa7kf1HkBDEIQDNg\=\= {
+  text-align: center;
+  font-weight: 500;
+  color: #6b6c72;
+}
+
+._8DlY2jwM8IyYRFioC\+7-Ag\=\= {
+  all: unset;
+  cursor: pointer;
+  color: #0077c5;
+
+  &:focus {
+    outline: revert;
+  }
+}
+
+/* hacky CSS to override qualtrics survey CSS */
+div[class*='ia-toolbox-footer-container'] {
+  margin-top: 12px;
+}
+
+div[class*='ia-toolbox-footer-container']
+  div[class*='qualtrics-siteintercept'] {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+div[class*='ia-toolbox-footer-container']
+  div[class*='qualtrics-siteintercept']
+  fieldset {
+  width: 100%;
+}
+
+div[class*='ia-toolbox-footer-container']
+  div[class*='qualtrics-siteintercept']
+  div[aria-label*='Is this useful?']
+  fieldset {
+  display: inline-block;
+}
+
+div[class*='ia-toolbox-footer-container']
+  div[class*='qualtrics-siteintercept']
+  fieldset
+  textarea[class*='QSI__EmbeddedFeedbackContainer_OpenText'] {
+  width: 93% !important;
+  margin: auto;
+  margin-bottom: 5px;
+}
+
+div[class*='ia-toolbox-footer-container']
+  div[class*='QSI__EmbeddedFeedbackContainer']:not([class*='Thumbs']):not(
+    [class*='SVG']
+  ) {
+  width: 100% !important;
+  margin-top: 0px !important;
+}
+
+
+/*# sourceMappingURL=2657.6dbeab4f250d9a4e.css.map*/

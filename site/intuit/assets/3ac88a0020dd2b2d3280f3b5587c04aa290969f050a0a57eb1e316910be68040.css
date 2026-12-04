@@ -1,0 +1,73 @@
+/*!
+ * input-to-action-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.p1fxKwPKVgbTO2scjRu2xw\=\= {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-component-gap-large, 12px);
+}
+
+.lsx2xRDE5yKQIaJL0MxNmA\=\= {
+  .m\+-Oc57xISdK\+DMSjPt-hQ\=\= {
+    display: flex;
+    align-items: center;
+    gap: var(--space-component-inline-padding-medium, 8px);
+  }
+
+  .tg3\+xuqdz9JHwDXYT2JExQ\=\= {
+    font-size: var(--font-size-20, 20px);
+  }
+
+  .wrROoCKsfGMKIatIDHJzmQ\=\= {
+    margin-top: var(--space-component-gap-large, 12px);
+    font-size: var(--font-size-body-3, 14px);
+  }
+}
+
+.w4ZZ5aFhm9yhTi9vc9mbMA\=\= {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-row-gap-large, 40px);
+  padding: var(--space-large, 24px);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+
+  [class*='idsTSSwitch'] {
+    justify-content: space-between;
+  }
+
+  [class*='idsTSTextarea'] {
+    min-height: 52px;
+    flex: 1 0 0;
+    [class*='TextArea-ta-label'] {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      flex: 1 0 0;
+      [class*='TextArea-ta-text-area-input'] {
+        height: 100%;
+      }
+
+      [class*='InlineValidationMessage-ivm-wrapper'] {
+        display: none;
+      }
+    }
+  }
+}
+
+.DZ-q0Vzb8Nt8JfOF2fl\+MQ\=\= {
+  display: flex;
+  flex-grow: 1;
+  align-items: end;
+  gap: var(--space-component-gap-large, 12px);
+  justify-content: space-between;
+}
+
+.AnimatedBrand-animated-brand-2d881cc{width:32px;height:32px}
+/*# sourceMappingURL=main.css.map */
+._typewriter_qlf0d_1{display:inline-block}._typewriter_qlf0d_1>span._fade_qlf0d_5{animation-name:_fade_qlf0d_5;animation-timing-function:ease-in-out;animation-fill-mode:forwards;animation-direction:normal}._typewriter_qlf0d_1>span._fast_qlf0d_12{animation-duration:.25s}@keyframes _fade_qlf0d_5{0%{opacity:0}to{opacity:1}}._intuitAssistMessageContents_rs75h_1{display:flex;align-items:top;gap:12px}._intuitAssistMessageContents_rs75h_1 ._message_rs75h_6{color:var(--intuit-light-header-headerTitleDefaultColor, #393a3d);display:flex;align-items:center}
+
+
+/*# sourceMappingURL=5034.ea5c1f02fbce9b8d.css.map*/

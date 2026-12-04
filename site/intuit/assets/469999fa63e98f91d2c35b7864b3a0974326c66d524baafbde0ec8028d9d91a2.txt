@@ -1,0 +1,5269 @@
+/*!
+ * sales-forms-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+@import url(https://c.navattic.com/nv_static/107c35649a6da674d37f12cacc5e341cfe65ba800bcf1c7d0e586dad9079038f);
+
+/* Load in 3rd party fonts for customization options. If we ever have more than like 5, we might want to look into dynamic loading */
+.txp-capability-generalLayout-Fpo6r {
+  /* All fonts will come from this base font size */
+  font-size: var(--font-size-body-2);
+  /* The variable --panel-width is defined at the generalLayout level, Defining it here standardizes the panel width throughout the application, promoting a consistent design appearance and easing maintenance or future updates on the panel width */
+  --panel-width: 300px;
+}
+@media only screen and (min-width: 48em) {
+.txp-capability-generalLayout-Fpo6r {
+    /* All fonts will come from this base font size */
+    font-size: var(--font-size-body-3);
+}
+  }
+.txp-capability-generalLayout-Fpo6r [class*='PageMessage-message'] {
+    font-size: var(--font-size-component-x-small);
+  }
+.txp-capability-generalLayout-Fpo6r [class*='PageMessage-message'] {
+    margin-top: 0px;
+  }
+.txp-capability-generalLayout-Fpo6r div[class*='PageMessage-wrapper'] {
+    padding: 4px 7px;
+  }
+.txp-capability-generalLayout-Fpo6r {
+  /* This is the default font color for the form */
+  color: var(--color-text-primary);
+}
+.txp-capability-generalLayout-Fpo6r [class*='Trowser-sectionContent'] {
+    max-width: unset;
+  }
+.txp-capability-generalLayout-Fpo6r [class*='DatePicker-calendarIconButton-'] svg {
+    height: 22px;
+  }
+/*
+       Style resets on components inside the layout Below this comment
+       Use this area for global Harmony/Legacy-shell css overrides
+       as well as global ids/ids-ts overrides
+       vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+    */
+.txp-capability-generalLayout-Fpo6r [class*='StyledDropdownTypeahead__IconBox-'] {
+    margin-top: 0px !important;
+    height: 31px;
+  }
+/*  Normalize input font weights */
+/*  Normalize input font size + colors + family */
+.txp-capability-generalLayout-Fpo6r [class*='TextField-TextFieldWrapper-'],.txp-capability-generalLayout-Fpo6r [class*='TextField-TFInputWrapper-'],.txp-capability-generalLayout-Fpo6r [class*='TextArea-ta-label'] {
+    font-family: inherit;
+  }
+/* & label {
+
+    } */
+.txp-capability-generalLayout-Fpo6r textarea {
+    height: 6.7em;
+    resize: none;
+    margin-top: 1px;
+  }
+.txp-capability-generalLayout-Fpo6r [class*='TextArea-ta-text-area-input'] {
+    /* we can't use the design token here because we are overriding a style from a component in another library.*/
+    font-weight: var(--font-weight-component);
+  }
+.txp-capability-generalLayout-Fpo6r [class*='SplitButton-buttonWrapper-'] {
+    /* Override harmony defaults to fix the border radius on @ids-ts/split-button */
+    border-top-right-radius: var(--radius-none) !important; /* trying to fix split button issue by adding important */
+    border-bottom-right-radius: var(
+      --radius-none
+    ) !important; /* trying to fix split button issue by adding important */
+  }
+:is(.txp-capability-generalLayout-Fpo6r [class*='SplitButton-buttonWrapper-']):focus {
+      outline: none;
+    }
+[class*='Button-focus']:is(.txp-capability-generalLayout-Fpo6r [class*='SplitButton-buttonWrapper-']):focus:not(:active):before {
+        border-top-right-radius: var(--radius-none);
+        border-bottom-right-radius: var(--radius-none);
+        z-index: 1;
+      }
+.txp-capability-generalLayout-Fpo6r [class*='SplitButton-downButtonWrapper-'] {
+    border-top-left-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+    border-bottom-left-radius: var(--radius-none) !important; /* trying to fix spli button issue by adding important */
+  }
+:is(.txp-capability-generalLayout-Fpo6r [class*='SplitButton-downButtonWrapper-']):focus {
+      outline: none;
+    }
+[class*='Button-focus']:is(.txp-capability-generalLayout-Fpo6r [class*='SplitButton-downButtonWrapper-']):focus:not(:active):before {
+        border-top-left-radius: var(--radius-none);
+        border-bottom-left-radius: var(--radius-none);
+        z-index: 1;
+      }
+/* Link style overrides */
+:is(.txp-capability-generalLayout-Fpo6r a):focus {
+      /* harmony style override */
+      outline-offset: 2px;
+      border: 1px solid var(--color-selection-indicator);
+      box-shadow: 0 0 0 2px #e6f4e4;
+    }
+/* to fix show existing attachment drawer height */
+.txp-capability-generalLayout-Fpo6r [class*='Drawer-wrapper-'] {
+    height: calc(100% - 107px);
+  }
+.txp-capability-authorizationInfoMessage-gFTsq {
+  margin-left: 25px !important;
+  padding: 16px !important;
+}
+/*layout Header*/
+.txp-capability-generalLayoutHeader-x\+JGr {
+  background-color: #f4f5f8 !important;
+  z-index: 3;
+  border-bottom: none !important;
+  color: var(--color-text-primary);
+}
+.txp-capability-generalLayoutHeader-x\+JGr [class*='TrowserHeader-headerTitleText'] {
+    white-space: nowrap;
+    line-height: 50px !important;
+    font-weight: var(--font-weight-heading);
+    font-size: var(--font-size-heading-5) !important;
+    height: 50px;
+  }
+.txp-capability-generalLayoutHeader-x\+JGr [class*='TrowserHeader-headerLeft'] {
+    padding-left: 0px !important;
+  }
+:is(.txp-capability-generalLayoutHeader-x\+JGr [class*='TrowserHeader-headerLeft']) [class*='TrowserHeader-historyBtn-'] {
+      margin-left: 3px;
+      padding: 0px;
+      margin-top: 5px;
+      height: 50% !important;
+    }
+:is(:is(:is(.txp-capability-generalLayoutHeader-x\+JGr [class*='TrowserHeader-headerLeft']) [class*='TrowserHeader-historyBtn-']) button) svg {
+          width: 33px;
+          height: 33px;
+        }
+:is(.txp-capability-generalLayoutHeader-x\+JGr [class*='TrowserHeader-headerLeft']) h5 {
+      margin-left: 3px;
+    }
+.txp-capability-generalLayoutContent-zJAFd {
+  grid-template-areas:
+    'header header header header'
+    'txnDetails txnDetails txnDetails txnDetails'
+    'BottomFields BottomFields BottomFields BottomFields';
+}
+.txp-capability-generalLayoutContent-zJAFd label,
+.txp-capability-generalLayoutContent-zJAFd label span {
+  line-height: 25px;
+}
+.txp-capability-voidTransactionInfoMessage-Gmicd {
+  padding: 20px 25px;
+  position: static;
+  top: 0;
+  z-index: 1;
+}
+.txp-capability-generalLayoutBottomFields-ZNk4k {
+  grid-area: BottomFields;
+  background-color: var(--color-container-background-primary);
+  padding: 15px 40px;
+  grid-template-areas:
+    'itemLines itemLines itemLines itemLines'
+    'msgTotal msgTotal msgTotal msgTotal'
+    'privacy privacy privacy privacy';
+}
+.txp-capability-generalLayoutContent-zJAFd .txp-capability-errorGeneralLayoutMessage-AJJXF {
+  position: static;
+}
+/* mobile devices */
+@media only screen and (min-width: 320px) and (max-width: 1023px) {
+  .txp-capability-generalLayoutBottomFields-ZNk4k {
+    padding: 0 25px 0px 25px;
+  }
+
+  .txp-capability-generalLayoutMsgTotalFields-mmWKW {
+    display: grid;
+    grid-area: msgTotal;
+    grid-template-areas:
+      'msgs'
+      'totals';
+    grid-template-columns: 100%;
+  }
+
+  .txp-capability-generalLayout-Fpo6r [class*='TrowserHeader-headerTitleText'] {
+    white-space: nowrap;
+    line-height: 50px;
+    font-size: 22px !important;
+    font-weight: var(--font-weight-heading);
+    height: 50px;
+  }
+}
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-generalLayoutBottomFields-ZNk4k {
+    padding: 15px 40px;
+  }
+
+  .txp-capability-generalLayoutMsgTotalFields-mmWKW {
+    display: grid;
+    grid-area: msgTotal;
+    grid-template-areas: 'msgs totals';
+    grid-template-columns: 64% 36%;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalLayoutBottomFields-ZNk4k {
+    padding: 0 25px 0px 25px;
+  }
+
+  .txp-capability-generalLayoutMsgTotalFields-mmWKW {
+    display: grid;
+    grid-area: msgTotal;
+    grid-template-areas:
+      'msgs'
+      'totals';
+    grid-template-columns: 100%;
+  }
+
+  .txp-capability-formFieldsWithShowExistingDrawerOpen-3lvWq {
+    width: 100%;
+  }
+  :scope [class*='Drawer-wrapper-'] {
+    width: 355px !important;
+  }
+}
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-generalLayoutBottomFields-ZNk4k {
+    padding: 15px 40px;
+  }
+
+  .txp-capability-generalLayoutMsgTotalFields-mmWKW {
+    display: grid;
+    grid-area: msgTotal;
+    grid-template-areas: 'msgs totals';
+    grid-template-columns: 58% 42%;
+  }
+}
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalLayoutMsgTotalFields-mmWKW {
+    display: grid;
+    grid-area: msgTotal;
+    grid-template-areas: 'msgs totals';
+    grid-template-columns: 70% 30%;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .txp-capability-trowserCancelButton-4BNbF {
+    display: none;
+  }
+  .txp-capability-trowserRevertButton-NBy88 {
+    display: flex;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .txp-capability-trowserCancelButton-4BNbF .txp-capability-trowserRevertButton-NBy88 {
+    display: flex;
+  }
+}
+@media only screen and (max-width: 768px) {
+    [class='showExistingAttachmentDrawer'] [class*='Drawer-wrapper-'] {
+      height: calc(100% - 148px) !important;
+      z-index: unset !important;
+    }
+}
+.txp-capability-formFieldsWithShowExistingDrawerOpen-3lvWq {
+  max-width: calc(100% - 356px);
+}
+[class='showExistingAttachmentDrawer'] [class*='Drawer-wrapper-'] {
+    height: calc(100% - 107px);
+    z-index: unset !important;
+  }
+@media only screen and (min-width: 700px) {
+  .txp-capability-transactionPanelOpen-zgkRp {
+    width: calc(100vw - var(--panel-width));
+  }
+}
+.txp-capability-dark-1Z5BV .txp-capability-generalLayoutHeader-x\+JGr {
+  background-color: #393a3d !important
+}
+
+.txp-capability-trowserFooter-Ahm5j {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  text-align: right;
+  flex-wrap: wrap;
+  height: auto;
+}
+
+.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3 {
+    display: flex;
+    white-space: nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3) button {
+      font-size: var(--font-size-action-medium);
+      color: var(--color-action-standard);
+      font-weight: var(--font-weight-component-bold);
+    }
+
+:is(:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3) button):focus {
+        outline-width: 1px;
+        outline-style: auto;
+        outline-color: var(--color-focus-indicator);
+        box-shadow: unset;
+        outline-offset: 4px;
+      }
+
+:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3) a {
+      color: var(--color-text-inverse);
+      font-weight: var(--font-weight-component-bold);
+    }
+
+:is(:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3) a):hover {
+        text-shadow: 0 10px 20px #ffffff;
+      }
+
+:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3) > div:not(:first-child) {
+      border-left: 1px solid #6b6c72;
+    }
+
+.txp-capability-trowserFooter-Ahm5j .txp-capability-primaryActions-FOt7D {
+    display: flex;
+    white-space: nowrap;
+    justify-content: end;
+    gap: 12px;
+    margin-left: auto;
+    margin-right: 10px;
+  }
+
+:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-primaryActions-FOt7D) button {
+      font-size: var(--font-size-action-medium);
+      border-radius: var(--radius-action);
+      height: 36px;
+      box-shadow: none;
+    }
+
+[class*='SplitButton-buttonWrapper-']:is(:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-primaryActions-FOt7D) button) {
+        border-right: none;
+      }
+
+[class*='SplitButton-downButtonWrapper-']:is(:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-primaryActions-FOt7D) button) {
+        border-left: none;
+      }
+
+.txp-capability-trowserFooter-Ahm5j .txp-capability-secondaryActions-pT4W4 {
+    display: flex;
+    white-space: nowrap;
+    margin-right: auto;
+    justify-content: start;
+    gap: 12px;
+  }
+
+:is(.txp-capability-trowserFooter-Ahm5j .txp-capability-secondaryActions-pT4W4) button {
+      border-radius: var(--radius-action);
+      border: none;
+      font-size: var(--font-size-action-medium);
+      height: 36px;
+    }
+
+[class*='txp-capability-generalLayout'] footer[class*='TrowserFooter-footer'] {
+  margin-top: 3px;
+  border-top: 1px solid var(--color-container-border-secondary);
+}
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-trowserFooter-Ahm5j .txp-capability-centerActions-aLcy3 {
+    display: none;
+  }
+
+  .txp-capability-trowserFooter-Ahm5j {
+    grid-template-columns: auto auto;
+  }
+}
+
+@media only screen and (min-width: 480px) and (max-width: 920px) {
+  .txp-capability-centerActionsExpanded-lXxcj {
+    width: 100vw;
+    bottom: 60px;
+    left: 0;
+    position: absolute;
+    background: var(--color-container-background-tertiary);
+    padding: var(--space-component-inline-padding-xx-small);
+    display: flex;
+    justify-content: center;
+    height: 40px;
+  }
+
+  .txp-capability-centerActionsExpanded-lXxcj [class*='LinkButton-linkButton'] {
+    color: var(--color-ui-tertiary-active) !important;
+    font-weight: var(--font-weight-body-semibold);
+    font-size: var(--font-size-body-3);
+    height: 3vh;
+    padding: 5px 15px;
+  }
+  .txp-capability-trowserFooterExpanded-lgaSG {
+    grid-template-columns: auto auto;
+  }
+}
+
+@media only screen and (min-width: 480px) and (max-width: 800px) {
+  .txp-capability-centerActions-aLcy3 {
+    width: 100vw;
+    bottom: 60px;
+    left: 0;
+    position: absolute;
+    background: var(--color-container-background-tertiary);
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    height: 40px;
+  }
+
+  .txp-capability-centerActions-aLcy3 [class*='LinkButton-linkButton'] {
+    color: var(--color-text-primary) !important;
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-action-small);
+    height: 3vh;
+    padding: 5px 15px;
+  }
+  .txp-capability-trowserFooter-Ahm5j {
+    grid-template-columns: auto auto;
+  }
+}
+
+.txp-capability-lightComponents-IRQ5B .txp-capability-trowserFooter-Ahm5j {
+        text-shadow: 0 10px 20px undefined;
+      border-left: 1px solid undefined
+}
+
+.txp-capability-dark-kQFRx .txp-capability-trowserFooter-Ahm5j {
+        text-shadow: 0 10px 20px #ffffff;
+      border-left: 1px solid #6b6c72
+}
+
+.txp-capability-darkComponents-awL\+M .txp-capability-trowserFooter-Ahm5j {
+        text-shadow: 0 10px 20px undefined;
+      border-left: 1px solid undefined
+}
+
+.txp-capability-saveRecurring--7PAE {
+  text-align: right;
+  flex: 1;
+}
+
+.txp-capability-saveRecurring--7PAE .txp-capability-saveRecurringButton-TIZpk button {
+  min-height: auto;
+  font-size: var(--font-size-action-medium);
+  border-radius: var(--radius-action);
+  height: 36px;
+}
+
+@media only screen and (max-width: 1024px) {
+  .txp-capability-trowserSave-bfUyj {
+    display: flex;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-trowserSave-bfUyj {
+    display: none;
+  }
+}
+
+.txp-capability-orderChecksLink-XJmE4 {
+  outline: 0;
+  display: inline-block;
+  height: 32px;
+  padding: 0 16px;
+  line-height: 32px;
+  cursor: pointer;
+  color: var(--color-text-inverse);
+  background: transparent;
+  box-shadow: var(--elevation-level-0);
+}
+
+.txp-capability-printMenu-hPyQx {
+  outline: 0;
+  display: inline-block;
+  height: 32px;
+  padding: 0 16px;
+  line-height: 32px;
+  cursor: pointer;
+  color: var(--color-text-inverse);
+  background: transparent;
+  box-shadow: none;
+}
+
+.txp-capability-disablePrintButton-hGA63 {
+  opacity: var(--opacity-disabled);
+}
+
+.txp-capability-printPreviewMenu-pX5zT {
+  outline: 0;
+  display: inline-block;
+  height: 32px;
+  padding: 0 16px;
+  line-height: 32px;
+  cursor: pointer;
+  color: var(--color-text-inverse);
+  background: transparent;
+  box-shadow: none;
+}
+
+.txp-capability-customizeMenuItem-3hz80 {
+  margin-left: 25px;
+}
+
+.txp-capability-customizeOptionsButton-u4fmq {
+  outline: 0;
+  display: inline-block;
+  height: 32px;
+  padding: 0 16px;
+  line-height: 32px;
+  cursor: pointer;
+  color: var(--color-text-complementary);
+  background: transparent;
+  box-shadow: none;
+}
+
+.txp-capability-moreOptionsMenuItems-CwLGE,
+.txp-capability-makeRecurringButton-sWemx {
+  outline: 0;
+  display: inline-block;
+  height: 32px;
+  padding: 0 16px;
+  line-height: 32px;
+  cursor: pointer;
+  color: var(--color-text-inverse);
+  background: transparent;
+  box-shadow: none;
+}
+
+.txp-capability-subTitle-BM4aL {
+  font-size: var(--font-size-component-small);
+  margin-bottom: 20px;
+}
+
+.txp-capability-tagsField-X1Q8Y {
+  font-size: var(--font-size-input-label);
+}
+
+.txp-capability-settingsDrawer--xCXU [class*='Drawer-headerLeftActionButton'],
+.showExistingAttachmentDrawer [class*='Drawer-headerLeftActionButton'] {
+  display: none;
+}
+
+.txp-capability-settingsDrawer--xCXU [class*='Drawer-headerSection'],
+.showExistingAttachmentDrawer [class*='Drawer-headerSection'] {
+  padding: var(--space-component-stack-padding-xx-small);
+}
+
+.txp-capability-settingsDrawer--xCXU [class*='Drawer-headerTitle'],
+.showExistingAttachmentDrawer [class*='Drawer-headerTitle'] {
+  text-align: left;
+  font-size: var(--space-column-gap-medium);
+  line-height: var(--font-size-heading-3);
+}
+
+.txp-capability-settingsDrawer--xCXU [class*='Drawer-mediumContent'],
+.showExistingAttachmentDrawer [class*='Drawer-mediumContent'] {
+  padding: var(--space-component-inline-padding-xxx-small) var(--space-column-gap-small);
+}
+
+.txp-capability-generalCustomerField-NO4ej {
+  justify-content: start;
+}
+
+.txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+    width: 22vw;
+  }
+
+.txp-capability-generalCustomerField-NO4ej .txp-capability-customLabel-X8TwD {
+    font-weight: var(--font-weight-input-label);
+    line-height: 32px;
+    color: var(--color-input-label);
+  }
+
+@media only screen and (min-width: 320px) and (max-width: 350px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+}
+
+@media only screen and (min-width: 351px) and (max-width: 767px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 31vw;
+    }
+    .txp-capability-generalCustomerFieldWithShowExistingDrawerOpen-oRxoD [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 23vw;
+    }
+    .txp-capability-generalCustomerFieldWithShowExistingDrawerOpen-oRxoD [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 20vw;
+    }
+    .txp-capability-generalCustomerFieldWithShowExistingDrawerOpen-oRxoD [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-generalCustomerField-NO4ej [class*='TextField-TFInputWrapper-'] {
+      width: 17vw;
+    }
+    .txp-capability-generalCustomerFieldWithShowExistingDrawerOpen-oRxoD [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+.txp-capability-generalTaxExemptLink-z7h-S button:hover {
+  text-decoration: underline;
+}
+
+.txp-capability-generalTaxExemptLink-z7h-S button {
+  text-align: left;
+}
+
+:is(.txp-capability-generalTaxExemptLink-z7h-S button):focus {
+    border: 1px solid var(--color-input-border-primary-focus);
+    box-shadow: 0 0 0 2px #e6f4e4;
+  }
+
+.txp-capability-generalDepositMessage-pTQUF {
+  font-size: 1.1rem;
+}
+
+.txp-capability-generalDepositMessage-pTQUF button {
+  font-size: 1.1rem;
+}
+
+.txp-capability-generalDepositMessage-pTQUF button:focus {
+  text-decoration: underline;
+}
+
+.txp-capability-feedbackLocationOverride-uyK99 {
+  position: absolute;
+  top: 16px;
+  right: 190px;
+}
+
+.txp-capability-txnCurrencyErrorMessage-sCFAP {
+  padding: 15px 25px;
+  margin: auto;
+}
+
+.txp-capability-higherAmountAppliedErrorMessage-yMBaS {
+  padding: 5px 25px;
+  margin: auto;
+}
+
+.txp-capability-generalHeaderContainer-YCGwL {
+  container-type: inline-size;
+}
+
+.txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFieldsWithTxnPanel-DR78o {
+    margin-right: 20px;
+  }
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    display: grid;
+    grid-template-areas: 'customer email receiptNo rightHeaderFields';
+    grid-template-columns: 18% 23% 23% auto;
+    padding: 15px 25px;
+    margin-left: 0%;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    -moz-column-gap: 10px;
+         column-gap: 10px;
+  }
+
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+      grid-area: rightHeaderFields;
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+    }
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-generalAmountFields-EK8ly {
+      text-align: right;
+    }
+
+  /* When receiptNo is not available */
+  .txp-capability-generalHeader-gOqg\+:not(:has([class*='txp-capability-generalReceiptNumberField-'])) {
+    grid-template-areas: 'customer email generalVat rightHeaderFields';
+    grid-template-columns: 18% 18% 23% auto;
+  }
+
+  @container (max-width: 2000px) {
+    .txp-capability-generalHeader-gOqg\+ {
+      display: flex;
+    }
+
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+        grid-area: rightHeaderFields;
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        margin-left: auto;
+      }
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-generalAmountFields-EK8ly {
+        text-align: right;
+        margin-left: auto;
+      }
+  }
+
+  .txp-capability-generalCurrencyExchangeField-l7Eey {
+    grid-area: customer;
+  }
+  .txp-capability-generalHeaderDeposit-\+qlnk {
+    grid-template-columns: auto auto 57%;
+  }
+    .txp-capability-generalHeaderDeposit-\+qlnk [class*='ccbcclink-'] {
+      width: 3vw;
+    }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb {
+    margin-bottom: 30px;
+    background-color: var(--color-container-background-info-tertiary);
+    border-color: var(--color-container-border-info);
+    margin-left: 25px;
+    margin-right: 25px;
+    width: 93vw;
+    margin: 0% 2% 2% 2%;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb span {
+    font-size: 1.2rem;
+    margin-left: -27px;
+  }
+}
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    display: grid;
+    grid-area: header;
+    grid-template-areas:
+      'customer'
+      'email'
+      'receiptNo'
+      'rightHeaderFields';
+    grid-template-columns: 100%;
+    padding-left: 8px;
+    margin-left: 8px;
+    padding: 15px 12px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+      grid-area: rightHeaderFields;
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      margin-top: 3%;
+    }
+
+  /* When receiptNo is not available */
+  .txp-capability-generalHeader-gOqg\+:not(:has([class*='txp-capability-generalReceiptNumberField-'])) {
+    grid-template-areas:
+      'customer'
+      'email'
+      'generalVat'
+      'rightHeaderFields';
+  }
+
+  .txp-capability-generalCurrencyExchangeField-l7Eey {
+    grid-area: customer;
+  }
+
+  /* Sales Receipt no. spans whole row when stacked */
+  :scope [class*='txp-capability-generalReceiptNumberField-'] {
+    grid-area: receiptNo;
+    width: 100% !important;
+  }
+
+    :is(:scope [class*='txp-capability-generalReceiptNumberField-']) [class*='TextField-TFInputWrapper-'] {
+      width: 89vw !important;
+    }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb {
+    margin-bottom: 30px;
+    background-color: var(--color-container-background-primary);
+    border-color: var(--color-container-border-info);
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb span {
+    font-size: 1.2rem;
+    margin-left: -27px;
+  }
+  .txp-capability-feedbackLocationOverride-uyK99 {
+    position: relative;
+    top: 16%;
+    text-align: left;
+    right: 0%;
+    left: 10px;
+    /* reducing width for smaller screens because feedback button and panel button overlap and panel button becomes unclickable */
+    width: 50%;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    display: grid;
+    grid-template-areas: 'customer email receiptNo rightHeaderFields';
+    grid-template-columns: 21% 21% 21% auto;
+    padding: 15px 25px;
+    margin-left: 0%;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    -moz-column-gap: 10px;
+         column-gap: 10px;
+  }
+
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+      grid-area: rightHeaderFields;
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+    }
+
+  /* When receiptNo is not available */
+  .txp-capability-generalHeader-gOqg\+:not(:has([class*='txp-capability-generalReceiptNumberField-'])) {
+    grid-template-areas: 'customer email generalVat rightHeaderFields';
+  }
+
+  @container (max-width: 1100px) {
+    .txp-capability-generalHeader-gOqg\+ {
+      display: grid;
+      grid-template-areas:
+        'customer'
+        'email'
+        'receiptNo'
+        'rightHeaderFields';
+      grid-template-columns: 27%;
+    }
+
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+        grid-area: rightHeaderFields;
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        margin-left: auto;
+      }
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-generalAmountFields-EK8ly {
+        text-align: right;
+        margin-left: auto;
+      }
+
+    /* Sales Receipt no. spans whole row when stacked */
+    :scope [class*='txp-capability-generalReceiptNumberField-'] {
+      grid-area: receiptNo;
+      width: 100% !important;
+    }
+
+      :is(:scope [class*='txp-capability-generalReceiptNumberField-']) [class*='TextField-TFInputWrapper-'] {
+        width: 89vw !important;
+      }
+
+    .txp-capability-generalCurrencyExchangeField-l7Eey {
+      grid-area: customer;
+    }
+  }
+
+  .txp-capability-generalCurrencyExchangeField-l7Eey {
+    grid-area: customer;
+  }
+  .txp-capability-generalHeaderDeposit-\+qlnk {
+    grid-template-columns: auto auto 46%;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb {
+    margin-bottom: 30px;
+    background-color: var(--color-container-background-primary);
+    border-color: var(--color-container-border-info);
+    margin-left: 25px;
+    margin-right: 25px;
+    width: 93vw;
+    margin: 0% 2% 2% 2%;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb span {
+    font-size: 1.2rem;
+    margin-left: -27px;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    display: grid;
+    grid-template-areas: 'customer email receiptNo rightHeaderFields';
+    grid-template-columns: 25% 25% 25% auto;
+    padding: 15px 25px;
+    margin-left: 0%;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    -moz-column-gap: 10px;
+         column-gap: 10px;
+  }
+
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+      grid-area: rightHeaderFields;
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      padding-right: 10px;
+    }
+
+  /* When receiptNo is not available */
+  .txp-capability-generalHeader-gOqg\+:not(:has([class*='txp-capability-generalReceiptNumberField-'])) {
+    grid-template-areas: 'customer email generalVat rightHeaderFields';
+  }
+
+  @container (max-width: 1000px) {
+    .txp-capability-generalHeader-gOqg\+ {
+      display: grid;
+      grid-template-areas:
+        'customer'
+        'email'
+        'receiptNo'
+        'rightHeaderFields';
+      grid-template-columns: 34%;
+    }
+
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+        grid-area: rightHeaderFields;
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        margin-left: auto;
+      }
+
+    /* Sales Receipt no. spans whole row when stacked */
+    :scope [class*='txp-capability-generalReceiptNumberField-'] {
+      grid-area: receiptNo;
+      width: 100% !important;
+    }
+
+      :is(:scope [class*='txp-capability-generalReceiptNumberField-']) [class*='TextField-TFInputWrapper-'] {
+        width: 89vw !important;
+      }
+
+    .txp-capability-generalCurrencyExchangeField-l7Eey {
+      grid-area: customer;
+    }
+  }
+
+  .txp-capability-generalCurrencyExchangeField-l7Eey {
+    grid-area: customer;
+  }
+
+  .txp-capability-generalHeaderDeposit-\+qlnk {
+    grid-template-columns: auto 60%;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb {
+    margin-bottom: 30px;
+    background-color: var(--color-container-background-info-tertiary);
+    border-color: var(--color-container-border-info);
+    margin-left: 25px;
+    margin-right: 25px;
+    width: 93vw;
+    margin: 0% 2% 2% 2%;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb span {
+    font-size: 1.2rem;
+    margin-left: -27px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    display: grid;
+    grid-area: header;
+    grid-template-areas: 'customer email receiptNo rightHeaderFields';
+    grid-template-columns: 25% 25% 25% auto;
+    justify-content: space-between;
+    padding: 15px 25px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+    .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+      grid-area: rightHeaderFields;
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      max-width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+
+    /* Ensure input field elements fit within columns */
+    .txp-capability-generalHeader-gOqg\+ [class*='field'],.txp-capability-generalHeader-gOqg\+ [class*='Field'] {
+      max-width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+  /* When receiptNo is not available */
+  .txp-capability-generalHeader-gOqg\+:not(:has([class*='txp-capability-generalReceiptNumberField-'])) {
+    grid-template-areas: 'customer email generalVat rightHeaderFields';
+  }
+
+  @container (max-width: 900px) {
+    .txp-capability-generalHeader-gOqg\+ {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+      .txp-capability-generalHeader-gOqg\+ .txp-capability-rightHeaderFields-zHcdU {
+        grid-area: rightHeaderFields;
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        margin-left: auto;
+      }
+  }
+
+  .txp-capability-generalCurrencyExchangeField-l7Eey {
+    grid-area: customer;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb {
+    margin-bottom: 30px;
+    background-color: var(--color-container-background-primary);
+    border-color: var(--color-container-border-info);
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+
+  .txp-capability-generalCopyInfoMessage-Pm8cb span {
+    font-size: 1.2rem;
+    margin-left: -27px;
+  }
+}
+
+@media only screen and (min-width: 2560px) {
+  .txp-capability-generalHeader-gOqg\+ {
+    grid-template-columns: 18% 22% 22% auto;
+  }
+
+  .txp-capability-generalHeaderDeposit-\+qlnk {
+    grid-template-columns: auto auto 57%;
+  }
+
+    .txp-capability-generalHeaderDeposit-\+qlnk [class*='ccbcclink-'] {
+      width: 21%;
+    }
+}
+
+.txp-capability-PaymentOrganizedMessage-QEK1a {
+  top: 4px;
+  margin: 0px auto;
+  width: 57%;
+  margin-top: 0px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.txp-capability-generalEmailField-UdcgS {
+  grid-area: email;
+}
+
+:is(.txp-capability-generalEmailField-UdcgS [class*='ccbcclink-']) span {
+      font-size: var(--font-size-action-x-small);
+      color: var(--color-link-text-active);
+    }
+
+.txp-capability-generalSendLaterField-QJLE9 [class*='Checkbox-spanWrapper-'] {
+    font-size: var(--font-size-input-label);
+    font-weight: var(--font-weight-input-label);
+    color: var(--color-input-label);
+  }
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-generalEmailField-UdcgS {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+    .txp-capability-generalEmailField-UdcgS [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalEmailField-UdcgS {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+    .txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-'] {
+      width: 100% !important;
+    }
+      :is(.txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 17vw;
+      }
+      :is(.txp-capability-emailFieldWithShowExistingDrawerOpen-ZgZJP [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 100%;
+      }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-generalEmailField-UdcgS {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+    .txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-'] {
+      width: 100% !important;
+    }
+      :is(.txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 20vw;
+      }
+      :is(.txp-capability-emailFieldWithShowExistingDrawerOpen-ZgZJP [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 100%;
+      }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-generalEmailField-UdcgS {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+    .txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-'] {
+      width: 100% !important;
+    }
+      :is(.txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 23vw;
+      }
+      :is(.txp-capability-emailFieldWithShowExistingDrawerOpen-ZgZJP [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 100%;
+      }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalEmailField-UdcgS {
+    width: -moz-fit-content !important;
+    width: fit-content !important;
+  }
+    .txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-'] {
+      width: 100% !important;
+    }
+      :is(.txp-capability-generalEmailField-UdcgS [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 31vw;
+      }
+      :is(.txp-capability-emailFieldWithShowExistingDrawerOpen-ZgZJP [class*='TextField-sales-forms-']) [class*='TextField-TFInputWrapper-'] {
+        width: 100%;
+      }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1200px) {
+      :is(.txp-capability-generalEmailField-UdcgS [class*='EmailPopOver-recurringLayoutCcBcc-']) [class*='ccbcclink-'] {
+        width: 4vw;
+      }
+}
+
+.txp-capability-generalDisplayAmountRow-nNh8q {
+  grid-area: displayAmount;
+  float: right;
+  text-align: right;
+}
+
+.txp-capability-generalDisplayAmountLabel-GyyIQ {
+  font-weight: var(--font-weight-component-bold);
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.2rem;
+  display: block;
+}
+
+.txp-capability-generalDisplayAmountValue-jcXmC {
+  font-size: 36px;
+  margin-top: 0px;
+  font-weight: 700;
+  line-height: 44px;
+}
+
+.txp-capability-dark-Cxfna .txp-capability-generalDisplayAmountValue-jcXmC {
+  font-weight: 700;
+}
+
+.txp-capability-linkedTransactionLink-4pGe3:hover {
+  background: none !important;
+}
+
+.txp-capability-linkedTransactionPaymentStatus-YHyTA {
+  text-align: end;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-component-x-small);
+  line-height: normal;
+}
+
+.txp-capability-linkedTransactionRefundLabel-YLFvT {
+  text-align: end;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-heading-1);
+  line-height: normal;
+}
+
+.txp-capability-linkedTransactionLink-4pGe3 {
+  text-align: end;
+}
+
+.txp-capability-linkedTransactionTableHeader-iHiIx {
+  grid-area: displayAmount;
+  float: right;
+  text-align: right;
+}
+
+.txp-capability-linkedTransactionTableHeader-iHiIx[class*='Table-header-'] {
+    font-weight: var(--font-weight-component-semibold);
+  }
+
+.txp-capability-linkedTransactionTableRow-jNmpF[class*='Table-row-'] {
+    height: 10px;
+  }
+
+.txp-capability-linkedTransactionTableCell-\+rV54[class*='Table-cell-'] {
+    width: 50rem;
+    height: 100%;
+    padding: 5px;
+  }
+
+.txp-capability-linkedTransactionHeaderLabel-\+7ugc[class*='Table-cell-'] {
+    width: 50rem;
+    height: 100%;
+    padding: 5px;
+    font-weight: var(--font-weight-component-bold);
+    text-transform: initial;
+    font-size: 1.4rem;
+  }
+
+.txp-capability-linkedTransactionSaleTypeButtons-1RNCV:hover {
+  text-decoration: underline !important;
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-linkedTransactionRefundLabel-YLFvT {
+    text-align: end;
+    color: var(--color-text-secondary);
+    font-size: 31px;
+    line-height: normal;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-linkedTransactionRefundLabel-YLFvT {
+    text-align: end;
+    color: var(--color-text-secondary);
+    font-size: 31px;
+    line-height: normal;
+  }
+}
+
+.txp-capability-linkedRecvPayTransactionTableCell-UeBg5[class*='Table-cell-'] {
+    width: 10.5rem;
+    height: 100%;
+    padding: 5px;
+  }
+
+.txp-capability-recurring_title-AYL9g {
+  margin-top: 0px;
+}
+
+.txp-capability-recurring_separator-YbLV1 {
+  background-color: var(--color-divider-primary);
+  color: var(--color-divider-primary);
+  height: 1px;
+  border: 0;
+  margin: 0;
+}
+
+.txp-capability-recurring_vertical_separator-RXf\+g {
+  border-left: 1px solid #d4d7dc;
+}
+
+.txp-capability-margin_top_ten-RT3qt {
+  margin-top: 10px;
+}
+
+.txp-capability-margin_bottom_ten-SP1oo {
+  margin-bottom: 10px;
+}
+
+.txp-capability-padding_ends_ten-uJVLk {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.txp-capability-headerMarginBottom-WD-Wm {
+  padding: 0px 25px;
+}
+
+.txp-capability-recurringIntervalDuration-yiJLX {
+  padding-top: 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-emailRecurring-YS3om [class*='TextField-TFInputWrapper-'] {
+      width: 19vw;
+    }
+}
+
+.txp-capability-recurringLayout-y5u-W {
+  padding-bottom: 0px;
+  padding: 0px 25px;
+  padding-top: 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  height: 9em;
+}
+
+.txp-capability-columnLayout-d63D0 {
+  display: flex;
+  flex-direction: column;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-emailRecurring-YS3om [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+
+  .txp-capability-recurringLayout-y5u-W {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 25px;
+    gap: 0rem;
+    height: 13em;
+    margin-bottom: 140px;
+  }
+
+  .txp-capability-padding_ends_ten-uJVLk {
+    padding-top: 0px;
+    padding-bottom: 10px;
+  }
+}
+
+.txp-capability-lightComponents-uy79o .txp-capability-recurring_vertical_separator-RXf\+g {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-dark-4M1Kt .txp-capability-recurring_vertical_separator-RXf\+g {
+  border-left: 1px solid #d4d7dc;
+}
+
+.txp-capability-darkComponents-CyNQk .txp-capability-recurring_vertical_separator-RXf\+g {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-recurringOptions-21adn {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.txp-capability-recurring_vertical_separator-8MA7- {
+  border-left: 1px solid #d4d7dc;
+}
+
+.txp-capability-padding_ends_ten-JFIUn {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.txp-capability-lightComponents-r88r\+ .txp-capability-recurring_vertical_separator-8MA7- {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-dark-7BiRR .txp-capability-recurring_vertical_separator-8MA7- {
+  border-left: 1px solid #d4d7dc;
+}
+
+.txp-capability-darkComponents-nKdSF .txp-capability-recurring_vertical_separator-8MA7- {
+  border-left: 1px solid undefined;
+}
+
+.txp-capability-creditMemoTransactionPaymentStatus-Qyfec {
+  text-align: end;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-component-x-small);
+  line-height: normal;
+}
+
+.txp-capability-creditMemoTransactionRefundLabel-cr4y4 {
+  text-align: end;
+  color: var(--color-text-secondary);
+  font-size: 48px;
+  line-height: normal;
+}
+
+.txp-capability-creditMemoDisplayAmountRow-3Epo9 {
+  grid-area: displayAmount;
+  float: right;
+  text-align: right;
+}
+
+.txp-capability-creditMemoDisplayAmountLabel-us-BD {
+  font-weight: var(--font-weight-component-semibold);
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.2rem;
+  display: block;
+}
+
+.txp-capability-creditMemoDisplayAmountValue-cOaKx {
+  font-size: 36px;
+  margin-top: 0px;
+  font-weight: 700;
+  line-height: 44px;
+}
+
+.txp-capability-dark-KMpDn .txp-capability-creditMemoTransactionRefundLabel-cr4y4 {
+  font-size: 48px;
+}
+
+.txp-capability-dark-KMpDn .txp-capability-creditMemoDisplayAmountValue-cOaKx {
+  font-weight: 700;
+}
+
+.txp-capability-generalEmailSentMessage-fUEVa {
+  font-size: 1.1rem;
+  padding-left: 25px;
+}
+
+.txp-capability-generalDifferenceAmountRow-D-ouU {
+  grid-area: differenceAmount;
+  float: right;
+  text-align: right;
+  margin-right: 30px;
+}
+
+.txp-capability-generalDifferenceAmountLabel-bNIG7 {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.2rem;
+  display: block;
+}
+
+.txp-capability-generalDifferenceAmountValue-dDS\+K {
+  font-size: 36px;
+  margin-top: 0px;
+  font-weight: var(--font-weight-component-bold);
+  line-height: 44px;
+  color: var(--color-data-negative-200);
+}
+
+.txp-capability-dark-QDGZG .txp-capability-generalDifferenceAmountLabel-bNIG7 {
+  font-weight: 600;
+}
+
+.txp-capability-linked_invoice_button--Ggau {
+  margin-left: 25px;
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.txp-capability-linked_invoice_popover_header-BjV9L {
+  font-weight: var(--font-weight-component-bold);
+}
+
+.txp-capability-linked_invoice_button--Ggau:focus {
+  color: var(--color-link-text-active);
+  text-decoration: underline;
+}
+
+.txp-capability-generalVat-3P5BM {
+  width: 100%;
+  grid-area: generalVat;
+}
+
+:is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div {
+      width: 17vw;
+      font-size: var(--font-size-input-text-small);
+    }
+
+:is(:is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div) input {
+        height: 30px;
+      }
+
+.txp-capability-vatFieldLabel-vOFq4 {
+  display: flex;
+  line-height: 32px;
+  align-items: center;
+  gap: var(--space-column-gap-xx-small);
+}
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+      :is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div {
+        width: 89vw;
+      }
+        :is(:is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div) input {
+          height: 30px !important;
+        }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalVat-3P5BM {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+    .txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-'] {
+      width: 100%;
+    }
+      :is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div {
+        width: 17vw;
+      }
+        :is(:is(.txp-capability-generalVat-3P5BM [class*='TextField-TextFieldWrapper-']) div) input {
+          height: 30px;
+        }
+      :is(.txp-capability-vatFieldWithShowExistingDrawerOpen-BDPob [class*='TextField-light-']) div {
+        width: 17vw;
+      }
+}
+
+.txp-capability-linkedTransactionPopOver-IIxnH {
+  width: auto;
+}
+
+.txp-capability-linkedTransactionContainer-AYe8E .txp-capability-linkedTxnButton-dLFsN {
+  font-size: var(--font-size-action-medium);
+  font-weight: var(--font-weight-component-bold);
+  line-height: 24px;
+}
+
+:is(.txp-capability-linkedTransactionContainer-AYe8E .txp-capability-linkedTxnButton-dLFsN):focus {
+    outline-width: 2px;
+    outline-style: auto;
+    outline-color: var(--color-focus-indicator);
+    box-shadow: unset;
+  }
+
+.txp-capability-alignRight-mxk4V {
+  text-align: right;
+}
+
+.txp-capability-link-\+OGqh {
+  font-weight: var(--font-weight-component);
+}
+
+.txp-capability-link-\+OGqh:focus {
+    outline-width: 2px;
+    outline-style: auto;
+    outline-color: -webkit-focus-ring-color;
+    box-shadow: unset;
+  }
+
+.txp-capability-paddingRight-XMcMK {
+  padding-right: 20px;
+}
+
+.txp-capability-LinkedTxnsTable-WCXEF > tr:first-child > td {
+    font-weight: var(--font-weight-component-bold);
+  }
+
+.txp-capability-LinkedTxnsTable-WCXEF td {
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    font-size: var(--font-size-component-small);
+    line-height: 20px;
+  }
+
+.txp-capability-removeBtn-s7S-q {
+  padding-right: 4px;
+}
+
+.txp-capability-generalReceiptNumberField-uK9JM {
+  grid-area: receiptNo;
+}
+
+@media screen and (min-width: 48em) {
+  .txp-capability-generalReceiptNumberField-uK9JM {
+    margin-top: 0% !important;
+  }
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: 21vw;
+    }
+}
+
+@media screen and (min-width: 64em) {
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: 17vw;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: 31vw;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1201px) {
+    .txp-capability-generalReceiptNumberField-uK9JM [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+}
+
+.txp-capability-generalClassField-0uC\+T {
+  grid-area: class;
+}
+
+@media screen and (min-width: 22em) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 5%;
+  }
+}
+
+@media screen and (min-width: 30em) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 5%;
+  }
+}
+
+@media screen and (min-width: 20em) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 3%;
+  }
+}
+
+@media screen and (min-width: 48em) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: 30vw;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 2%;
+  }
+}
+
+@media screen and (min-width: 64em) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 2%;
+  }
+}
+
+@media only screen and (min-width: 1201px) {
+    .txp-capability-generalClassField-0uC\+T [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+  .txp-capability-generalClassField-0uC\+T {
+    margin-top: 5%;
+  }
+}
+
+.txp-capability-tags-gIdJL [class*='TagTypeahead__TagTitle'] {
+  font-weight: var(--font-weight-component);
+  color: var(--color-text-secondary);
+}
+
+.txp-capability-generalTagsField-I98-1 [class*='TagTypeahead__TagTitle-'] {
+    font-size: var(--font-size-component-small);
+    font-weight: var(--font-weight-component);
+    color: var(--color-text-secondary);
+  }
+
+.txp-capability-generalTagsField-I98-1 [class*='TypeaheadContainer__TypeaheadInputDiv-'] [class*='TextField-TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+
+@media screen and (min-width: 22em) {
+  .txp-capability-generalTagsField-I98-1 {
+    width: 89vw;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+  }
+}
+
+@media screen and (min-width: 30em) {
+  .txp-capability-generalTagsField-I98-1 {
+    width: 89vw;
+  }
+}
+
+@media screen and (min-width: 20em) {
+  .txp-capability-generalTagsField-I98-1 {
+    width: 89vw;
+    padding-top: 7%;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+  }
+}
+
+@media screen and (min-width: 48em) {
+  .txp-capability-generalTagsField-I98-1 {
+    width: 100%;
+    padding-top: 3%;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-generalTagsField-I98-1 {
+    padding-top: 0%;
+    width: 55%;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalTagsField-I98-1 {
+    padding-top: 0%;
+    width: 46%;
+  }
+}
+
+.txp-capability-generalShippingDateField-iFm0z {
+  grid-area: shipDate;
+}
+
+.txp-capability-generalReceiptDateField-6HuqX {
+  grid-area: txnDate;
+}
+
+.txp-capability-generalReceiptDateField-6HuqX [class*='TextField-TFInputWrapper-'] {
+    width: -moz-fit-content !important;
+    width: fit-content !important;
+  }
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalReceiptDateField-6HuqX [class*='TextField-TFInputWrapper-'] {
+      width: 12vw !important;
+    }
+}
+
+.txp-capability-generalDepartmentField-MR0J8 {
+  grid-area: departmentField;
+}
+
+@media screen and (min-width: 22em) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 5%;
+  }
+}
+
+@media screen and (min-width: 30em) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 5%;
+  }
+}
+
+@media screen and (min-width: 20em) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 3%;
+  }
+}
+
+@media screen and (min-width: 48em) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: 30vw;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 2%;
+  }
+}
+
+@media screen and (min-width: 64em) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: 87%;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 2%;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 5%;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-generalDepartmentField-MR0J8 [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+  .txp-capability-generalDepartmentField-MR0J8 {
+    margin-top: 5%;
+  }
+}
+
+.txp-capability-generalShipVia-6\+bHf {
+  grid-area: shipVia;
+}
+
+/* mobile device */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-generalShipVia-6\+bHf [class*='TextField-TFInputWrapper-'] {
+      width: 88vw !important;
+    }
+}
+
+.txp-capability-generalTrackingNo-Ny\+n4 {
+  grid-area: trackingNo;
+}
+
+.txp-capability-generalTrackingNo-Ny\+n4 [class*='TextField-TFInputWrapper-'] {
+    width: 100% !important;
+  }
+
+@media screen and (min-width: 22em) {
+    .txp-capability-generalTrackingNo-Ny\+n4 [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-generalTrackingNo-Ny\+n4 [class*='TextField-TFInputWrapper-'] {
+      width: 88vw !important;
+    }
+}
+
+/* mobile device */
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-billingAddressField--a8uc textarea {
+    width: 88vw;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-billingAddressField--a8uc textarea {
+    width: 30vw;
+  }
+}
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-billingAddressField--a8uc textarea {
+    width: 100%;
+  }
+}
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-billingAddressField--a8uc textarea {
+    width: 100%;
+  }
+}
+@media only screen and (min-width: 1401px) {
+  .txp-capability-billingAddressField--a8uc textarea {
+    width: 100%;
+  }
+}
+
+.txp-capability-genaralShippingTaxWarning-UvFxp {
+  font-size: 1.1rem;
+  font-weight: var(--font-weight-component);
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-genaralShippingTaxWarning-UvFxp {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-genaralShippingTaxWarning-UvFxp {
+    width: 100%;
+  }
+}
+
+/* mobile device */
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-shippingAddressField-Q5UMb textarea {
+    width: 88vw;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-shippingAddressField-Q5UMb textarea {
+    width: 30vw;
+    margin-bottom: unset;
+  }
+}
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-shippingAddressField-Q5UMb textarea {
+    width: 100%;
+  }
+}
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-shippingAddressField-Q5UMb textarea {
+    width: 100%;
+    margin-bottom: unset;
+  }
+}
+@media only screen and (min-width: 1401px) {
+  .txp-capability-shippingAddressField-Q5UMb textarea {
+    width: 100%;
+  }
+}
+
+.txp-capability-generalTxnDetails-Ft2ZF {
+  grid-area: txnDetails;
+  padding: 0 25px 15px 25px;
+  grid-template-areas:
+    'txnTopFields txnTopFields txnTopFields txnTopFields'
+    'txnTags txnTags txnTags txnTags'
+    'txnBottomFields txnBottomFields txnBottomFields txnBottomFields';
+}
+
+/* mobile device */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-template-areas:
+      'shipVia'
+      'shipDate'
+      'trackingNo'
+      'CustomFieldsFormWidget'
+      'CustomFieldsFormWidget'
+      'CustomFieldsFormWidget'
+      'purchaseOrderRef';
+    grid-template-columns: 100%;
+    justify-content: start;
+  }
+
+  .txp-capability-txnTopFields-GRSjZ {
+    grid-template-columns: 12% 47% 41%;
+  }
+
+  .txp-capability-txnMiddleFields-KoMvA {
+    grid-area: middleTxnFields;
+    grid-template-areas:
+      'txnDate'
+      'txnDate'
+      'txnDate'
+      'txnShippingDetails'
+      'txnShippingDetails'
+      'txnShippingDetails'
+      'purchaseOrderRef';
+    grid-template-columns: 100%;
+  }
+  /*  custom fields overrides for: qbo-custom-fields-plugin/custom-fields-form*/
+  .txp-capability-customFields-gXnv4 {
+    grid-area: txnShippingDetails;
+    width: 580px;
+    height: 100%;
+  }
+    .txp-capability-customFields-gXnv4 [class*='custom-form-field'] {
+      width: 172px;
+      height: 110px;
+      margin: 2px;
+    }
+    /* as we need to override inline style for width, important is required */
+    .txp-capability-customFields-gXnv4 [class*='custom-fields-input-text-field'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-textFieldWrapper-'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-wrapper-'] {
+      width: 100% !important;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TextFieldWrapper-'] {
+      padding-top: 11px;
+    }
+    .txp-capability-customFields-gXnv4 [class*='ReadAndWriteCustomFieldStyles__CustomForm-'] {
+      overflow: unset;
+      display: grid;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFInputWrapper-'] [class*='TextField-TFInput-'] {
+      margin: 0px;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFLabelWrapper'] > span {
+      font-weight: var(--font-weight-input-label) !important;
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+  .txp-capability-customFields-gXnv4 > * {
+    gap: 30px;
+  }
+  .txp-capability-customFormFields-bVPW2 {
+    grid-area: CustomFieldsFormWidget;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'CustomFieldsFormWidget CustomFieldsFormWidget  CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 16% 16% 24%;
+    -moz-column-gap: 5px;
+         column-gap: 5px;
+  }
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-area: txnShippingDetails;
+    display: grid;
+    grid-row-gap: 4px;
+    margin-top: 15px;
+    margin-right: 10px;
+  }
+
+  .txp-capability-txnRightFields-MNyyI {
+    margin-left: 0%;
+    grid-template-areas:
+      'receiptNo'
+      'departmentField'
+      'class'
+      'saleLocation';
+  }
+  .txp-capability-txnTopFields-GRSjZ {
+    grid-template-areas:
+      'billingShipping'
+      'middleTxnFields'
+      'rightTxnFields';
+    grid-template-columns: 100%;
+  }
+  .txp-capability-txnMiddleFields-KoMvA {
+    grid-area: middleTxnFields;
+    display: grid;
+    grid-template-areas:
+      'txnDate txnDate txnDate'
+      'txnShippingDetails txnShippingDetails txnShippingDetails'
+      'CustomFieldsFormWidget CustomFieldsFormWidget CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 64% 40% 40%;
+  }
+  .txp-capability-txnBottomFields-tlLoo {
+    grid-template-areas:
+      'paymentMethod'
+      'accountField'
+      'checkNo';
+    grid-template-columns: 100%;
+  }
+
+  /*  custom fields overrides for: qbo-custom-fields-plugin/custom-fields-form*/
+  .txp-capability-customFields-gXnv4 {
+    grid-area: txnShippingDetails;
+    max-width: 555px;
+    height: auto;
+  }
+    .txp-capability-customFields-gXnv4 [class*='custom-form-field'] {
+      width: 172px;
+      height: 110px;
+      margin: 2px;
+    }
+    /* as we need to override inline style for width, important is required */
+    .txp-capability-customFields-gXnv4 [class*='custom-fields-input-text-field'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-textFieldWrapper-'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-wrapper-'] {
+      width: 100% !important;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFInputWrapper-'] [class*='TextField-TFInput-'] {
+      margin: 0px;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFLabelWrapper'] > span {
+      font-weight: var(--font-weight-input-label) !important;
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+  .txp-capability-customFields-gXnv4 > * {
+    gap: 30px;
+  }
+
+  @container (max-width: 550px) {
+      .txp-capability-customFields-gXnv4 [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm-'] {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-gap: 15px;
+      }
+  }
+
+  .txp-capability-customFormFields-bVPW2 {
+    grid-area: CustomFieldsFormWidget;
+    container-type: inline-size;
+    max-width: 555px;
+    margin-right: 260px;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-txnBillingAndShipping-Ffha4 {
+    grid-area: billingShipping;
+  }
+    .txp-capability-txnBillingAndShipping-Ffha4 div {
+      margin-bottom: 3%;
+      width: 100% !important ;
+    }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'CustomFieldsFormWidget CustomFieldsFormWidget  CustomFieldsFormWidget';
+    grid-template-columns: 13% 15% 15%;
+    -moz-column-gap: 5px;
+         column-gap: 5px;
+  }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-area: txnShippingDetails;
+    display: grid;
+    grid-row-gap: 4px;
+    margin-top: 15px;
+    margin-right: 10px;
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 13% 15% 15%;
+    -moz-column-gap: 5px;
+         column-gap: 5px;
+  }
+
+  .txp-capability-txnRightFields-MNyyI {
+    grid-template-areas:
+      'receiptNo'
+      'departmentField'
+      'class'
+      'saleLocation';
+  }
+  .txp-capability-txnTopFields-GRSjZ {
+    grid-template-areas: 'billingShipping middleTxnFields rightTxnFields';
+    display: grid;
+    grid-template-columns: 21% 55% auto;
+    -moz-column-gap: 25px;
+         column-gap: 25px;
+  }
+  .txp-capability-txnMiddleFields-KoMvA {
+    grid-area: middleTxnFields;
+    display: grid;
+    grid-template-areas:
+      'txnDate txnDate txnDate'
+      'txnShippingDetails txnShippingDetails txnShippingDetails'
+      'CustomFieldsFormWidget CustomFieldsFormWidget CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 64% 40% 40%;
+  }
+  .txp-capability-txnBottomFields-tlLoo {
+    display: grid;
+    grid-template-areas: 'paymentMethod checkNo balanceText accountField refundcheckNo';
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+    grid-template-columns: 21% repeat(auto-fit, minmax(21%, max-content));
+  }
+  .txp-capability-txnBottomFieldsWithShowExistingDrawerOpen-76-mj {
+    grid-template-columns: 28% repeat(auto-fit, minmax(28%, max-content));
+  }
+
+    .txp-capability-txnBottomFieldsWithShowExistingDrawerOpen-76-mj [class*='TextField-TFInputWrapper-'] {
+      width: 19vw !important;
+    }
+
+  .txp-capability-txnBottomFieldsWithEInvoiceEnabled-wI\+yD {
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+    grid-template-columns: 28% repeat(auto-fit, minmax(20%, max-content));
+  }
+
+  /*  custom fields overrides for: qbo-custom-fields-plugin/custom-fields-form*/
+  .txp-capability-customFields-gXnv4 {
+    grid-area: txnShippingDetails;
+    max-width: 555px;
+    height: 100%;
+  }
+    .txp-capability-customFields-gXnv4 [class*='custom-form-field'] {
+      width: 172px;
+      height: 110px;
+      margin: 2px;
+    }
+    /* as we need to override inline style for width, important is required */
+    .txp-capability-customFields-gXnv4 [class*='custom-fields-input-text-field'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-textFieldWrapper-'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-wrapper-'] {
+      width: 100% !important;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFInputWrapper-'] [class*='TextField-TFInput-'] {
+      margin: 0px;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFLabelWrapper'] > span {
+      font-weight: var(--font-weight-input-label) !important;
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+
+  @container (max-width: 600px) {
+      .txp-capability-customFields-gXnv4 [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm-'] {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        grid-gap: 15px;
+      }
+  }
+
+  .txp-capability-customFields-gXnv4 > * {
+    gap: 15px;
+  }
+  .txp-capability-customFormFieldsInactive-bshb2 {
+    min-height: unset;
+  }
+
+  .txp-capability-customFormFields-bVPW2 {
+    grid-area: CustomFieldsFormWidget;
+    container-type: inline-size;
+    max-width: 605px;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-txnBillingAndShipping-Ffha4 {
+    grid-area: billingShipping;
+  }
+    .txp-capability-txnBillingAndShipping-Ffha4 div {
+      margin-bottom: 3%;
+      width: 100% !important ;
+    }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'CustomFieldsFormWidget CustomFieldsFormWidget  CustomFieldsFormWidget';
+    grid-template-columns: 18% 18% 27% 34%;
+  }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-area: txnShippingDetails;
+    display: grid;
+    grid-row-gap: 4px;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-right: 10px;
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 18% 18% 27% 34%;
+  }
+
+  .txp-capability-txnRightFields-MNyyI {
+    margin-left: auto;
+    margin-bottom: auto;
+    grid-area: rightTxnFields;
+    display: grid;
+    justify-content: space-between;
+    grid-template-areas:
+      'receiptNo'
+      'departmentField'
+      'class'
+      'saleLocation';
+  }
+  .txp-capability-txnTopFields-GRSjZ {
+    display: grid;
+    grid-template-areas:
+      'billingShipping middleTxnFields rightTxnFields'
+      'billingShipping middleTxnFields rightTxnFields';
+    grid-template-columns: 17% 48% 30%;
+    -moz-column-gap: 25px;
+         column-gap: 25px;
+  }
+  .txp-capability-txnMiddleFields-KoMvA {
+    grid-area: middleTxnFields;
+    display: grid;
+    grid-template-areas:
+      'txnDate txnDate txnDate'
+      'txnShippingDetails txnShippingDetails txnShippingDetails'
+      'CustomFieldsFormWidget CustomFieldsFormWidget CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 64% 40% 40%;
+  }
+  .txp-capability-txnBottomFields-tlLoo {
+    display: grid;
+    grid-area: txnBottomFields;
+    grid-template-areas: 'paymentMethod checkNo balanceText accountField refundcheckNo';
+    justify-content: start;
+    gap: 15px;
+    grid-template-columns: 18% repeat(auto-fit, minmax(16%, max-content));
+  }
+  .txp-capability-txnBottomFieldsWithShowExistingDrawerOpen-76-mj {
+    grid-template-columns: 25% repeat(auto-fit, minmax(23%, max-content));
+  }
+  .txp-capability-txnBottomFieldsWithEInvoiceEnabled-wI\+yD {
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+    grid-template-columns: 22% repeat(auto-fit, minmax(20%, max-content));
+  }
+  .txp-capability-txnDate-Byn-t {
+    margin-top: 3px;
+  }
+
+  /*  custom fields overrides for: qbo-custom-fields-plugin/custom-fields-form*/
+  .txp-capability-customFields-gXnv4 {
+    grid-area: txnShippingDetails;
+    max-width: 555px;
+    height: 100%;
+  }
+    .txp-capability-customFields-gXnv4 [class*='custom-form-field'] {
+      width: 172px;
+      height: 110px;
+      margin: 2px;
+    }
+
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFInputWrapper-'] [class*='TextField-TFInput-'] {
+      margin: 0px;
+      width: -moz-max-content;
+      width: max-content;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFLabelWrapper'] > span {
+      font-weight: var(--font-weight-input-label) !important;
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+  .txp-capability-customFields-gXnv4 > * {
+    gap: 15px;
+  }
+
+  @container (max-width: 670px) {
+      .txp-capability-customFields-gXnv4 [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm-'] {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(272px, 1fr));
+        grid-gap: 15px;
+      }
+  }
+
+  .txp-capability-customFormFields-bVPW2 {
+    grid-area: CustomFieldsFormWidget;
+    container-type: inline-size;
+    max-width: 675px;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-txnBillingAndShipping-Ffha4 {
+    grid-area: billingShipping;
+  }
+    .txp-capability-txnBillingAndShipping-Ffha4 div {
+      margin-bottom: 3%;
+      width: 100% !important;
+    }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-template-areas:
+      'shipVia shipDate trackingNo'
+      'CustomFieldsFormWidget CustomFieldsFormWidget  CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 18% 20% 25% 34%;
+  }
+
+  .txp-capability-txnShippingDetails-FgOUo {
+    grid-area: txnShippingDetails;
+    display: grid;
+    grid-row-gap: 4px;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-right: 10px;
+  }
+
+  .txp-capability-txnRightFields-MNyyI {
+    margin-bottom: auto;
+    justify-self: end;
+    grid-area: rightTxnFields;
+    display: grid;
+    justify-content: space-between;
+    grid-template-areas:
+      'receiptNo'
+      'departmentField'
+      'class'
+      'saleLocation';
+  }
+  .txp-capability-txnTopFields-GRSjZ {
+    display: grid;
+    grid-template-areas:
+      'billingShipping middleTxnFields rightTxnFields'
+      'billingShipping middleTxnFields rightTxnFields';
+    grid-template-columns: 17% 50% 29%;
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+  }
+  .txp-capability-txnTopFieldsNonPosting-OKSF9 {
+    display: grid;
+    grid-template-areas:
+      'middleTxnFields rightTxnFields'
+      'middleTxnFields rightTxnFields';
+    grid-template-columns: 50% 50%;
+  }
+  .txp-capability-txnMiddleFields-KoMvA {
+    grid-area: middleTxnFields;
+    display: grid;
+    grid-template-areas:
+      'txnDate txnDate txnDate'
+      'txnShippingDetails txnShippingDetails txnShippingDetails'
+      'CustomFieldsFormWidget CustomFieldsFormWidget CustomFieldsFormWidget'
+      'purchaseOrderRef purchaseOrderRef purchaseOrderRef';
+    grid-template-columns: 31% 28% 41%;
+  }
+  .txp-capability-txnBottomFields-tlLoo {
+    display: grid;
+    gap: 15px;
+    grid-template-areas: 'paymentMethod checkNo balanceText accountField refundcheckNo';
+    grid-template-columns: 16% repeat(auto-fit, minmax(16%, max-content));
+  }
+
+    .txp-capability-txnBottomFields-tlLoo [class*='TextField-TFInputWrapper-'] {
+      width: 15vw;
+    }
+  .txp-capability-txnBottomFieldsWithShowExistingDrawerOpen-76-mj {
+    grid-template-columns: 21% repeat(auto-fit, minmax(21%, max-content));
+  }
+  .txp-capability-txnBottomFieldsWithEInvoiceEnabled-wI\+yD {
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+    grid-template-columns: 18% repeat(auto-fit, minmax(20%, max-content));
+  }
+  .txp-capability-txnDate-Byn-t {
+    margin-top: 3px;
+  }
+
+  /* custom fields overrides for: qbo-custom-fields-plugin/custom-fields-form*/
+  .txp-capability-customFields-gXnv4 {
+    grid-area: txnShippingDetails;
+    max-width: 555px;
+    height: 100%;
+  }
+    .txp-capability-customFields-gXnv4 [class*='custom-form-field'] {
+      width: 172px;
+      height: 110px;
+      margin: 2px;
+    }
+    /* as we need to override inline style for width, important is required */
+    .txp-capability-customFields-gXnv4 [class*='custom-fields-input-text-field'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-textFieldWrapper-'],.txp-capability-customFields-gXnv4 [class*='DropdownTypeahead-wrapper-'] {
+      width: 100% !important;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFInputWrapper-'] [class*='TextField-TFInput-'] {
+      margin: 0px;
+    }
+    .txp-capability-customFields-gXnv4 [class*='TextField-TFLabelWrapper'] > span {
+      font-weight: var(--font-weight-input-label) !important;
+      font-size: var(--font-size-input-label);
+      color: var(--color-input-label);
+    }
+
+  .txp-capability-customFields-gXnv4 > * {
+    gap: 30px;
+  }
+
+  @container (max-width: 600px) {
+      .txp-capability-customFields-gXnv4 [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm-'] {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-gap: 15px;
+      }
+  }
+
+  .txp-capability-customFormFields-bVPW2 {
+    grid-area: CustomFieldsFormWidget;
+    container-type: inline-size;
+    max-width: 605px;
+  }
+}
+
+@media only screen and (min-width: 2560px) {
+  .txp-capability-txnBottomFields-tlLoo {
+    display: flex;
+    gap: 15px;
+  }
+}
+
+@media only screen and (min-width: 1601px) {
+  .txp-capability-txnBottomFields-tlLoo {
+    display: grid;
+    gap: 15px;
+    grid-template-areas: 'paymentMethod checkNo balanceText accountField refundcheckNo';
+    grid-template-columns: 16% repeat(auto-fit, minmax(16%, max-content));
+  }
+  .txp-capability-txnBottomFieldsWithShowExistingDrawerOpen-76-mj {
+    grid-template-columns: 20% repeat(auto-fit, minmax(20%, max-content));
+  }
+
+  .txp-capability-txnBottomFieldsWithEInvoiceEnabled-wI\+yD {
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+    grid-template-columns: 18% repeat(auto-fit, minmax(20%, max-content));
+  }
+}
+
+.txp-capability-txnMiddleFields-KoMvA .txp-capability-txnDate-Byn-t {
+  width: 185px;
+  position: relative;
+}
+
+:is(.txp-capability-txnMiddleFields-KoMvA .txp-capability-txnDate-Byn-t) [class*='TextField-TFErrorText-'],:is(.txp-capability-txnMiddleFields-KoMvA .txp-capability-txnDate-Byn-t) [class*='error-message'] {
+    max-width: 100%;
+    width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    white-space: normal;
+    display: block;
+  }
+
+.txp-capability-purchaseOrderRef-NXyGi {
+  grid-area: purchaseOrderRef;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-generalShipFromAddress-WlRc5 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalShipFromAddress-WlRc5 {
+    margin-top: 5%;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-generalShipFromAddress-WlRc5 [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+  .txp-capability-generalShipFromAddress-WlRc5 {
+    margin-top: 5%;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+    .txp-capability-generalShipFromAddress-WlRc5 [class*='TextField-TFInputWrapper-'] {
+      width: 100%;
+    }
+  .txp-capability-generalShipFromAddress-WlRc5 {
+    margin-top: 2%;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalShipFromAddress-WlRc5 [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-generalShipFromAddress-WlRc5 [class*='TextField-TFInputWrapper-'] {
+      width: 14vw;
+    }
+  .txp-capability-generalShipFromAddress-WlRc5 {
+    margin-top: 5%;
+  }
+}
+
+.txp-capability-shippingInformationLink-JE0fD span {
+  font-size: var(--font-size-action-small);
+  color: var(--color-link-text-active);
+}
+
+.txp-capability-generalAcceptPaymentLink-AMO\+8 button {
+  width: -moz-max-content;
+  width: max-content;
+}
+:is(.txp-capability-generalAcceptPaymentLink-AMO\+8 button):focus {
+    border: 1px solid var(--color-selection-indicator);
+    box-shadow: 0 0 0 2px #e6f4e4;
+  }
+
+.txp-capability-checkNumber-EOoyF {
+  display: table-cell;
+  vertical-align: top;
+  grid-area: refundcheckNo;
+}
+
+.txp-capability-generalCheckNumber-0L3BY {
+  grid-area: checkNo;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 350px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 89vw !important;
+    }
+}
+
+@media only screen and (min-width: 352px) and (max-width: 767px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 88vw !important;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 31vw !important;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 20vw;
+    }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 17vw;
+    }
+}
+
+@media only screen and (min-width: 1401px) and (max-width: 1525px) {
+    .txp-capability-generalCheckNumber-0L3BY [class*='TextField-TFInputWrapper-'] {
+      width: 15vw;
+    }
+}
+
+.txp-capability-GeneralAccountQuickfill-CMwdS {
+  grid-area: accountField;
+}
+
+.txp-capability-accountQuickfillWrapper-5AUzB {
+  display: flex;
+  justify-content: left;
+}
+
+.txp-capability-balanceLabel--z93o {
+  font-weight: var(--font-weight-component);
+  line-height: 25px;
+  margin-left: 8px;
+  color: var(--color-input-label);
+}
+
+.txp-capability-balanceAmount-n-imY {
+  font-size: var(--font-size-component-small);
+  font-weight: var(--font-weight-component);
+}
+
+.txp-capability-hideCls-mboNp {
+  display: none;
+}
+
+.txp-capability-showCls-4HOHh {
+  display: block;
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 17vw;
+    }
+  .txp-capability-accountQuickfillWrapper-5AUzB {
+    grid-area: balanceText;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-GeneralAccountQuickfill-CMwdS {
+    width: 36vw;
+  }
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 20vw;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+  .txp-capability-accountQuickfillWrapper-5AUzB {
+    flex-direction: column;
+  }
+  .txp-capability-balanceLabel--z93o {
+    margin-left: 0px;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 15vw;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 31vw;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 350px) {
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 89vw;
+    }
+}
+
+@media only screen and (min-width: 351px) and (max-width: 767px) {
+    .txp-capability-GeneralAccountQuickfill-CMwdS [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+}
+
+.txp-capability-gridWrapper-0a2vY {
+  margin: 24px 0;
+  grid-area: lines;
+  grid-template-areas:
+    'lineItems lineItems lineItems lineItems'
+    'lineItemsButton lineItemsButton lineItemsButton lineItemsButton';
+
+  /* IDS OVERRIDES */
+}
+
+.txp-capability-gridWrapper-0a2vY [class*='NewLineManager-newLineButton'] {
+    background: transparent;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='TextArea-ta-label']::after,.txp-capability-gridWrapper-0a2vY [class*='TextArea-ta-text-area-input'] {
+    overflow: hidden;
+    padding: 4px;
+    min-height: 32px !important;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='TextArea-ta-text-area-input'] {
+    border: 1px solid #8d9096;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='TextArea-ta-text-area-input']:hover {
+    border: 1px solid var(--color-ui-secondary);
+  }
+
+/* to override ids table */
+
+@media only screen and (min-width: 769px) {
+      :is(.txp-capability-gridWrapper-0a2vY tr:not(:hover):not(:focus-within)) [class*='TextArea-ta-text-area-input']:-moz-read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        border-color: var(--color-input-border-readonly) !important;
+      }
+      :is(.txp-capability-gridWrapper-0a2vY tr:not(:hover):not(:focus-within)) [class*='TextArea-ta-text-area-input']:read-only {
+        background-color: var(--color-input-background-readonly) !important;
+        border-color: var(--color-input-border-readonly) !important;
+      }
+        :is(:is(.txp-capability-gridWrapper-0a2vY tr:not(:hover):not(:focus-within)) [class*='TextField-TFInput']) input:-moz-read-only {
+          background-color: var(--color-input-background-readonly) !important;
+          border-color: var(--color-input-border-readonly) !important;
+        }
+        :is(:is(.txp-capability-gridWrapper-0a2vY tr:not(:hover):not(:focus-within)) [class*='TextField-TFInput']) input:read-only {
+          background-color: var(--color-input-background-readonly) !important;
+          border-color: var(--color-input-border-readonly) !important;
+        }
+      :is(.txp-capability-gridWrapper-0a2vY tr:not(:hover):not(:focus-within)) [class*='IconControl-iconControlButton-'] {
+        opacity: 1;
+        color: var(--color-icon-secondary);
+      }
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='Button-quickbooks-'] {
+    border-width: 1px;
+    margin-right: 8px;
+    border-color: var(--color-container-border-primary) !important;
+    border-radius: var(--radius-action);
+    background-color: var(--color-container-background-primary);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-action-x-small);
+    height: 24px;
+    min-height: 0;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='Button-quickbooks-']:hover {
+    background-color: var(--color-action-passive-hover) !important;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='Checkbox-labelWrapper-'] {
+    margin-bottom: 0 !important;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='Table-scrollWrapper'] {
+    overflow-y: hidden;
+  }
+
+.txp-capability-gridWrapper-0a2vY table {
+    border-bottom: 2px solid #d4d7dc;
+  }
+
+:is(:is(.txp-capability-gridWrapper-0a2vY table) [class*='Table-header-']) [class*='Table-cell-'] {
+        padding: 8px 10px 6px 6px;
+      }
+
+:is(.txp-capability-gridWrapper-0a2vY table) [class*='Table-cell-'] {
+      padding: 0 2px 0 2px;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY table) .txp-capability-dragNineDots-aMpuT {
+      color: var(--color-container-border-secondary);
+      width: auto;
+    }
+
+:is(:is(.txp-capability-gridWrapper-0a2vY table) tbody) td {
+        vertical-align: top;
+      }
+
+.txp-capability-gridWrapper-0a2vY [class*='DropdownTypeahead-wrapper'] {
+    width: auto;
+  }
+
+.txp-capability-gridWrapper-0a2vY [class*='DropdownTypeahead-iconBox'] {
+    display: none;
+  }
+
+.txp-capability-gridWrapper-0a2vY tr:hover [class*='DropdownTypeahead-iconBox'] {
+    display: block;
+  }
+
+.txp-capability-gridWrapper-0a2vY tr:focus-within [class*='DropdownTypeahead-iconBox'] {
+    display: block;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY [class*='TextField-TFInput']) input::-moz-placeholder {
+      opacity: 0;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY [class*='TextField-TFInput']) input::placeholder {
+      opacity: 0;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY tr:hover [class*='TextField-TFInput']) input:focus::-moz-placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY tr:hover [class*='TextField-TFInput']) input:focus::placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY tr:focus-within [class*='TextField-TFInput']) input:focus::-moz-placeholder {
+      opacity: 1;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY tr:focus-within [class*='TextField-TFInput']) input:focus::placeholder {
+      opacity: 1;
+    }
+
+/* END OF IDS OVERRIDES */
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDragIcon-Vr2tr {
+    width: 8px;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDragIcon-Vr2tr) div {
+      padding-top: 8px;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemNo-1fZVE {
+    width: 15px;
+    padding-right: 6px !important;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemNoInput-fpuHO {
+    padding-right: 6px !important;
+    padding-bottom: 3px !important;
+    text-align: right;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemNoInput-fpuHO) div {
+      padding-top: 8px;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDate-mLo4R {
+    width: 124px;
+    min-width: 70px;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemProductService-AAcm- {
+    width: 144px;
+    /* todo: flex */
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemSKU-cx8AQ {
+    width: 80px;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemSKUField-PTzUJ) div {
+      margin: 0;
+      height: auto;
+      display: flex;
+      align-items: center;
+      margin-top: var(--space-column-gap-xx-small);
+      font-size: var(--font-size-component-small);
+      overflow-wrap: anywhere;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemClassificationCode-9MDWu {
+    width: 144px;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemClassificationCodeField-Lihe2) div {
+      margin: 0;
+      height: auto;
+      display: flex;
+      align-items: center;
+      margin-top: var(--space-column-gap-xx-small);
+      font-size: var(--font-size-input-text-small);
+      overflow-wrap: anywhere;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxAmount-SQ7gJ {
+    width: 200px;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxAmountField-2goER) div {
+      margin: 0;
+      height: auto;
+      display: flex;
+      align-items: center;
+      margin-top: var(--space-column-gap-xx-small);
+      font-size: var(--font-size-component-small);
+      overflow-wrap: anywhere;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-revrecLineItem-TnFJg button:focus {
+    outline-width: 2px;
+    outline-style: auto;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDescription-r7WE- {
+    width: 363px;
+    /* todo: text wrap and truncate*/
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDescriptionInput-RvEbq {
+    padding-bottom: 7px !important;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDescriptionInput-RvEbq) [class*='TextArea-ta'] {
+      margin-top: 0;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemClass-quzlU {
+    width: 147px;
+    /* todo: text wrap and truncate*/
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemQty--GXo\+ {
+    width: 70px;
+    min-width: 35px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemRate-e4nBK {
+    width: 110px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemRateWithPriceRules-DwM15 {
+    width: 110px;
+    text-align: left;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemAmount-hLC3l {
+    width: 110px;
+    text-align: right;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemSalesTax-o4NO6 {
+    width: 200px;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTax-jgNTQ {
+    width: 25px;
+    text-align: center;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxInput-sbYkP {
+    text-align: center;
+    margin: none !important;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxInput-sbYkP) div {
+      padding-top: 6px;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-RightAlignedInputField-IXO9c) input {
+      text-align: right;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-showRed-DEUWp {
+    background-color: var(--color-action-negative-subtle-hover);
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-showRed-DEUWp) input {
+      background-color: var(--color-action-negative-subtle-hover) !important;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemQtyInput-IBXcs) input {
+      text-align: right;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemRateInput-QSM4h) input {
+      text-align: right;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDeleteButton-4J9kD {
+    width: 30px;
+    padding-bottom: 7px !important;
+    text-align: center;
+    vertical-align: top;
+  }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDeleteButton-4J9kD) button {
+      display: inline-block;
+      margin-top: 0;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDeleteButton-4J9kD) [class*='TrashCanButton-deleteButton-'] {
+      stroke: var(--color-data-neutral-200);
+      background: none;
+      border: none;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemDeleteButton-4J9kD) [class*='TrashCanButton-deleteButton-']:focus {
+      /* As table styles are getting overridden hence using important*/
+      stroke: var(--color-action-negative) !important;
+    }
+
+:is(.txp-capability-gridWrapper-0a2vY .txp-capability-bundleItemBold-p4Rld) [class^='idsF TextField-TFInput'] {
+      font-weight: var(--font-weight-component-bold) !important;
+    }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-bundledChildBackground-2VzrF {
+    background-color: #f4f5f8 !important;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-bottomBorderless-ylHM4 {
+    border-bottom: 0px !important;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-hiddenLabel-Q5HEQ {
+    margin-left: 9px;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-emptyLine-W9\+4S {
+    opacity: 0;
+  }
+
+.txp-capability-gridWrapper-0a2vY .txp-capability-showChildBundleAmount-oQWbt {
+    opacity: 1;
+  }
+
+.txp-capability-gridWrapper-0a2vY tr:focus-within .txp-capability-emptyLine-W9\+4S {
+    opacity: 1;
+  }
+
+/* mobile device */
+
+@media only screen and (max-width: 767px) {
+    .txp-capability-gridWrapper-0a2vY td {
+      margin-bottom: 5px;
+    }
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemDragIcon-Vr2tr {
+      text-align: left;
+      width: 100%;
+    }
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemNoInput-fpuHO::before {
+      display: none;
+    }
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemNoInput-fpuHO {
+      text-align: left;
+      width: 30%;
+    }
+
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxInput-sbYkP {
+      margin-top: 10px;
+      display: flex;
+      justify-content: start;
+      flex-direction: row-reverse;
+    }
+      :is(.txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxInput-sbYkP) div {
+        padding-top: 0;
+        width: auto;
+      }
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemTaxInput-sbYkP::before {
+      width: auto;
+      margin-left: 10px;
+    }
+    .txp-capability-gridWrapper-0a2vY .txp-capability-ItemDeleteButton-4J9kD {
+      width: 100%;
+      margin-top: 5px;
+    }
+  }
+
+.txp-capability-plusIcon-vNJR9 {
+  cursor: pointer;
+  color: rgb(83, 183, 0);
+}
+
+.txp-capability-divPlusIcon-8RXDL:focus {
+  border: 1px solid var(--color-input-border-primary-focus);
+}
+
+.txp-capability-resizer-SAT\+a {
+  height: calc(100% + 18px);
+}
+
+.txp-capability-generalItemsTable-fAGR- {
+  width: 100% !important;
+}
+
+.txp-capability-priceRuleContainer-e2zLa input[role='combobox'] {
+  padding: 6px 8px !important;
+  height: auto !important;
+  font-size: var(--font-size-input-text-small) !important;
+}
+
+.txp-capability-generalItemGridButtons-AgvQv {
+  display: flex;
+  gap: var(--space-component-gap-medium);
+  padding-top: 10px;
+}
+
+.txp-capability-generalItemGridButtons-AgvQv [class*='idsF Button-button-'] {
+    border-color: var(--color-action-passive-active);
+  }
+
+.txp-capability-lightComponents-mN38Z .txp-capability-gridWrapper-0a2vY {
+    border: 1px solid undefined;
+    border-bottom: 2px solid undefined
+}
+
+.txp-capability-dark-h7amL .txp-capability-gridWrapper-0a2vY {
+    border: 1px solid #8d9096;
+    border-bottom: 2px solid #8d9096;
+    background-color: #393a3d !important
+}
+
+.txp-capability-darkComponents-UMZvi .txp-capability-gridWrapper-0a2vY {
+    border: 1px solid undefined;
+    border-bottom: 2px solid undefined
+}
+
+/* 
+ @theme font.fontWeight2: 400
+ @theme fontSize.fontSize2: 14px
+ @theme color.colorGray200: #6b6c72
+ */
+.txp-capability-generalMessagesWrapper-gEsgc {
+  grid-area: msgs;
+  display: grid;
+  grid-template-areas:
+    'contactMessage'
+    'MessageOnStatement';
+  grid-template-columns: 100%;
+}
+.txp-capability-generalAttachmentWrapper-QYMsb {
+  grid-area: attachment;
+  display: grid;
+  grid-template-areas: 'attachmentDropper';
+}
+.txp-capability-generalContactMessage-oY9np {
+  grid-area: contactMessage;
+}
+.txp-capability-generalMessageFields-AhkK\+ textarea::-moz-placeholder {
+  color: var(--color-input-placeholder);
+  font-weight: var(--font-weight-input-label);
+}
+.txp-capability-generalMessageFields-AhkK\+ textarea::placeholder {
+  color: var(--color-input-placeholder);
+  font-weight: var(--font-weight-input-label);
+}
+.txp-capability-generalMessageFields-AhkK\+ label span {
+  font-weight: var(--font-weight-input-label) !important;
+}
+@media only screen and (min-width: 1024px) {
+  .txp-capability-generalMessagesWrapper-gEsgc [class*='PrivateMemoField-privateMemo-'] {
+    margin-top: 0;
+  }
+}
+@media only screen and (min-width: 320px) and (max-width: 1023px) {
+  .txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-'] {
+    width: 100% !important;
+  }
+  .txp-capability-generalContactMessage-oY9np [class*='MemoField-noteToCustomer-'] {
+    width: unset !important;
+  }
+    :is(.txp-capability-generalContactMessage-oY9np [class*='MemoField-noteToCustomer-']) span {
+      font-weight: var(--font-weight-component) !important;
+      font-size: var(--font-size-component-small);
+    }
+
+  .txp-capability-generalMessagesWrapper-gEsgc [class*='PrivateMemoField-privateMemo-'] {
+    width: unset !important;
+    margin-bottom: 18px;
+  }
+
+  .txp-capability-generalMessageFields-AhkK\+ [class*='TextArea-ta-'] {
+    width: 100% !important;
+  }
+  .txp-capability-generalMessageFields-AhkK\+ > span {
+    font-weight: var(--font-weight-component) !important;
+    font-size: var(--font-size-input-text-small);
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-'] {
+    width: 100% !important;
+  }
+  .txp-capability-generalContactMessage-oY9np [class*='MemoField-noteToCustomer-'] {
+    width: unset !important;
+  }
+    :is(.txp-capability-generalContactMessage-oY9np [class*='MemoField-noteToCustomer-']) span {
+      font-weight: var(--font-weight-component) !important;
+      font-size: var(--font-size-component-small);
+    }
+
+  .txp-capability-generalMessagesWrapper-gEsgc [class*='PrivateMemoField-privateMemo-'] {
+    width: unset !important;
+    margin-bottom: 18px;
+  }
+
+  .txp-capability-generalMessageFields-AhkK\+ [class*='TextArea-ta-'] {
+    width: 100% !important;
+  }
+  .txp-capability-generalMessageFields-AhkK\+ > span {
+    font-weight: var(--font-weight-component) !important;
+    font-size: var(--font-size-component-small);
+  }
+}
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+    :is(.txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-']) span {
+      font-size: var(--font-size-input-text-small);
+      font-weight: var(--font-weight-input-label) !important;
+      color: var(--color-input-placeholder);
+    }
+
+  .txp-capability-generalMessageFields-AhkK\+ [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+}
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+    :is(.txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-']) span {
+      font-size: var(--font-size-input-text-small);
+      font-weight: var(--font-weight-input-label) !important;
+      color: var(--color-text-secondary);
+    }
+
+  .txp-capability-generalMessageFields-AhkK\+ [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+}
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+    :is(.txp-capability-generalContactMessage-oY9np [class*='TextArea-ta-']) span {
+      font-size: var(--font-size-input-text-small);
+      font-weight: var(--font-weight-component) !important;
+      color: var(--color-text-secondary);
+    }
+
+  .txp-capability-generalMessageFields-AhkK\+ [class*='TextArea-ta-'] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+}
+
+.txp-capability-attachmentDropper--qJ4g {
+  background: transparent;
+  grid-area: attachmentDropper;
+}
+
+.txp-capability-attachmentDropper--qJ4g [class*='FileDropZone-fileDropZone'] {
+    background: transparent;
+    border: 1px solid var(--color-container-border-secondary);
+  }
+
+/* Overriding styles to fix grey border below Attachments header 
+    when no attachments are present*/
+
+.txp-capability-attachmentDropper--qJ4g [class*='attachmentHeaderContainer'] {
+    border: 0;
+  }
+
+/* Overriding styles to put grey border below Attachments header
+    when attachments are present*/
+
+.txp-capability-hasAttachments-VBakD [class*='attachmentHeaderContainer'] {
+    border-bottom: 1px solid var(--color-container-border-secondary);
+  }
+
+.txp-capability-showExistingLink-S3WLP {
+  text-align: center;
+}
+
+.txp-capability-showExistingLink-S3WLP button {
+  color: var(--color-action-special-use);
+  text-align: center;
+  font-size: var(--font-size-action-small);
+  background-color: var(--color-action-special-use-subtle); /* (SemanticContextMatchOnly) */
+  border: 0;
+  display: inline-block;
+}
+
+:is(.txp-capability-showExistingLink-S3WLP button):focus {
+    border: 1px solid var(--color-selection-indicator);
+    box-shadow: 0 0 0 2px #e6f4e4;
+  }
+
+.txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+  border: 1px solid var(--color-container-border-tertiary);
+}
+
+.txp-capability-attachmentDropper--qJ4g [class*='fileDropZone']:hover {
+  border: 1px dashed var(--color-ui-neutral);
+}
+
+.txp-capability-attachmentDropper--qJ4g [class*='fileDropZone']:focus {
+  border: 1px solid var(--color-input-border-primary-focus);
+  box-shadow: 0 0 0 2px #e6f4e4;
+}
+
+.txp-capability-attachmentDropper--qJ4g [class*='hi-close']:focus {
+  border: 1px solid var(--color-selection-indicator);
+  box-shadow: 0 0 0 2px #e6f4e4;
+}
+
+@media only screen and (max-width: 1024px) {
+  .txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+    width: 100%;
+  }
+}
+
+.txp-capability-attachmentDropper--qJ4g [class*='TransactionAttachmentDropper-attachmentsHeader'] {
+  font-weight: var(--font-weight-component);
+  color: var(--color-text-secondary);
+}
+
+@media screen and (min-width: 20em) {
+  .txp-capability-attachmentDropper--qJ4g {
+    width: unset;
+  }
+  .txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 22em) {
+  .txp-capability-attachmentDropper--qJ4g {
+    width: unset;
+  }
+  .txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 75em) {
+  .txp-capability-attachmentDropper--qJ4g {
+    width: 35%;
+  }
+
+  .txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-attachmentDropper--qJ4g {
+    width: 35%;
+  }
+
+  .txp-capability-attachmentDropper--qJ4g [class*='fileDropZone'] {
+    width: 100%;
+  }
+}
+
+.txp-capability-generalShippingRow-373XN {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalShippingRow-373XN [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+.txp-capability-generalShippingDropdown-xUozN {
+  grid-template-columns: 10% 50% 20%;
+}
+
+@media only screen and (max-width: 767px) {
+  .txp-capability-generalShippingDropdown-xUozN {
+    grid-template-columns: 25% 35% 20%;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalShippingRow-373XN {
+    grid-template-columns: 82% 12%;
+  }
+  .txp-capability-generalShippingDropdown-xUozN {
+    grid-template-columns: 41% 35% 12%;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalShippingRow-373XN {
+    grid-template-columns: 50% 30%;
+  }
+  .txp-capability-generalShippingDropdown-xUozN {
+    grid-template-columns: 15% 45% 20%;
+  }
+}
+
+
+  .txp-capability-shippingTaxCodeDropdownField-r\+gfh [class*='TextField-TFInputWrapper-'] input {
+    text-align: left;
+  }
+
+.txp-capability-generalAmountReceivedTotal-EEoa\+ {
+  width: 100%;
+  text-align: right;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-medium);
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+}
+
+.txp-capability-generalAmountReceivedTotal-EEoa\+ p {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+  }
+
+.txp-capability-generalAmountReceivedTotal-EEoa\+ label {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* small mobile devices */
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalAmountReceivedTotal-EEoa\+ {
+    grid-template-columns: 50% auto;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalAmountReceivedTotal-EEoa\+ {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-generalBalanceAmountTotal-9QCiv {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalBalanceAmountTotal-9QCiv label {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* small mobile devices */
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalBalanceAmountTotal-9QCiv {
+    grid-template-columns: 50% auto;
+  }
+}
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-generalBalanceAmountTotal-9QCiv {
+    align-items: unset;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalBalanceAmountTotal-9QCiv {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-generalTotalsComponent-NRtAF {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalTotalsComponent-NRtAF label,.txp-capability-generalTotalsComponent-NRtAF p {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* small mobile devices */
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalTotalsComponent-NRtAF {
+    grid-template-columns: 50% auto;
+  }
+}
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-generalTotalsComponent-NRtAF {
+    align-items: unset;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalTotalsComponent-NRtAF {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-generalTipRow-F7Fi7 {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+  align-items: center;
+}
+
+.txp-capability-generalTipRow-F7Fi7 [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalTipRow-F7Fi7 {
+    grid-template-columns: 82% 12%;
+  }
+    .txp-capability-generalTipRow-F7Fi7 [class*='TextField-TFInputWrapper-'] {
+      width: -moz-fit-content;
+      width: fit-content;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalTipRow-F7Fi7 {
+    grid-template-columns: 50% 30%;
+  }
+}
+
+.txp-capability-seeTheMathLinkButton-UEZKx {
+  position: relative;
+  text-align: right;
+  bottom: 5px;
+}
+.txp-capability-seeTheMathLinkButton-UEZKx [class*='LinkButton-linkButton-']:focus {
+    border: 1px solid var(--color-focus-indicator); /* (SemanticContextMatchOnly) */
+    box-shadow: 0 0 0 2px #e6f4e4;
+    margin-top: 5px;
+  }
+@media only screen and (min-width: 1200px) and (max-width: 1400px) {
+  .txp-capability-seeTheMathLinkButton-UEZKx {
+    bottom: 0px;
+  }
+}
+
+.txp-capability-GeneralSalesTaxDropdown-1mWEP {
+  display: inline-block;
+  height: 102px;
+}
+
+.txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 345px !important;
+  }
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq {
+  display: flex;
+  gap: 5px;
+  height: 100%;
+  padding-top: 35px;
+  flex-direction: column;
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-semibold);
+  text-align: right;
+}
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq div {
+    font-size: var(--font-size-component-medium);
+    font-weight: var(--font-weight-component-semibold);
+  }
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq button {
+    position: relative;
+  }
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq [class*='salesTaxTotalAmount'] {
+    text-align: end;
+    justify-content: end;
+    padding-right: 0px;
+  }
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq [class*='SalesTaxTotal-loader'] {
+    display: none;
+  }
+
+/* gap: 20px; */
+
+.txp-capability-GeneralSalesTaxTotal-xpfVq:has(input) [class*='TextField-TFInputWrapper-'] input {
+    text-align: right;
+  }
+
+.txp-capability-GeneralLearnMoreLink-9jueE {
+  font-size: 1.4rem;
+  font-weight: var(--font-weight-component-semibold);
+  margin-top: 0;
+  margin-bottom: 0.5em;
+  line-height: 2rem;
+}
+
+.txp-capability-GeneralLearnMoreLink-9jueE a:visited {
+    color: var(--color-link-text);
+  }
+
+.txp-capability-GeneralLearnMoreLink-9jueE a {
+    color: var(--color-link-text);
+  }
+
+.txp-capability-GeneralLearnMoreLink-9jueE p {
+    font-size: inherit;
+  }
+
+.txp-capability-GeneralSalesTaxSetUpWidget-zlYvT {
+  color: var(--color-ui-info);
+  cursor: pointer;
+  background-color: transparent;
+  box-sizing: border-box;
+  font-size: var(--font-size-action-medium);
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 40px;
+  text-align: right;
+}
+
+:is(.txp-capability-GeneralSalesTaxSetUpWidget-zlYvT button):focus {
+    border: 1px solid var(--color-focus-iesndicator); /* (SemanticContextMatchOnly) */
+    box-shadow: 0 0 0 2px #e6f4e4;
+  }
+
+.txp-capability-GeneralSalesTaxWrapper-sM\+GF {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-GeneralSalesTaxDropdown-1mWEP input {
+  padding: 6px 8px !important;
+  height: auto !important;
+  font-size: var(--font-size-input-text-small) !important;
+}
+
+/* mobile devices */
+
+@media only screen and (max-width: 472px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP {
+    height: 130px;
+    position: relative;
+    width: 100%;
+  }
+    .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+      width: auto !important;
+    }
+    .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+      width: auto !important;
+    }
+  .txp-capability-GeneralSalesTaxTotal-xpfVq {
+    padding-top: 40px;
+  }
+    .txp-capability-GeneralSalesTaxTotal-xpfVq p {
+      margin-bottom: 0px;
+    }
+    .txp-capability-GeneralSalesTaxTotal-xpfVq button {
+      left: 0px;
+      text-align: right;
+    }
+}
+
+@media only screen and (min-width: 473px) and (max-width: 767px) {
+  .txp-capability-GeneralSalesTaxTotal-xpfVq {
+    padding-top: 40px;
+  }
+    .txp-capability-GeneralSalesTaxTotal-xpfVq p {
+      margin-bottom: 0px;
+    }
+    .txp-capability-GeneralSalesTaxTotal-xpfVq button {
+      left: 0px;
+      text-align: right;
+    }
+
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP {
+    position: relative;
+    left: 35%;
+    width: 65%;
+  }
+    .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+      width: 80% !important;
+    }
+  .txp-capability-GeneralHybridTaxEnabled-bqxtZ {
+    position: relative;
+    left: 20%;
+    width: 100%;
+    text-align: left;
+  }
+
+    .txp-capability-GeneralHybridTaxEnabled-bqxtZ [class*='tax-rates-dropdown'] {
+      width: 80% !important;
+    }
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+  .txp-capability-GeneralLearnMoreLink-9jueE {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP {
+    margin-left: 6% !important;
+  }
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 250px !important;
+    margin-left: unset !important;
+  }
+
+  .txp-capability-GeneralLearnMoreLink-9jueE {
+    margin-left: unset !important;
+  }
+}
+
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+    width: 100% !important;
+  }
+
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-GeneralSalesTaxWrapper-sM\+GF {
+    display: grid;
+    grid-template-columns: 82% 12%;
+    justify-content: space-between;
+    width: 100%;
+    text-align: right;
+    left: 70%;
+    right: 40%;
+    justify-items: end;
+  }
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP {
+    position: relative;
+    width: 45%;
+  }
+    .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+      width: 47% !important;
+    }
+
+  .txp-capability-GeneralHybridTaxEnabled-bqxtZ {
+    position: relative;
+    left: 53%;
+    width: 100%;
+    text-align: left;
+  }
+    .txp-capability-GeneralHybridTaxEnabled-bqxtZ [class*='tax-rates-dropdown'] {
+      width: 47% !important;
+    }
+
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+
+  .txp-capability-GeneralLearnMoreLink-9jueE {
+    margin-right: 53%;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+    width: 100% !important;
+  }
+
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1487px) {
+    .txp-capability-GeneralSalesTaxTotal-xpfVq button {
+      width: -moz-max-content;
+      width: max-content;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='tax-rates-dropdown'] {
+    width: 100% !important;
+  }
+
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP [class*='StyledTextField__TextFieldWrapper-'] {
+    width: 100% !important;
+  }
+}
+
+@media only screen and (min-width: 2560px) {
+  .txp-capability-GeneralSalesTaxDropdown-1mWEP {
+    position: relative;
+  }
+}
+
+.txp-capability-generalDiscountField-Ij9Y7 {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalDiscountAmount-W2Gpu {
+  font-weight: var(--font-weight-component-semibold);
+  line-height: 25px;
+  font-size: var(--font-size-component-medium);
+}
+
+.txp-capability-generalDiscountInputField-dGPUX [class*='TextField-TFInputWrapper-'] {
+  width: unset !important;
+}
+
+.txp-capability-generalDiscountDropdown-jlKtz {
+  display: grid;
+  grid-template-columns: 68% 30%;
+  justify-content: space-between;
+}
+
+@media only screen and (max-width: 425px) {
+  .txp-capability-generalDiscountDropdown-jlKtz {
+    grid-template-columns: 100%;
+    margin-left: unset;
+    width: 100%;
+  }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='Dropdown-dropdownContainer-'] {
+      right: 0px;
+      width: 100%;
+    }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='TextField-TextFieldWrapper-'] {
+      width: unset !important;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalDiscountField-Ij9Y7 {
+    grid-template-columns: 82% auto;
+  }
+  .txp-capability-generalDiscountDropdown-jlKtz {
+    position: relative;
+    left: 57%;
+    width: 43%;
+  }
+}
+
+@media only screen and (min-width: 425px) and (max-width: 767px) {
+  .txp-capability-generalDiscountField-Ij9Y7 {
+    grid-template-columns: 70% auto;
+  }
+  .txp-capability-generalDiscountDropdown-jlKtz {
+    grid-template-columns: 100%;
+    position: relative;
+    left: 35%;
+    width: 65%;
+  }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='Dropdown-dropdownContainer-'] {
+      width: 100% !important;
+    }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='TextField-TextFieldWrapper-'] {
+      width: 100% !important;
+    }
+}
+
+@media only screen and (min-width: 1401px) {
+  .txp-capability-generalDiscountDropdown-jlKtz {
+    grid-template-columns: 62% 36%;
+  }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='Dropdown-dropdownContainer-'] {
+      width: 100% !important;
+    }
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='TextField-TextFieldWrapper-'] {
+      width: 100% !important;
+    }
+}
+
+@media only screen and (min-width: 2560px) {
+  .txp-capability-generalDiscountDropdown-jlKtz {
+    display: flex;
+    justify-content: right;
+  }
+
+    .txp-capability-generalDiscountDropdown-jlKtz [class*='Dropdown-dropdownContainer-'] {
+      right: 6px;
+    }
+}
+
+.txp-capability-generalShippingTaxTitle-tUOs7 {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalShippingTaxTitle-tUOs7 p {
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-medium);
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .txp-capability-generalShippingTaxTitle-tUOs7 {
+    grid-template-columns: 82% auto;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-generalShippingTaxTitle-tUOs7 {
+    align-items: unset;
+    grid-template-columns: 70% auto;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalShippingTaxTitle-tUOs7 {
+    grid-template-columns: 50% auto;
+  }
+}
+
+/* 
+baseFontSize: 16px
+fontWeight4: 600
+*/
+.txp-capability-GeneralTotalFields-84Xen {
+  grid-area: totals;
+  padding-top: 10px;
+}
+:is(.txp-capability-GeneralTotalFields-84Xen div) span {
+      line-height: 25px;
+      font-weight: var(--font-weight-component-bold);
+      font-size: var(--font-size-component-medium);
+    }
+.txp-capability-GeneralTotalFields-84Xen p {
+    font-weight: var(--font-weight-component-bold);
+    font-size: var(--font-size-component-medium);
+    vertical-align: middle;
+    line-height: 25px;
+    margin-top: 0em;
+  }
+.txp-capability-salesTaxRow-3DoFO {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  width: 100%;
+  padding: 15px 0 15px 60%;
+}
+.txp-capability-salesTaxFieldLabel-G9Per {
+  padding-right: 8px;
+}
+
+.txp-capability-generalTotalAmountRefunded-pXgvg {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-generalTotalAmountRefunded-pXgvg label,.txp-capability-generalTotalAmountRefunded-pXgvg p {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+  }
+
+/* small mobile devices */
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-generalTotalAmountRefunded-pXgvg {
+    grid-template-columns: 50% auto;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-generalTotalAmountRefunded-pXgvg {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-totalCredit--1Ho9 {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-totalCredit--1Ho9 label,.txp-capability-totalCredit--1Ho9 p {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* small mobile devices */
+
+@media only screen and (max-width: 480px) {
+  .txp-capability-totalCredit--1Ho9 {
+    grid-template-columns: 50% auto;
+  }
+}
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-totalCredit--1Ho9 {
+    align-items: unset;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-totalCredit--1Ho9 {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-amountReceivedFieldTotal-KDmsg {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-amountReceivedFieldTotal-KDmsg label,.txp-capability-amountReceivedFieldTotal-KDmsg p {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-amountReceivedFieldTotal-KDmsg {
+    align-items: unset;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-amountReceivedFieldTotal-KDmsg {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-homeAmountTotal-yUA4O {
+  display: grid;
+  grid-template-columns: 70% auto;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-homeAmountTotal-yUA4O label,.txp-capability-homeAmountTotal-yUA4O p {
+    font-size: var(--font-size-component-medium);
+  }
+
+/* mobile devices */
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+  .txp-capability-homeAmountTotal-yUA4O {
+    align-items: unset;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-homeAmountTotal-yUA4O {
+    grid-template-columns: 82% auto;
+  }
+}
+
+.txp-capability-estimatedFRS-SA3Ko {
+  display: grid;
+  grid-template-columns: 70% 20%;
+  justify-content: space-between;
+  width: 100%;
+  text-align: right;
+}
+
+.txp-capability-estimatedFRS-SA3Ko label,.txp-capability-estimatedFRS-SA3Ko p {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-x-small);
+  }
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-estimatedFRS-SA3Ko {
+    grid-template-columns: 82% 20%;
+  }
+}
+
+.txp-capability-subtotalRow-8cbnR label {
+  font-size: var(--font-size-component-medium);
+}
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-area: subTotal;
+    grid-template-columns: 50% auto;
+    width: 100%;
+    margin-top: 7%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    line-height: 25px;
+    font-weight: var(--font-weight-body);
+  }
+}
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-area: subTotal;
+    grid-template-columns: 69% auto;
+    width: 100%;
+    margin-top: 7%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    line-height: 25px;
+    font-weight: var(--font-weight-component-semibold);
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-template-columns: 82% auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 0%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+    line-height: 25px;
+  }
+}
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-area: subTotal;
+    grid-template-columns: 70% auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 0%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+    line-height: 25px;
+  }
+}
+@media only screen and (min-width: 1201px) and (max-width: 1400px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-area: subTotal;
+    grid-template-columns: 70% auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 0%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+    line-height: 25px;
+  }
+}
+@media only screen and (min-width: 1401px) {
+  .txp-capability-subtotalRow-8cbnR {
+    display: grid;
+    grid-area: subTotal;
+    grid-template-columns: 70% auto;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0%;
+    padding-bottom: var(--space-container-padding-medium);
+    text-align: right;
+  }
+
+  .txp-capability-subtotalRow-8cbnR span {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: var(--font-size-component-medium);
+    line-height: 25px;
+  }
+}
+
+.txp-capability-GeneralPrivacy-IqXzA {
+  grid-column: 1 / span 3;
+  grid-row: 3;
+  text-align: center;
+  min-height: 75px;
+}
+
+.txp-capability-online_banking_match-ngsou {
+  padding-left: 25px;
+}
+
+.txp-capability-authFrame-P2ucR {
+  border: 1px solid var(--color-container-border-tertiary);
+  margin: 0 5px;
+  height: 98%;
+  width: 98%;
+  min-height: 300px;
+}
+
+.txp-capability-authorizationHeaderMessage-cddW6 {
+  font-family: var(--font-family-component); /* SemanticContextMatchOnly */
+  font-size: 1.4rem;
+  text-align: left;
+}
+
+.txp-capability-authorizationContinueButton-lg8Ac {
+  position: relative;
+  left: 50%;
+}
+
+.txp-capability-authorizationPrintButton-MSWBM {
+  position: relative;
+  right: 50%;
+}
+
+.txp-capability-transactionPanelLayout-6XCjb {
+  width: 0;
+  overflow: hidden;
+  transition: width 0.3s ease-in-out; /* Add transition for smooth animation */
+}
+
+.txp-capability-transactionPanelOpen-Y9NTa {
+  width: 300px;
+}
+
+.txp-capability-transactionPanel-uvBFQ [class*='Drawer-wrapperCommon-'] {
+    /* trowser footer height is 130px */
+    height: calc(100% - 130px);
+    box-shadow: var(--elevation-level-1) var(--color-container-border-tertiary);
+    max-width: 300px;
+    overflow: auto;
+    position: fixed;
+    right: 0;
+    line-height: normal;
+  }
+
+.txp-capability-transactionsPanelCard-eMvkJ {
+  overflow-y: auto;
+  border: 1px solid;
+  border-color: var(--color-container-border-tertiary);
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 0 #d4d7dc;
+}
+
+.txp-capability-headerRow-WR-BD {
+  font-weight: var(--font-weight-component-semibold);
+  padding-bottom: 5px;
+}
+
+.txp-capability-bodyRow-g\+\+eE {
+  font-weight: var(--font-weight-component-bold);
+  padding-bottom: 10px;
+}
+
+.txp-capability-transactionPanelAmount-ABnWZ {
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-large);
+  display: block;
+  margin-bottom: -9px;
+}
+
+.txp-capability-transactionPanelPaidAmount-dbOLl {
+  margin-top: 5%;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-x-small);
+  display: block;
+  margin-bottom: -9px;
+}
+
+.txp-capability-cardReferenceNumber-EVIKa {
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-medium);
+  display: block;
+  margin-bottom: -9px;
+}
+
+.txp-capability-transactionPanelDate-VguW2 {
+  margin-top: 5%;
+  font-weight: var(--font-weight-component);
+  font-size: var(--font-size-component-x-small);
+  display: block;
+  margin-bottom: -9px;
+}
+
+.txp-capability-cardButtonsContainer-NdE1f {
+  padding-top: 18px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.txp-capability-addButtonTransactionsPanel-iMn3J {
+  text-align: left;
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  color: var(--color-action-special-use);
+}
+
+.txp-capability-openButtonTransactionsPanel-aRu-F {
+  text-align: right;
+  background: transparent;
+  border: none;
+  font-weight: var(--font-weight-component);
+  color: var(--color-action-special-use);
+  font-size: var(--font-size-action-small);
+}
+
+.txp-capability-addButtonTransactionsPanel-iMn3J:focus,
+.txp-capability-openButtonTransactionsPanel-aRu-F:focus {
+  border: 1px solid var(--color-focus-indicator); /* (SemanticContextMatchOnly) */
+  box-shadow: 0 0 0 2px #e6f4e4;
+}
+
+.txp-capability-chevronButtonWithTransactionsPanelOpen-VkB5W {
+  border: solid 1px var(--color-container-border-tertiary);
+  background-color: var(--color-action-passive); /* (SemanticContextMatchOnly) */
+  height: -moz-fit-content;
+  height: fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  position: fixed;
+  right: 300px;
+  transition: right 0.2s ease-in-out;
+  top: 70px;
+  cursor: pointer;
+}
+
+.txp-capability-transactionsPanelChevronButton-cheiW {
+  border: solid 1px var(--color-container-border-tertiary);
+  background-color: var(--color-action-passive); /* (SemanticContextMatchOnly) */
+  height: -moz-fit-content;
+  height: fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  position: fixed;
+  right: 0;
+  transition: right 0.2s ease-in-out;
+  top: 70px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.txp-capability-transactionPanelChipLayout-b0nZj {
+  display: flex;
+  justify-content: right;
+  margin: 0 20px;
+  padding: 0px 0px 10px 10px;
+  border-bottom: solid 1px var(--color-divider-tertiary);
+}
+
+.txp-capability-transactionPanelChip-pan6l [class^='Chip-textContainer-'] {
+    font-weight: var(--font-weight-component-semibold);
+    font-size: 11.5px;
+  }
+
+@media only screen and (max-width: 699px) {
+    .txp-capability-transactionPanel-uvBFQ [class*='Drawer-wrapperCommon-'] {
+      height: calc(100% - 130px);
+      margin-top: 70px;
+    }
+}
+
+@media only screen and (min-width: 700px) and (max-width: 768px) {
+    .txp-capability-transactionPanel-uvBFQ [class*='Drawer-wrapperCommon-'] {
+      height: calc(100% - 170px);
+    }
+}
+
+.txp-capability-transactionsPanelFilterOption-icLcT {
+  margin-left: 22px;
+}
+
+.txp-capability-transactionsPanelFilterOption-icLcT [class*='TextField-TextFieldWrapper-'] {
+    margin-bottom: 20px;
+  }
+
+.txp-capability-dateSection-YP1MI {
+  margin: 0px 22px 10px 22px;
+}
+
+.txp-capability-doneButton-0cWeD {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 22px;
+  margin-bottom: 10px;
+}
+
+.txp-capability-filterDatePicker-3fNiz {
+  flex: 1;
+  font-weight: var(--font-weight-input-text);
+  color: var(--color-text-primary);
+}
+
+.txp-capability-printStatusModal-pOr6u {
+  padding-top: 0;
+}
+.txp-capability-printStatusModal-pOr6u .txp-capability-wrapper-mpo9u {
+    display: flex;
+  }
+.txp-capability-printStatusModal-pOr6u [class*='Modal-wrapper'] {
+    max-width: 384px;
+  }
+
+.txp-capability-eInvoiceInfoMessage-WCxfI {
+  margin: 20px;
+}
+
+/* This section includes styling for this component with evt */
+.txp-capability-generalTxnDetails-wBPqD {
+  grid-area: txnDetails;
+  padding: 0 25px 15px 25px;
+  display: grid;
+  grid-template-areas: 'recordOrChargeAndAdditionalFieldsContainer shippingFields';
+  grid-template-columns: minmax(auto, 926px) minmax(auto, 454px);
+  gap: 20px;
+}
+.txp-capability-generalTxnDetails-wBPqD div[class*='Cards-card'] {
+    box-shadow: var(--elevation-level-0);
+  }
+/* Responsive: stack vertically on small screens */
+@media only screen and (max-width: 1200px) {
+.txp-capability-generalTxnDetails-wBPqD {
+    grid-template-areas:
+      'recordOrChargeAndAdditionalFieldsContainer'
+      'shippingFields';
+    grid-template-columns: 1fr;
+}
+  }
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-cardTitle-epzto {
+    font-size: var(--font-size-action-medium);
+    font-weight: var(--font-weight-body-bold);
+    line-height: 24px;
+    border-bottom: 0.05rem solid var(--color-divider-tertiary);
+    padding-left: 16px;
+    padding-bottom: 16px;
+    /* need the margin to counteract the padding for the text */
+    margin: 0 -16px;
+  }
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-recordOrChargeAndAdditionalFieldsContainer-AjeWb {
+    grid-area: recordOrChargeAndAdditionalFieldsContainer;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Maintain spacing between the two components */
+  }
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContainer-E33mI {
+    height: -moz-fit-content;
+    height: fit-content;
+    grid-area: shippingFields;
+    width: 100%;
+  }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) span[class*='TextArea'],:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) span[class*='TextField'] {
+      font-weight: var(--font-weight-body-semibold);
+    }
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG {
+
+    display: grid;
+    grid-template-areas:
+      'cardTitle'
+      'billTo'
+      'shippingInfoLink'
+      'shipTo'
+      'shipDate'
+      'trackingNo'
+      'shipVia';
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+    gap: 16px;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+@media only screen and (min-width: 500px) {
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG {
+      grid-template-areas:
+        'cardTitle cardTitle'
+        'billTo billTo'
+        'shippingInfoLink shippingInfoLink'
+        'shipTo shipTo'
+        'shipDate shipDate'
+        'trackingNo shipVia';
+      grid-template-columns: 1fr 1fr;
+  }
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-cardTitle-epzto {
+      grid-area: cardTitle;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-billTo-9oqKh {
+      grid-area: billTo;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-shippingInfoLinkWithEvt-bk2yv {
+      grid-area: shippingInfoLink;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-shipTo-IcILH {
+      grid-area: shipTo;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-shipTo-IcILH) .txp-capability-shippingAddressWithEvt-x6JY8 {
+        font-size: var(--font-size-action-x-small);
+      }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-shipViaWithEvt-I8MGd {
+      grid-area: shipVia;
+      /* IDS defaults to fit content, so we need to override it */
+      width: 100% !important;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-generalShippingDateField-8y5Q7 {
+      grid-area: shipDate;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) .txp-capability-trackingNoWithEvt-N\+DYX {
+      grid-area: trackingNo;
+      /* IDS defaults to fit content, so we need to override it */
+      width: 100% !important;
+    }
+/* grid template when no shipping components are needed */
+.txp-capability-noShipping-I\+hpm:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) {
+      grid-template-areas:
+        'cardTitle'
+        'billTo';
+    }
+@media only screen and (min-width: 500px) {
+.txp-capability-noShipping-I\+hpm:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) {
+        grid-template-areas:
+          'cardTitle cardTitle'
+          'billTo billTo';
+    }
+      }
+/* grid template when only add shipping link displayed */
+.txp-capability-addShippingLink--juY2:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) {
+      grid-template-areas:
+        'cardTitle'
+        'billTo'
+        'shippingInfoLink';
+    }
+@media only screen and (min-width: 500px) {
+.txp-capability-addShippingLink--juY2:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-addressContent-Z5oXG) {
+        grid-template-areas:
+          'cardTitle cardTitle'
+          'billTo billTo'
+          'shippingInfoLink shippingInfoLink';
+    }
+      }
+.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ {
+    grid-area: additionalFields;
+    max-width: 92.6rem;
+    width: 100%;
+    height: -moz-fit-content !important;
+    height: fit-content !important;
+    margin-left: 0; /* Ensure no left margin pushes it right */
+    margin-right: auto; /* Push any extra space to the right */
+  }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-cardTitle-epzto {
+      grid-area: cardTitle;
+      width: 100%;
+      margin: 0;
+    }
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-additionalFieldsContent-G5CiE {
+      padding: 16px 0;
+      display: grid;
+      grid-template-columns: minmax(0, 50%) minmax(0, 50%);
+      gap: 0 20px;
+
+      /* Mobile responsive: stack vertically */
+    }
+@media only screen and (max-width: 770px) {
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-additionalFieldsContent-G5CiE {
+        grid-template-columns: 1fr;
+        /* Override dynamic grid areas for mobile - stack everything vertically */
+        grid-template-areas:
+          'cardTitle'
+          'locationOfSaleField'
+          'tagsField'
+          'locationField'
+          'classField'
+          'customFields' !important;
+    }
+      }
+/* Location of Sale Field */
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationOfSaleField-KoB60 {
+      grid-area: locationOfSaleField;
+      padding: 16px 16px 0;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationOfSaleField-KoB60) [class*='generalShipFromAddress'] {
+        margin-top: 0 !important;
+      }
+:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationOfSaleField-KoB60) [class*='generalShipFromAddress']) * {
+          margin: 0;
+          padding: 0;
+          width: 100% !important;
+        }
+@media only screen and (min-width: 771px) {
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationOfSaleField-KoB60) [class*='TextField-TFInputWrapper-'] {
+          max-width: 422px !important;
+        }
+      }
+@media only screen and (max-width: 770px) {
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationOfSaleField-KoB60) [class*='TextField-TFInputWrapper-'] {
+          width: 100% !important;
+        }
+      }
+/* Tags Field */
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U {
+      grid-area: tagsField;
+      margin: 0;
+      padding: 0 16px 0;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) [class*='generalTagsField'] {
+        width: 100%;
+        margin: 0;
+        padding-top: 16px;
+        padding-bottom: 0;
+      }
+@media only screen and (max-width: 770px) {
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) [class*='generalTagsField'] {
+          width: 100%;
+          padding-top: 16px !important;
+        }
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) [class*='TextField-TFInputWrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) [class*='DropdownTypeahead-wrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) input,:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) textarea {
+        width: 100%;
+        max-width: 422px;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) [class*='TextField-TFInputWrapper-'] {
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+/* Remove any Tags component internal spacing */
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-tagsField-1IB5U) * {
+        margin: 0;
+        padding: 0;
+      }
+/* Location Field */
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5 {
+      grid-area: locationField;
+      width: 100%;
+      padding: 16px 16px 0;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='TextField-TFInputWrapper-'] {
+        width: 100% !important;
+        max-width: 422px !important;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='DropdownTypeahead-wrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='Dropdown-wrapper-'] {
+        width: 100% !important;
+        max-width: 420px !important;
+        margin-top: 0;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) * {
+        margin: 0;
+        padding: 0;
+      }
+@media only screen and (max-width: 770px) {
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5 {
+        padding: 8px 16px 0;
+    }
+
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='TextField-TFInputWrapper-'] {
+          width: 100% !important;
+          max-width: 770px !important;
+        }
+
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='DropdownTypeahead-wrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-locationField-c2rY5) [class*='Dropdown-wrapper-'] {
+          width: 100% !important;
+          max-width: 770px !important;
+          margin-top: 0;
+        }
+      }
+/* Class Field */
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF {
+      grid-area: classField;
+      width: 100%;
+      padding: 16px 16px 0;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='TextField-TFInputWrapper-'] {
+        width: 100% !important;
+        max-width: 422px !important;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='DropdownTypeahead-wrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='Dropdown-wrapper-'] {
+        width: 100% !important;
+        max-width: 420px !important;
+        margin-top: 0;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) * {
+        margin: 0;
+        padding: 0;
+      }
+@media only screen and (max-width: 770px) {
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF {
+        padding: 8px 16px 0;
+    }
+
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='TextField-TFInputWrapper-'] {
+          width: 100% !important;
+          max-width: 770px !important;
+        }
+
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='DropdownTypeahead-wrapper-'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-classField-QWCeF) [class*='Dropdown-wrapper-'] {
+          width: 100% !important;
+          max-width: 770px !important;
+          margin-top: 0;
+        }
+      }
+/* Custom Fields */
+:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o {
+      grid-area: customFields;
+      width: 100%;
+      padding: 16px 16px 0;
+      margin: 0 !important;
+    }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) * {
+        padding: 0;
+      }
+:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm'] {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin: 0 !important;
+        width: 100%;
+        gap: 0 calc(4rem + 6px);
+      }
+:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field'] {
+          flex: 1 1 calc(50% - 2rem - 3px);
+          margin: 0 !important;
+
+          /* Override inline styles to make inputs 422px max width */
+        }
+:is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) .txp-capability-idsTSTextField-JXmkj,:is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) [class*='TextField-TextFieldWrapper-'],:is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) [class*='DropdownTypeahead-wrapper-'] {
+            width: 100% !important;
+          }
+@media only screen and (max-width: 770px) {
+        :is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm'] {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          margin: 0 !important;
+          width: 100%;
+          gap: 0 calc(4rem + 6px);
+        }
+
+          :is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field'] {
+            flex: 1 1 calc(50% - 2rem - 3px);
+            margin: 0 !important;
+
+            /* Override inline styles to make inputs 422px max width */
+          }
+            :is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) .txp-capability-idsTSTextField-JXmkj,:is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) [class*='TextField-TextFieldWrapper-'],:is(:is(:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='TXPNonRethinkCustomFieldsForm'],:is(:is(.txp-capability-generalTxnDetails-wBPqD .txp-capability-additionalFields-AY9dZ) .txp-capability-customFields-pvn3o) [class*='ReadAndWriteCustomFieldStyles__TXPNonRethinkCustomFieldsForm']) [class*='custom-form-field']) [class*='DropdownTypeahead-wrapper-'] {
+              width: 100% !important;
+              max-width: 770px !important;
+            }
+      }
+@media only screen and (max-width: 770px) {
+    :is(.txp-capability-shipViaWithEvt-I8MGd,.txp-capability-trackingNoWithEvt-N\+DYX) [class*='TextField-TFInputWrapper-'] {
+      /* IDS defaults to fit content, so we need to override it */
+      width: 100% !important;
+    }
+}
+
+.txp-capability-generalAmountReceived-t2sPO {
+  grid-area: amountReceivedField;
+  text-align: right;
+  margin-left: auto;
+}
+
+.txp-capability-generalAmountReceived-t2sPO [class*='TextField-TFInputWrapper'] {
+    -moz-text-align-last: end;
+         text-align-last: end;
+  }
+
+@media only screen and (min-width: 320px) and (max-width: 424px) {
+  .txp-capability-generalAmountReceived-t2sPO {
+    text-align: left;
+  }
+}
+
+@media only screen and (min-width: 425px) and (max-width: 767px) {
+  .txp-capability-generalAmountReceived-t2sPO {
+    text-align: left;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1025px) {
+  .txp-capability-generalAmountReceived-t2sPO {
+    text-align: left;
+    margin-left: unset;
+  }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 350px) {
+    .txp-capability-generalAmountReceived-t2sPO [class*='TextField-TFInputWrapper'] {
+      -moz-text-align-last: start;
+           text-align-last: start;
+      width: 89vw;
+    }
+}
+
+@media only screen and (min-width: 351px) and (max-width: 767px) {
+    .txp-capability-generalAmountReceived-t2sPO [class*='TextField-TFInputWrapper-'] {
+      width: 88vw;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+    .txp-capability-generalAmountReceived-t2sPO [class*='TextField-TFInputWrapper'] {
+      -moz-text-align-last: start;
+           text-align-last: start;
+    }
+}
+
+.txp-capability-actionTxnContainer-pcP\+2 {
+  display: flex;
+  gap: 2rem;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.txp-capability-actionTxnContainer-pcP\+2 [class*='txp-capability-actionCard-'],.txp-capability-actionTxnContainer-pcP\+2 [class*='txp-capability-amountCard-'] {
+    box-shadow: none;
+  }
+
+.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-cardTitle-zRu4I {
+    font-size: var(--font-size-component-medium);
+    font-weight: var(--font-weight-component-semibold);
+    line-height: 24px;
+    text-align: left;
+    padding: 1.6rem;
+    border-bottom: 0.05rem solid var(--color-divider-tertiary);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8 {
+    max-width: 92.6rem;
+    width: 100%;
+    height: -moz-fit-content !important;
+    height: fit-content !important;
+    margin: 0;
+  }
+
+:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx {
+      padding: 0;
+    }
+
+:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf {
+        display: flex;
+        padding: 1.6rem;
+        -moz-column-gap: 2rem;
+             column-gap: 2rem;
+        flex-direction: row;
+      }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) [class*='TextField-TFInputWrapper-'] {
+          width: 100% !important;
+        }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) [class*='DropdownTypeahead-wrapper-'] {
+          width: 100% !important;
+        }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) [class*='TextField-TextFieldWrapper-'] {
+          width: 100% !important;
+        }
+
+:is(:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) [class*='txp-capability-accountQuickfillWrapper-'])  > div {
+            width: 100% !important;
+          }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) .txp-capability-leftHandFields-JwD3g {
+          display: flex;
+          flex-direction: column;
+          min-width: 19.6rem;
+          max-width: 26.8rem;
+          width: 100%;
+        }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8) .txp-capability-actionCardContentContainer-U2ZIx) .txp-capability-actionCardContent-VqlXf) .txp-capability-rightHandFields-eUb\+T {
+          display: flex;
+          flex-direction: column;
+          min-width: 19.6rem;
+          max-width: 26.8rem;
+          width: 100%;
+        }
+
+.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ {
+    height: -moz-fit-content !important;
+    height: fit-content !important;
+    max-width: 45.3rem;
+    width: 100%;
+    margin-left: 0;
+  }
+
+:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ) .txp-capability-amountCardContentContainer-ayTmL {
+      padding: 0;
+    }
+
+:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ) .txp-capability-amountCardContentContainer-ayTmL) .txp-capability-amountReceivedField-oEiVz {
+        align-content: end;
+        margin: 1.6rem;
+        max-width: 26.8rem;
+        /* to override styles in GeneralAmountReceivedField */
+      }
+
+:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ) .txp-capability-amountCardContentContainer-ayTmL) .txp-capability-amountReceivedField-oEiVz) [class*='txp-capability-generalAmountReceived'] {
+          text-align: left;
+        }
+
+:is(:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ) .txp-capability-amountCardContentContainer-ayTmL) .txp-capability-amountReceivedField-oEiVz) [class*='txp-capability-generalAmountReceived']) [class*='TextField-TFInputWrapper'] {
+            -moz-text-align-last: left;
+                 text-align-last: left;
+            width: 100%;
+          }
+
+:is(:is(:is(:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ) .txp-capability-amountCardContentContainer-ayTmL) .txp-capability-amountReceivedField-oEiVz) [class*='txp-capability-generalAmountReceived']) [class*='TextField-TextFieldWrapper-'] {
+            width: 100% !important;
+          }
+
+@media only screen and (max-width: 1200px) {
+  .txp-capability-actionTxnContainer-pcP\+2 {
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+    .txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8 .txp-capability-actionCardContentContainer-U2ZIx .txp-capability-actionCardContent-VqlXf {
+      flex-direction: column; /* Stack elements vertically */
+    }
+      :is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8 .txp-capability-actionCardContentContainer-U2ZIx .txp-capability-actionCardContent-VqlXf) .txp-capability-leftHandFields-JwD3g,:is(.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-actionCard-2bkX8 .txp-capability-actionCardContentContainer-U2ZIx .txp-capability-actionCardContent-VqlXf) .txp-capability-rightHandFields-eUb\+T {
+        max-width: unset;
+      }
+    .txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ,.txp-capability-actionTxnContainer-pcP\+2 .txp-capability-amountCard-4JOQQ .txp-capability-amountCardContentContainer-ayTmL .txp-capability-amountReceivedField-oEiVz {
+      max-width: unset;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1200px) {
+  [class*='txp-capability-GeneralAccountQuickfill-'] {
+    width: 100% !important;
+  }
+}
+
+.txp-capability-tooltipEntry-aPlAS {
+  cursor: pointer;
+}
+
+.txp-capability-tooltipContent--xb6i {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+}
+
+.txp-capability-tooltipSubheader-Jf25D {
+  font-size: var(--font-size-component-medium);
+  font-weight: var(--font-weight-component-semibold);
+}
+
+.txp-capability-tooltipFees-arlwI * {
+    font-size: var(--font-size-component-medium);
+    font-weight: var(--font-weight-component);
+  }
+
+.txp-capability-tooltipFees-arlwI ul {
+    padding-left: 20px;
+  }
+
+.txp-capability-rowDescriptionHeader-2WRdr {
+  padding: 15px 4px !important;
+}
+
+.txp-capability-rowDescription-0-q9L {
+  text-align: left;
+  padding: 5px;
+}
+
+.txp-capability-rowDescription-0-q9L .txp-capability-chargesCreditsLink-bwmOH {
+    padding-right: 3px;
+    text-align: left;
+    font-size: var(--font-size-action-small) !important;
+    font-weight: var(--font-weight-component-semibold) !important;
+  }
+
+.txp-capability-rowDueDate-J6QKt {
+  text-align: left;
+  padding: 5px;
+}
+
+.txp-capability-rightAlign-M5WWV {
+  text-align: right;
+  padding: 5px;
+}
+
+.txp-capability-paymentField-inhqP {
+  float: right;
+  padding: 5px;
+}
+
+.txp-capability-tableCheckBoxField-gWTmJ {
+  cursor: pointer;
+  margin-bottom: 0px;
+  padding-left: 12px;
+}
+
+.txp-capability-filterSection-lWHBv {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.txp-capability-filterOutTxnButton-Is-bo {
+  margin-left: 5px;
+  line-height: initial;
+}
+
+.txp-capability-tableRow-kLr3M {
+  vertical-align: middle;
+}
+
+.txp-capability-paymentField-inhqP input {
+  text-align: right;
+}
+
+.txp-capability-paymentField-inhqP [class*='TextField-TFInput-'] {
+  text-align: end;
+}
+
+.txp-capability-paymentField-inhqP [class*='TextField-TFInputWrapper-'] {
+  width: 130px;
+}
+
+.txp-capability-settingsIcon-TGXJ4 {
+  float: right;
+}
+
+.txp-capability-noRowData-ULoaN {
+  padding: 35px;
+}
+
+.txp-capability-tablePagination-FuWVr {
+  margin-bottom: 1.5em;
+}
+
+.txp-capability-tableSettingsIcon-tMTTC {
+  border: var(--ids-af621f, 0);
+  outline: 0;
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--ids-c829d2, 4px);
+  vertical-align: middle;
+  background-color: var(--ids-9cbf8a, transparent);
+  color: var(--color-icon-secondary);
+}
+
+.txp-capability-recvPaymentTableWrapper-wmKWx td[class*='Table-compact'],.txp-capability-recvPaymentTableWrapper-wmKWx th[class*='Table-compact'] {
+    padding: 8px 8px 6px 8px !important;
+    height: auto;
+  }
+
+.txp-capability-recvPaymentTableWrapper-wmKWx {
+  border-bottom: 2px solid #d4d7dc;
+}
+
+.txp-capability-recvPaymentTableWrapper-wmKWx td {
+  border-right: 1px dotted #d4d7dc;
+  border-bottom: 1px solid #d4d7dc;
+  padding: 0 10px 0 10px;
+  height: 50px;
+  vertical-align: middle;
+}
+
+.txp-capability-chargesCreditsLink-bwmOH:focus {
+  border: 1px solid;
+}
+
+.txp-capability-checkBoxColumn-\+io0b {
+  width: 8px;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 768px) {
+    .txp-capability-recvPaymentTableWrapper-wmKWx td[class*='Table-compact'] {
+      padding: 0px 8px !important;
+      height: auto;
+    }
+}
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+  .txp-capability-settingsIcon-TGXJ4 {
+    float: right;
+    margin-top: 30px;
+  }
+
+  .txp-capability-filterOutTxnButton-Is-bo {
+    display: inherit;
+  }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .txp-capability-filterSection-lWHBv {
+    display: grid;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+    .txp-capability-filterSection-lWHBv [class*='TextField-TextFieldWrapper-'] {
+      width: unset !important;
+    }
+
+  .txp-capability-settingsIcon-TGXJ4 {
+    float: right;
+    position: relative;
+  }
+}
+
+.txp-capability-tableModal-ZTnHp [class*='Modal-wrapper'] {
+  max-width: 465px;
+}
+
+@media only screen and (max-width: 322px) {
+  .txp-capability-chargesTableTitle-KdBXS {
+    font-size: var(--font-size-component-small);
+    font-weight: var(--font-weight-component-semibold);
+  }
+}
+
+.txp-capability-creditTableHeader-p7CwP {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: var(--space-container-padding-xxx-small);
+}
+
+.txp-capability-chargeTableHeader-qWDB6 {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: var(--space-container-padding-xxx-small);
+}
+
+.txp-capability-billPaymentApprovalIcon-\+9H-h {
+  color: var(--color-icon-secondary);
+  height: 20px;
+  width: 20px;
+  margin: 2px 10px;
+}
+
+@media only screen and (min-width: 768px) {
+  .txp-capability-billPaymentApprovalIcon-\+9H-h {
+    position: absolute;
+  }
+}
+
+.txp-capability-resizer-84LIA {
+  height: calc(100% + 18px);
+}
+
+.txp-capability-popover--WEJq {
+  position: relative;
+}
+
+.txp-capability-popover--WEJq .txp-capability-closeIcon-yyvdN {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 20px;
+  }
+
+.txp-capability-lightComponents-4woMz .txp-capability-tableSettingsIcon-tMTTC {
+  border-radius: var(--ids-c829d2, undefined);
+}
+
+.txp-capability-dark-YQO1e .txp-capability-tableSettingsIcon-tMTTC {
+  border-radius: var(--ids-c829d2, 4px);
+}
+
+.txp-capability-darkComponents-11Smn .txp-capability-tableSettingsIcon-tMTTC {
+  border-radius: var(--ids-c829d2, undefined);
+}
+
+.txp-capability-lightComponents-4woMz .txp-capability-recvPaymentTableWrapper-wmKWx {
+  border-bottom: 2px solid undefined;
+}
+
+.txp-capability-dark-YQO1e .txp-capability-recvPaymentTableWrapper-wmKWx {
+  border-bottom: 2px solid #d4d7dc;
+}
+
+.txp-capability-darkComponents-11Smn .txp-capability-recvPaymentTableWrapper-wmKWx {
+  border-bottom: 2px solid undefined;
+}
+
+.txp-capability-lightComponents-4woMz .txp-capability-recvPaymentTableWrapper-wmKWx td {
+  border-right: 1px dotted undefined;
+  border-bottom: 1px solid undefined;
+}
+
+.txp-capability-dark-YQO1e .txp-capability-recvPaymentTableWrapper-wmKWx td {
+  border-right: 1px dotted #d4d7dc;
+  border-bottom: 1px solid #d4d7dc;
+}
+
+.txp-capability-darkComponents-11Smn .txp-capability-recvPaymentTableWrapper-wmKWx td {
+  border-right: 1px dotted undefined;
+  border-bottom: 1px solid undefined;
+}
+
+
+/*# sourceMappingURL=optimized-src-3b4bfd-7af043b2.76a7c88804824b18.css.map*/

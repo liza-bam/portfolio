@@ -1,0 +1,396 @@
+.payment-activation-button {
+  display: inline;
+}
+.payment-activation-button.getSetUpLink {
+  min-width: 0px;
+  background-color: var(--color-action-standard-subtle);
+  /* (SemanticContextAndValueMatch) */
+  border: none;
+  color: var(--color-link-text);
+  /* (SemanticContextAndValueMatch) */
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-action-small);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 4px;
+  padding: 0;
+  margin-left: 2px;
+}
+.payment-activation-button.getSetUpLink:hover {
+  color: var(--color-link-text-hover);
+  /* (SemanticContextAndValueMatch) */
+  background: transparent;
+}
+.payment-activation-button.getSetUpLink:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+}
+.payment-method-icons {
+  display: flex;
+  margin-top: 9px;
+  padding: 0 0 5px 8px;
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.payment-method-prediction-container .payment-method-icons {
+  display: inline-flex;
+}
+.payment-method-icons.disabled {
+  opacity: 0.5;
+}
+.payment-method-icons * {
+  width: 25px;
+  height: 15px;
+  margin-right: 15px;
+  transform: scale(1.6);
+  flex-shrink: 3;
+}
+.payment-method-icons *.disabled {
+  opacity: 0.5;
+}
+.payment-method-icons *:first-child {
+  margin-left: 0px;
+}
+.payment-method-icons .visa-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -24px -17px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .mastercard-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -50px -17px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .amex-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -100px -17px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .discover-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: -75px -17px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .applepay-icon {
+  background: url("https://c.navattic.com/nv_static/7b6137e00ab2ac301f59231d08821b65be58190d64975cf1641bcb6ce2b8f83b") no-repeat 0 0 transparent;
+  background-position: 1px -22px;
+  background-position-y: center;
+  background-size: cover;
+  flex-shrink: 1;
+}
+.payment-method-icons .jcb-icon {
+  background: url("https://c.navattic.com/nv_static/e47862c9f737f74b1e844776d2495211fae13d1ce42e919dc5af266924329dc8") no-repeat 0 0 transparent;
+  background-position-y: center;
+  background-size: cover;
+  width: 25px;
+  height: 14px;
+  margin-left: -3px;
+}
+.payment-method-icons .jcb-icon.all-icons {
+  margin-left: -2px;
+}
+.payment-method-icons .bank-ach-icon {
+  background: url("https://c.navattic.com/nv_static/546983ade3991feba168827985306d2edcd1140b80afcaacbd14071f213a5e92") no-repeat 0 0 transparent;
+  background-size: 25px 15px;
+  width: 25px;
+  background-position-y: 0px;
+  background-position-x: 0px;
+  flex-shrink: 2;
+}
+.payment-method-icons .paypal-icon {
+  background: url("https://c.navattic.com/nv_static/67d555238cab90030dc08b35a08629ae31a408acc996f31b2072d0a40687b658") no-repeat 0 0 transparent;
+  background-size: 1px -22px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .paypal-icon.all-icons {
+  margin-left: 2px;
+}
+.payment-method-icons .venmo-icon {
+  background: url("https://c.navattic.com/nv_static/67d555238cab90030dc08b35a08629ae31a408acc996f31b2072d0a40687b658") no-repeat 0 0 transparent;
+  background-position: -25px -17px;
+  width: 30px;
+  background-position-y: center;
+  background-size: cover;
+}
+.payment-method-icons .venmo-icon.all-icons {
+  margin-top: 10px;
+}
+.payment-method-icons .venmo-icon.no-margin {
+  margin-top: 0;
+}
+.payment-method-icons.icons-hidden {
+  display: none;
+  margin-top: 0px;
+}
+.payment-method-prediction-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.preview-payment-options-container {
+  /* (SemanticContextAndValueMatch) */
+  font-family: var(--font-family-component);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  color: var(--color-text-primary);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .online-fee-info {
+  font-family: var(--font-family-component);
+  /* (SemanticContextAndValueMatch) */
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+  text-align: left;
+  line-height: 20px;
+}
+.preview-payment-options-container .online-fee-info-how-it-works {
+  font-weight: var(--font-weight-component-bold);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .online-fee-info-body {
+  font-weight: var(--font-weight-body);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .preview-payment-options-section-header {
+  color: var(--color-link-text);
+}
+.preview-payment-options-container .preview-payment-options h2 {
+  font-size: var(--font-size-component-x-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .preview-payment-options .payment-method-icons .bank-ach-icon.all-icons,
+.preview-payment-options-container .preview-payment-options .payment-method-icons .paypal-icon.all-icons,
+.preview-payment-options-container .preview-payment-options .payment-method-icons .venmo-icon.all-icons {
+  margin-top: 0px;
+}
+.preview-payment-options-container .preview-payment-options .no-payments-message button.edit-payments-btn {
+  background: none;
+  padding: 0;
+  border: none;
+  color: var(--color-link-text);
+  font-size: var(--font-size-action-x-small);
+  /* (SemanticContextAndValueMatch) */
+  margin-top: 5px;
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .preview-payment-options .no-payments-message button.edit-payments-btn:hover {
+  text-decoration: underline;
+}
+.preview-payment-options-container .payments-status-message {
+  margin: 9px 0px 10px 0px;
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  line-height: 20px;
+  font-style: normal;
+  font-size: var(--font-size-component-small);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .payments-status-message div:not(:first-child) {
+  margin-top: 20px;
+}
+.preview-payment-options-container .payments-status-message .alert-icon {
+  position: relative;
+  top: 7px;
+  padding-right: 3px;
+}
+.preview-payment-options-container .payments-status-message.notenrolled {
+  margin: 1 px;
+  font-weight: var(--font-weight-component-semibold);
+  /* (SemanticContextAndValueMatch) */
+  color: var(--color-text-primary);
+  /* (SemanticContextAndValueMatch) */
+}
+.preview-payment-options-container .payments-status-message.notenrolled .payment-not-enabled-info {
+  background-position: 0 0;
+  text-align: center;
+  fill: #0097e6;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  top: 5px;
+  right: 3px;
+}
+.preview-payment-options-container .payments-status-message.notenrolled .payment-activation-message {
+  display: inline !important;
+}
+.preview-payment-options-container .payments-status-message .payment-status-icon {
+  vertical-align: middle;
+  padding-right: 5px;
+}
+.preview-payment-options-container .payment-instructions {
+  width: 100%;
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+.preview-payment-options-container .payment-instructions textarea[readonly] {
+  background-color: var(--color-input-background-readonly) !important;
+  /* (SemanticContextAndValueMatch) */
+  border-color: var(--color-input-border-readonly) !important;
+  /* (SemanticContextAndValueMatch) */
+  color: var(--color-text-primary);
+  /* (SemanticContextAndValueMatch) */
+  opacity: 1;
+  box-shadow: none;
+  cursor: text;
+}
+.preview-payment-options-container .payment-instructions textarea[readonly]:focus,
+.preview-payment-options-container .payment-instructions textarea[readonly]:hover {
+  border-color: var(--color-input-border-primary);
+  /* (SemanticContextAndValueMatch) */
+}
+@media only screen and (min-width: 768px) {
+  .preview-payment-options-container .payment-instructions {
+    max-width: 420px;
+  }
+}
+@media only screen and (min-width: 1024px) {
+  .preview-payment-options-container .payment-instructions {
+    padding-right: 21px;
+  }
+}
+.preview-payment-options-container .autopay-tip-message {
+  color: #4c555b;
+  font-size: 14px;
+  height: 36px;
+  margin-top: 4px;
+  line-height: 130%;
+}
+.preview-payment-options-container .preview-card-on-file-container {
+  margin-bottom: 16px;
+}
+.preview-payment-options-container .payment-icons-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.preview-payment-options-container .payment-icons-header h2 {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: #393a3d;
+}
+.preview-payment-options-container .card-on-file-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-direction: column;
+}
+.preview-payment-options-container .card-on-file-header-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  align-content: center;
+}
+.preview-payment-options-container .card-on-file-title {
+  font-weight: 600;
+  color: #4C555B !important;
+  font-size: 14px;
+}
+.preview-payment-options-container .online-payment-options-title {
+  font-family: var(--font-family-body, inherit);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  margin: 0;
+}
+.preview-payment-options-container .autopay-header {
+  margin-top: 16px;
+}
+.preview-payment-options-container .autopay-badge-container {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.preview-payment-options-container .card-on-file-badge {
+  margin-left: 8px;
+}
+.preview-payment-options-container .card-on-file-badge.idsTSBadge[class*="Badge-rect"] [class*="Badge-value"] {
+  color: var(--Text-Primary, #21262A);
+  font-weight: var(--font-weight-body-bold, 400);
+  font-size: var(--font-size-component-x-small, 12px);
+  line-height: 140%;
+  width: 32px;
+  height: 20px;
+}
+.preview-payment-options-container .card-on-file-badge.idsTSBadge[class*="Badge-rect"][class*="Badge-success"] [class*="Badge-value"] {
+  background-color: var(--Container-Background-Positive, #EFFFF0);
+}
+.preview-payment-options-container .card-on-file-badge.idsTSBadge[class*="Badge-rect"][class*="Badge-draft"] [class*="Badge-value"] {
+  background: var(--Container-Background-Neutral, #E2E9ED);
+}
+.preview-payment-options-container .online-payments-badge.idsTSBadge[class*="Badge-success"][class*="Badge-rect"] [class*="Badge-value"],
+.preview-payment-options-container .online-payments-badge.idsTSBadge[class*="Badge-draft"][class*="Badge-rect"] [class*="Badge-value"] {
+  font-size: var(--font-size-component-x-small, 12px);
+  color: var(--Text-Primary, #21262A) !important;
+  font-weight: var(--font-weight-body-bold, 400);
+}
+.preview-payment-options-container .online-payments-badge.idsTSBadge[class*="Badge-success"][class*="Badge-rect"] [class*="Badge-value"] {
+  background-color: var(--Container-Background-Positive, #D8FFDB) !important;
+}
+.preview-payment-options-container .online-payments-badge.idsTSBadge[class*="Badge-draft"][class*="Badge-rect"] [class*="Badge-value"] {
+  background: var(--Container-Background-Neutral, #E2E9ED) !important;
+}
+.preview-payment-options-container .card-on-file-subtitle {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #6b6c72;
+}
+.preview-payment-options-container .card-on-file-subtitle.no-saved-method {
+  font-family: var(--font-name-body, inherit);
+  font-weight: var(--font-weight-body, 400);
+  font-style: normal;
+  font-size: var(--font-size-body-4, 12px);
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: var(--Text-Disabled, #859299);
+  margin-top: 0;
+}
+.preview-payment-options-container .card-on-file-subtitle-container {
+  width: 100%;
+}
+.preview-payment-options-container .card-on-file-dropdown {
+  min-width: 260px;
+  margin-top: 8px;
+  background-color: #ffffff;
+}
+.preview-payment-options-container .card-on-file-dropdown input[disabled],
+.preview-payment-options-container .card-on-file-dropdown .ids-dropdown-field[disabled],
+.preview-payment-options-container .card-on-file-dropdown .ids-dropdown-field.disabled {
+  background: var(--color-code-line-highlight, #F0F4F6) !important;
+  border: 1px solid var(--input-border-readonly, #ADBAC2) !important;
+  font-family: var(--font-name-component) !important;
+  font-weight: var(--font-weight-body-semibold) !important;
+  font-style: normal;
+  font-size: var(--font-size-component-small, 14px);
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: var(--text-primary, #21262A) !important;
+}
+.preview-payment-options-container .card-on-file-dropdown [class*=TFLabelDisabled] .Dropdown-chevronDownIcon-58a3cf0 {
+  color: var(--icon-secondary, #4C555B) !important;
+}
+.preview-payment-options-container .card-on-file-dropdown .ids-dropdown__trigger {
+  background-color: #f4f5f8;
+  border: 1px solid #8d9096;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #393a3d;
+  padding: 8px 12px;
+}
+.preview-payment-options-container .card-on-file-dropdown .ids-dropdown__trigger:hover {
+  border-color: #5c5c5c;
+}
+.preview-payment-options-container .card-on-file-dropdown .ids-dropdown__trigger:focus {
+  border-color: #0077c5;
+  box-shadow: 0 0 0 2px rgba(0, 119, 197, 0.3);
+}

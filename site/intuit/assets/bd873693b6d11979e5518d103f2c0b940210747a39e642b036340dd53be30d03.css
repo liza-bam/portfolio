@@ -1,0 +1,250 @@
+.qbo-attachment-dropper-ui .mobile {
+  padding: 20px;
+}
+.qbo-attachment-dropper-ui table {
+  width: 100%;
+}
+.qbo-attachment-dropper-ui table tr {
+  line-height: 1.8;
+}
+.qbo-attachment-dropper-ui i.attachSizePrompt {
+  color: var(--color-text-disabled);
+  font-family: var(--font-family-component);
+  font-weight: var(--font-weight-component);
+  line-height: 2;
+  float: right;
+}
+.qbo-attachment-dropper-ui .errorsContainer {
+  padding: 8px 0;
+}
+.qbo-attachment-dropper-ui .errorsContainer .errorRow .hi-circle-alert {
+  color: var(--color-ui-negative);
+}
+.qbo-attachment-dropper-ui .errorsContainer .errorRow .fileNameText {
+  color: var(--color-text-secondary);
+}
+.qbo-attachment-dropper-ui .errorsContainer .errorRow .warningText {
+  color: var(--color-data-negative-200);
+}
+.qbo-attachment-dropper-ui .dropzone {
+  width: 100%;
+  height: auto;
+  min-height: 90px;
+  max-height: 110px;
+  background-color: var(--color-action-passive);
+  overflow-y: scroll;
+  cursor: pointer;
+}
+.qbo-attachment-dropper-ui .dropzone.dragActive {
+  /*  background-color: @colorWhite; */
+  border-color: var(--color-action-passive-hover);
+  border-width: 2px;
+  border-style: dashed;
+}
+.qbo-attachment-dropper-ui .dropzone p {
+  font-family: var(--font-family-component);
+  color: var(--color-text-disabled);
+  padding: 12px 10px 10px 10px;
+  text-align: center;
+  font-style: italic;
+}
+.qbo-attachment-dropper-ui .uploadingFileName {
+  padding-left: 8px;
+  vertical-align: top;
+  color: var(--color-text-disabled);
+  font-style: italic;
+}
+.qbo-attachment-dropper-ui .uploadsList {
+  cursor: default;
+  padding-bottom: 4px;
+}
+.qbo-attachment-dropper-ui .uploadsList button {
+  background-color: var(--color-action-standard-subtle);
+  float: right;
+}
+.qbo-attachment-dropper-ui .uploadsList table {
+  height: 100%;
+}
+.qbo-attachment-dropper-ui .uploadsList a {
+  padding-right: 0.5em;
+}
+.qbo-attachment-dropper-ui .removeButton {
+  padding-right: 6px;
+}
+.qbo-attachment-dropper-ui .removeButton button {
+  border: none;
+  padding-right: 4px;
+  float: right;
+  background-color: var(--color-action-negative-subtle);
+}
+.qbo-attachment-dropper-ui .fileListName {
+  font-size: 13px;
+  font-weight: var(--font-weight-body-semibold);
+}
+.qbo-attachment-dropper-ui .attachToEmailWrapper label[class*="Checkbox-labelWrapper-"] {
+  margin-bottom: 0px !important;
+}
+.qbo-attachment-dropper-ui .attachToEmailWrapper .attachToEmail span[class*="idsTSCheckbox"] {
+  padding-top: 5px;
+}
+.qbo-attachment-dropper-ui .attachToEmailWrapper .attachToEmail span[class*="Typography-body-"] {
+  font-size: 13px;
+  font-weight: var(--font-weight-body-semibold);
+  padding-right: 10px;
+  padding-top: 6px;
+}
+.qbo-attachment-dropper-ui #attachToEmailLabel {
+  line-height: var(--line-height-body);
+}
+.qbo-attachment-dropper-ui .attachmentButton {
+  line-height: 1.5em;
+  background: transparent;
+  border: none;
+  display: inline-block;
+  font-weight: var(--font-weight-body-semibold);
+  font-family: var(--font-family-component);
+}
+.qbo-attachment-dropper-ui .attachmentButton.textButton {
+  color: var(--color-ui-tertiary);
+}
+.qbo-attachment-dropper-ui .attachmentButton.glyph {
+  float: right;
+}
+.qbo-attachment-dropper-ui .attachmentButton.glyph i.hi-attach {
+  color: var(--color-icon-disabled);
+  padding-right: 3px;
+}
+.qbo-attachment-dropper-ui .attachmentButton.glyph:hover i.hi-attach {
+  color: var(--color-focus-indicator);
+}
+.qbo-attachment-dropper-ui .attachmentButton:hover {
+  color: var(--color-focus-indicator);
+}
+.qbo-attachment-dropper-ui .zeroAttachmentsLabel {
+  padding: 8px 0;
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-disabled);
+}
+.qbo-attachment-dropper-ui .fileDropZone {
+  height: 80px;
+  border: 1px dashed var(--color-container-border-secondary);
+  border-radius: var(--radius-medium);
+  text-align: center;
+  cursor: pointer;
+  padding: 20px 0;
+  background: var(--color-container-background-primary);
+  /* css for progress bar */
+}
+.qbo-attachment-dropper-ui .fileDropZone.dragActive {
+  background-color: var(--color-container-background-tertiary);
+}
+.qbo-attachment-dropper-ui .fileDropZone .primaryLabel {
+  font-size: 1em;
+  color: var(--color-link-text);
+  line-height: 20px;
+  padding-bottom: 5px;
+  font-weight: var(--font-weight-body-semibold);
+}
+.qbo-attachment-dropper-ui .fileDropZone .secondaryLabel {
+  font-size: 1em;
+  color: var(--color-text-secondary);
+}
+.qbo-attachment-dropper-ui .fileDropZone button {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+.qbo-attachment-dropper-ui .fileDropZone .progressBar {
+  position: relative;
+  height: 4px;
+  display: block;
+  width: 100%;
+  background-color: var(--color-action-passive);
+  border-radius: var(--radius-x-small);
+  background-clip: padding-box;
+  margin: 0.5rem 0 1rem 0;
+  overflow: hidden;
+}
+.qbo-attachment-dropper-ui .fileDropZone .indeterminate {
+  background-color: var(--color-progress-indicator);
+}
+.qbo-attachment-dropper-ui .fileDropZone .indeterminate:before {
+  content: "";
+  position: absolute;
+  background-color: inherit;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  will-change: left, right;
+  -webkit-animation: indeterminate 2.1s cubic-bezier(0.65, 0.815, 0.735, 0.395) infinite;
+  animation: indeterminate 2.1s cubic-bezier(0.65, 0.815, 0.735, 0.395) infinite;
+}
+.qbo-attachment-dropper-ui .fileDropZone .indeterminate:after {
+  content: "";
+  position: absolute;
+  background-color: inherit;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  will-change: left, right;
+  -webkit-animation: indeterminate-short 2.1s cubic-bezier(0.165, 0.84, 0.44, 1) infinite;
+  animation: indeterminate-short 2.1s cubic-bezier(0.165, 0.84, 0.44, 1) infinite;
+  -webkit-animation-delay: 1.15s;
+  animation-delay: 1.15s;
+}
+@-webkit-keyframes indeterminate {
+  0% {
+    left: -35%;
+    right: 100%;
+  }
+  60% {
+    left: 100%;
+    right: -90%;
+  }
+  100% {
+    left: 100%;
+    right: -90%;
+  }
+}
+@keyframes indeterminate {
+  0% {
+    left: -35%;
+    right: 100%;
+  }
+  60% {
+    left: 100%;
+    right: -90%;
+  }
+  100% {
+    left: 100%;
+    right: -90%;
+  }
+}
+@-webkit-keyframes indeterminate-short {
+  0% {
+    left: -200%;
+    right: 100%;
+  }
+  60% {
+    left: 107%;
+    right: -8%;
+  }
+  100% {
+    left: 107%;
+    right: -8%;
+  }
+}
+@keyframes indeterminate-short {
+  0% {
+    left: -200%;
+    right: 100%;
+  }
+  60% {
+    left: 107%;
+    right: -8%;
+  }
+  100% {
+    left: 107%;
+    right: -8%;
+  }
+}

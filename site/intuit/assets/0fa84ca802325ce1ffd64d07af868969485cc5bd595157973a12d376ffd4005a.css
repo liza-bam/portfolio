@@ -1,0 +1,128 @@
+.late-fees-section {
+  width: 100%;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-small);
+  line-height: 20px;
+}
+.late-fees-section .late-fees-indicator-on-body {
+  font-weight: var(--font-weight-body);
+  padding: 13px 16px;
+  margin-top: 10px;
+  background-color: var(--color-container-background-info);
+  /* (SemanticContextMatchOnly) */
+}
+.late-fees-section .information-icon {
+  margin-left: 8px;
+}
+.delivery-ui-error-toast .error-triangle-icon {
+  filter: invert(31%) sepia(47%) saturate(5274%) hue-rotate(347deg) brightness(83%) contrast(101%);
+}
+.late-fees-indicator-error {
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-component-small);
+  line-height: 20px;
+}
+.late-fees-indicator-error .late-fees-error-body {
+  margin-top: 10px;
+}
+.late-fees-indicator {
+  width: 100%;
+  display: flex;
+}
+.late-fees-manage-button {
+  background: 0 0;
+  border: none;
+  color: var(--color-link-text);
+  font-size: var(--font-size-action-small);
+  font-weight: var(--font-weight-component-semibold);
+  padding: 0;
+  padding-left: 4px;
+}
+.late-fees-toggle-container {
+  margin-left: auto;
+  align-self: center;
+}
+.companySetting {
+  margin-left: -26px;
+}
+.companySetting .companySettings-lateFees-header {
+  margin-left: 26px;
+}
+.companySetting .companySettings-lateFees-header .company-header {
+  display: inline-block;
+  width: 380px;
+}
+.companySetting .companySettings-lateFees-header .error-icon {
+  filter: invert(25%) sepia(50%) saturate(4026%) hue-rotate(349deg) brightness(85%) contrast(97%);
+}
+.companySetting .companySettings-lateFees-header .plan-status {
+  font-weight: var(--font-weight-component-bold);
+}
+.companySetting .companySettings-lateFees-header .companyHeaderExplanation {
+  width: 380px;
+  margin: 10px 0px 8px;
+}
+.companySetting .customerCustomizeExplanation {
+  width: 480px;
+  margin: 10px 0px 23px 0px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection {
+  width: 480px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan legend {
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-component-bold);
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .flatFeePlan,
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .percentagePlan {
+  margin-top: -16px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .flatFeePlan .flatFeePlan-label,
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .percentagePlan .flatFeePlan-label,
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .flatFeePlan .percentagePlan-label,
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .percentagePlan .percentagePlan-label {
+  min-height: 20px;
+  font-weight: var(--font-weight-component-semibold);
+  font-size: var(--font-size-input-label);
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .flatFeeCheckbox span {
+  font-size: var(--font-size-input-label);
+  font-weight: 500;
+  /* (NoTokenFound) */
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .flatFeeCheckbox .percFlatFee {
+  margin-bottom: 10px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .customizePlan .textPlanInputFields {
+  display: inline-flex;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .frequency-dropdown {
+  margin-left: 5px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .grace-period-selection .grace-period-label {
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-component-bold);
+  margin: 10px 0;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .late-fee-alias-label {
+  font-size: var(--font-size-input-label);
+  font-weight: var(--font-weight-component-bold);
+  margin: 10px 0;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .taxableSwitch {
+  font-size: var(--font-size-action-small);
+  font-weight: var(--font-weight-component-bold);
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .taxableSwitch,
+.companySetting .lateFeePlanCustomization .planModificationSection .taxableToggle {
+  margin-top: 10px;
+}
+.companySetting .lateFeePlanCustomization .planModificationSection .jurisdiction-req-warning {
+  margin-top: 10px;
+}
+.companySetting .saveOrCancel {
+  margin-top: 15px;
+}
+.companySetting .saveOrCancel .cancel-button {
+  margin-right: 16px;
+}

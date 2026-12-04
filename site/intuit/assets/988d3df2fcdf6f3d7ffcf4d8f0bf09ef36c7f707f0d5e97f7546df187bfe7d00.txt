@@ -1,0 +1,8 @@
+/*!
+ * @sbseg-plugin/qbo-navigation-widgets-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+.basicFlyoutWidgetContainer .flyoutWrapper .container-overFlow .headerItem .global-header-item .global-header-item-button .oneIntuitAccountHeaderItem{display:inline-table;margin-left:2px}.oneIntuitAccount .fullScreen{height:0px}
+.tsaGlobalHeader .header-divider{width:1px;height:100%;background-color:#babec5;margin-inline:"auto"}body.fusion-tokenization-enabled .tsaGlobalHeader .header-divider{background-color:var(--color-divider-secondary)}
+
+/*# sourceMappingURL=qbo-navigation-widgets-ui-companyswitcher-1_0_0.efc5665481bbed42.css.map*/

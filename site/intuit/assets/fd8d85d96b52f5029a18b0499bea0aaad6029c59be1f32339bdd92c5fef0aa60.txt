@@ -1,0 +1,603 @@
+/*!
+ * analytics-dashboard-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+/* Figma Pivot Table Styles - Exact Match */
+
+/* Container - fits within parent BasePanelContainer */
+.pivot-table-container {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-family-component);
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  background: var(--color-container-background-primary);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.pivot-table-wrapper {
+  width: 100%;
+  flex: 1 1;
+  min-height: 0; /* Critical for nested flex containers */
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--color-container-border-tertiary);
+  border-left: none;
+  border-right: none;
+  display: flex;
+  flex-direction: column;
+  contain: layout;
+  box-sizing: border-box;
+}
+
+/* Table Structure */
+.pivot-table-header {
+  width: 100%;
+  font-family: inherit;
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  position: relative;
+  /* Performance optimizations */
+  contain: layout style paint;
+  will-change: transform;
+  /* Ensure proper stacking context */
+  isolation: isolate;
+  border-bottom: 1px solid var(--color-container-border-tertiary); /* (SemanticContextMatchOnly) */
+}
+
+/* Header Styling */
+.pivot-header-row {
+  background: var(--color-container-background-secondary);
+  height: 30px;
+}
+
+.pivot-header-cell {
+  background: var(--color-container-background-primary);
+  border-right: 1px solid var(--color-divider-tertiary);
+  border-bottom: 1px solid var(--color-divider-tertiary);
+  padding: 8px 16px;
+  text-align: center;
+  font-weight: var(--font-weight-component-bold);
+  font-size: var(--font-size-component-x-small);
+  color: var(--color-text-primary); /* (SemanticContextMatchOnly) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+
+/* Pinned header cell should always have borders */
+.pivot-header-cell.pinned-column {
+  border-right: 1px solid var(--color-divider-tertiary) !important;
+  border-bottom: 1px solid var(--color-container-border-tertiary) !important;
+}
+
+/* Remove borders from last header cell (but not if it's pinned) */
+.pivot-header-cell:last-child:not(.pinned-column) {
+  border-right: none !important;
+}
+
+.pivot-header-cell:last-child:not(.pinned-column),
+.pivot-table-cell:last-child {
+  border-right: none;
+}
+/* Remove conflicting thead sticky - let individual cells handle it */
+
+.pivot-table-expanded,
+.pivot-table-collapsed {
+  background: var(
+    --color-container-background-secondary
+  ); /* (SemanticContextMatchOnly) */
+}
+
+.pivot-table-expanded > .pivot-table-cell {
+  text-align: right !important;
+}
+
+/* Row Styling */
+.pivot-table-row {
+  height: 29px;
+  min-height: 29px;
+  max-height: 29px;
+  /* Performance optimization */
+  contain: layout style;
+}
+
+/* Add border to non-group-header rows */
+.pivot-table-row:not(.pivot-group-header) {
+  border-bottom: 1px solid var(--color-container-border-tertiary); /* (SemanticContextMatchOnly) */
+}
+
+/* Ensure cells within rows have proper height */
+.pivot-table-row .pivot-table-cell {
+  height: 29px;
+  line-height: 29px;
+}
+
+/* Removed hover effects as requested */
+
+.pivot-table-row .pivot-table-cell:first-child {
+  padding-left: 0px !important;
+}
+
+/* Group Header Rows */
+.pivot-table-row.pivot-group-header {
+  background: var(
+    --color-container-background-secondary
+  ) !important; /* (SemanticContextMatchOnly) */
+  font-weight: var(--font-weight-component-bold);
+  border-bottom: none !important;
+  border-top: 1px solid #f1f3f4 !important;
+}
+
+.pivot-table-row.pivot-group-header td {
+  background: var(
+    --color-container-background-secondary
+  ) !important; /* (SemanticContextMatchOnly) */
+}
+
+.pivot-table-row.pivot-group-header:hover {
+  background: var(
+    --color-container-background-secondary
+  ) !important; /* (SemanticContextMatchOnly) */
+}
+
+.pivot-table-row.pivot-group-header:hover td {
+  background: var(
+    --color-container-background-secondary
+  ) !important; /* (SemanticContextMatchOnly) */
+}
+
+.pivot-table-row.pivot-group-header .pivot-table-cell {
+  font-weight: var(--font-weight-component-bold) !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Pinned column shadow - only for non-group-header rows */
+.pivot-table-cell.pinned-column:not(.pivot-group-header-cell) {
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Remove shadow from pinned column in group headers */
+.pivot-table-row.pivot-group-header .pivot-table-cell.pinned-column,
+.pivot-group-header .pivot-table-cell.pinned-column,
+.pivot-group-header-cell.pinned-column {
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+/* Chevron icon alignment */
+.chevron-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Total Rows */
+.pivot-table-row.pivot-row-total {
+  background: var(--color-container-background-secondary);
+  font-weight: var(--font-weight-component-bold);
+  border-top: 1px solid var(--color-divider-tertiary); /* (SemanticContextMatchOnly) */
+}
+
+/* Cell Styling */
+.pivot-table-cell {
+  padding: 8px 16px;
+  text-align: right;
+  vertical-align: middle;
+  font-size: var(--font-size-component-small);
+  color: var(--color-text-primary);
+  padding-top: 0px;
+  padding-bottom: 0px;
+  color: var(--color-text-primary);
+  text-align: right;
+  font-size: var(--font-size-component-x-small);
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  /* Add ellipsis for text overflow */
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+  box-sizing: border-box !important;
+  flex-shrink: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* First column styling for pinned columns */
+.pivot-table-cell.pinned-column {
+  text-align: left !important;
+  justify-content: flex-start !important;
+  font-weight: var(--font-weight-component-bold);
+}
+
+/* Ensure other cells remain right-aligned */
+.pivot-table-cell:not(.pinned-column) {
+  text-align: right !important;
+}
+
+.pivot-header-cell:first-child {
+  text-align: left;
+}
+
+.pivot-table-expanded > .pivot-table-cell > button,
+.pivot-table-collapsed > .pivot-table-cell > button {
+  padding-left: 0px !important;
+  font-size: var(--font-size-action-x-small);
+  border-radius: var(--radius-none);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pivot-table-expanded > .pivot-table-cell > button .chevron-icon,
+.pivot-table-collapsed > .pivot-table-cell > button .chevron-icon {
+  vertical-align: middle;
+  margin-right: 0;
+}
+
+.pivot-table-expanded > .pivot-table-cell > button {
+  padding-left: 0px !important;
+}
+
+/* Cell Content */
+.pivot-cell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  /* Add ellipsis for text overflow */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* Explicit truncate class for cells */
+.pivot-cell-truncate {
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+/* Ensure chevron icons are properly aligned in cells */
+.pivot-cell .chevron-icon {
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.pivot-cell-row-header {
+  justify-content: flex-start;
+  text-align: left;
+  font-weight: var(--font-weight-component-semibold);
+  /* Ensure ellipsis works for row headers */
+  min-width: 0;
+}
+
+.pivot-cell-data {
+  justify-content: flex-end;
+  text-align: right;
+  /* Ensure ellipsis works for data cells */
+  min-width: 0;
+}
+
+/* Group Header Specific */
+.pivot-group-header .pivot-cell-row-header {
+  color: var(--color-text-primary) !important;
+  text-align: center !important;
+  font-family: var(--font-family-component) !important;
+  font-size: var(--font-size-component-x-small) !important;
+  font-style: normal !important;
+  font-weight: var(--font-weight-component-bold) !important;
+  line-height: 16px !important;
+  /* Ensure ellipsis works for group headers */
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.pivot-table-row.pivot-group-header .pivot-cell-row-header {
+  color: var(--color-text-primary) !important;
+  text-align: center !important;
+  font-family: var(--font-family-component) !important;
+  font-size: var(--font-size-component-x-small) !important;
+  font-style: normal !important;
+  font-weight: var(--font-weight-component-bold) !important;
+  line-height: 16px !important;
+  /* Ensure ellipsis works for group headers */
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+/* Indentation for child rows */
+.pivot-row-indent .pivot-cell-row-header {
+  padding-left: 32px;
+}
+
+/* Expand/Collapse Icons */
+.pivot-expand-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 8px;
+  color: var(--color-icon-secondary);
+  font-size: var(--font-size-action-x-small);
+}
+
+.pivot-expand-button:hover {
+  color: var(--color-icon-primary);
+}
+
+/* Chevron Icon for Expand/Collapse */
+.chevron-icon {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  vertical-align: middle;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.chevron-icon.expanded {
+  transform: rotate(180deg);
+}
+
+/* Number formatting */
+.pivot-cell-data .number {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+  /* Ensure ellipsis works for numbers */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* Ensure all text content in cells gets ellipsis */
+.pivot-cell * {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* Specific styling for grouped button content */
+.pivot-table-cell button {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.pivot-table-cell button * {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Specific styling for text content */
+.pivot-cell span,
+.pivot-cell div {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  display: block;
+}
+
+/* Loading state */
+.pivot-table-loading {
+  padding: 40px;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.pivot-table-row:nth-last-child(1) td {
+  border-bottom: 1px solid var(--color-divider-tertiary); /* (SemanticContextMatchOnly) */
+}
+
+/* Virtualized Table Structure */
+.pivot-table-header-container {
+  flex-shrink: 0;
+  flex-grow: 0;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--color-container-background-primary);
+  border-bottom: 1px solid var(--color-divider-tertiary); /* (SemanticContextMatchOnly) */
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* Hide scrollbar on header */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.pivot-table-header-container::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Opera */
+}
+
+.pivot-table-body-container {
+  flex: 1 1 auto;
+  min-height: 0; /* Critical for flex overflow */
+  overflow: auto;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  /* Smooth scrolling */
+  -webkit-overflow-scrolling: touch;
+  /* Required for sticky positioning */
+  height: 100%;
+}
+
+/* Virtualized row styling */
+.pivot-table-body-container .pivot-table-row {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.pivot-table-body-container .pivot-table-row td {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+/* Ensure proper alignment between header and body */
+.pivot-table-header-container .pivot-table {
+  margin-bottom: 0;
+}
+
+.pivot-table-body-container .pivot-table-row {
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* Performance optimizations for virtualization */
+.pivot-table-body-container {
+  contain: layout style paint;
+  will-change: transform;
+}
+
+/* Smooth scrolling for virtualized content */
+.pivot-table-body-container .react-window-list {
+  scroll-behavior: smooth;
+}
+
+/* Virtualized row wrapper - now using proper table structure */
+
+.virtualized-row-wrapper .pivot-table {
+  width: 100%;
+  height: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.virtualized-row-wrapper .pivot-table-row {
+  height: 29px;
+  display: table-row;
+}
+
+.virtualized-row-wrapper .pivot-table-cell {
+  display: table-cell;
+  vertical-align: middle;
+  height: 29px;
+}
+
+/* Override for pivot table sticky positioning in virtualized context */
+.pivot-table-container .pivot-table-cell[style*='position: sticky'] {
+  /* Force sticky positioning to work in virtualized context */
+  position: sticky !important;
+  will-change: transform;
+  transform: translateZ(0);
+  z-index: 50 !important;
+}
+
+/* Ensure pinned columns maintain their position during virtualization */
+.pivot-table-body-container {
+  /* Create a new stacking context for sticky elements */
+  isolation: isolate;
+}
+
+/* Pinned column specific styles - CRITICAL: Override everything */
+.pivot-table-cell.pinned-column:not(.pivot-group-header-cell),
+.pivot-table-cell[data-pinned='true']:not(.pivot-group-header-cell) {
+  position: sticky !important;
+  left: 0px !important;
+  z-index: 10 !important;
+  background: var(--color-container-background-primary) !important;
+  box-shadow: none !important;
+}
+
+/* Pinned column in group headers should be transparent to inherit row bg */
+.pivot-table-row.pivot-group-header .pivot-table-cell.pinned-column,
+.pivot-table-row.pivot-group-header .pivot-table-cell[data-pinned='true'],
+.pivot-group-header .pivot-table-cell.pinned-column,
+.pivot-group-header-cell.pinned-column {
+  position: sticky !important;
+  left: 0px !important;
+  z-index: 10 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.pivot-table-body-container .pivot-table-cell[style*='position: sticky'],
+.pivot-table-body-container .pivot-table-cell[style*='position:sticky'] {
+  /* Override any conflicting styles that might break sticky positioning */
+  position: sticky !important;
+  left: 0px !important;
+  background: var(
+    --color-container-background-primary
+  ) !important; /* (SemanticContextMatchOnly) */
+}
+
+/* Ensure pinned headers work properly */
+.pivot-header-cell[style*='position: sticky'] {
+  position: sticky !important;
+  will-change: transform;
+  transform: translateZ(0);
+  z-index: 60 !important;
+}
+
+/* Ensure proper stacking context for virtualized table */
+.pivot-table-container {
+  isolation: isolate;
+}
+
+.pivot-table-wrapper {
+  isolation: isolate;
+}
+
+
+/* Chart error view styling for ErrorState component */
+.chart-error-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.chart-error-heading {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  padding-bottom: 4px !important;
+  color: #393a3d !important;
+  color: var(--color-text-primary, #393a3d) !important;
+  line-height: normal !important;
+}
+
+.chart-error-description {
+  font-size: var(--font-size-body-3) !important;
+  font-weight: 400 !important;
+  color: #6b6c70 !important;
+  color: var(--color-text-secondary, #6b6c70) !important;
+  line-height: normal !important;
+}
+
+
+
+/*# sourceMappingURL=4825.bc2ae41fb1346b9a.css.map*/

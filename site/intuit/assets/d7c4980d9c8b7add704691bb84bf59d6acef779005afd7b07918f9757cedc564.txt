@@ -1,0 +1,40 @@
+/*!
+ * pricerules-ui
+ * Copyright (c) 2025 - Present Intuit Inc. All rights reserved. Unauthorized reproduction is a violation of applicable law. This material contains certain confidential and proprietary information and trade secrets of Intuit Inc.
+ */
+._3CiIBPV9K0\+D\+4JsZ1YReA\=\= li:nth-child(1) {
+  width: 100%;
+}
+
+._63rLrEJmRokXv1UekmxePQ\=\= {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.exchange-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.rate-input {
+  display: flex;
+  flex-direction: row;
+  margin-top: 3px;
+}
+
+label {
+  color: var(--color-input-label);
+}
+
+.currency {
+  margin-top: 4px;
+  margin-right: 5px;
+}
+
+.currency-home {
+  margin-left: 5px;
+}
+
+
+/*# sourceMappingURL=5616.1dae6d315708d96b4408a00a9732.css.map*/
