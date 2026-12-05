@@ -6,7 +6,7 @@ const FLAG = { "AI · check": "check", "AI · ready": "ready", "AI": "ai", "Scri
 const LEVEL = { Urgent: "high", Soon: "medium", Later: "" };
 const q = new URLSearchParams(location.search);
 const fit = DEVS.filter(d => d[2] <= innerWidth - 32).pop() || DEVS[0];
-const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", co: q.get("co") || "all", seg: {}, level: {}, status: {}, sort: {}, type: {}, minActions: null, noAgent: false, chat: {}, cleared: false };
+const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", co: q.get("co") || "all", seg: {}, level: {}, status: {}, sort: {}, type: {}, acct: {}, source: {}, minActions: null, noAgent: false, chat: {}, cleared: false };
 if (!DEVS.some(d => d[0] === S.dev)) S.dev = fit[0];
 
 const $ = s => document.querySelector(s);
@@ -44,19 +44,22 @@ const ordered = (rows, k) => { if (!k) return rows; const { get, dir } = SORTS[k
   return rows.slice().sort((a, b) => { const x = get(a), y = get(b); if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * dir; }); };
 const ICON_SORT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h12M3 18h6"/></svg>';
 // FilterBar: every filter on one compact line, the same component everywhere
-function filterBar({ segs = "", squares = [], on = null, act, chip = "", cos = [], types = [], typeOn = null, sorts = [], sortOn = null }) {
+// A pill that opens a menu of values: Type, Source; one value at a time
+const pillMenu = (id, name, values, on, act, all) => values.length > 1 ? [`<button type="button" class="in-sortpill${on ? " on" : ""}" aria-haspopup="true" aria-expanded="false" aria-controls="${id}" data-act="menu" data-id="${id}"><span>${on ? name + ": " + esc(on) : name}</span></button>`,
+  `<div class="in-popover" id="${id}" role="menu" aria-label="${name}">${[null, ...values].map(k =>
+    `<button type="button" class="in-popover-item" role="menuitemradio" aria-checked="${on === k}" data-act="${act}" data-id="${esc(k || "")}">${k ? esc(k[0].toUpperCase() + k.slice(1)) : all}</button>`).join("")}</div>`] : ["", ""];
+function filterBar({ segs = "", squares = [], on = null, act, chip = "", cos = [], types = [], typeOn = null, sources = [], sourceOn = null, sorts = [], sortOn = null }) {
   const co = cos.length > 1 ? `<div class="in-filters dense in-cofilters" role="group" aria-label="Company">${cos.map(c =>
     `<button type="button" class="in-cofilter" aria-pressed="${S.co === c.id}" aria-label="${esc(c.name)}" title="${esc(c.name)}" data-act="cofilter" data-id="${c.id}">${mark(c.mark, true)}</button>`).join("")}</div>` : "";
-  const type = types.length > 1 ? `<button type="button" class="in-sortpill${typeOn ? " on" : ""}" aria-haspopup="true" aria-expanded="false" aria-controls="typemenu" data-act="menu" data-id="typemenu"><span>${typeOn ? "Type: " + esc(typeOn) : "Type"}</span></button>` : "";
-  const typeMenu = type ? `<div class="in-popover" id="typemenu" role="menu" aria-label="Type">${[null, ...types].map(k =>
-    `<button type="button" class="in-popover-item" role="menuitemradio" aria-checked="${typeOn === k}" data-act="typeby" data-id="${esc(k || "")}">${k ? esc(k[0].toUpperCase() + k.slice(1)) : "All types"}</button>`).join("")}</div>` : "";
+  const [type, typeMenu] = pillMenu("typemenu", "Type", types, typeOn, "typeby", "All types");
+  const [source, sourceMenu] = pillMenu("sourcemenu", "Source", sources, sourceOn, "sourceby", "All sources");
   const sq = squares.length ? `<div class="in-filters dense" role="group" aria-label="Filter">${squares.map(([k, cls, label]) =>
     `<button type="button" class="in-fpill ${cls || "later"}" aria-pressed="${on === k}" data-act="${act}" data-id="${esc(k)}">${esc(label)}</button>`).join("")}</div>` : "";
   const sort = sorts.length ? `<button type="button" class="in-sortpill" aria-haspopup="true" aria-expanded="false" aria-controls="sortmenu" data-act="menu" data-id="sortmenu">${ICON_SORT}<span>${sortOn ? "Sort: " + SORTS[sortOn].label : "Sort"}</span></button>` : "";
-  const clear = on || typeOn || (cos.length > 1 && S.co !== "all") ? `<button type="button" class="in-btn quiet" data-act="clear" data-id="${act}">Clear</button>` : "";
+  const clear = on || typeOn || sourceOn || (cos.length > 1 && S.co !== "all") ? `<button type="button" class="in-btn quiet" data-act="clear" data-id="${act}">Clear</button>` : "";
   const menu = sorts.length ? `<div class="in-popover" id="sortmenu" role="menu" aria-label="Sort">${[null, ...sorts].map(k =>
     `<button type="button" class="in-popover-item" role="menuitemradio" aria-checked="${sortOn === k}" data-act="sortby" data-id="${k || ""}">${k ? SORTS[k].item : "Default order"}</button>`).join("")}</div>` : "";
-  return `<div class="in-filterbar"><div class="in-filterbar-row in-edges">${edge(-1, "the filters")}${segs}${sq}${co}${type}${chip}${sort}${clear}${edge(1, "the filters")}</div>${typeMenu}${menu}</div>`;
+  return `<div class="in-filterbar"><div class="in-filterbar-row in-edges">${edge(-1, "the filters")}${segs}${sq}${co}${type}${source}${chip}${sort}${clear}${edge(1, "the filters")}</div>${typeMenu}${sourceMenu}${menu}</div>`;
 }
 const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? " tint" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
 // Open: the whole card or line opens; its title is the button that does it (keyboard), stretched over the card
@@ -90,19 +93,29 @@ function table(cols, rows) {
 }
 function main(keep) {
   const t = tab(), st = S.status[t.id], so = S.sort[t.id];
-  const ty = S.type[t.id];
-  const pass = r => shown(r.co) && (!st || FLAG[r.tag] === st) && (!ty || typeOf(r, t) === ty);
+  const ty = S.type[t.id], ac = S.acct[t.id], src = S.source[t.id];
+  const pass = r => shown(r.co) && (!st || FLAG[r.tag] === st) && (!ty || typeOf(r, t) === ty) && (!ac || r.account === ac) && (!src || r.source === src);
   const sub = t.fixedSub || [S.co === "all" ? "all companies" : coName(S.co), S.co === "all" ? t.sub : ""].filter(Boolean).join(" · ");
   const tools = (t.headNote ? `<span class="in-note">${esc(t.headNote)}</span>` : "") +
     (t.headButtons || []).map(b => `<button type="button" class="in-btn${b.primary ? "" : " secondary"}" data-act="${b.pop ? "pop" : "do"}" data-id="${b.pop || ""}">${esc(b.text)}</button>`).join("");
   const seg = S.seg[t.id] || 0;
   const segs = t.segments ? `<div class="in-seg" role="group" aria-label="View"><span class="in-seg-thumb"></span>${t.segments.map((s, i) => `<button type="button" aria-pressed="${i === seg}" data-act="seg" data-id="${i}">${esc(s)}</button>`).join("")}</div>` : "";
-  const present = STATES.filter(k => allRows(t).some(r => shown(r.co) && FLAG[r.tag] === k));
-  const cos = t.noFilter ? [] : D.companies.filter(c => c.id !== "all" && allRows(t).some(r => r.co === c.id));
-  const types = [...new Set(allRows(t).filter(r => shown(r.co)).map(r => typeOf(r, t)).filter(Boolean))];
-  const bar = filterBar({ segs, squares: present.map(k => [k, "state-" + k, TAG[k]]), on: st, act: "status", cos, types, typeOn: ty, sorts: sortsFor(t), sortOn: so });
+  const view = t.views && t.views[seg], now = view ? view.groups.flatMap(g => g.rows) : allRows(t);
+  const present = STATES.filter(k => now.some(r => shown(r.co) && FLAG[r.tag] === k));
+  const cos = t.noFilter ? [] : D.companies.filter(c => c.id !== "all" && now.some(r => r.co === c.id));
+  const types = [...new Set(now.filter(r => shown(r.co)).map(r => typeOf(r, t)).filter(Boolean))];
+  const sources = [...new Set(now.filter(r => shown(r.co)).map(r => r.source).filter(Boolean))];
+  const bar = filterBar({ segs, squares: present.map(k => [k, "state-" + k, TAG[k]]), on: st, act: "status", cos, types, typeOn: ty, sources, sourceOn: src, sorts: sortsFor(t), sortOn: so });
+  // Account cards: each account's bank balance and lines to review; picking one filters the lines
+  const accts = seg === 0 && t.accounts ? t.accounts.filter(a => shown(a.co)) : [];
+  const cards = accts.length ? `<div class="in-accounts" role="group" aria-label="Accounts">${accts.map(a => `<button type="button" class="in-acct" aria-pressed="${ac === a.id}" data-act="acct" data-id="${esc(a.id)}">
+    <span class="in-acct-name">${mark(a.mark)}<b>${esc(a.id)}</b>${mark(coMark(a.co).mark, true)}</span><span class="in-acct-balance">${esc(a.balance)}</span><small>${(n => n ? n + " to review" : "Nothing to review")(t.table.rows.filter(r => r.account === a.id).length)}</small></button>`).join("")}</div>` : "";
   let body = "";
-  if (seg > 0) body = `<div class="in-list"><p class="in-empty">Nothing to show here.</p></div>`;
+  if (view) body = `<div class="in-view-head"><span class="in-note">${esc(view.note)}</span><button type="button" class="in-btn secondary" data-act="do">${esc(view.button)}</button></div>` + view.groups.map(g => {
+    const rows = ordered(g.rows.filter(pass), so);
+    return rows.length ? (g.label ? `<h2 class="in-group-title">${esc(g.label)}</h2>` : "") + `<div class="in-list">${rows.map(row).join("")}</div>` : "";
+  }).join("");
+  else if (seg > 0) body = `<div class="in-list"><p class="in-empty">Nothing to show here.</p></div>`;
   else if (t.groups) body = t.groups.map(g => {
     const rows = ordered(g.rows.filter(pass), so);
     return rows.length ? (g.label ? `<h2 class="in-group-title">${esc(g.label)}</h2>` : "") + `<div class="in-list">${rows.map(row).join("")}</div>` : "";
@@ -111,7 +124,8 @@ function main(keep) {
   else if (t.tables) body = t.tables.filter(x => shown(x.co)).map(x => { const rows = ordered(x.rows.map(r => ({ ...r, co: x.co })).filter(pass), so);
     return rows.length ? `<h2 class="in-group-title">${esc(x.label)}</h2>` + table(t.tableCols, rows) : ""; }).join("");
   if (!body) body = `<div class="in-list"><p class="in-empty">${st || S.co === "all" ? "Nothing to show here." : `Nothing for ${esc(coName(S.co))} here.`}</p></div>`;
-  $("#main").innerHTML = `<div class="in-page-head"><h1>${esc(t.title)}</h1><span class="in-sub">${esc(sub)}</span><span class="in-tools">${tools}</span></div>${bar}${body}`;
+  $("#main").innerHTML = `<div class="in-page-head"><h1>${esc(t.title)}</h1><span class="in-sub">${esc(sub)}</span><span class="in-tools">${tools}</span></div>${cards}${bar}${body}`;
+  if (cards) edges($("#main .in-accounts"), "the accounts");
   if (!keep) $("#main").scrollTop = 0;
 }
 
@@ -232,13 +246,27 @@ function closeDrawers(now) {
   document.querySelectorAll("#show-actions, #show-agent").forEach(b => b.setAttribute("aria-expanded", "false"));
   over.drawer = false; scrim();
 }
+// A bank line opens to its details: where it came from, who it is, what to do with it
+function linePop(id) {
+  const r = allRows(D.tabs.find(t => t.id === "bank")).find(x => x.id === id);
+  return { title: `${r.title} · ${r.amount}`, fields: [
+    { label: "Date", text: r.date }, { label: "Account", text: `${r.account} · ${r.company}` }, { label: "From", text: r.source === "Bank" ? "The bank feed" : r.source },
+    { label: "Customer or vendor", input: r.payee === "—" ? "" : r.payee }, { label: "Category", input: r.category }, { label: "Dimension", input: r.dimension === "—" ? "" : r.dimension },
+    { label: "Receipt", text: r.receipt || "None yet" }, { label: "Past lines like this", text: r.past, tag: "AI" }],
+    buttons: ["Exclude", "Split", "Match", "Attach file", "*Post"] };
+}
 function openDialog(key, from) {
-  const p = D.pops[key];
-  const field = f => f.input != null ? `<input class="in-field" value="${esc(f.input)}" aria-label="${esc(f.label)}">`
+  const p = key.startsWith("line:") ? linePop(key.slice(5)) : D.pops[key];
+  const sw = (on, label) => `<button type="button" class="in-switch" role="switch" aria-checked="${on}" aria-label="${esc(label)}" data-act="switch"></button>`;
+  const ARROW = k => mark(k);
+  const rules = f => `<ol class="in-rules">${f.rules.map((r, i) => `<li><span class="in-rule-n">${i + 1}</span><span><b>${esc(r.text)}</b><small>${esc(r.sub)}</small></span>
+    <span class="in-rule-move"><button type="button" class="in-icon-btn" aria-label="Move up" data-act="ruleup">${ARROW("arrow_upward")}</button><button type="button" class="in-icon-btn" aria-label="Move down" data-act="ruledown">${ARROW("arrow_downward")}</button></span>
+    <label class="in-rule-auto">${sw(r.on, "Posts on its own: " + r.text)}<span>Posts on its own</span></label></li>`).join("")}</ol>`;
+  const field = f => f.rules ? rules(f) : f.toggle != null ? sw(f.toggle, f.label) : f.input != null ? `<input class="in-field" value="${esc(f.input)}" aria-label="${esc(f.label)}">`
     : f.area ? `<textarea class="in-field" aria-label="${esc(f.label)}">${esc(f.area)}</textarea>`
     : f.lines ? f.lines.map(esc).join("<br>")
     : `${f.strong ? esc(f.strong) + " " : ""}${esc(f.text || "")}${f.tag ? " " + flag(f.tag) : ""}${f.after ? " " + esc(f.after) : ""}`;
-  $("#dialog").innerHTML = `<h2 id="dialog-title">${esc(p.title)}</h2><dl class="in-fields">${p.fields.map(f => `<dt>${esc(f.label)}</dt><dd>${field(f)}</dd>`).join("")}</dl>
+  $("#dialog").innerHTML = `<h2 id="dialog-title">${esc(p.title)}</h2><dl class="in-fields">${p.fields.map(f => f.rules ? `<dd class="wide">${field(f)}</dd>` : `<dt>${esc(f.label)}</dt><dd>${field(f)}</dd>`).join("")}</dl>
     <div class="in-dialog-foot">${p.buttons.map(b => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="dlg" data-id="${esc(b.replace(/^\*/, ""))}">${esc(b.replace(/^\*/, ""))}</button>`).join("")}</div>`;
   lastFocus = from || document.activeElement;
   show($("#dialog"));
@@ -270,6 +298,7 @@ function popFor(el) {
   const label = el.dataset.act === "open" ? "Open" : el.textContent.trim(), card = el.closest(".in-move"), line = el.closest(".in-row, .in-tr");
   const title = card ? card.querySelector("h3").textContent : line ? (line.querySelector(".in-open")?.textContent || "") : "";
   if (line && title.startsWith("Fuel card") && label === "Open") return "dup";
+  if (line && S.tab === "bank" && label === "Open" && line.dataset.line.startsWith("b")) return "line:" + line.dataset.line;
   if (card && title === "Make a rule for Shell") return "rule";
   if (card && title === "Ask the bank for the statement") return "bankmsg";
   if (line && title.startsWith("Progress bill") && (label === "Open" || label === "Edit")) return "newinv";
@@ -292,9 +321,14 @@ document.addEventListener("click", e => {
   if (act === "seg") { S.seg[t.id] = +id; return main(true), moveThumb(), fadeTabs(); }
   if (act === "level") { S.level[t.id] = S.level[t.id] === id ? null : id; return actions(), fadeTabs(); }
   if (act === "status") { S.status[t.id] = S.status[t.id] === id ? null : id; return main(true), moveThumb(), fadeTabs(); }
-  if (act === "clear") { if (id === "level") { S.level[t.id] = null; return actions(); } S.status[t.id] = null; S.type[t.id] = null; S.co = "all"; return render(); }
+  if (act === "clear") { if (id === "level") { S.level[t.id] = null; return actions(); } S.status[t.id] = null; S.type[t.id] = null; S.source[t.id] = null; S.acct[t.id] = null; S.co = "all"; return render(); }
   if (act === "cofilter") { S.co = S.co === id ? "all" : id; return render(); }
   if (act === "menu") return toggleMenu(id);
+  if (act === "acct") { S.acct[t.id] = S.acct[t.id] === id ? null : id; return main(true), moveThumb(), fadeTabs(); }
+  if (act === "sourceby") { S.source[t.id] = id || null; return main(true), moveThumb(), fadeTabs(); }
+  if (act === "ruleup" || act === "ruledown") { const li = el.closest("li"), to = act === "ruleup" ? li.previousElementSibling : li.nextElementSibling;
+    if (to) { act === "ruleup" ? to.before(li) : to.after(li); li.parentElement.querySelectorAll("li").forEach((x, i) => x.querySelector(".in-rule-n").textContent = i + 1); el.focus(); } return; }
+  if (act === "switch") { el.setAttribute("aria-checked", el.getAttribute("aria-checked") !== "true"); return; }
   if (act === "typeby") { S.type[t.id] = id || null; return main(true), moveThumb(), fadeTabs(); }
   if (act === "search-cancel") { $("#search").value = ""; return closeSearch(true); }
   if (act === "edge") { const box = el.closest(".in-edges"), v = box.classList.contains("vertical");
@@ -317,7 +351,7 @@ document.addEventListener("click", e => {
     if (c.co) { S.co = c.co; return render(); }
     const f = $("#agent .in-composer input"); f.value = c.text; f.focus(); f.dispatchEvent(new Event("input", { bubbles: true })); return;
   }
-  if (act === "dlg") { if (id === "Edit") return $("#dialog textarea, #dialog .in-field")?.focus(); return closeDialog(); }
+  if (act === "dlg") { if (id === "Edit") return $("#dialog textarea, #dialog .in-field")?.focus(); if (id === "New rule") return openDialog("rule", lastFocus); return closeDialog(); }
   if (act === "pop") return openDialog(id, el);
   if (act === "open" && id.startsWith("ping:")) return togglePings(false);
   const p = popFor(el);
@@ -430,7 +464,7 @@ document.addEventListener("keydown", e => {
 
 // ---------- preview bar ----------
 function preview() {
-  const i = D.screens.findIndex(s => s.tab === S.tab && !s.pop && !s.pings && (s.co || "all") === S.co);
+  const i = D.screens.findIndex(s => s.tab === S.tab && !s.pop && !s.pings && (s.co || "all") === S.co && (s.seg || 0) === (S.seg[S.tab] || 0));
   $("#preview").innerHTML = `<b class="screen-name">${D.role}</b><label for="screen">Screen</label><select id="screen">${i < 0 ? "<option selected>Your clicks</option>" : ""}${D.screens.map((s, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(s.label)}</option>`).join("")}</select>
     <div class="devs">${DEVS.map(d => `<button type="button" data-dev="${d[0]}" aria-pressed="${d[0] === S.dev}">${d[1]} ${d[2]}</button>`).join("")}</div>`;
   const u = new URLSearchParams({ tab: S.tab, dev: S.dev }); if (S.co !== "all") u.set("co", S.co);
@@ -439,7 +473,7 @@ function preview() {
 document.addEventListener("change", e => {
   if (e.target.id !== "screen") return;
   const s = D.screens[+e.target.value];
-  S.tab = s.tab; S.co = s.co || "all"; render();
+  S.tab = s.tab; S.co = s.co || "all"; S.seg[s.tab] = s.seg || 0; render();
   if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
 });
 function size() { $("#site").style.width = DEVS.find(d => d[0] === S.dev)[2] + "px"; }
@@ -450,7 +484,7 @@ function build() {
   $(".in-tabs").insertAdjacentHTML("afterbegin", D.tabs.map(t => `<button type="button" class="in-tab" role="tab" data-act="tab" data-id="${t.id}">${t.label}<span class="in-count">${t.count}</span></button>`).join(""));
   buildIndex(); edges($(".in-tabs"), "the menu"); edges($("#rail"), "the companies");
   size(); render();
-  const qp = q.get("pop"); if (qp && D.pops[qp]) openDialog(qp);
+  const qp = q.get("pop"); if (qp && (D.pops[qp] || qp.startsWith("line:"))) openDialog(qp);
   if (q.get("pings") === "1") setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
   new ResizeObserver(() => layout()).observe($("#app"));
 }

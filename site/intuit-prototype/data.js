@@ -15,6 +15,9 @@ window.DATA = {
     { label: "1 Feed: AI work ready for review", tab: "feed" },
     { label: "2 Feed: a duplicate, opened", tab: "feed", pop: "dup" },
     { label: "3 Bank: review and post", tab: "bank" },
+    { label: "3a Bank: a line, opened", tab: "bank", pop: "line:b3" },
+    { label: "3b Bank: rules", tab: "bank", pop: "rules" },
+    { label: "3c Bank: receipts", tab: "bank", seg: 3 },
     { label: "4 Bank: a rule, from a line", tab: "bank", pop: "rule" },
     { label: "5 Bills: approve and pay", tab: "bills", pings: true },
     { label: "6 Invoices: create and remind", tab: "invoices" },
@@ -36,14 +39,15 @@ window.DATA = {
 
   tabs: [
     {
-      id: "feed", label: "Feed", count: 5,
-      title: "Ready for review", sub: "4 need you",
+      id: "feed", label: "Feed", count: 6,
+      title: "Ready for review", sub: "5 need you",
       groups: [
         { rows: [
           { id: "f1", mark: "local_gas_station", co: "E3", title: "Fuel card · $612", meta: "Husqvarna · possible duplicate", tag: "AI · check", note: "Coded twice, Dec 3 and Dec 4, same card and amount. 91% sure.", pop: "dup", buttons: ["Keep both", "*Remove duplicate"] },
           { id: "f2", mark: "adobe", co: "E1", title: "Adobe · $59.99", meta: "Caterpillar · category", tag: "AI · check", note: "Booked to Office supplies; your rule says Software.", buttons: ["Change", "*Move to Software"] },
           { id: "f3", mark: "handyman", co: "E2", title: "Grainger · $1,240", meta: "John Deere · bill captured", tag: "AI · ready", note: "Read from the email forwarded on Dec 9.", buttons: ["Edit", "*Create bill"] },
-          { id: "f4", mark: "savings", co: "E2", title: "Deposit · $2,300", meta: "John Deere · bank match", tag: "AI · check", note: "Two invoices could match: #1031 and #1036. 58% sure.", buttons: ["Skip", "*Match"] }
+          { id: "f4", mark: "savings", co: "E2", title: "Deposit · $2,300", meta: "John Deere · bank match", tag: "AI · check", note: "Two invoices could match: #1031 and #1036. 58% sure.", buttons: ["Skip", "*Match"] },
+          { id: "f6", mark: "sell", co: "E3", title: "3 lines missing a dimension", meta: "Husqvarna · dimension", tag: "AI · check", note: "Suggested from the purchase orders: Riverside Clinic. 80% sure.", buttons: ["Review", "*Confirm 3"] }
         ] },
         { label: "Done automatically", rows: [
           { id: "f5", mark: "account_balance", co: "all", title: "112 bank lines posted today", meta: "all companies", tag: "AI", note: "Within your limits and rules.", buttons: [] }
@@ -58,7 +62,7 @@ window.DATA = {
         ]
       },
       agent: {
-        messages: [{ from: "agent", text: "Feed, all companies: 4 things need you. I posted 112 routine lines today." }],
+        messages: [{ from: "agent", text: "Feed, all companies: 5 things need you. I posted 112 routine lines today." }],
         chips: [{ text: "What did you post today?" }, { text: "Only John Deere", co: "E2" }]
       }
     },
@@ -66,30 +70,49 @@ window.DATA = {
     {
       id: "bank", label: "Bank", count: 14,
       title: "Bank transactions",
-      headButtons: [{ text: "Rules" }, { text: "Upload statement" }],
-      segments: ["For review 14", "Posted", "Excluded"],
+      headButtons: [{ text: "Rules", pop: "rules" }, { text: "Upload statement" }],
+      segments: ["For review 14", "Posted", "Excluded", "Receipts 2"],
+      // Accounts: each card is an account's bank balance and its lines to review; picking one filters the lines
+      accounts: [
+        { id: "Operating ·1102", co: "E1", mark: "account_balance", balance: "$218,400" },
+        { id: "Credit card ·7731", co: "E1", mark: "credit_card", balance: "$9,120" },
+        { id: "Operating ·4410", co: "E2", mark: "account_balance", balance: "$96,300" },
+        { id: "Operating ·5520", co: "E3", mark: "account_balance", balance: "$141,780" },
+        { id: "Payroll ·5521", co: "E3", mark: "payments", balance: "$40,000" }
+      ],
+      // Receipts: forwarded or uploaded, then matched to a bank line
+      views: { 3: { note: "Forward receipts to receipts@acme.ies.app", button: "Upload", groups: [
+        { rows: [
+          { id: "rc1", mark: "construction", co: "E3", title: "Home Depot receipt · $1,932.10", meta: "Husqvarna · Dec 11 · for review", tag: "AI · ready", note: "Matches the Home Depot line of Dec 11.", buttons: ["*Match"] }
+        ] },
+        { label: "Reviewed", rows: [
+          { id: "rc2", mark: "handyman", co: "E2", title: "Grainger receipt · $1,240", meta: "John Deere · Dec 9 · reviewed", tag: "AI", note: "Matched to the Grainger bill.", buttons: [] }
+        ] }
+      ] } },
       table: {
         cols: [
           { key: "date", label: "Date", w: "52px", narrow: "meta" },
           { key: "title", label: "Description", w: "minmax(140px, 2fr)", main: true },
           { key: "company", label: "Company", w: "minmax(64px, 1fr)", narrow: "meta" },
+          { key: "account", label: "Account", w: "minmax(96px, 1fr)", narrow: "meta" },
           { key: "category", label: "Category", w: "minmax(88px, 1fr)", narrow: "meta" },
           { key: "dimension", label: "Dimension", w: "minmax(96px, 1fr)", narrow: "meta" },
           { key: "amount", label: "Amount", w: "92px", num: true, narrow: "side" }
         ],
         rows: [
-          { id: "b1", mark: "swap_horiz", co: "E1", date: "Dec 12", title: "Bank transfer", tag: "AI · check", note: "Same amount reached Husqvarna that day.", company: "Caterpillar", category: "Intercompany", dimension: "—", amount: "$4,800.00", buttons: ["*Post"] },
-          { id: "b2", mark: "shell", co: "E3", date: "Dec 12", title: "Shell #4471", tag: "AI", note: "Your rule: Shell is Fuel.", company: "Husqvarna", category: "Fuel", dimension: "Field ops", amount: "$88.40", buttons: ["*Post"] },
-          { id: "b3", mark: "construction", co: "E3", date: "Dec 11", title: "Home Depot", tag: "AI · check", note: "Project from the purchase order. 84% sure.", company: "Husqvarna", category: "Materials", dimension: "Riverside Clinic", amount: "$1,932.10", buttons: ["*Post"] },
-          { id: "b4", mark: "stripe", co: "E1", date: "Dec 11", title: "Stripe payout", tag: "AI", note: "Matches 6 invoices.", company: "Caterpillar", category: "Sales", dimension: "—", amount: "$7,415.00", buttons: ["*Post"] },
-          { id: "b5", mark: "uber", co: "E2", date: "Dec 10", title: "Uber", company: "John Deere", category: "Travel", dimension: "Sales", amount: "$46.20", buttons: ["*Post"] }
+          { id: "b1", mark: "swap_horiz", co: "E1", date: "Dec 12", title: "Bank transfer", tag: "AI · check", note: "Same amount reached Husqvarna that day.", company: "Caterpillar", category: "Intercompany", dimension: "—", amount: "$4,800.00", account: "Operating ·1102", source: "Bank", payee: "—", past: "Nov 12 · $4,800.00 · Intercompany", buttons: ["*Post"] },
+          { id: "b2", mark: "shell", co: "E3", date: "Dec 12", title: "Shell #4471", tag: "AI", note: "Your rule: Shell is Fuel.", company: "Husqvarna", category: "Fuel", dimension: "Field ops", amount: "$88.40", account: "Operating ·5520", source: "Bank", payee: "Shell", past: "6 lines this month, all Fuel", buttons: ["*Post"] },
+          { id: "b3", mark: "construction", co: "E3", date: "Dec 11", title: "Home Depot", tag: "AI · check", note: "Project from the purchase order. 84% sure.", company: "Husqvarna", category: "Materials", dimension: "Riverside Clinic", amount: "$1,932.10", account: "Operating ·5520", source: "Bank", payee: "Home Depot", past: "Nov 14 · $1,210.40 · Materials · Riverside Clinic", receipt: "Home Depot receipt, for review", buttons: ["*Post"] },
+          { id: "b4", mark: "stripe", co: "E1", date: "Dec 11", title: "Stripe payout", tag: "AI", note: "Matches 6 invoices.", company: "Caterpillar", category: "Sales", dimension: "—", amount: "$7,415.00", account: "Operating ·1102", source: "Stripe", payee: "—", past: "Nov 11 · $6,980.00 · Sales", buttons: ["*Post"] },
+          { id: "b5", mark: "uber", co: "E2", date: "Dec 10", title: "Uber", company: "John Deere", category: "Travel", dimension: "Sales", amount: "$46.20", account: "Operating ·4410", source: "Bank", payee: "Uber", past: "Nov 20 · $38.10 · Travel", buttons: ["*Post"] }
         ]
       },
       actions: {
-        filters: { Urgent: 0, Soon: 1, Later: 1 },
+        filters: { Urgent: 0, Soon: 1, Later: 2 },
         cards: [
           { id: "ba1", level: "Soon", title: "Post 9 lines that follow your rules", meta: "Soon · all companies · today", button: "Post 9" },
-          { id: "ba2", level: "Later", title: "Make a rule for Shell", meta: "Later · all companies · 6 lines this month", pop: "rule", button: "Make rule" }
+          { id: "ba2", level: "Later", title: "Make a rule for Shell", meta: "Later · all companies · 6 lines this month", pop: "rule", button: "Make rule" },
+          { id: "ba3", level: "Later", title: "Ask for the Uber receipt", meta: "Later · John Deere · $46.20, no receipt yet", button: "Ask" }
         ]
       },
       agent: {
@@ -230,6 +253,16 @@ window.DATA = {
       ],
       buttons: ["Close", "Keep both", "*Remove duplicate"]
     },
+    rules: {
+      title: "Bank rules",
+      fields: [
+        { label: "Order", rules: [
+          { text: "Description has SHELL", sub: "Fuel · Field ops · all companies", on: true },
+          { text: "Description has ADOBE", sub: "Software · all companies", on: false }
+        ] }
+      ],
+      buttons: ["New rule", "*Done"]
+    },
     rule: {
       title: "New bank rule", done: "ba2",
       fields: [
@@ -237,6 +270,8 @@ window.DATA = {
         { label: "Category", input: "Fuel" },
         { label: "Dimension", input: "Department: Field ops" },
         { label: "Companies", input: "All companies" },
+        { label: "Priority", input: "3, after the other rules" },
+        { label: "Posts on its own", toggle: false },
         { label: "Also apply to", text: "6 lines this month", tag: "AI", after: "found them" }
       ],
       buttons: ["Cancel", "*Save rule"]

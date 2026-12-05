@@ -526,3 +526,39 @@ button.in-btn.tint:active { background: var(--primary-tint-subtle) !important; }
 .in-row.has-mark .in-row-note, .in-row.has-mark .in-split { margin-left: 0; }
 .in-td.main > .in-marks { grid-column: 1; grid-row: span 2; padding-top: 2px; }
 .in-td.main > :not(.in-marks):not(.in-mark) { grid-column: 2; }
+
+/* Account cards: each account's bank balance and lines to review; a pressed card filters the lines */
+.in-accounts { display: flex; gap: var(--space-3); overflow-x: auto; scrollbar-width: none; padding: 4px; margin: -4px -4px var(--space-4); }
+.in-accounts::-webkit-scrollbar { display: none; }
+.in button.in-acct { flex: none; width: 216px; display: flex; flex-direction: column; align-items: stretch; gap: var(--space-1); padding: var(--space-3); text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); transition: border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), transform var(--duration-fast) var(--ease-standard); }
+.in-acct:hover { transform: scale(1.012); box-shadow: var(--shadow-raise); }
+.in-acct[aria-pressed="true"] { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); background: var(--primary-tint-subtle); }
+.in-acct-name { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+.in-acct-name b { flex: 1; min-width: 0; font-size: 14px; line-height: 21px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.in-acct-name .in-mark { width: 24px; height: 24px; border-radius: var(--radius-sm); }
+.in-acct-name .in-mark svg { width: 16px; height: 16px; }
+.in-acct-balance { font-size: 18px; line-height: 26px; font-variant-numeric: tabular-nums; }
+.in-acct small { font-size: 12px; line-height: 16px; color: var(--muted-foreground); }
+
+/* A view's own head: what it is for and its one tool, above its list */
+.in-view-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-bottom: var(--space-4); }
+.in-view-head .in-note { font-size: 14px; color: var(--muted-foreground); }
+
+/* Switch: on or off at once, no Save */
+.in button.in-switch { position: relative; flex: none; width: 36px; height: 20px; border-radius: var(--radius-pill); background: var(--border-strong); transition: background var(--duration-fast) var(--ease-standard); }
+.in-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 2px rgba(13, 0, 49, .2); transition: transform var(--duration-fast) var(--ease-standard); }
+.in button.in-switch[aria-checked="true"] { background: var(--primary); }
+.in-switch[aria-checked="true"]::after { transform: translateX(16px); }
+.in-switch:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Rules list: the order they apply in, moved up or down, each with its switch */
+.in-fields dd.wide { grid-column: 1 / -1; }
+.in-rules { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.in-rules li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: var(--space-2) var(--space-3); align-items: center; padding: var(--space-3); border-top: 1px solid var(--border); }
+.in-rules li:first-child { border-top: 0; }
+.in-rule-n { font-size: 14px; color: var(--muted-foreground); text-align: center; font-variant-numeric: tabular-nums; }
+.in-rules b { display: block; font-size: 14px; line-height: 21px; font-weight: 600; }
+.in-rules small { display: block; font-size: 12px; line-height: 16px; color: var(--muted-foreground); }
+.in-rule-move { display: flex; gap: var(--space-1); }
+.in-rule-move .in-mark { width: 24px; height: 24px; background: none; }
+.in-rule-auto { grid-column: 2 / -1; display: flex; align-items: center; gap: var(--space-2); font-size: 14px; color: var(--muted-foreground); cursor: pointer; }
