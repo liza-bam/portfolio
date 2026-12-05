@@ -20,8 +20,10 @@ const flag = (t) => t ? `<span class="in-flag ${FLAG[t] || "ai"}">${esc(t)}</spa
 const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
 const open = (id) => `<button type="button" class="in-btn quiet" data-act="open" data-id="${esc(id)}">Open</button>`;
 const M = window.MARKS;
-const mark = (k, cls = "") => { const m = M[k]; if (!m) return "";
-  return `<span class="in-mark${m.bg ? " brand" : ""}${cls ? " " + cls : ""}"${m.bg ? ` style="--mark-bg: ${m.bg}; --mark-fg: ${m.fg}"` : ""} aria-hidden="true"><svg viewBox="${m.box}"><path d="${m.path}"/></svg></span>`; };
+// Companies in the rail keep their colours; logos on lines are monochrome, like the icons
+const mark = (k, colour = false) => { const m = M[k]; if (!m) return "";
+  const brand = colour && m.bg;
+  return `<span class="in-mark${brand ? " brand" : ""}"${brand ? ` style="--mark-bg: ${m.bg}; --mark-fg: ${m.fg}"` : ""} aria-hidden="true"><svg viewBox="${m.box}"><path d="${m.path}"/></svg></span>`; };
 const ICON = {
   send: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>'
 };
@@ -260,7 +262,7 @@ function size() { $("#site").style.width = DEVS.find(d => d[0] === S.dev)[2] + "
 
 // Build the fixed parts once
 function build() {
-  $("#rail").innerHTML = D.companies.map(c => `<a href="#" data-act="co" data-id="${c.id}" title="${c.name}">${mark(c.mark)}<span>${c.short}</span></a>`).join("");
+  $("#rail").innerHTML = D.companies.map(c => `<a href="#" data-act="co" data-id="${c.id}" title="${c.name}">${mark(c.mark, true)}<span>${c.short}</span></a>`).join("");
   $(".in-tabs").insertAdjacentHTML("afterbegin", D.tabs.map(t => `<button type="button" class="in-tab" role="tab" data-act="tab" data-id="${t.id}">${t.label}<span class="in-count">${t.count}</span></button>`).join(""));
   size(); render();
   const qp = q.get("pop"); if (qp && D.pops[qp]) openDialog(qp);
