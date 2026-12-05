@@ -29,6 +29,17 @@ button.in-btn.on-dark[aria-expanded="true"] { background: var(--on-dark) !import
 .in-appbar .in-appbar-where { font-size: 14px; color: var(--on-dark); padding-left: var(--space-4); border-left: 1px solid var(--on-dark-line); }
 .in-appbar .in-appbar-role { margin-left: auto; font-size: 14px; color: var(--on-dark-muted); }
 .in-appbar .in-appbar-tools { display: flex; gap: var(--space-2); }
+.in-appbar .in-appbar-signals { display: flex; align-items: center; gap: var(--space-2); }
+.in-appbar .in-appbar-signals:not(:last-child) { padding-right: var(--space-2); }
+
+/* Signal pills on the app bar: Pings opens its popover under it, at the right edge */
+.in-appbar .in-signal { background: var(--blueberry-hover) !important; color: var(--on-dark); }
+.in-appbar .in-signal:hover { border-color: var(--on-dark-line) !important; }
+.in-appbar .in-signal[aria-expanded="true"] { border-color: var(--on-dark) !important; background: var(--blueberry-hover) !important; }
+.in-appbar .in-signal.static:hover { border-color: transparent !important; }
+.in-appbar { position: relative; z-index: 26; }
+.in-appbar .in-pop-anchor { position: static; }
+.in-appbar .in-popover { top: calc(100% - var(--space-1)); left: auto; right: var(--space-4); color: var(--foreground); }
 
 /* Company rail: text tiles, hover and current */
 .in-rail a:hover { border-color: var(--move-hover-border); background: var(--move-hover); }
@@ -224,6 +235,7 @@ textarea.in-field { height: auto; min-height: 104px; padding: var(--space-2) var
 @container app (max-width: 767px) {
   .in-appbar { padding: var(--space-2) var(--space-4); gap: var(--space-2) var(--space-3); }
   .in-appbar .in-appbar-tools { order: 1; margin-left: auto; }
+  .in-appbar .in-appbar-signals { order: 4; flex: 1 1 100%; padding-right: 0; }
   .in-appbar .in-appbar-where { order: 2; flex: 1 1 auto; padding-left: 0; border-left: 0; }
   .in-appbar .in-appbar-role { order: 3; margin-left: auto; }
   .in-app-body > .in-rail { flex-direction: row; width: auto; padding: var(--space-2) var(--space-4); border-right: 0; border-bottom: 1px solid var(--border); }

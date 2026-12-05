@@ -78,15 +78,9 @@ function actions() {
 // ---------- Agent ----------
 function agent() {
   const t = tab();
-  const pings = S.cleared ? [] : D.pings.items;
   const msgs = t.agent.messages.concat(S.chat[t.id] || []);
   $("#agent").innerHTML = `<div class="in-side-head"><h2>Agent</h2><button type="button" class="in-btn quiet" data-act="hide" data-id="agent">Hide</button></div>
     <div class="in-side-body in-scroll">
-      <div class="in-filters"><span class="in-pop-anchor"><button type="button" class="in-signal" aria-expanded="false" aria-controls="pings" data-act="pings">Pings<b>${pings.length}</b></button>
-        <div class="in-popover" id="pings" role="dialog" aria-label="Pings"><div class="in-popover-head"><b>${D.pings.title}</b><span>${D.pings.note}</span></div>
-          ${pings.map(p => `<div class="in-popover-item"><span>${esc(p.text)}</span>${open("ping:" + p.id)}</div>`).join("")}
-          <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="clearpings"${pings.length ? "" : " disabled"}>Clear all</button></div></div></span>
-        <span class="in-signal risk static">Risks<b>1</b></span></div>
       <div class="in-msgs" style="display:flex;flex-direction:column;gap:var(--space-4)">${msgs.map(m => m.from === "you"
         ? `<div class="in-msg user"><div class="in-bubble">${esc(m.text)}</div></div>`
         : `<div class="in-msg"><span class="in-avatar ai" aria-hidden="true">AI</span><div class="in-bubble">${esc(m.text)}</div></div>`).join("")}</div>
@@ -94,6 +88,16 @@ function agent() {
     <div class="in-side-foot"><div class="in-filters">${t.agent.chips.map((c, i) => `<button type="button" class="in-prompt" data-act="chip" data-id="${i}">${esc(c.text)}</button>`).join("")}</div>
       <form class="in-composer" data-act="ask"><input name="q" placeholder="Ask the agent" aria-label="Ask the agent" autocomplete="off"><button class="in-send" type="submit" aria-label="Send" disabled>${ICON.send}</button></form></div>`;
   const m = $("#agent .in-side-body"); m.scrollTop = m.scrollHeight;
+}
+
+// ---------- Pings and Risks, in the app bar ----------
+function signals() {
+  const pings = S.cleared ? [] : D.pings.items;
+  $("#signals").innerHTML = `<span class="in-pop-anchor"><button type="button" class="in-signal" aria-expanded="false" aria-controls="pings" data-act="pings">Pings<b>${pings.length}</b></button>
+    <div class="in-popover" id="pings" role="dialog" aria-label="Pings"><div class="in-popover-head"><b>${D.pings.title}</b><span>${D.pings.note}</span></div>
+      ${pings.map(p => `<div class="in-popover-item"><span>${esc(p.text)}</span>${open("ping:" + p.id)}</div>`).join("")}
+      <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="clearpings"${pings.length ? "" : " disabled"}>Clear all</button></div></div></span>
+    <span class="in-signal risk static">Risks<b>1</b></span>`;
 }
 
 // ---------- shell: rail, tabs, layout ----------
@@ -190,7 +194,7 @@ function popFor(el) {
 }
 
 // ---------- events ----------
-function render() { shell(); main(); actions(); agent(); preview(); requestAnimationFrame(() => { moveLine(); moveThumb(); }); }
+function render() { shell(); main(); actions(); agent(); signals(); preview(); requestAnimationFrame(() => { moveLine(); moveThumb(); }); }
 document.addEventListener("click", e => {
   const dev = e.target.closest("[data-dev]");
   if (dev) { S.dev = dev.dataset.dev; size(); return render(); }
@@ -212,7 +216,7 @@ document.addEventListener("click", e => {
   if (act === "show-actions") return $("#actions").classList.contains("open") ? closeDrawers() : openDrawer("#actions");
   if (act === "scrim") { if (over.dialog) return closeDialog(); return closeDrawers(); }
   if (act === "pings") return togglePings();
-  if (act === "clearpings") { S.cleared = true; return agent(); }
+  if (act === "clearpings") { S.cleared = true; return signals(); }
   if (act === "chip") {
     const c = t.agent.chips[+id];
     if (c.co) { S.co = c.co; return render(); }
@@ -249,7 +253,7 @@ document.addEventListener("change", e => {
   if (e.target.id !== "screen") return;
   const s = D.screens[+e.target.value];
   S.tab = s.tab; S.co = s.co || "all"; render();
-  if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
+  if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => togglePings(true), 50);
 });
 function size() { $("#site").style.width = DEVS.find(d => d[0] === S.dev)[2] + "px"; }
 
@@ -259,7 +263,7 @@ function build() {
   $(".in-tabs").insertAdjacentHTML("afterbegin", D.tabs.map(t => `<button type="button" class="in-tab" role="tab" data-act="tab" data-id="${t.id}">${t.label}<span class="in-count">${t.count}</span></button>`).join(""));
   size(); render();
   const qp = q.get("pop"); if (qp && D.pops[qp]) openDialog(qp);
-  if (q.get("pings") === "1") setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
+  if (q.get("pings") === "1") setTimeout(() => togglePings(true), 50);
   new ResizeObserver(() => layout()).observe($("#app"));
 }
 build();
