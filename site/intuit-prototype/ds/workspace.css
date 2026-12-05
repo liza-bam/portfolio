@@ -381,7 +381,7 @@ button.in-sortpill[aria-expanded="true"] { border-color: var(--primary); color: 
 .in-app-body > .in-agent-strip { grid-column: 4; grid-row: 1; }
 .in-app .in-agent-strip { display: none; }
 .in-app.no-agent .in-agent-strip { display: flex; }
-.in-agent-strip .in-dots { display: flex; flex-direction: column; gap: var(--space-2); }
+.in-agent-strip .in-dots { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 0; }
 button.in-strip svg { flex: none; color: var(--muted-foreground); }
 button.in-strip:hover svg { color: var(--primary); }
 .in-side-head .in-collapse { width: 32px; height: 32px; margin-right: calc(-1 * var(--space-1)); }
