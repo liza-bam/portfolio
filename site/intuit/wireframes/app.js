@@ -26,8 +26,11 @@ function render() {
   site.style.width = width() + "px";
   site.innerHTML = `<div class="fr">${tpl("s-" + S.tab)}${S.pop ? tpl("p-" + S.pop) : ""}</div>`;
   const fr = site.firstChild;
+  // Each side column's contents in one box, so a drawer can keep them in view
+  fr.querySelectorAll(".wm, .wg").forEach(c => { const d = document.createElement("div"); d.className = "dr"; d.append(...c.childNodes); c.append(d); });
   fr.querySelector(".wm").insertAdjacentHTML("afterbegin", '<div class="strip">Actions</div>');
   if (width() >= 768 && wmMin()) fr.classList.add("min-wm");
+  if (width() >= 768 && width() < 1000 && !wmMin()) fr.classList.add("open-wm");
   fr.classList.toggle("no-wg", !!S.hide.wg);
   if (S.open && !drawer(S.open)) S.open = null;
   if (S.open) fr.classList.add("open-" + S.open);
