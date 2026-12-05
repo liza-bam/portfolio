@@ -71,7 +71,7 @@ document.querySelectorAll('summary a').forEach(a=>a.addEventListener('click',e=>
  });
 })();
 
-// An embed marked data-fit shows the whole page, scaled to its frame and never scrolled. The device follows the frame's width.
+// An embed marked data-fit shows the whole page, scaled to its frame and never scrolled. The device follows the frame's width; data-fit-h fixes the screen's height for apps that fill the window.
 (() => {
  document.querySelectorAll('iframe[data-fit]').forEach(f => {
   const box = f.parentElement;
@@ -81,6 +81,7 @@ document.querySelectorAll('summary a').forEach(a=>a.addEventListener('click',e=>
    const doc = f.contentDocument;
    if (!doc || !doc.body) return;
    const site = doc.getElementById('site');
+   if (site && f.dataset.fitH) site.style.height = f.dataset.fitH + 'px';
    const w = Math.max(doc.documentElement.scrollWidth, pick()[1] + 48), h = site ? site.offsetTop + site.offsetHeight + 24 : doc.documentElement.scrollHeight;
    const s = Math.min(1, box.clientWidth / w);
    f.style.width = w + 'px';

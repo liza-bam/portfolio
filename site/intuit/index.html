@@ -11,7 +11,7 @@
 <link href="../bigoil.css?v=20261123-btn" rel="stylesheet"/>
 <link href="../bigoil-opening.css?v=20261125-type" rel="stylesheet"/>
 <link href="../case-study-template.css?v=20261125-type" rel="stylesheet"/>
-<link href="../portfolio-template.css?v=20261205-fit" rel="stylesheet"/>
+<link href="../portfolio-template.css?v=20261205-dev" rel="stylesheet"/>
 <link href="../cs-drama.css?v=20261125-head" rel="stylesheet"/>
 <link rel="canonical" href="https://sandy.tayts.com/intuit/">
 <meta property="og:type" content="website">
@@ -259,10 +259,64 @@
 </div></div>
 <dialog class="blueprint-dialog ies-dialog" id="design-lists" aria-labelledby="design-lists-title"><header class="blueprint-dialog-header"><p class="figure-title" id="design-lists-title">Prioritised tasks and main journeys</p><button type="button" class="painpoints-close" data-dialog-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></header><div class="blueprint-dialog-content"><div class="ies-pf"><div class="ies-pf-grid"><section><h5>Accounting staff</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Review AI work that is ready for review</li><li>Review and post bank transactions</li><li>Approve and pay bills</li><li>Reconcile accounts</li><li>Create invoices and send payment reminders</li><li>Allocate expenses and create intercompany entries</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>AI items ready</li><li>Bank transactions</li><li>A bill waits</li><li>Month-end reconcile</li></ol></section><section><h5>Finance lead</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Close the books for all companies</li><li>Run consolidated reports and check cash</li><li>Review and approve AI work</li><li>Check the KPI scorecard and the biggest variance</li><li>Create the board report</li><li>Approve bills and release payments</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>Month-end close</li><li>Opens IES and the Feed</li><li>Reviews AI work</li><li>Runs reports and KPIs</li></ol></section><section><h5>Project manager</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Check budget against actual and committed costs</li><li>Send change orders</li><li>Invoice the work, AIA-style on construction jobs</li><li>Track earned vs. invoiced revenue</li><li>Track time</li><li>Set up a new project and its budget</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>Progress bills due</li><li>Budget on site</li><li>WIP and change order</li><li>Hands off the invoice</li></ol></section><section><h5>Outside accountant</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Close the books for every entity</li><li>Get into a client's books and the consolidated view</li><li>Review bank transactions and reconcile</li><li>Record intercompany transactions and post eliminations</li><li>Run consolidated reports</li><li>Refer a client</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>A new entity</li><li>Waits for access</li><li>Intercompany</li><li>Closes every entity</li></ol></section></div></div></div></dialog>
 </section>
+<section class="case-story-step" aria-labelledby="development">
+<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="development">Development</h2></div></header>
+<div class="case-story-detail"><div class="portfolio-accordion-body">
+<div class="ies-two">
+<div>
+<p class="portfolio-reading">I built wireframes for all users and made sure they work for the list of priority tasks. In real life I would test them with the panel.</p>
+<p class="portfolio-reading">Then I wanted to see how the wireframes would look in the finished product, and I could go two ways: keep adding journeys, or take the existing product and scale the new mockup to the same set of features.</p>
+</div>
+<div class="ies-fork" role="group" aria-label="Two ways forward">
+<img class="ies-fork-me" src="../assets/sandy.webp" alt="Sandy Tayts" width="320" height="320"/>
+<div class="ies-fork-paths">
+<div class="ies-path"><b>Keep adding journeys</b><span>More paths through the same new layout</span></div>
+<div class="ies-path is-chosen"><b>Scale to the existing product</b><span>The new layout, carrying the features IES already has</span><i class="ies-pill">Chosen</i></div>
+</div>
+</div>
+</div>
+<h3>Limited prototype and design system</h3>
+<p class="portfolio-reading"><strong>Methods:</strong> prototyping; panel usability testing: moderated task-based sessions with think-aloud, and the SUS questionnaire.</p>
+<p class="portfolio-reading">For this use case I applied my own dashboard design system, adapted to Intuit. On a real project I would build on the company’s design system and add only the components it is missing.</p>
+<h3>Scaling the prototype</h3>
+<p class="portfolio-reading">I listed everything the accounting staff touches in the existing IES, from the rebuilt screens and Intuit’s help: records, fields and actions. The object model groups them into the things she works with, who acts on each and how they link; the data model adds each record’s fields and keys. What the prototype doesn’t have yet is marked, and that list is what gets added.</p>
+<p class="portfolio-reading"><strong>Scope:</strong> the accounting staff’s work, including where other roles touch the same records, such as a finance lead releasing a bill payment. Anything only other roles use, such as budgets or project setup, is not in the models.</p>
+<div class="ies-models">
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="object-model">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-object-model.webp?v=20261205-dev" target="_blank" rel="noopener" aria-label="Open full-size: Object model of the accounting staff’s work: what she works with, who acts on each and how they link"><img class="figure-artwork-fit" src="../assets/intuit/ies-object-model.webp?v=20261205-dev" alt="Object model of the accounting staff’s work: what she works with, who acts on each and how they link" width="4000" height="2408" loading="lazy"/></a>
+</figure>
+</div>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="data-model">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-data-model.webp?v=20261205-dev" target="_blank" rel="noopener" aria-label="Open full-size: Data model of the accounting staff’s work: each record, its fields and how records link"><img class="figure-artwork-fit" src="../assets/intuit/ies-data-model.webp?v=20261205-dev" alt="Data model of the accounting staff’s work: each record, its fields and how records link" width="4000" height="2287" loading="lazy"/></a>
+</figure>
+</div>
+</div>
+<details class="figure-more"><summary>See the full diagrams<span aria-hidden="true">+</span></summary>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="object-model-full">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-object-model.webp?v=20261205-dev" target="_blank" rel="noopener" aria-label="Open full-size: Object model of the accounting staff’s work: what she works with, who acts on each and how they link"><img class="figure-artwork-fit" src="../assets/intuit/ies-object-model.webp?v=20261205-dev" alt="Object model of the accounting staff’s work: what she works with, who acts on each and how they link" width="4000" height="2408" loading="lazy"/></a>
+</figure>
+</div>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="data-model-full">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-data-model.webp?v=20261205-dev" target="_blank" rel="noopener" aria-label="Open full-size: Data model of the accounting staff’s work: each record, its fields and how records link"><img class="figure-artwork-fit" src="../assets/intuit/ies-data-model.webp?v=20261205-dev" alt="Data model of the accounting staff’s work: each record, its fields and how records link" width="4000" height="2287" loading="lazy"/></a>
+</figure>
+</div>
+</details>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="prototype">
+<figcaption class="figure-caption"><div></div><a class="figure-button" href="../intuit-prototype/" target="_blank" rel="noopener">Open</a></figcaption>
+<div class="case-embed ies-fit"><iframe data-fit="../intuit-prototype/?tab=feed" data-fit-h="780" title="Prototype of Intuit Enterprise Suite for the accounting staff" scrolling="no"></iframe></div>
+</figure>
+</div>
+</div></div>
+</section>
 </div>
 </main>
 <footer class="case-footer"><a class="brand-logo" href="../index.html" aria-label="Home"><img src="../assets/inkpromptu-logo.png" alt="" width="48" height="48"></a><nav class="portfolio-section-nav" aria-label="Case study sections, footer"><button class="portfolio-section-link" type="button" data-section-target="s1-title">Discovery</button><button class="portfolio-section-link" type="button" data-section-target="s3-title">Profiles</button><button class="portfolio-section-link" type="button" data-section-target="s4-title">Journeys</button><button class="portfolio-section-link" type="button" data-section-target="s6-title">Workflows</button><button class="portfolio-section-link" type="button" data-section-target="s7-title">Build</button></nav><ul class="case-footer-contact" role="list"><li><a href="https://www.linkedin.com/in/atayts" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a href="mailto:sandy@tayts.com" aria-label="Email sandy@tayts.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a></li><li><a href="tel:+14153173404" aria-label="Call 415-317-3404"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></li></ul></footer>
-<script src="../rancourt.js?v=20261205-fit" defer></script>
+<script src="../rancourt.js?v=20261205-dev" defer></script>
 <script src="../portfolio-overviews.js?v=20261123-view" defer></script>
 <script src="../brand-flask.js?v=20261118-b1" defer></script>
 <!-- Elfsight AI Chatbot | Portfolio chat -->

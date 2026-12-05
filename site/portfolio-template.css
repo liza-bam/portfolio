@@ -740,6 +740,23 @@ body.portfolio-template.case-study.tint-intuit .ies-dialog{width:min(1200px,calc
 /* Intuit: the wireframes embed is scaled to its frame by rancourt.js, never scrolled */
 body.portfolio-template.case-study.tint-intuit .case-embed.ies-fit{position:relative;overflow:hidden;background:#d9dcdf}
 body.portfolio-template.case-study.tint-intuit .case-embed.ies-fit iframe{position:absolute;left:0;top:0;width:1248px;height:900px;transform-origin:0 0;border:0}
+/* Intuit Development: the fork between two ways forward, and the two models side by side */
+body.portfolio-template.case-study.tint-intuit .original-study .ies-fork{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:0 var(--space-8);padding:var(--space-6);background:var(--surface,#fff);border:1px solid var(--border-subtle)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-fork-me{width:132px;height:132px;object-fit:cover}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-fork-paths{position:relative;display:grid;gap:var(--space-4);padding-left:var(--space-6);border-left:2px solid var(--rule)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path{position:relative;display:grid;gap:var(--space-1);padding:var(--space-4) var(--space-5);border:1px dashed var(--rule);background:var(--sheet)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path::before{content:"";position:absolute;left:calc(var(--space-6) * -1 - 2px);top:50%;width:var(--space-6);border-top:2px solid var(--rule)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path b{font:600 var(--type-h5)/1.35 var(--font-heading);color:var(--text-secondary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path span{font:var(--body-weight,400) var(--type-small)/1.5 var(--font-body);color:var(--text-secondary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path.is-chosen{border:2px solid var(--accent);background:var(--accent-tint)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path.is-chosen::before{border-top-color:var(--accent)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path.is-chosen b{color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-path .ies-pill{position:absolute;top:var(--space-3);right:var(--space-3);margin:0;font-style:normal}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5);margin-top:var(--space-6)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-models .portfolio-evidence{margin:0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-models + details.figure-more{margin-top:var(--space-3)}
+body.portfolio-template.case-study.tint-intuit .original-study details.figure-more + .portfolio-evidence{margin-top:var(--space-10)}
+@media(max-width:600px){body.portfolio-template.case-study.tint-intuit .original-study .ies-fork{grid-template-columns:minmax(0,1fr);gap:var(--space-5)}body.portfolio-template.case-study.tint-intuit .original-study .ies-models{grid-template-columns:minmax(0,1fr)}}
 /* Intuit Develop: three answer cards stacked, a pill for later scope */
 body.portfolio-template.case-study.tint-intuit .original-study .ies-dev{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-4);margin:0}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-dev > .rc7-card{grid-column:auto;display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch;padding:0;gap:0}
