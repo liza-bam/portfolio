@@ -57,7 +57,7 @@ function filterBar({ segs = "", squares = [], on = null, act, chip = "", cos = [
     `<button type="button" class="in-popover-item" role="menuitemradio" aria-checked="${sortOn === k}" data-act="sortby" data-id="${k || ""}">${k ? SORTS[k].item : "Default order"}</button>`).join("")}</div>` : "";
   return `<div class="in-filterbar"><div class="in-filterbar-row in-edges">${edge(-1, "the filters")}${segs}${sq}${co}${type}${chip}${sort}${clear}${edge(1, "the filters")}</div>${typeMenu}${menu}</div>`;
 }
-const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
+const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? " tint" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
 // Open: the whole card or line opens; its title is the button that does it (keyboard), stretched over the card
 const open = (id, text) => `<button type="button" class="in-open" data-act="open" data-id="${esc(id)}">${esc(text)}</button>`;
 const M = window.MARKS;
@@ -144,7 +144,7 @@ function agent() {
     <div class="in-side-body in-scroll">
       <div class="in-msgs" style="display:flex;flex-direction:column;gap:var(--space-4)">${msgs.map(m => m.from === "you"
         ? `<div class="in-msg user"><div class="in-bubble">${esc(m.text)}</div></div>`
-        : `<div class="in-msg"><span class="in-avatar ai" aria-hidden="true">AI</span><div class="in-bubble">${esc(m.text)}</div></div>`).join("")}</div>
+        : `<div class="in-msg"><div class="in-bubble">${esc(m.text)}</div></div>`).join("")}</div>
     </div>
     <div class="in-side-foot"><div class="in-filters">${t.agent.chips.map((c, i) => `<button type="button" class="in-prompt" data-act="chip" data-id="${i}">${esc(c.text)}</button>`).join("")}</div>
       <form class="in-composer" data-act="ask"><input name="q" placeholder="Ask the agent" aria-label="Ask the agent" autocomplete="off"><button class="in-send" type="submit" aria-label="Send" disabled>${ICON.send}</button></form></div>`;
@@ -383,7 +383,7 @@ function results(raw) {
   const group = (title, list, fn, cls = "") => list.length ? `<div class="in-search-group${cls}"><h3>${title}</h3>${cls ? `<div class="in-search-pills">${list.map(fn).join("")}</div>` : list.map(fn).join("")}</div>` : "";
   $("#search-results").innerHTML = (q ? group("Go to", pills, pill, " pills") : group("Go to", pills, pill, " pills"))
     + group(q ? "Lines" : "Need you", lines, line) + group("Actions", acts, line)
-    + (q ? `<div class="in-search-group">${item({ kind: "ask" })}<span class="in-avatar ai" aria-hidden="true">AI</span><span class="in-search-text"><b>Ask Agent</b><small>${esc(raw.trim())}</small></span></div></div>` : "")
+    + (q ? `<div class="in-search-group">${item({ kind: "ask" })}<span class="in-search-text"><b>Ask Agent</b><small>${esc(raw.trim())}</small></span></div></div>` : "")
     + (q && hits.length === 1 ? `<p class="in-search-none">No matches. The agent can still look.</p>` : "");
   mark_hit();
 }

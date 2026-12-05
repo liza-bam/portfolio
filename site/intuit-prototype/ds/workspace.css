@@ -507,3 +507,16 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-side.actions .in-side-body { gap: var(--space-2); }
 .in button.in-btn.small { height: var(--control-compact); padding: 0 var(--space-3); font-size: 13px; }
 .in-move.action button.in-btn.secondary { background: var(--surface); }
+
+/* Content first: card titles larger and a little heavier */
+.in-row-title { font-size: 18px; line-height: 26px; }
+.in-row-title .in-open, .in-td.main b, .in-td.main b .in-open { font-weight: 400; }
+.in-td.main b { font-size: 18px; line-height: 26px; }
+/* Tint: the main action on a line is a quiet light blue, not solid bright blue */
+button.in-btn.tint { background: var(--primary-tint) !important; color: var(--primary-ink) !important; border-color: var(--primary-tint) !important; }
+button.in-btn.tint:hover { background: var(--primary-tint) !important; border-color: var(--move-hover-border) !important; color: var(--primary-ink) !important; }
+button.in-btn.tint:active { background: var(--primary-tint-subtle) !important; }
+/* The Agent has no icon: its messages are plain bubbles */
+.in-side.agent .in-msg:not(.user) { padding-right: 44px; }
+.in-side.agent .in-msg.user { padding-left: 44px; }
+.in-side.agent .in-msg.user .in-bubble { background: var(--surface); box-shadow: inset 0 0 0 1px var(--primary); }
