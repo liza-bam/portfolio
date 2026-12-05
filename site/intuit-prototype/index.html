@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Intuit Enterprise Suite · Accounting staff prototype</title>
-<link rel="stylesheet" href="ds/tokens.css?v=1796510000">
-<link rel="stylesheet" href="ds/bundle.css?v=1796510000">
-<link rel="stylesheet" href="ds/workspace.css?v=1796510000">
-<link rel="stylesheet" href="page.css?v=1796510000">
+<link rel="stylesheet" href="ds/tokens.css?v=1796513000">
+<link rel="stylesheet" href="ds/bundle.css?v=1796513000">
+<link rel="stylesheet" href="ds/workspace.css?v=1796513000">
+<link rel="stylesheet" href="page.css?v=1796513000">
 </head>
 <body>
 <div class="preview" id="preview"></div>
@@ -23,6 +23,9 @@
           <button type="button" class="in-btn quiet in-search-cancel" data-act="search-cancel">Cancel</button>
           <div class="in-popover in-search-panel" id="search-results" role="listbox" aria-label="Search results"></div>
         </div>
+        <span class="in-pop-anchor"><button type="button" class="in-btn secondary in-appbar-icon" id="show-marks" data-act="marks" aria-label="Bookmarks" title="Bookmarks" aria-haspopup="true" aria-expanded="false" aria-controls="marks" aria-pressed="false"><svg width="18" height="18" viewBox="0 -960 960 960" aria-hidden="true"><path fill="currentColor" d="m323-245 157-94 157 95-42-178 138-120-182-16-71-168-71 167-182 16 138 120-42 178ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-355Z"/></svg></button>
+          <div class="in-popover in-marks-panel" id="marks" role="dialog" aria-label="Bookmarks"></div></span>
+        <button type="button" class="in-btn secondary in-appbar-icon" data-act="pop" data-id="reports" aria-label="Reports" title="Reports"><svg width="18" height="18" viewBox="0 -960 960 960" aria-hidden="true"><path fill="currentColor" d="M660-160v-280h140v280H660Zm-250 0v-640h140v640H410Zm-250 0v-440h140v440H160Z"/></svg></button>
         <button type="button" class="in-btn secondary show-actions" id="show-actions" data-act="show-actions" aria-controls="actions" aria-expanded="false">Actions</button>
         <button type="button" class="in-btn secondary show-agent" id="show-agent" data-act="show-agent" aria-controls="agent" aria-expanded="false">Agent</button>
       </span>
@@ -41,8 +44,8 @@
     </div>
   </div>
 </div>
-<script src="data.js?v=1796510000"></script>
-<script src="marks.js?v=1796510000"></script>
-<script src="app.js?v=1796510000"></script>
+<script src="data.js?v=1796513000"></script>
+<script src="marks.js?v=1796513000"></script>
+<script src="app.js?v=1796513000"></script>
 </body>
 </html>

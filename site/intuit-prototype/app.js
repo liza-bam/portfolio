@@ -6,7 +6,7 @@ const FLAG = { "AI · check": "check", "AI · ready": "ready", "AI": "ai", "Scri
 const LEVEL = { Urgent: "high", Soon: "medium", Later: "" };
 const q = new URLSearchParams(location.search);
 const fit = DEVS.filter(d => d[2] <= innerWidth - 32).pop() || DEVS[0];
-const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", co: q.get("co") || "all", seg: {}, level: {}, status: {}, sort: {}, type: {}, acct: {}, source: {}, minActions: null, noAgent: false, chat: {}, cleared: false };
+const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", co: q.get("co") || "all", seg: q.get("seg") ? { [q.get("tab") || "feed"]: +q.get("seg") } : {}, level: {}, status: {}, sort: {}, type: {}, acct: {}, source: {}, gone: new Set(), marks: ["reconcile", "bills"], minActions: null, noAgent: false, chat: {}, cleared: false };
 if (!DEVS.some(d => d[0] === S.dev)) S.dev = fit[0];
 
 const $ = s => document.querySelector(s);
@@ -78,11 +78,15 @@ const ICON = {
 
 // ---------- main column ----------
 function row(r) {
-  const split = r.split ? `<table class="in-split"><tr>${r.split.cols.map((c, i) => `<th class="${i ? "num" : ""}">${c}</th>`).join("")}</tr>${r.split.rows.map(x => `<tr>${x.map((c, i) => `<td class="${i ? "num" : ""}">${c}</td>`).join("")}</tr>`).join("")}</table>` : "";
+  const split = r.split ? `<table class="in-split"><tr>${r.split.cols.map((c, i) => `<th class="${i && i < 3 ? "num" : ""}">${c}</th>`).join("")}</tr>${r.split.rows.map(x => `<tr>${x.map((c, i) => `<td class="${i && i < 3 ? "num" : ""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</table>` : "";
   return `<div class="in-row has-mark${state(r)}" data-line="${r.id}">${marks(r)}<div class="in-row-top"><div class="in-row-title">${open("row:" + r.id, r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
-    <div class="in-row-actions">${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>
+    <div class="in-row-actions">${r.buttons.map(b => btn(b, r.id)).join("")}${S.tab === "feed" && r.tag && r.buttons.length ? more(r) : ""}</div></div>
     ${split}${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`;
 }
+// More: a feed item can wait or go; its menu holds Snooze and Dismiss
+const DOTS = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>';
+const more = r => `<span class="in-pop-anchor in-row-more"><button type="button" class="in-icon-btn" aria-label="More for ${esc(r.title)}" aria-haspopup="true" aria-expanded="false" aria-controls="more-${r.id}" data-act="rowmenu" data-id="more-${r.id}">${DOTS}</button>
+  <div class="in-popover" id="more-${r.id}" role="menu" aria-label="More"><button type="button" class="in-popover-item" role="menuitem" data-act="gone" data-id="${r.id}">Snooze until tomorrow</button><button type="button" class="in-popover-item" role="menuitem" data-act="gone" data-id="${r.id}">Dismiss</button></div></span>`;
 function table(cols, rows) {
   const tracks = cols.map(c => c.w).join(" ") + " 76px";
   return `<div class="in-list in-table" style="--cols: ${tracks}"><div class="in-th">${cols.map(c => `<span class="${c.num ? "num" : ""}">${c.label}</span>`).join("")}<span></span></div>
@@ -94,7 +98,7 @@ function table(cols, rows) {
 function main(keep) {
   const t = tab(), st = S.status[t.id], so = S.sort[t.id];
   const ty = S.type[t.id], ac = S.acct[t.id], src = S.source[t.id];
-  const pass = r => shown(r.co) && (!st || FLAG[r.tag] === st) && (!ty || typeOf(r, t) === ty) && (!ac || r.account === ac) && (!src || r.source === src);
+  const pass = r => !S.gone.has(r.id) && shown(r.co) && (!st || FLAG[r.tag] === st) && (!ty || typeOf(r, t) === ty) && (!ac || r.account === ac) && (!src || r.source === src);
   const sub = t.fixedSub || [S.co === "all" ? "all companies" : coName(S.co), S.co === "all" ? t.sub : ""].filter(Boolean).join(" · ");
   const tools = (t.headNote ? `<span class="in-note">${esc(t.headNote)}</span>` : "") +
     (t.headButtons || []).map(b => `<button type="button" class="in-btn${b.primary ? "" : " secondary"}" data-act="${b.pop ? "pop" : "do"}" data-id="${b.pop || ""}">${esc(b.text)}</button>`).join("");
@@ -111,7 +115,7 @@ function main(keep) {
   const cards = accts.length ? `<div class="in-accounts" role="group" aria-label="Accounts">${accts.map(a => `<button type="button" class="in-acct" aria-pressed="${ac === a.id}" data-act="acct" data-id="${esc(a.id)}">
     <span class="in-acct-name">${mark(a.mark)}<b>${esc(a.id)}</b>${mark(coMark(a.co).mark, true)}</span><span class="in-acct-balance">${esc(a.balance)}</span><small>${(n => n ? n + " to review" : "Nothing to review")(t.table.rows.filter(r => r.account === a.id).length)}</small></button>`).join("")}</div>` : "";
   let body = "";
-  if (view) body = `<div class="in-view-head"><span class="in-note">${esc(view.note)}</span><button type="button" class="in-btn secondary" data-act="do">${esc(view.button)}</button></div>` + view.groups.map(g => {
+  if (view) body = `<div class="in-view-head"><span class="in-note">${esc(view.note)}</span>${view.button ? `<button type="button" class="in-btn secondary" data-act="do">${esc(view.button)}</button>` : ""}</div>` + view.groups.map(g => {
     const rows = ordered(g.rows.filter(pass), so);
     return rows.length ? (g.label ? `<h2 class="in-group-title">${esc(g.label)}</h2>` : "") + `<div class="in-list">${rows.map(row).join("")}</div>` : "";
   }).join("");
@@ -255,18 +259,60 @@ function linePop(id) {
     { label: "Receipt", text: r.receipt || "None yet" }, { label: "Past lines like this", text: r.past, tag: "AI" }],
     buttons: ["Exclude", "Split", "Match", "Attach file", "*Post"] };
 }
+const rowIn = (tabId, id) => { const t = D.tabs.find(x => x.id === tabId); return [...allRows(t), ...Object.values(t.views || {}).flatMap(v => v.groups.flatMap(g => g.rows))].find(r => r.id === id); };
+const POPS = {
+  // An account to reconcile: its balances, the statement, the lines to mark cleared, past months
+  recon: id => { const r = rowIn("reconcile", id);
+    return { title: `${r.title} · ${coName(r.co)} · December`, fields: [
+      { label: "Beginning balance", text: r.begin }, { label: "Ending balance", text: r.statement === "waiting" ? "From the statement, not here yet" : r.statement },
+      r.file ? { label: "Statement", text: r.file, tag: "AI", after: "read it" } : { label: "Statement", upload: "Upload statement", tag: "AI", after: "reads it when it comes" },
+      { label: "Lines", grid: { cols: ["Date", "Description", "Amount", "Cleared"], rows: r.lines }, after: r.more },
+      { label: "Past months", lines: r.past }],
+      buttons: ["Close", r.buttons[0] ? r.buttons[0] : "*Done"] }; },
+  // A bill: who sent it, its number, how it is split, whether it repeats
+  bill: id => { const r = rowIn("bills", id), [vendor, amount] = r.title.split(" · ");
+    return { title: r.title, fields: [
+      { label: "Vendor", text: vendor }, { label: "Company", text: coName(r.co) }, { label: "Bill number", input: r.number }, { label: "Amount", text: amount },
+      { label: "Due and waiting on", text: r.meta.split(" · ").slice(1).join(" · ") }, { label: "Came in", text: r.came },
+      { label: "Allocation across companies", input: r.alloc }, { label: "Repeats every month", toggle: !!r.repeats }],
+      buttons: r.buttons.length ? ["Close", ...r.buttons] : ["Close", "*Remind"] }; },
+  // Paying an approved bill: from which account, how, when, how fast
+  pay: id => { const r = rowIn("bills", id), acct = D.tabs.find(t => t.id === "bank").accounts.find(a => a.co === r.co);
+    return { title: `Pay ${r.title}`, fields: [
+      { label: "Pay from", input: `${acct.id} · ${acct.balance}` }, { label: "Method", input: "ACH" }, { label: "Date", input: r.meta.match(/due (\w+ \d+)/)[1] },
+      { label: "Speed", input: "Standard, 2 to 3 business days" }, { label: "Then", text: "The finance lead releases it; you can cancel it until then." }],
+      buttons: ["Cancel", "*Schedule payment"] }; },
+  // A payment received against an invoice, matched to its bank line
+  payment: id => { const r = rowIn("invoices", id), amount = r.title.split(" · ").pop();
+    return { title: `Record a payment · ${r.title}`, fields: [
+      { label: "Date", input: "Dec 12" }, { label: "Amount", input: amount }, { label: "Method", input: "ACH" },
+      { label: "Bank line", text: `Deposit · Dec 12 · ${amount}`, tag: "AI · check", after: "could match" }],
+      buttons: ["Cancel", "*Record payment"] }; },
+  // An intercompany entry: reference, status, its journal lines; a failed one says why
+  entry: id => { const r = rowIn("intercompany", id), [ref, kind, status] = r.meta.split(" · ");
+    return { title: `${ref} · ${r.title}`, fields: [
+      { label: "Type and date", text: kind }, { label: "Status", text: status, tag: r.tag },
+      ...(r.missing ? [{ label: "Account mapping", text: `${r.missing}: not set. The lead accountant sets it.`, tag: "AI · check" }] : []),
+      { label: "Journal lines", grid: { cols: ["Company", "Account", "Debit", "Credit", "Description", "Dimension"], rows: r.journal, edit: true, widths: ["13%", "20%", "14%", "14%", "24%", "15%"] } }],
+      buttons: r.missing ? ["Close", "Ask the lead accountant", "*Post again"] : ["Close", "Save draft", "*Post"] }; }
+};
 function openDialog(key, from) {
-  const p = key.startsWith("line:") ? linePop(key.slice(5)) : D.pops[key];
+  const [kind, id] = key.split(":");
+  const p = kind === "line" ? linePop(id) : POPS[kind] ? POPS[kind](id) : D.pops[key];
   const sw = (on, label) => `<button type="button" class="in-switch" role="switch" aria-checked="${on}" aria-label="${esc(label)}" data-act="switch"></button>`;
   const ARROW = k => mark(k);
   const rules = f => `<ol class="in-rules">${f.rules.map((r, i) => `<li><span class="in-rule-n">${i + 1}</span><span><b>${esc(r.text)}</b><small>${esc(r.sub)}</small></span>
     <span class="in-rule-move"><button type="button" class="in-icon-btn" aria-label="Move up" data-act="ruleup">${ARROW("arrow_upward")}</button><button type="button" class="in-icon-btn" aria-label="Move down" data-act="ruledown">${ARROW("arrow_downward")}</button></span>
     <label class="in-rule-auto">${sw(r.on, "Posts on its own: " + r.text)}<span>Posts on its own</span></label></li>`).join("")}</ol>`;
-  const field = f => f.rules ? rules(f) : f.toggle != null ? sw(f.toggle, f.label) : f.input != null ? `<input class="in-field" value="${esc(f.input)}" aria-label="${esc(f.label)}">`
+  const grid = f => `<div class="in-grid-wrap"><table class="in-grid${f.grid.edit ? " edit" : ""}">${f.grid.widths ? `<colgroup>${f.grid.widths.map(w => `<col style="width:${w}">`).join("")}</colgroup>` : ""}<tr>${f.grid.cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr>${f.grid.rows.map(row => `<tr>${row.map((c, i) => (cell => cell.replace("<td", `<td data-label="${esc(f.grid.cols[i])}"`))(
+    typeof c === "boolean" ? `<td class="chk"><input type="checkbox" class="in-check"${c ? " checked" : ""} aria-label="Cleared: ${esc(row[1])}"></td>`
+    : f.grid.edit && i ? `<td><input class="in-field small${/^\$/.test(c) ? " num" : ""}" value="${esc(c)}" aria-label="${esc(f.grid.cols[i])}"></td>`
+    : `<td class="${/^-?\$/.test(c) ? "num" : ""}">${esc(c)}</td>`)).join("")}</tr>`).join("")}</table></div>${f.after ? `<p class="in-grid-more">${esc(f.after)}</p>` : ""}`;
+  const field = f => f.grid ? grid(f) : f.upload ? `<button type="button" class="in-btn secondary small" data-act="do">${esc(f.upload)}</button>${f.tag ? " " + flag(f.tag) : ""}${f.after ? " " + esc(f.after) : ""}` : f.rules ? rules(f) : f.toggle != null ? sw(f.toggle, f.label) : f.input != null ? `<input class="in-field" value="${esc(f.input)}" aria-label="${esc(f.label)}">`
     : f.area ? `<textarea class="in-field" aria-label="${esc(f.label)}">${esc(f.area)}</textarea>`
     : f.lines ? f.lines.map(esc).join("<br>")
     : `${f.strong ? esc(f.strong) + " " : ""}${esc(f.text || "")}${f.tag ? " " + flag(f.tag) : ""}${f.after ? " " + esc(f.after) : ""}`;
-  $("#dialog").innerHTML = `<h2 id="dialog-title">${esc(p.title)}</h2><dl class="in-fields">${p.fields.map(f => f.rules ? `<dd class="wide">${field(f)}</dd>` : `<dt>${esc(f.label)}</dt><dd>${field(f)}</dd>`).join("")}</dl>
+  $("#dialog").innerHTML = `<h2 id="dialog-title">${esc(p.title)}</h2><dl class="in-fields">${p.fields.map(f => f.rules ? `<dd class="wide">${field(f)}</dd>` : f.grid ? `<dt class="wide">${esc(f.label)}</dt><dd class="wide">${field(f)}</dd>` : `<dt>${esc(f.label)}</dt><dd>${field(f)}</dd>`).join("")}</dl>
     <div class="in-dialog-foot">${p.buttons.map(b => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="dlg" data-id="${esc(b.replace(/^\*/, ""))}">${esc(b.replace(/^\*/, ""))}</button>`).join("")}</div>`;
   lastFocus = from || document.activeElement;
   show($("#dialog"));
@@ -282,6 +328,21 @@ function togglePings(force) {
   b.setAttribute("aria-expanded", on);
 }
 
+function closeRowMenus() { document.querySelectorAll(".in-row-more .in-popover.shown").forEach(p => { hide(p, true); $(`[aria-controls='${p.id}']`)?.setAttribute("aria-expanded", "false"); }); }
+// Bookmarks: the star in the app bar keeps pages to come back to, in an order you set
+function marksPanel(keep) {
+  const has = S.marks.includes(S.tab), name = id => D.tabs.find(t => t.id === id).label;
+  $("#marks").innerHTML = `<div class="in-popover-head"><b>Bookmarks</b></div>
+    ${S.marks.map((id, i) => `<div class="in-mark-row"><button type="button" class="in-popover-item" data-act="mark-go" data-id="${id}">${esc(name(id))}</button>
+      <button type="button" class="in-icon-btn" aria-label="Move ${esc(name(id))} up" data-act="mark-up" data-id="${id}"${i ? "" : " disabled"}>${mark("arrow_upward")}</button><button type="button" class="in-icon-btn" aria-label="Move ${esc(name(id))} down" data-act="mark-down" data-id="${id}"${i < S.marks.length - 1 ? "" : " disabled"}>${mark("arrow_downward")}</button></div>`).join("") || `<p class="in-popover-empty">No bookmarks yet.</p>`}
+    <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="mark-this">${has ? "Remove " : "Bookmark "}${esc(name(S.tab))}</button></div>`;
+  $("#show-marks").setAttribute("aria-pressed", has);
+}
+function toggleMarks(force) {
+  const pop = $("#marks"), on = force ?? !pop.classList.contains("shown");
+  if (on) { marksPanel(); show(pop); } else if (pop.classList.contains("shown")) hide(pop);
+  $("#show-marks").setAttribute("aria-expanded", on);
+}
 function closeMenus() { document.querySelectorAll(".in-filterbar .in-popover.shown").forEach(p => { hide(p, true); $(`[aria-controls='${p.id}']`)?.setAttribute("aria-expanded", "false"); }); }
 function toggleMenu(id) {
   const pop = $("#" + id), b = $(`[aria-controls='${id}']`);
@@ -299,6 +360,12 @@ function popFor(el) {
   const title = card ? card.querySelector("h3").textContent : line ? (line.querySelector(".in-open")?.textContent || "") : "";
   if (line && title.startsWith("Fuel card") && label === "Open") return "dup";
   if (line && S.tab === "bank" && label === "Open" && line.dataset.line.startsWith("b")) return "line:" + line.dataset.line;
+  const lid = line?.dataset.line;
+  if (line && S.tab === "reconcile" && label === "Open") return "recon:" + lid;
+  if (line && S.tab === "bills" && /^l\d$/.test(lid) && label === "Open") return "bill:" + lid;
+  if (line && S.tab === "bills" && label === "Pay") return "pay:" + lid;
+  if (line && S.tab === "invoices" && label === "Record payment") return "payment:" + lid;
+  if (line && S.tab === "intercompany" && /^c[2-4]$/.test(lid) && (label === "Open" || label === "Fix")) return "entry:" + lid;
   if (card && title === "Make a rule for Shell") return "rule";
   if (card && title === "Ask the bank for the statement") return "bankmsg";
   if (line && title.startsWith("Progress bill") && (label === "Open" || label === "Edit")) return "newinv";
@@ -307,12 +374,14 @@ function popFor(el) {
 }
 
 // ---------- events ----------
-function render() { shell(); main(); actions(); agent(); signals(); preview(); requestAnimationFrame(() => { moveLine(); moveThumb(); fadeTabs(); }); }
+function render() { shell(); main(); actions(); agent(); signals(); preview(); marksPanel(); requestAnimationFrame(() => { moveLine(); moveThumb(); fadeTabs(); }); }
 document.addEventListener("click", e => {
   const dev = e.target.closest("[data-dev]");
   if (dev) { S.dev = dev.dataset.dev; size(); return render(); }
   if (!e.target.closest("#pings, [data-act='pings']")) togglePings(false);
   if (!e.target.closest(".in-filterbar .in-popover, [data-act='menu']")) closeMenus();
+  if (!e.target.closest(".in-row-more")) closeRowMenus();
+  if (!e.target.closest("#marks, [data-act='marks']")) toggleMarks(false);
   const el = e.target.closest("[data-act]");
   if (!el || !el.closest("#app")) return;
   const { act, id } = el.dataset, t = tab();
@@ -324,6 +393,12 @@ document.addEventListener("click", e => {
   if (act === "clear") { if (id === "level") { S.level[t.id] = null; return actions(); } S.status[t.id] = null; S.type[t.id] = null; S.source[t.id] = null; S.acct[t.id] = null; S.co = "all"; return render(); }
   if (act === "cofilter") { S.co = S.co === id ? "all" : id; return render(); }
   if (act === "menu") return toggleMenu(id);
+  if (act === "rowmenu") { const pop = $("#" + id), on = !pop.classList.contains("shown"); closeRowMenus(); if (on) { show(pop); el.setAttribute("aria-expanded", "true"); } return; }
+  if (act === "gone") { S.gone.add(id); closeRowMenus(); return main(true), moveThumb(), fadeTabs(); }
+  if (act === "marks") return toggleMarks();
+  if (act === "mark-this") { const i = S.marks.indexOf(S.tab); i < 0 ? S.marks.push(S.tab) : S.marks.splice(i, 1); return marksPanel(true); }
+  if (act === "mark-go") { toggleMarks(false); S.tab = id; closeDrawers(); return render(); }
+  if (act === "mark-up" || act === "mark-down") { const i = S.marks.indexOf(id), j = i + (act === "mark-up" ? -1 : 1); if (j >= 0 && j < S.marks.length) [S.marks[i], S.marks[j]] = [S.marks[j], S.marks[i]]; marksPanel(true); return $(`#marks [data-act="${act}"][data-id="${id}"]`)?.focus(); }
   if (act === "acct") { S.acct[t.id] = S.acct[t.id] === id ? null : id; return main(true), moveThumb(), fadeTabs(); }
   if (act === "sourceby") { S.source[t.id] = id || null; return main(true), moveThumb(), fadeTabs(); }
   if (act === "ruleup" || act === "ruledown") { const li = el.closest("li"), to = act === "ruleup" ? li.previousElementSibling : li.nextElementSibling;
@@ -366,7 +441,7 @@ document.addEventListener("submit", e => {
 document.addEventListener("keydown", e => {
   if (e.key !== "Escape") return;
   if ($("#dialog").classList.contains("open")) return closeDialog();
-  togglePings(false); closeMenus(); closeDrawers();
+  togglePings(false); closeMenus(); closeRowMenus(); toggleMarks(false); closeDrawers();
 });
 
 
@@ -374,6 +449,7 @@ document.addEventListener("keydown", e => {
 const INDEX = [];
 function buildIndex() {
   D.tabs.forEach(t => INDEX.push({ kind: "screen", label: t.label, text: `${t.label} ${t.title}`, go: { tab: t.id } }));
+  INDEX.push({ kind: "screen", label: "Reports", text: "Reports business overview profit and loss balance sheet who owes you what you owe aging", go: { pop: "reports" } });
   D.companies.filter(c => c.id !== "all").forEach(c => INDEX.push({ kind: "company", label: c.name, mark: c.mark, text: c.name, go: { co: c.id } }));
   D.tabs.forEach(t => {
     const lines = t.groups ? t.groups.flatMap(g => g.rows) : t.table ? t.table.rows : t.tables ? t.tables.flatMap(x => x.rows.map(r => ({ ...r, co: x.co }))) : [];
@@ -438,6 +514,7 @@ function go(i) {
     return;
   }
   const g = i.go;
+  if (g.pop) return openDialog(g.pop);
   if (g.co) S.co = g.co;
   if (g.tab) { if (g.tab !== S.tab) closeDrawers(); S.tab = g.tab; }
   if (g.line || g.card) { S.co = "all"; S.status[S.tab] = null; S.seg[S.tab] = 0; S.level[S.tab] = null; }
@@ -467,14 +544,14 @@ function preview() {
   const i = D.screens.findIndex(s => s.tab === S.tab && !s.pop && !s.pings && (s.co || "all") === S.co && (s.seg || 0) === (S.seg[S.tab] || 0));
   $("#preview").innerHTML = `<b class="screen-name">${D.role}</b><label for="screen">Screen</label><select id="screen">${i < 0 ? "<option selected>Your clicks</option>" : ""}${D.screens.map((s, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(s.label)}</option>`).join("")}</select>
     <div class="devs">${DEVS.map(d => `<button type="button" data-dev="${d[0]}" aria-pressed="${d[0] === S.dev}">${d[1]} ${d[2]}</button>`).join("")}</div>`;
-  const u = new URLSearchParams({ tab: S.tab, dev: S.dev }); if (S.co !== "all") u.set("co", S.co);
+  const u = new URLSearchParams({ tab: S.tab, dev: S.dev }); if (S.co !== "all") u.set("co", S.co); if (S.seg[S.tab]) u.set("seg", S.seg[S.tab]);
   history.replaceState(null, "", "?" + u);
 }
 document.addEventListener("change", e => {
   if (e.target.id !== "screen") return;
   const s = D.screens[+e.target.value];
   S.tab = s.tab; S.co = s.co || "all"; S.seg[s.tab] = s.seg || 0; render();
-  if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
+  if (s.pop) openDialog(s.pop, $("#screen")); if (s.pings) setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
 });
 function size() { $("#site").style.width = DEVS.find(d => d[0] === S.dev)[2] + "px"; }
 
@@ -484,7 +561,7 @@ function build() {
   $(".in-tabs").insertAdjacentHTML("afterbegin", D.tabs.map(t => `<button type="button" class="in-tab" role="tab" data-act="tab" data-id="${t.id}">${t.label}<span class="in-count">${t.count}</span></button>`).join(""));
   buildIndex(); edges($(".in-tabs"), "the menu"); edges($("#rail"), "the companies");
   size(); render();
-  const qp = q.get("pop"); if (qp && (D.pops[qp] || qp.startsWith("line:"))) openDialog(qp);
+  const qp = q.get("pop"); if (qp && (D.pops[qp] || POPS[qp.split(":")[0]] || qp.startsWith("line:"))) openDialog(qp);
   if (q.get("pings") === "1") setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
   new ResizeObserver(() => layout()).observe($("#app"));
 }

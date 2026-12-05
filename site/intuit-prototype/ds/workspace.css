@@ -562,3 +562,50 @@ button.in-btn.tint:active { background: var(--primary-tint-subtle) !important; }
 .in-rule-move { display: flex; gap: var(--space-1); }
 .in-rule-move .in-mark { width: 24px; height: 24px; background: none; }
 .in-rule-auto { grid-column: 2 / -1; display: flex; align-items: center; gap: var(--space-2); font-size: 14px; color: var(--muted-foreground); cursor: pointer; }
+
+/* Grid inside a dialog: lines to mark cleared, journal lines; numbers right-aligned; scrolls sideways inside itself on a phone */
+.in-fields dt.wide { grid-column: 1 / -1; margin-top: var(--space-2); }
+.in-grid-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.in-grid { width: 100%; border-collapse: collapse; font-size: 14px; }
+.in-grid th { text-align: left; font-size: 12px; line-height: 16px; font-weight: 400; color: var(--muted-foreground); padding: var(--space-2) var(--space-3); background: var(--muted-subtle); border-bottom: 1px solid var(--border); white-space: nowrap; }
+.in-grid td { padding: var(--space-2) var(--space-3); border-top: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+.in-grid tr:nth-child(2) td { border-top: 0; }
+.in-grid td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.in-grid td.chk { text-align: center; width: 64px; }
+.in-grid .in-field.small { width: 100%; min-width: 0; height: var(--control-compact); padding: 0 var(--space-2); }
+.in-grid.edit { table-layout: fixed; }
+.in-grid.edit td { white-space: normal; }
+.in-grid .in-field.num { text-align: right; font-variant-numeric: tabular-nums; }
+.in-grid-more { margin: var(--space-2) 0 0; font-size: 12px; color: var(--muted-foreground); }
+.in-dialog:has(.in-grid) { width: min(1040px, calc(100% - 32px)); }
+.in-check { width: 18px; height: 18px; margin: 0; accent-color: var(--primary); cursor: pointer; }
+
+/* More on a feed item: Snooze and Dismiss in a short menu */
+.in-row-more { position: relative; display: inline-flex; }
+.in-row-more > .in-icon-btn { width: var(--control-height); height: var(--control-height); }
+.in-row-more .in-popover { top: calc(100% + var(--space-1)); left: auto; right: 0; width: 200px; }
+
+/* App bar: Bookmarks and Reports as icon buttons beside search */
+.in button.in-appbar-icon { width: var(--control-height); padding: 0; display: inline-grid; place-items: center; }
+.in-appbar-icon[aria-pressed="true"] svg { color: var(--primary); }
+.in-appbar .in-pop-anchor { position: relative; }
+.in-appbar .in-marks-panel { top: calc(100% + var(--space-2)); right: 0; left: auto; width: 280px; }
+.in-mark-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: var(--space-1); }
+.in-mark-row .in-mark { width: 24px; height: 24px; background: none; }
+.in-mark-row .in-icon-btn:disabled { opacity: .35; pointer-events: none; }
+.in-popover-empty { margin: 0; padding: var(--space-2); font-size: 14px; color: var(--muted-foreground); }
+
+@container app (max-width: 767px) {
+  /* Phone: a grid in a dialog becomes one card per line, each value under its label; nothing scrolls sideways */
+  .in-grid-wrap { overflow: visible; border: 0; }
+  .in-grid, .in-grid tbody, .in-grid tr, .in-grid td { display: block; width: 100%; }
+  .in-grid tr:first-child { display: none; }
+  .in-grid tr { border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--space-2) var(--space-3); margin-bottom: var(--space-2); }
+  .in-grid td, .in-grid tr:nth-child(2) td { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); border: 0; padding: var(--space-1) 0; white-space: normal; text-align: right; }
+  .in-grid td::before { content: attr(data-label); font-size: 12px; color: var(--muted-foreground); text-align: left; flex: none; }
+  .in-grid td.chk { width: 100%; }
+  .in-grid .in-field.small { width: 60%; }
+  .in-grid.edit { table-layout: auto; }
+  /* Bookmarks and Reports leave the app bar; Reports is in Search */
+  .in .in-appbar .in-pop-anchor:has(#show-marks), .in .in-appbar button.in-appbar-icon { display: none; }
+}
