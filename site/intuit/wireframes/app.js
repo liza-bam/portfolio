@@ -10,10 +10,12 @@ const SCREENS = [
 ];
 const q = new URLSearchParams(location.search);
 const fit = DEVS.filter(d => d[2] <= innerWidth - 32).pop() || DEVS[0];
-const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", pop: q.get("pop"), co: null, hide: {}, open: null };
+const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", pop: q.get("pop"), co: null, hide: {}, open: null, min: null };
 const width = () => DEVS.find(d => d[0] === S.dev)[2];
 // Below 1000 the agent opens over the page; below 768 so do the actions
 const drawer = col => width() < (col === "wg" ? 1000 : 768);
+// Actions minimize to a strip: on their own below 1000, and when Hide is clicked
+const wmMin = () => S.min ?? width() < 1000;
 if (!DEVS.some(d => d[0] === S.dev)) S.dev = fit[0];
 
 const tpl = id => document.getElementById(id).innerHTML;
@@ -22,9 +24,10 @@ const text = el => el.firstChild.textContent.trim();
 function render() {
   const site = document.getElementById("site");
   site.style.width = width() + "px";
-  site.innerHTML = `<div class="fr">${tpl("s-" + S.tab)}${S.pop ? tpl("p-" + S.pop) : ""}<div class="dock"><span class="b launch wm-l">Actions</span><span class="b launch wg-l">Agent</span></div></div>`;
+  site.innerHTML = `<div class="fr">${tpl("s-" + S.tab)}${S.pop ? tpl("p-" + S.pop) : ""}</div>`;
   const fr = site.firstChild;
-  fr.classList.toggle("no-wm", !!S.hide.wm);
+  fr.querySelector(".wm").insertAdjacentHTML("afterbegin", '<div class="strip">Actions</div>');
+  if (width() >= 768 && wmMin()) fr.classList.add("min-wm");
   fr.classList.toggle("no-wg", !!S.hide.wg);
   if (S.open && !drawer(S.open)) S.open = null;
   if (S.open) fr.classList.add("open-" + S.open);
@@ -91,20 +94,22 @@ const go = p => { Object.assign(S, p); render(); };
 document.addEventListener("click", e => {
   const dev = e.target.closest("[data-dev]");
   if (dev) return go({ dev: dev.dataset.dev });
-  const el = e.target.closest(".wtb span, .wr div, .pl span, .dim, .b");
+  const el = e.target.closest(".wtb span, .wr div, .pl span, .hd .sm, .dim, .b, .strip");
   if (!el || !el.closest(".fr")) return;
   if (el.matches(".wtb span")) return go({ tab: text(el).toLowerCase(), pop: null });
   if (el.matches(".wr div")) return go({ co: el.textContent });
   if (el.matches(".dim")) return go({ pop: null });
   if (el.matches(".pl span")) return el.textContent.startsWith("Pings") && go({ pop: S.pop === "pings" ? null : "pings" });
+  if (el.matches(".strip")) { S.min = false; if (width() < 1000) S.open = null; return render(); }
   if (el.matches(".launch")) {
     const col = el.classList.contains("wm-l") ? "wm" : "wg";
     if (drawer(col)) S.open = S.open === col ? null : col; else S.hide[col] = false;
+    if (S.open === "wg" && width() < 1000) S.min = true;   // one panel open at a time
     return render();
   }
   if (el.closest(".hd") && el.textContent === "Hide") {
     const col = el.closest(".wm") ? "wm" : "wg";
-    if (drawer(col)) S.open = null; else S.hide[col] = true;
+    if (drawer(col)) S.open = null; else if (col === "wm") S.min = true; else S.hide.wg = true;
     return render();
   }
   if (el.closest(".pop")) return el.textContent.trim() === "Edit" ? null : go({ pop: null });
