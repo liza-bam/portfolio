@@ -1,0 +1,32 @@
+/* The page around the board's frame, and what makes the copy work at real widths */
+body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
+.preview { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 16px; background: #fff; border-bottom: 1px solid #e6e8ea; font-size: 14px; }
+.preview label { color: #5f6468; }
+.preview select, .preview button { font: inherit; min-height: 34px; padding: 0 10px; border: 1px solid #b9bec2; border-radius: 7px; background: #fff; color: #333638; cursor: pointer; }
+.preview button[aria-pressed="true"] { border-color: #333638; background: #333638; color: #fff; }
+#site { container: site / inline-size; margin: 24px auto 64px; }
+
+.fr { position: relative; overflow: clip; }
+.wa { height: auto; min-height: 848px; }
+.ws { container: ws / inline-size; }
+.fr .b, .wtb span, .wr div, .pl span, .dim { cursor: pointer; }
+.launch { display: none; margin-left: 8px; }
+.fr.no-wm .wm, .fr.no-wg .wg { display: none; }
+.fr.no-wm .launch.wm-l, .fr.no-wg .launch.wg-l { display: inline-block; }
+
+/* A narrow main column: table rows stack, each value keeps its column name */
+@container ws (max-width: 640px) {
+  .wtb { flex-wrap: wrap; column-gap: 20px; }
+  table.wtab:has(th:nth-child(5)), table.wtab:has(th:nth-child(5)) tbody { display: block; }
+  table.wtab:has(th:nth-child(5)) tr:first-child { display: none; }
+  table.wtab:has(th:nth-child(5)) tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 12px 0; border-bottom: 1px solid #eceef0; }
+  table.wtab:has(th:nth-child(5)) td { display: block; padding: 0; border: 0; min-width: 0; text-align: left; }
+  table.wtab:has(th:nth-child(5)) td:first-child:not(.d), table.wtab:has(th:nth-child(5)) td.ds { flex: 1 1 100%; }
+  table.wtab:has(th:nth-child(5)) td.ds { order: -1; }
+  table.wtab:has(th:nth-child(5)) td[data-label]:not(.ds):not(.r):not(:first-child)::before { content: attr(data-label) " "; color: #7a7e83; }
+  table.wtab:has(th:nth-child(5)) td.r { flex: 1 1 100%; text-align: left; }
+}
+/* The board's bank table, fitted inside the main column: the two buttons may sit one above the other */
+table.wtab td.r { white-space: normal; }
+table.wtab td.r .b { margin: 2px 0; }
+table.wtab td.ds { min-width: 170px; }
