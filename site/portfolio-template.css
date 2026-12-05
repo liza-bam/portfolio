@@ -737,6 +737,9 @@ body.portfolio-template.case-study.tint-intuit .ies-pf .ies-pf-sub{margin:var(--
 body.portfolio-template.case-study.tint-intuit .original-study .ies-tests{margin:var(--space-4) 0 0}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-tests .ies-vis{height:132px}
 body.portfolio-template.case-study.tint-intuit .ies-dialog{width:min(1200px,calc(100vw - 32px))}
+/* Intuit: the wireframes embed is scaled to its frame by rancourt.js, never scrolled */
+body.portfolio-template.case-study.tint-intuit .case-embed.ies-fit{position:relative;overflow:hidden;background:#d9dcdf}
+body.portfolio-template.case-study.tint-intuit .case-embed.ies-fit iframe{position:absolute;left:0;top:0;width:1248px;height:900px;transform-origin:0 0;border:0}
 /* Intuit Develop: three answer cards stacked, a pill for later scope */
 body.portfolio-template.case-study.tint-intuit .original-study .ies-dev{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-4);margin:0}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-dev > .rc7-card{grid-column:auto;display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch;padding:0;gap:0}

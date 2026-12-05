@@ -70,3 +70,40 @@ document.querySelectorAll('summary a').forEach(a=>a.addEventListener('click',e=>
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
  });
 })();
+
+// An embed marked data-fit shows the whole page, scaled to its frame and never scrolled. The device follows the frame's width.
+(() => {
+ document.querySelectorAll('iframe[data-fit]').forEach(f => {
+  const box = f.parentElement;
+  let dev = null, ro = null;
+  const pick = () => box.clientWidth >= 1000 ? ['small', 1200] : box.clientWidth >= 640 ? ['tablet', 834] : ['phone', 390];
+  const fit = () => {
+   const doc = f.contentDocument;
+   if (!doc || !doc.body) return;
+   const site = doc.getElementById('site');
+   const w = Math.max(doc.documentElement.scrollWidth, pick()[1] + 48), h = site ? site.offsetTop + site.offsetHeight + 24 : doc.documentElement.scrollHeight;
+   const s = Math.min(1, box.clientWidth / w);
+   f.style.width = w + 'px';
+   f.style.height = h + 'px';
+   f.style.transform = 'scale(' + s + ')';
+   box.style.height = Math.ceil(h * s) + 'px';
+  };
+  const load = () => {
+   const [d, w] = pick();
+   if (d === dev) return fit();
+   dev = d;
+   f.style.width = (w + 48) + 'px';
+   const u = new URL(f.dataset.fit, location.href);
+   u.searchParams.set('dev', d);
+   f.src = u;
+  };
+  f.addEventListener('load', () => {
+   if (ro) ro.disconnect();
+   ro = new ResizeObserver(fit);
+   ro.observe(f.contentDocument.body);
+   fit();
+  });
+  addEventListener('resize', load);
+  load();
+ });
+})();
