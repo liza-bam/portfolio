@@ -450,3 +450,14 @@ button.in-strip:hover svg { color: var(--primary); }
 .in button.in-cofilter[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
 .in-filterbar .in-cofilters { gap: 2px; }
 button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink); background: var(--primary-tint-subtle); }
+
+/* Open: the whole card or line opens. The title is the button (keyboard); its ::after stretches over the card. Other buttons sit above it. */
+.in-row, .in-tr, .in-move.action, .in-popover-item { position: relative; }
+.in button.in-open { font: inherit; color: inherit; text-align: left; padding: 0; }
+.in-open::after { content: ""; position: absolute; inset: 0; z-index: 0; }
+.in button.in-open:focus-visible { outline: none; }
+.in-row:has(.in-open:focus-visible), .in-tr:has(.in-open:focus-visible), .in-move:has(.in-open:focus-visible), .in-popover-item:has(.in-open:focus-visible) { box-shadow: inset 0 0 0 2px var(--primary); }
+.in-row-actions, .in-td.acts, .in-move-actions { position: relative; z-index: 1; }
+.in-corner { z-index: 1; }
+.in-row:has(.in-open), .in-tr:has(.in-open), .in-move:has(.in-open), .in-popover-item:has(.in-open) { cursor: pointer; }
+.in-row:has(.in-open):hover .in-open, .in-tr:has(.in-open):hover .in-open, .in-move:has(.in-open):hover .in-open { color: var(--primary-ink); }

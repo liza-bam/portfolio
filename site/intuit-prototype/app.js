@@ -58,7 +58,8 @@ function filterBar({ segs = "", squares = [], on = null, act, chip = "", cos = [
   return `<div class="in-filterbar"><div class="in-filterbar-row in-edges">${edge(-1, "the filters")}${segs}${sq}${co}${type}${chip}${sort}${clear}${edge(1, "the filters")}</div>${typeMenu}${menu}</div>`;
 }
 const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
-const open = (id) => `<button type="button" class="in-btn quiet" data-act="open" data-id="${esc(id)}">Open</button>`;
+// Open: the whole card or line opens; its title is the button that does it (keyboard), stretched over the card
+const open = (id, text) => `<button type="button" class="in-open" data-act="open" data-id="${esc(id)}">${esc(text)}</button>`;
 const M = window.MARKS;
 // Companies in the rail keep their colours; logos on lines are monochrome, like the icons
 const mark = (k, colour = false) => { const m = M[k]; if (!m) return "";
@@ -74,17 +75,17 @@ const ICON = {
 // ---------- main column ----------
 function row(r) {
   const split = r.split ? `<table class="in-split"><tr>${r.split.cols.map((c, i) => `<th class="${i ? "num" : ""}">${c}</th>`).join("")}</tr>${r.split.rows.map(x => `<tr>${x.map((c, i) => `<td class="${i ? "num" : ""}">${c}</td>`).join("")}</tr>`).join("")}</table>` : "";
-  return `<div class="in-row has-mark${state(r)}${coMark(r.co) ? " has-corner" : ""}" data-line="${r.id}">${corner(r)}<div class="in-row-top">${mark(r.mark)}<div class="in-row-title">${esc(r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
-    <div class="in-row-actions">${open("row:" + r.id)}${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>
+  return `<div class="in-row has-mark${state(r)}${coMark(r.co) ? " has-corner" : ""}" data-line="${r.id}">${corner(r)}<div class="in-row-top">${mark(r.mark)}<div class="in-row-title">${open("row:" + r.id, r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
+    <div class="in-row-actions">${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>
     ${split}${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`;
 }
 function table(cols, rows) {
   const tracks = cols.map(c => c.w).join(" ") + " 76px";
   return `<div class="in-list in-table" style="--cols: ${tracks}"><div class="in-th">${cols.map(c => `<span class="${c.num ? "num" : ""}">${c.label}</span>`).join("")}<span></span></div>
     ${rows.map(r => `<div class="in-tr${state(r)}${coMark(r.co) ? " has-corner" : ""}" data-line="${r.id}">${corner(r)}${cols.map(c => c.main
-      ? `<div class="in-td main">${mark(r.mark)}<b>${esc(r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
+      ? `<div class="in-td main">${mark(r.mark)}<b>${open("row:" + r.id, r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
       : `<div class="in-td${c.num ? " num" : ""}"><span class="in-label">${c.label}</span>${esc(r[c.key])}</div>`).join("")}
-      <div class="in-td acts">${open("row:" + r.id)}${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>`).join("")}</div>`;
+      <div class="in-td acts">${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>`).join("")}</div>`;
 }
 function main(keep) {
   const t = tab(), st = S.status[t.id], so = S.sort[t.id];
@@ -120,8 +121,8 @@ function actions() {
   $("#actions").innerHTML = `<div class="in-side-head"><h2>Actions</h2>${collapse("actions", "Actions")}</div>
     <div class="in-side-body in-scroll">
       ${filterBar({ squares: Object.keys(t.actions.filters).map(k => [k, LEVEL[k], k]), on: lv, act: "level", chip: `<span class="in-chip">${esc(coName(S.co))}</span>` })}
-      ${cards.map(c => `<div class="in-move action ${LEVEL[c.level]}" data-card="${c.id}"><h3>${esc(c.title)}</h3><p>${esc(c.meta)}</p>
-        <div class="in-move-actions">${open("card:" + c.id)}<button type="button" class="in-btn" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
+      ${cards.map(c => `<div class="in-move action ${LEVEL[c.level]}" data-card="${c.id}"><h3>${open("card:" + c.id, c.title)}</h3><p>${esc(c.meta)}</p>
+        <div class="in-move-actions"><button type="button" class="in-btn" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
     </div>`;
   const n = t.actions.cards.length;
   $("#strip").innerHTML = `${PANEL("open")}<span>Actions</span><b>${n}</b>`;
@@ -136,7 +137,7 @@ function agent() {
   const pings = S.cleared ? [] : D.pings.items;
   $("#agent").innerHTML = `<div class="in-side-head"><h2>Agent</h2><span class="in-dots"><span class="in-pop-anchor">${pings.length ? `<button type="button" class="in-dot" aria-label="Pings" title="Pings" aria-expanded="false" aria-controls="pings" data-act="pings"></button>` : ""}
       <div class="in-popover" id="pings" role="dialog" aria-label="Pings"><div class="in-popover-head"><b>${D.pings.title}</b><span>${D.pings.note}</span></div>
-        ${pings.map(p => `<div class="in-popover-item"><span>${esc(p.text)}</span>${open("ping:" + p.id)}</div>`).join("")}
+        ${pings.map(p => `<div class="in-popover-item">${open("ping:" + p.id, p.text)}</div>`).join("")}
         <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="clearpings">Clear all</button></div></div></span>
       <span class="in-dot risk static" role="img" aria-label="Risks" title="Risks"></span></span>
     ${collapse("agent", "Agent")}</div>
@@ -265,8 +266,8 @@ function toggleMenu(id) {
 
 // Where the board opens a pop-up
 function popFor(el) {
-  const label = el.textContent.trim(), card = el.closest(".in-move"), line = el.closest(".in-row, .in-tr");
-  const title = card ? card.querySelector("h3").textContent : line ? (line.querySelector(".in-row-title, .in-td.main b")?.firstChild?.textContent || "") : "";
+  const label = el.dataset.act === "open" ? "Open" : el.textContent.trim(), card = el.closest(".in-move"), line = el.closest(".in-row, .in-tr");
+  const title = card ? card.querySelector("h3").textContent : line ? (line.querySelector(".in-open")?.textContent || "") : "";
   if (line && title.startsWith("Fuel card") && label === "Open") return "dup";
   if (card && title === "Make a rule for Shell") return "rule";
   if (card && title === "Ask the bank for the statement") return "bankmsg";
