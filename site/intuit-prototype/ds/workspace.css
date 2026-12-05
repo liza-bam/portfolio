@@ -460,4 +460,11 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-row-actions, .in-td.acts, .in-move-actions { position: relative; z-index: 1; }
 .in-corner { z-index: 1; }
 .in-row:has(.in-open), .in-tr:has(.in-open), .in-move:has(.in-open), .in-popover-item:has(.in-open) { cursor: pointer; }
-.in-row:has(.in-open):hover .in-open, .in-tr:has(.in-open):hover .in-open, .in-move:has(.in-open):hover .in-open { color: var(--primary-ink); }
+/* Shows it opens: on hover the line tints blue and its title turns into a link; pressing sinks it a little. Cards lift. */
+.in-open { text-decoration: underline transparent; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color var(--duration-fast) var(--ease-standard), text-decoration-color var(--duration-fast) var(--ease-standard); }
+.in-row:has(.in-open):hover, .in-tr:has(.in-open):hover { background: var(--move-hover); }
+.in-row:has(.in-open):hover .in-open, .in-tr:has(.in-open):hover .in-open, .in-move:has(.in-open):hover .in-open, .in-popover-item:hover .in-open { color: var(--primary-ink); text-decoration-color: currentColor; }
+.in-row:has(.in-open):active:not(:has(.in-btn:active)), .in-tr:has(.in-open):active:not(:has(.in-btn:active)) { background: var(--primary-tint-subtle); transform: scale(.996); }
+.in-move.action:has(.in-open) { transition: transform var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard); }
+.in-move.action:has(.in-open):hover { transform: translateY(-2px); box-shadow: var(--shadow-overlay); }
+.in-move.action:has(.in-open):active:not(:has(.in-btn:active)) { transform: translateY(0) scale(.99); box-shadow: none; }
