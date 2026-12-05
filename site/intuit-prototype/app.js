@@ -34,7 +34,8 @@ const SORTS = {
 };
 // Company: its colour logo sits in each card's upper right corner
 const coMark = co => D.companies.find(c => c.id === co && c.id !== "all");
-const corner = r => { const c = coMark(r.co); return c ? `<span class="in-corner" title="${esc(c.name)}">${mark(c.mark, true)}</span>` : ""; };
+// Company: its colour logo sits under the line's own icon, in the left column
+const marks = r => { const c = coMark(r.co); return `<span class="in-marks">${mark(r.mark)}${c ? `<span class="in-co-logo" title="${esc(c.name)}">${mark(c.mark, true)}</span>` : ""}</span>`; };
 // Type of transaction, only where the line states one: the bank's category, the feed's kind of check
 const typeOf = (r, t) => r.category || (t.id === "feed" && r.meta ? r.meta.split(" · ")[1] || null : null);
 const allRows = t => t.groups ? t.groups.flatMap(g => g.rows) : t.table ? t.table.rows : t.tables ? t.tables.flatMap(x => x.rows.map(r => ({ ...r, co: x.co }))) : [];
@@ -75,15 +76,15 @@ const ICON = {
 // ---------- main column ----------
 function row(r) {
   const split = r.split ? `<table class="in-split"><tr>${r.split.cols.map((c, i) => `<th class="${i ? "num" : ""}">${c}</th>`).join("")}</tr>${r.split.rows.map(x => `<tr>${x.map((c, i) => `<td class="${i ? "num" : ""}">${c}</td>`).join("")}</tr>`).join("")}</table>` : "";
-  return `<div class="in-row has-mark${state(r)}${coMark(r.co) ? " has-corner" : ""}" data-line="${r.id}">${corner(r)}<div class="in-row-top">${mark(r.mark)}<div class="in-row-title">${open("row:" + r.id, r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
+  return `<div class="in-row has-mark${state(r)}" data-line="${r.id}">${marks(r)}<div class="in-row-top"><div class="in-row-title">${open("row:" + r.id, r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
     <div class="in-row-actions">${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>
     ${split}${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`;
 }
 function table(cols, rows) {
   const tracks = cols.map(c => c.w).join(" ") + " 76px";
   return `<div class="in-list in-table" style="--cols: ${tracks}"><div class="in-th">${cols.map(c => `<span class="${c.num ? "num" : ""}">${c.label}</span>`).join("")}<span></span></div>
-    ${rows.map(r => `<div class="in-tr${state(r)}${coMark(r.co) ? " has-corner" : ""}" data-line="${r.id}">${corner(r)}${cols.map(c => c.main
-      ? `<div class="in-td main">${mark(r.mark)}<b>${open("row:" + r.id, r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
+    ${rows.map(r => `<div class="in-tr${state(r)}" data-line="${r.id}">${cols.map(c => c.main
+      ? `<div class="in-td main">${marks(r)}<b>${open("row:" + r.id, r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
       : `<div class="in-td${c.num ? " num" : ""}"><span class="in-label">${c.label}</span>${esc(r[c.key])}</div>`).join("")}
       <div class="in-td acts">${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>`).join("")}</div>`;
 }
