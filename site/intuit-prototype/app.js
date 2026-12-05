@@ -50,7 +50,7 @@ function filterBar({ segs = "", squares = [], on = null, act, chip = "", cos = [
   const typeMenu = type ? `<div class="in-popover" id="typemenu" role="menu" aria-label="Type">${[null, ...types].map(k =>
     `<button type="button" class="in-popover-item" role="menuitemradio" aria-checked="${typeOn === k}" data-act="typeby" data-id="${esc(k || "")}">${k ? esc(k[0].toUpperCase() + k.slice(1)) : "All types"}</button>`).join("")}</div>` : "";
   const sq = squares.length ? `<div class="in-filters dense" role="group" aria-label="Filter">${squares.map(([k, cls, label]) =>
-    `<button type="button" class="in-priority ${cls}" aria-pressed="${on === k}" aria-label="${esc(label)}" title="${esc(label)}" data-act="${act}" data-id="${esc(k)}"></button>`).join("")}</div>` : "";
+    `<button type="button" class="in-fpill ${cls || "later"}" aria-pressed="${on === k}" data-act="${act}" data-id="${esc(k)}">${esc(label)}</button>`).join("")}</div>` : "";
   const sort = sorts.length ? `<button type="button" class="in-sortpill" aria-haspopup="true" aria-expanded="false" aria-controls="sortmenu" data-act="menu" data-id="sortmenu">${ICON_SORT}<span>${sortOn ? "Sort: " + SORTS[sortOn].label : "Sort"}</span></button>` : "";
   const clear = on || typeOn || (cos.length > 1 && S.co !== "all") ? `<button type="button" class="in-btn quiet" data-act="clear" data-id="${act}">Clear</button>` : "";
   const menu = sorts.length ? `<div class="in-popover" id="sortmenu" role="menu" aria-label="Sort">${[null, ...sorts].map(k =>
@@ -120,7 +120,7 @@ function actions() {
   const cards = t.actions.cards.filter(c => !lv || c.level === lv);
   $("#actions").innerHTML = `<div class="in-side-head"><h2>Actions</h2>${collapse("actions", "Actions")}</div>
     <div class="in-side-body in-scroll">
-      ${filterBar({ squares: Object.keys(t.actions.filters).map(k => [k, LEVEL[k], k]), on: lv, act: "level", chip: `<span class="in-chip">${esc(coName(S.co))}</span>` })}
+      ${filterBar({ squares: Object.keys(t.actions.filters).map(k => [k, LEVEL[k], k]), on: lv, act: "level", chip: `<span class="in-cochip" title="${esc(coName(S.co))}" aria-label="${esc(coName(S.co))}">${mark(D.companies.find(c => c.id === S.co).mark, true)}</span>` })}
       ${cards.map(c => `<div class="in-move action ${LEVEL[c.level]}" data-card="${c.id}"><h3>${open("card:" + c.id, c.title)}</h3><p>${esc(c.meta)}</p>
         <div class="in-move-actions"><button type="button" class="in-btn" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
     </div>`;

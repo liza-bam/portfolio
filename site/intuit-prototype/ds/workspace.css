@@ -468,3 +468,23 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-move.action:has(.in-open) { transition: transform var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard); }
 .in-move.action:has(.in-open):hover { transform: translateY(-2px); box-shadow: var(--shadow-overlay); }
 .in-move.action:has(.in-open):active:not(:has(.in-btn:active)) { transform: translateY(0) scale(.99); box-shadow: none; }
+
+/* Filter pills: the status and urgency filters as small coloured pills with their word, the same colours as the flags and card edges */
+.in button.in-fpill { display: inline-flex; align-items: center; gap: var(--space-1-5); height: 24px; padding: 0 var(--space-2) 0 var(--space-1-5); border-radius: var(--radius-pill); font-size: 12px; line-height: 16px; white-space: nowrap; background: var(--pill-bg); color: var(--pill-ink); transition: box-shadow var(--duration-fast) var(--ease-standard), filter var(--duration-fast) var(--ease-standard), transform var(--duration-fast) var(--ease-standard); }
+.in-fpill::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--pill-dot); box-shadow: var(--pill-dot-ring, none); }
+.in button.in-fpill:hover { filter: brightness(.96); }
+.in button.in-fpill:active { transform: scale(.95); }
+.in button.in-fpill[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
+.in-fpill.state-check, .in-fpill.medium { --pill-bg: var(--warning-tint); --pill-ink: var(--warning-ink); --pill-dot: var(--warning); }
+.in-fpill.state-ready { --pill-bg: var(--success-tint); --pill-ink: var(--success-ink); --pill-dot: var(--success); }
+.in-fpill.state-ai, .in-fpill.later { --pill-bg: var(--muted); --pill-ink: var(--foreground); --pill-dot: var(--neutral); }
+.in-fpill.state-script { --pill-bg: var(--surface); --pill-ink: var(--muted-foreground); --pill-dot: var(--surface); --pill-dot-ring: inset 0 0 0 1.5px var(--border-strong); }
+.in button.in-fpill.state-script { box-shadow: inset 0 0 0 1px var(--border-strong); }
+.in button.in-fpill.state-script[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
+.in-fpill.state-waiting { --pill-bg: var(--caution-tint); --pill-ink: var(--caution-ink); --pill-dot: var(--neutral-ink); }
+.in-fpill.high { --pill-bg: var(--risk-tint); --pill-ink: var(--risk-ink); --pill-dot: var(--risk); }
+.in-filterbar .in-filters.dense { gap: var(--space-1); }
+/* Company in Actions: its logo, not its name */
+.in-cochip { display: grid; }
+.in-cochip .in-mark { width: 24px; height: 24px; border-radius: var(--radius-sm); }
+.in-cochip .in-mark svg { width: 16px; height: 16px; }

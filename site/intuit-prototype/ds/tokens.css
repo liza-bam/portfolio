@@ -29,6 +29,7 @@
   --warning-ink: #6b4f00;
   --risk: #d52b1e;
   --risk-ink: #b80000;
+  --risk-tint: #ffe8e6;
   --risk-strong: var(--risk-ink);
   --caution-ink: #21262a;
   --caution-tint: #f4f4ee;
