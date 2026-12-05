@@ -13,20 +13,17 @@
 <div class="preview" id="preview"></div>
 <div id="site" class="in">
   <div class="in-app" id="app">
-    <header class="in-appbar">
-      <img src="ds/intuit-enterprise-suite-white.svg" alt="Intuit Enterprise Suite">
-      <span class="in-appbar-where" id="where"></span>
-      <span class="in-appbar-role">Accounting staff</span>
-      <span class="in-appbar-signals" id="signals"></span>
+    <header class="in-appbar light">
+      <img src="ds/intuit-wordmark.svg" alt="Intuit">
+      <nav class="in-tabs" role="tablist" aria-label="Work"><span class="in-tabs-line"></span></nav>
       <span class="in-appbar-tools">
-        <button type="button" class="in-btn on-dark show-actions" id="show-actions" data-act="show-actions" aria-controls="actions" aria-expanded="false">Actions</button>
-        <button type="button" class="in-btn on-dark show-agent" id="show-agent" data-act="show-agent" aria-controls="agent" aria-expanded="false">Agent</button>
+        <button type="button" class="in-btn secondary show-actions" id="show-actions" data-act="show-actions" aria-controls="actions" aria-expanded="false">Actions</button>
+        <button type="button" class="in-btn secondary show-agent" id="show-agent" data-act="show-agent" aria-controls="agent" aria-expanded="false">Agent</button>
       </span>
     </header>
     <div class="in-app-body">
-      <nav class="in-rail" id="rail" aria-label="Companies"></nav>
+      <nav class="in-rail named" id="rail" aria-label="Companies"></nav>
       <div class="in-workarea">
-        <nav class="in-tabs" role="tablist" aria-label="Work"><span class="in-tabs-line"></span></nav>
         <div class="in-workarea-scroll in-scroll" id="main"></div>
       </div>
       <button type="button" class="in-strip in-actions-strip" id="strip" data-act="strip"></button>
@@ -38,6 +35,7 @@
   </div>
 </div>
 <script src="data.js"></script>
+<script src="marks.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

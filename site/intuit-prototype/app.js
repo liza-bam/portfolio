@@ -19,6 +19,9 @@ const mode = () => width() < 768 ? "phone" : width() < 1000 ? "tablet" : "wide";
 const flag = (t) => t ? `<span class="in-flag ${FLAG[t] || "ai"}">${esc(t)}</span>` : "";
 const btn = (b, id, extra = "") => `<button type="button" class="in-btn${b.startsWith("*") ? "" : " secondary"}" data-act="do" data-id="${esc(id)}"${extra}>${esc(b.replace(/^\*/, ""))}</button>`;
 const open = (id) => `<button type="button" class="in-btn quiet" data-act="open" data-id="${esc(id)}">Open</button>`;
+const M = window.MARKS;
+const mark = (k, cls = "") => { const m = M[k]; if (!m) return "";
+  return `<span class="in-mark${m.bg ? " brand" : ""}${cls ? " " + cls : ""}"${m.bg ? ` style="--mark-bg: ${m.bg}; --mark-fg: ${m.fg}"` : ""} aria-hidden="true"><svg viewBox="${m.box}"><path d="${m.path}"/></svg></span>`; };
 const ICON = {
   send: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>'
 };
@@ -26,7 +29,7 @@ const ICON = {
 // ---------- main column ----------
 function row(r) {
   const split = r.split ? `<table class="in-split"><tr>${r.split.cols.map((c, i) => `<th class="${i ? "num" : ""}">${c}</th>`).join("")}</tr>${r.split.rows.map(x => `<tr>${x.map((c, i) => `<td class="${i ? "num" : ""}">${c}</td>`).join("")}</tr>`).join("")}</table>` : "";
-  return `<div class="in-row"><div class="in-row-top"><div class="in-row-title">${esc(r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
+  return `<div class="in-row has-mark"><div class="in-row-top">${mark(r.mark)}<div class="in-row-title">${esc(r.title)}${r.meta ? `<small>${esc(r.meta)}</small>` : ""}</div>
     <div class="in-row-actions">${open("row:" + r.id)}${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>
     ${split}${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`;
 }
@@ -34,7 +37,7 @@ function table(cols, rows) {
   const tracks = cols.map(c => c.w).join(" ") + " 76px";
   return `<div class="in-list in-table" style="--cols: ${tracks}"><div class="in-th">${cols.map(c => `<span class="${c.num ? "num" : ""}">${c.label}</span>`).join("")}<span></span></div>
     ${rows.map(r => `<div class="in-tr">${cols.map(c => c.main
-      ? `<div class="in-td main"><b>${esc(r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
+      ? `<div class="in-td main">${mark(r.mark)}<b>${esc(r.title)}</b>${r.note ? `<div class="in-row-note">${flag(r.tag)}<span>${esc(r.note)}</span></div>` : ""}</div>`
       : `<div class="in-td${c.num ? " num" : ""}"><span class="in-label">${c.label}</span>${esc(r[c.key])}</div>`).join("")}
       <div class="in-td acts">${open("row:" + r.id)}${r.buttons.map(b => btn(b, r.id)).join("")}</div></div>`).join("")}</div>`;
 }
@@ -64,7 +67,7 @@ function actions() {
   const cards = t.actions.cards.filter(c => !lv || c.level === lv);
   $("#actions").innerHTML = `<div class="in-side-head"><h2>Actions</h2><button type="button" class="in-btn quiet" data-act="hide" data-id="actions">Hide</button></div>
     <div class="in-side-body in-scroll">
-      <div class="in-filters">${Object.entries(t.actions.filters).map(([k, n]) => `<button type="button" class="in-pchip ${LEVEL[k]}" aria-pressed="${lv === k}" data-act="level" data-id="${k}"${n ? "" : " disabled"}><i></i>${k}<b>${n}</b></button>`).join("")}
+      <div class="in-filters dense">${Object.keys(t.actions.filters).map(k => `<button type="button" class="in-priority ${LEVEL[k]}" aria-pressed="${lv === k}" aria-label="${k}" title="${k}" data-act="level" data-id="${k}"></button>`).join("")}
         <span class="in-chip">${esc(coName(S.co))}</span></div>
       ${cards.map(c => `<div class="in-move action ${LEVEL[c.level]}"><h3>${esc(c.title)}</h3><p>${esc(c.meta)}</p>
         <div class="in-move-actions">${open("card:" + c.id)}<button type="button" class="in-btn" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
@@ -79,7 +82,13 @@ function actions() {
 function agent() {
   const t = tab();
   const msgs = t.agent.messages.concat(S.chat[t.id] || []);
-  $("#agent").innerHTML = `<div class="in-side-head"><h2>Agent</h2><button type="button" class="in-btn quiet" data-act="hide" data-id="agent">Hide</button></div>
+  const pings = S.cleared ? [] : D.pings.items;
+  $("#agent").innerHTML = `<div class="in-side-head"><h2>Agent</h2><span class="in-dots"><span class="in-pop-anchor">${pings.length ? `<button type="button" class="in-dot" aria-label="Pings" title="Pings" aria-expanded="false" aria-controls="pings" data-act="pings"></button>` : ""}
+      <div class="in-popover" id="pings" role="dialog" aria-label="Pings"><div class="in-popover-head"><b>${D.pings.title}</b><span>${D.pings.note}</span></div>
+        ${pings.map(p => `<div class="in-popover-item"><span>${esc(p.text)}</span>${open("ping:" + p.id)}</div>`).join("")}
+        <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="clearpings">Clear all</button></div></div></span>
+      <span class="in-dot risk static" role="img" aria-label="Risks" title="Risks"></span></span>
+    <button type="button" class="in-btn quiet" data-act="hide" data-id="agent">Hide</button></div>
     <div class="in-side-body in-scroll">
       <div class="in-msgs" style="display:flex;flex-direction:column;gap:var(--space-4)">${msgs.map(m => m.from === "you"
         ? `<div class="in-msg user"><div class="in-bubble">${esc(m.text)}</div></div>`
@@ -90,19 +99,11 @@ function agent() {
   const m = $("#agent .in-side-body"); m.scrollTop = m.scrollHeight;
 }
 
-// ---------- Pings and Risks, in the app bar ----------
-function signals() {
-  const pings = S.cleared ? [] : D.pings.items;
-  $("#signals").innerHTML = `<span class="in-pop-anchor"><button type="button" class="in-signal" aria-expanded="false" aria-controls="pings" data-act="pings">Pings<b>${pings.length}</b></button>
-    <div class="in-popover" id="pings" role="dialog" aria-label="Pings"><div class="in-popover-head"><b>${D.pings.title}</b><span>${D.pings.note}</span></div>
-      ${pings.map(p => `<div class="in-popover-item"><span>${esc(p.text)}</span>${open("ping:" + p.id)}</div>`).join("")}
-      <div class="in-popover-foot"><button type="button" class="in-btn secondary" data-act="clearpings"${pings.length ? "" : " disabled"}>Clear all</button></div></div></span>
-    <span class="in-signal risk static">Risks<b>1</b></span>`;
-}
+// The Agent button in the app bar carries a dot while there are pings
+function signals() { $("#show-agent").classList.toggle("has-dot", !S.cleared); }
 
 // ---------- shell: rail, tabs, layout ----------
 function shell() {
-  $("#where").textContent = [D.org, S.co === "all" ? "" : coName(S.co), D.period].filter(Boolean).join(" · ");
   document.querySelectorAll("#rail a").forEach(a => a.toggleAttribute("aria-current", a.dataset.id === S.co));
   document.querySelectorAll(".in-tab").forEach(b => b.setAttribute("aria-selected", b.dataset.id === S.tab));
   layout();
@@ -216,7 +217,7 @@ document.addEventListener("click", e => {
   if (act === "show-actions") return $("#actions").classList.contains("open") ? closeDrawers() : openDrawer("#actions");
   if (act === "scrim") { if (over.dialog) return closeDialog(); return closeDrawers(); }
   if (act === "pings") return togglePings();
-  if (act === "clearpings") { S.cleared = true; return signals(); }
+  if (act === "clearpings") { S.cleared = true; signals(); return agent(); }
   if (act === "chip") {
     const c = t.agent.chips[+id];
     if (c.co) { S.co = c.co; return render(); }
@@ -244,7 +245,7 @@ $(".in-tabs").addEventListener("scroll", fadeTabs, { passive: true });
 // ---------- preview bar ----------
 function preview() {
   const i = D.screens.findIndex(s => s.tab === S.tab && !s.pop && !s.pings && (s.co || "all") === S.co);
-  $("#preview").innerHTML = `<label for="screen">Screen</label><select id="screen">${i < 0 ? "<option selected>Your clicks</option>" : ""}${D.screens.map((s, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(s.label)}</option>`).join("")}</select>
+  $("#preview").innerHTML = `<b class="screen-name">${D.role}</b><label for="screen">Screen</label><select id="screen">${i < 0 ? "<option selected>Your clicks</option>" : ""}${D.screens.map((s, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(s.label)}</option>`).join("")}</select>
     <div class="devs">${DEVS.map(d => `<button type="button" data-dev="${d[0]}" aria-pressed="${d[0] === S.dev}">${d[1]} ${d[2]}</button>`).join("")}</div>`;
   const u = new URLSearchParams({ tab: S.tab, dev: S.dev }); if (S.co !== "all") u.set("co", S.co);
   history.replaceState(null, "", "?" + u);
@@ -253,17 +254,17 @@ document.addEventListener("change", e => {
   if (e.target.id !== "screen") return;
   const s = D.screens[+e.target.value];
   S.tab = s.tab; S.co = s.co || "all"; render();
-  if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => togglePings(true), 50);
+  if (s.pop) openDialog(s.pop); if (s.pings) setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
 });
 function size() { $("#site").style.width = DEVS.find(d => d[0] === S.dev)[2] + "px"; }
 
 // Build the fixed parts once
 function build() {
-  $("#rail").innerHTML = D.companies.map(c => `<a href="#" data-act="co" data-id="${c.id}" aria-label="${c.name}">${c.short}</a>`).join("");
+  $("#rail").innerHTML = D.companies.map(c => `<a href="#" data-act="co" data-id="${c.id}" title="${c.name}">${mark(c.mark)}<span>${c.short}</span></a>`).join("");
   $(".in-tabs").insertAdjacentHTML("afterbegin", D.tabs.map(t => `<button type="button" class="in-tab" role="tab" data-act="tab" data-id="${t.id}">${t.label}<span class="in-count">${t.count}</span></button>`).join(""));
   size(); render();
   const qp = q.get("pop"); if (qp && D.pops[qp]) openDialog(qp);
-  if (q.get("pings") === "1") setTimeout(() => togglePings(true), 50);
+  if (q.get("pings") === "1") setTimeout(() => { if (mode() !== "wide") openDrawer("#agent"); togglePings(true); }, 50);
   new ResizeObserver(() => layout()).observe($("#app"));
 }
 build();

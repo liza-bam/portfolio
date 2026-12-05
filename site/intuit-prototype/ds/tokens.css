@@ -79,3 +79,4 @@
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
   --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
+:root { --rail-named-width: 88px; --mark-size: 32px; }

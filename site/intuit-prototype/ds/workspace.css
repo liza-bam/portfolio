@@ -236,6 +236,7 @@ textarea.in-field { height: auto; min-height: 104px; padding: var(--space-2) var
   .in-appbar { padding: var(--space-2) var(--space-4); gap: var(--space-2) var(--space-3); }
   .in-appbar .in-appbar-tools { order: 1; margin-left: auto; }
   .in-appbar .in-appbar-signals { order: 4; flex: 1 1 100%; padding-right: 0; }
+
   .in-appbar .in-appbar-where { order: 2; flex: 1 1 auto; padding-left: 0; border-left: 0; }
   .in-appbar .in-appbar-role { order: 3; margin-left: auto; }
   .in-app-body > .in-rail { flex-direction: row; width: auto; padding: var(--space-2) var(--space-4); border-right: 0; border-bottom: 1px solid var(--border); }
@@ -259,3 +260,61 @@ textarea.in-field { height: auto; min-height: 104px; padding: var(--space-2) var
 .in-td.main .in-row-note { display: block; }
 .in-td.main .in-row-note .in-flag { margin-right: var(--space-1-5); }
 .in-app-body > .in-side.in-drawer { grid-column: 1 / -1; grid-row: 1 / -1; }
+
+/* Mark: a company's logo, or a Material Symbols icon where a line has none */
+.in-mark { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: var(--radius-lg); background: var(--muted); color: var(--muted-foreground); }
+.in-mark svg { width: 18px; height: 18px; fill: currentColor; }
+.in-mark.brand { background: var(--mark-bg); color: var(--mark-fg); }
+.in-row.has-mark .in-row-top > .in-mark { align-self: flex-start; margin-top: 2px; }
+.in-row.has-mark .in-row-note, .in-row.has-mark .in-split { margin-left: 44px; width: auto; }
+.in-td.main { display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: var(--space-3); align-items: start; }
+.in-td.main > .in-mark { grid-row: span 2; }
+.in-td.main > :not(.in-mark) { grid-column: 2; }
+
+/* Company rail with logos and names */
+.in-rail.named { gap: var(--space-2); padding: var(--space-3) var(--space-2); }
+.in-rail.named a { width: 100%; height: auto; display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-2) var(--space-1); font-size: 11px; line-height: 14px; color: var(--muted-foreground); text-align: center; }
+.in-rail.named a[aria-current] { color: var(--primary-ink); }
+.in-rail.named a span:not(.in-mark) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.in-app:has(.in-rail.named) { --rail-width: var(--rail-named-width); }
+
+/* Light app bar: Intuit wordmark, then the work menu */
+.in-appbar.light { background: var(--surface); color: var(--foreground); border-bottom: 1px solid var(--border); padding-top: 0; padding-bottom: 0; gap: var(--space-6); flex-wrap: nowrap; }
+.in-appbar.light img { height: 22px; }
+.in-appbar .in-tabs { flex: 1; min-width: 0; align-self: stretch; border-bottom: 0; padding: 0; background: none; }
+.in-appbar .in-tab { height: var(--header-height); }
+.in-appbar.light .in-appbar-tools { margin-left: auto; }
+.in-appbar.light .show-agent { position: relative; }
+.in-appbar.light .show-agent.has-dot::after { content: ""; position: absolute; top: -3px; right: -3px; width: 10px; height: 10px; border-radius: var(--radius-full); background: var(--primary); box-shadow: 0 0 0 2px var(--surface); }
+
+/* Dots: Pings and Risks beside Agent, no numbers */
+.in-dots { display: flex; align-items: center; gap: 2px; margin-right: auto; margin-left: var(--space-1); }
+.in-dot { display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-full); }
+.in-dot::before { content: ""; width: 10px; height: 10px; border-radius: var(--radius-full); background: var(--primary); transition: transform var(--duration-fast) var(--ease-standard); }
+.in-dot.risk::before { background: var(--risk); }
+button.in-dot:hover { background: var(--primary-tint-subtle); }
+button.in-dot:hover::before { transform: scale(1.2); }
+button.in-dot:active::before { transform: scale(.9); }
+button.in-dot[aria-expanded="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
+.in-dot.static { cursor: default; }
+
+/* Dense filters: priority squares without counts */
+.in-filters.dense { gap: var(--space-1-5); }
+.in-filters.dense .in-priority { width: 28px; height: 20px; }
+.in-priority:hover { filter: brightness(.92); }
+.in-priority:active { transform: scale(.94); }
+
+/* Phone: the light app bar puts the menu on its own row; rail tiles sit side by side */
+@container app (max-width: 767px) {
+  .in-appbar.light { flex-wrap: wrap; row-gap: 0; gap: 0 var(--space-3); padding-top: var(--space-2); }
+  .in-appbar.light .in-tabs { order: 3; flex: 1 1 100%; margin: 0 calc(-1 * var(--space-4)); padding: 0 var(--space-2); }
+  .in-appbar.light .in-tab { height: var(--moves-header-height); }
+  .in-rail.named { gap: var(--space-1-5); padding: var(--space-2) var(--space-4); }
+  .in-rail.named a { flex: 1; min-width: 0; padding: var(--space-1-5) var(--space-1); }
+  .in-rail.named a .in-mark { width: 24px; height: 24px; border-radius: var(--radius-sm); }
+  .in-rail.named a .in-mark svg { width: 14px; height: 14px; }
+}
+/* Pings popover: under the panel head, the width of the panel */
+.in-side-head { position: relative; }
+.in-dots .in-pop-anchor { position: static; }
+.in-dots .in-popover { top: calc(100% - var(--space-1)); left: var(--space-3); right: var(--space-3); width: auto; }
