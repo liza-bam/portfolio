@@ -45,6 +45,7 @@ body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
 table.wtab td.r { white-space: normal; }
 table.wtab td.r .b { margin: 2px 0; }
 table.wtab td.ds { min-width: 170px; }
+table.wtab th.n { text-align: right; }
 
 /* Drawers: the panel runs the full height of the page, its contents stay in view */
 .dr { display: contents; }
