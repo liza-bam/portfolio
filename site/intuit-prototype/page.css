@@ -1,80 +1,8 @@
-/* The page around the board's frame, and what makes the copy work at real widths */
-body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
-.preview { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 16px; background: #fff; border-bottom: 1px solid #e6e8ea; font-size: 14px; }
-.preview label { color: #5f6468; }
-.preview select, .preview button { font: inherit; min-height: 34px; padding: 0 10px; border: 1px solid #b9bec2; border-radius: 7px; background: #fff; color: #333638; cursor: pointer; }
-.preview button[aria-pressed="true"] { border-color: #333638; background: #333638; color: #fff; }
-#site { container: site / inline-size; margin: 24px auto 64px; }
-
-.fr { position: relative; overflow: clip; }
-.wa { height: auto; min-height: 848px; }
-.ws { container: ws / inline-size; }
-.fr .b, .wtb span, .wr div, .pl span, .hd .sm, .dim { cursor: pointer; }
-.launch { display: none; margin-left: 8px; }
-.fr.no-wg .wg { display: none; }
-.fr.no-wg .launch.wg-l { display: inline-block; }
-
-/* Actions minimized: a strip with its name, click to open */
-.strip { display: none; }
-.fr.min-wm .wm { width: 48px; padding: 0; }
-.fr.min-wm .wm > :not(.strip) { display: none; }
-.fr.min-wm .strip { display: flex; align-items: center; gap: 10px; height: 100%; padding: 16px 0; box-sizing: border-box; writing-mode: vertical-rl; font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: #333638; cursor: pointer; }
-.fr.min-wm .strip:hover { background: #f1f2f3; }
-
-/* Tabs that don't fit: one row that scrolls sideways, a fade on the side with more tabs, the open tab kept in view */
-.wtb { overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: 28px; overscroll-behavior-x: contain; }
-.wtb::-webkit-scrollbar { display: none; }
-.wtb span { flex: none; white-space: nowrap; scroll-snap-align: start; }
-.wtb.more-r { mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent); }
-.wtb.more-l { mask-image: linear-gradient(to right, transparent, #000 48px); }
-.wtb.more-l.more-r { mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
-
-/* A narrow main column: table rows stack, each value keeps its column name */
-@container ws (max-width: 640px) {
-  .wh { flex-wrap: wrap; row-gap: 8px; }
-  table.wtab:has(th:nth-child(5)), table.wtab:has(th:nth-child(5)) tbody { display: block; }
-  table.wtab:has(th:nth-child(5)) tr:first-child { display: none; }
-  table.wtab:has(th:nth-child(5)) tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 12px 0; border-bottom: 1px solid #eceef0; }
-  table.wtab:has(th:nth-child(5)) td { display: block; padding: 0; border: 0; min-width: 0; text-align: left; }
-  table.wtab:has(th:nth-child(5)) td:first-child:not(.d), table.wtab:has(th:nth-child(5)) td.ds { flex: 1 1 100%; }
-  table.wtab:has(th:nth-child(5)) td.ds { order: -1; }
-  table.wtab:has(th:nth-child(5)) td[data-label]:not(.ds):not(.r):not(:first-child)::before { content: attr(data-label) " "; color: #7a7e83; }
-  table.wtab:has(th:nth-child(5)) td.r { flex: 1 1 100%; text-align: left; }
-}
-/* The board's bank table, fitted inside the main column: the two buttons may sit one above the other */
-table.wtab td.r { white-space: normal; }
-table.wtab td.r .b { margin: 2px 0; }
-table.wtab td.ds { min-width: 170px; }
-
-/* Drawers: the panel runs the full height of the page, its contents stay in view */
-.dr { display: contents; }
-.fr.open-wg .wg .dr, .fr.open-wm .wm .dr { display: flex; flex-direction: column; position: sticky; top: 12px; height: calc(100vh - 24px); overflow-y: auto; }
-.fr.open-wm .wm .dr { display: block; height: auto; max-height: calc(100vh - 24px); }
-
-/* Below 1000: the agent opens from the top bar, over the right side of the page */
-@container site (max-width: 999px) {
-  .wa { position: relative; }
-  .wg { display: none; }
-  .wt .launch.wg-l { display: inline-block; }
-  .fr.open-wg .wg { display: block; position: absolute; top: 0; right: 0; bottom: 0; z-index: 6; width: min(360px, calc(100% - 40px)); margin: 0; background: #fff; box-shadow: -12px 0 32px rgba(0, 0, 0, .15); }
-  .fr.open-wg .launch.wg-l, .fr.open-wm .launch.wm-l { background: #333638; border-color: #333638; color: #fff; }
-}
-/* Tablet: Actions open from the strip, over the content; the strip keeps its place */
-@container site (min-width: 768px) and (max-width: 999px) {
-  .fr.open-wm .wm { position: absolute; top: 0; right: 0; bottom: 0; z-index: 6; width: 280px; box-shadow: -12px 0 32px rgba(0, 0, 0, .15); }
-  .fr.open-wm .ws { margin-right: 48px; }
-}
-
-/* Phone: companies in a row on top; Actions and Agent are drawers opened from the top bar */
-@container site (max-width: 767px) {
-  .wt { height: auto; flex-wrap: wrap; padding: 10px 16px; row-gap: 8px; }
-  .wt .launch { display: inline-block; margin-left: 0; }
-  .wa { flex-direction: column; min-height: 0; }
-  .wr { width: auto; flex-direction: row; justify-content: flex-start; padding: 10px 16px; border-right: 0; border-bottom: 1px solid #e6e8ea; }
-  .ws { padding: 0 16px 24px; }
-  .wtb { margin: 0 -16px 18px; padding: 0 16px; scroll-padding-inline: 16px; }
-  .wm { display: none; }
-  .fr.open-wm .wm { display: block; position: absolute; top: 0; right: 0; bottom: 0; z-index: 6; width: calc(100% - 40px); box-shadow: -12px 0 32px rgba(0, 0, 0, .15); }
-  .pop { left: 16px !important; right: 16px !important; width: auto !important; }
-  .pop td:first-child { width: 110px; }
-}
+/* The page around the prototype: the bar that picks a screen and a width */
+body { margin: 0; background: var(--muted); font-family: var(--font-sans); font-weight: 300; color: var(--foreground); }
+.preview { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); padding: var(--space-2) var(--space-4); background: var(--surface); border-bottom: 1px solid var(--border); font-size: 14px; }
+.preview label { color: var(--muted-foreground); }
+.preview select, .preview button { font: inherit; height: 32px; padding: 0 var(--space-3); border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--foreground); cursor: pointer; }
+.preview .devs { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.preview button[aria-pressed="true"] { background: var(--foreground); border-color: var(--foreground); color: var(--surface); }
+#site { margin: var(--space-4) auto; height: calc(100vh - 82px); min-height: 640px; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; background: var(--surface); }
