@@ -16,7 +16,8 @@ body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
 
 /* A narrow main column: table rows stack, each value keeps its column name */
 @container ws (max-width: 640px) {
-  .wtb { flex-wrap: wrap; column-gap: 20px; }
+  .wtb { flex-wrap: wrap; column-gap: 20px; row-gap: 0; }
+  .wh { flex-wrap: wrap; row-gap: 8px; }
   table.wtab:has(th:nth-child(5)), table.wtab:has(th:nth-child(5)) tbody { display: block; }
   table.wtab:has(th:nth-child(5)) tr:first-child { display: none; }
   table.wtab:has(th:nth-child(5)) tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 12px 0; border-bottom: 1px solid #eceef0; }
@@ -30,3 +31,30 @@ body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
 table.wtab td.r { white-space: normal; }
 table.wtab td.r .b { margin: 2px 0; }
 table.wtab td.ds { min-width: 170px; }
+
+/* Agent below 1000: opened from the top bar, over the right side of the page */
+.dock { display: none; }
+@container site (max-width: 999px) {
+  .wg { display: none; }
+  .wt .launch.wg-l { display: inline-block; }
+  .fr.open-wg .wg { display: flex; position: sticky; top: 0; align-self: flex-start; z-index: 6; width: min(360px, 100%); height: 100vh; margin-left: -360px; overflow-y: auto; background: #fff; box-shadow: -12px 0 32px rgba(0, 0, 0, .15); }
+  .fr.open-wg .launch.wg-l { background: #333638; border-color: #333638; color: #fff; }
+}
+
+/* Phone: companies in a row on top; Actions and Agent from a bar at the bottom, each opening as a sheet */
+@container site (max-width: 767px) {
+  .wt { height: auto; flex-wrap: wrap; padding: 10px 16px; row-gap: 4px; }
+  .wt .launch { display: none !important; }
+  .wa { flex-direction: column; min-height: 0; }
+  .wr { width: auto; flex-direction: row; justify-content: flex-start; padding: 10px 16px; border-right: 0; border-bottom: 1px solid #e6e8ea; }
+  .ws { padding: 0 16px 24px; }
+  .wtb { flex-wrap: wrap; column-gap: 20px; row-gap: 0; margin: 0 -16px 18px; padding: 0 16px; }
+  .wm, .fr.no-wm .wm { display: none; }
+  .fr.open-wm .wm, .fr.open-wg .wg { display: flex; flex-direction: column; position: sticky; bottom: 60px; z-index: 6; order: 9; width: auto; height: auto; max-height: 70vh; margin: 0; overflow-y: auto; border-left: 0; border-top: 1px solid #e6e8ea; box-shadow: 0 -12px 32px rgba(0, 0, 0, .15); }
+  .fr.open-wm .wm { display: block; }
+  .dock { display: flex; gap: 8px; position: sticky; bottom: 0; z-index: 7; padding: 10px 16px; background: #fff; border-top: 1px solid #e6e8ea; }
+  .dock .launch { display: block; flex: 1; text-align: center; padding: 8px 12px; margin: 0; }
+  .fr.open-wm .dock .wm-l, .fr.open-wg .dock .wg-l { background: #333638; border-color: #333638; color: #fff; }
+  .pop { left: 16px !important; right: 16px !important; width: auto !important; }
+  .pop td:first-child { width: 110px; }
+}

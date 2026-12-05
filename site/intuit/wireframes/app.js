@@ -1,6 +1,6 @@
 // Shows the board's screens one at a time and opens its pop-ups where the board opens them.
 const TABS = ["Feed", "Bank", "Bills", "Invoices", "Reconcile", "Intercompany"];
-const DEVS = [["small", "Small display", 1200], ["desktop", "Desktop", 1440]];
+const DEVS = [["phone", "Phone", 390], ["tablet", "Tablet", 834], ["small", "Small display", 1200], ["desktop", "Desktop", 1440]];
 const SCREENS = [
   ["1 Feed: AI work ready for review", "feed"], ["2 Feed: a duplicate, opened", "feed", "dup"],
   ["3 Bank: review and post", "bank"], ["4 Bank: a rule, from a line", "bank", "rule"],
@@ -10,7 +10,10 @@ const SCREENS = [
 ];
 const q = new URLSearchParams(location.search);
 const fit = DEVS.filter(d => d[2] <= innerWidth - 32).pop() || DEVS[0];
-const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", pop: q.get("pop"), co: null, hide: {} };
+const S = { dev: q.get("dev") || fit[0], tab: q.get("tab") || "feed", pop: q.get("pop"), co: null, hide: {}, open: null };
+const width = () => DEVS.find(d => d[0] === S.dev)[2];
+// Below 1000 the agent opens over the page; below 768 so do the actions
+const drawer = col => width() < (col === "wg" ? 1000 : 768);
 if (!DEVS.some(d => d[0] === S.dev)) S.dev = fit[0];
 
 const tpl = id => document.getElementById(id).innerHTML;
@@ -18,11 +21,13 @@ const text = el => el.firstChild.textContent.trim();
 
 function render() {
   const site = document.getElementById("site");
-  site.style.width = DEVS.find(d => d[0] === S.dev)[2] + "px";
-  site.innerHTML = `<div class="fr">${tpl("s-" + S.tab)}${S.pop ? tpl("p-" + S.pop) : ""}</div>`;
+  site.style.width = width() + "px";
+  site.innerHTML = `<div class="fr">${tpl("s-" + S.tab)}${S.pop ? tpl("p-" + S.pop) : ""}<div class="dock"><span class="b launch wm-l">Actions</span><span class="b launch wg-l">Agent</span></div></div>`;
   const fr = site.firstChild;
   fr.classList.toggle("no-wm", !!S.hide.wm);
   fr.classList.toggle("no-wg", !!S.hide.wg);
+  if (S.open && !drawer(S.open)) S.open = null;
+  if (S.open) fr.classList.add("open-" + S.open);
   // Hidden columns come back from the top bar
   fr.querySelector(".wt").insertAdjacentHTML("beforeend",
     '<span class="b launch wm-l">Actions</span><span class="b launch wg-l">Agent</span>');
@@ -92,8 +97,16 @@ document.addEventListener("click", e => {
   if (el.matches(".wr div")) return go({ co: el.textContent });
   if (el.matches(".dim")) return go({ pop: null });
   if (el.matches(".pl span")) return el.textContent.startsWith("Pings") && go({ pop: S.pop === "pings" ? null : "pings" });
-  if (el.matches(".launch")) { S.hide[el.classList.contains("wm-l") ? "wm" : "wg"] = false; return render(); }
-  if (el.closest(".hd") && el.textContent === "Hide") { S.hide[el.closest(".wm") ? "wm" : "wg"] = true; return render(); }
+  if (el.matches(".launch")) {
+    const col = el.classList.contains("wm-l") ? "wm" : "wg";
+    if (drawer(col)) S.open = S.open === col ? null : col; else S.hide[col] = false;
+    return render();
+  }
+  if (el.closest(".hd") && el.textContent === "Hide") {
+    const col = el.closest(".wm") ? "wm" : "wg";
+    if (drawer(col)) S.open = null; else S.hide[col] = true;
+    return render();
+  }
   if (el.closest(".pop")) return el.textContent.trim() === "Edit" ? null : go({ pop: null });
   const p = popFor(el);
   if (p) go({ pop: p });
