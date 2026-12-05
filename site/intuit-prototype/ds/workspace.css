@@ -72,7 +72,9 @@ button.in-tab[aria-selected="true"] { color: var(--primary); }
 .in-seg-thumb { position: absolute; top: 3px; bottom: 3px; left: 0; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--border); transition: transform var(--duration-base) var(--ease-standard), width var(--duration-base) var(--ease-standard); }
 
 /* Work list: lines in one solid card */
-.in-list { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.in-list { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.in-list > :first-child { border-top-left-radius: inherit; border-top-right-radius: inherit; }
+.in-list > :last-child { border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
 .in-list + .in-group-title { margin-top: var(--space-6); }
 .in-group-title { margin: 0 0 var(--space-2); font-size: 16px; line-height: 24px; color: var(--foreground); }
 .in-row { display: grid; gap: var(--space-1-5); padding: var(--space-4); border-top: 1px solid var(--border); }
@@ -462,11 +464,13 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-row:has(.in-open), .in-tr:has(.in-open), .in-move:has(.in-open), .in-popover-item:has(.in-open) { cursor: pointer; }
 /* Shows it opens: on hover the line tints blue and its title turns into a link; pressing sinks it a little. Cards lift. */
 .in-open { text-decoration: underline transparent; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color var(--duration-fast) var(--ease-standard), text-decoration-color var(--duration-fast) var(--ease-standard); }
-.in-row:has(.in-open):hover, .in-tr:has(.in-open):hover { background: var(--move-hover); }
+/* Lines stay white: on hover they grow a little and rise with a soft shadow, above their neighbours */
+.in-row:has(.in-open), .in-tr:has(.in-open) { transition: transform var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), border-radius var(--duration-fast) var(--ease-standard); }
+.in-row:has(.in-open):hover, .in-tr:has(.in-open):hover { z-index: 2; background: var(--surface); border-radius: var(--radius-lg); transform: scale(1.012); box-shadow: inset 4px 0 0 var(--state-edge, transparent), var(--shadow-raise); }
 .in-row:has(.in-open):hover .in-open, .in-tr:has(.in-open):hover .in-open, .in-move:has(.in-open):hover .in-open, .in-popover-item:hover .in-open { color: var(--primary-ink); text-decoration-color: currentColor; }
-.in-row:has(.in-open):active:not(:has(.in-btn:active)), .in-tr:has(.in-open):active:not(:has(.in-btn:active)) { background: var(--primary-tint-subtle); transform: scale(.996); }
+.in-row:has(.in-open):active:not(:has(.in-btn:active)), .in-tr:has(.in-open):active:not(:has(.in-btn:active)) { transform: scale(1.004); box-shadow: inset 4px 0 0 var(--state-edge, transparent), 0 1px 4px rgba(13, 0, 49, 0.08); }
 .in-move.action:has(.in-open) { transition: transform var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard); }
-.in-move.action:has(.in-open):hover { transform: translateY(-2px); box-shadow: var(--shadow-overlay); }
+.in-move.action:has(.in-open):hover { transform: translateY(-2px) scale(1.015); box-shadow: var(--shadow-raise); background: var(--surface); }
 .in-move.action:has(.in-open):active:not(:has(.in-btn:active)) { transform: translateY(0) scale(.99); box-shadow: none; }
 
 /* Filter pills: the status and urgency filters as small coloured pills with their word, the same colours as the flags and card edges */
@@ -488,3 +492,7 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-cochip { display: grid; }
 .in-cochip .in-mark { width: 24px; height: 24px; border-radius: var(--radius-sm); }
 .in-cochip .in-mark svg { width: 16px; height: 16px; }
+/* The filter line scrolls, so it keeps 4px of room round its controls: rings and focus outlines are never cut */
+.in-filterbar-row { padding: 4px; margin: -4px; }
+.in-filterbar .in-filterbar-row > .in-edge.prev button { left: -4px; }
+.in-filterbar .in-filterbar-row > .in-edge.next button { right: -4px; }
