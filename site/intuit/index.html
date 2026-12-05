@@ -11,7 +11,7 @@
 <link href="../bigoil.css?v=20261123-btn" rel="stylesheet"/>
 <link href="../bigoil-opening.css?v=20261125-type" rel="stylesheet"/>
 <link href="../case-study-template.css?v=20261125-type" rel="stylesheet"/>
-<link href="../portfolio-template.css?v=20261205-develop" rel="stylesheet"/>
+<link href="../portfolio-template.css?v=20261205-design" rel="stylesheet"/>
 <link href="../cs-drama.css?v=20261125-head" rel="stylesheet"/>
 <link rel="canonical" href="https://sandy.tayts.com/intuit/">
 <meta property="og:type" content="website">
@@ -206,38 +206,58 @@
 </div>
 </div></div>
 </section>
-<section class="case-story-step" aria-labelledby="s11">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s11">11. The interface</h2></div></header>
+<section class="case-story-step" aria-labelledby="design">
+<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="design">Design</h2></div></header>
 <div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> sketching.</p><p class="portfolio-reading">One layout answers all three problems. It has four columns: the companies on the left, then the screen, then the actions, then the agent.</p><p class="portfolio-reading"><strong>Jumping.</strong> The companies sit in one column on the left, with All at the top, so people work across companies without switching. The tabs come from onboarding, so each person sees only their own work.</p><p class="portfolio-reading"><strong>Too much going on.</strong> Pings stay closed until you look. Actions are sorted by urgency and by company. Actions and the agent can be hidden, so a big table gets the room.</p><p class="portfolio-reading"><strong>Where the AI sits.</strong> The agent’s reason sits under the line it is about. Asking a question opens the screen with the answer. AI and Script tags show who did each step.</p><div class="portfolio-evidence">
+<p class="portfolio-reading"><strong>Methods:</strong> task analysis, object model, data model, user data analysis, wireframing, user testing.</p>
+<p class="portfolio-reading"><strong>User testing</strong>, at every step:</p>
+<div class="rc7 rc7-fill ies-problems ies-tests" role="group" aria-label="User testing at every step">
+<div class="rc7-card"><div class="ies-vis" aria-hidden="true"><img src="../assets/intuit/ies-ic-sketch.png?v=20261205-design" alt="" width="64" height="64"/></div><h4>Guided exploration</h4><p><strong>Sketches.</strong> People walk through the layout and say what they expect in each place.</p></div>
+<div class="rc7-card"><div class="ies-vis" aria-hidden="true"><img src="../assets/intuit/ies-ic-magnifier.png?v=20261205-design" alt="" width="64" height="64"/></div><h4>First click and think-aloud</h4><p><strong>Wireframes.</strong> Where would you start? We watch the first click and listen.</p></div>
+<div class="rc7-card"><div class="ies-vis" aria-hidden="true"><img src="../assets/intuit/ies-ic-stopwatch.png?v=20261205-design" alt="" width="64" height="64"/></div><h4>Task-based tests</h4><p><strong>Wireflows.</strong> Each main journey, end to end: time, success and errors.</p></div>
+<div class="rc7-card"><div class="ies-vis" aria-hidden="true"><img src="../assets/intuit/ies-ic-form.png?v=20261205-design" alt="" width="64" height="64"/></div><h4>Questionnaires</h4><p><strong>After each round.</strong> An ease rating after every task, and the SUS at the end.</p></div>
+</div>
+<h3>Sketches</h3>
+<p class="portfolio-reading">We started the interface from the prioritised list of tasks and the four main journeys.</p>
+<p class="portfolio-reading"><button type="button" class="figure-button" data-dialog-open="design-lists">Tasks and journeys</button></p>
+<div class="portfolio-evidence">
 <figure class="figure-panel" id="sketches">
-<figcaption class="figure-caption"><div><div class="figure-title">Where goes what</div><span>Seven napkin sketches of the layout and how each part works</span></div></figcaption>
+<figcaption class="figure-caption"><div><div class="figure-title">Where goes what</div></div></figcaption>
 <a class="portfolio-evidence-link" href="../assets/intuit/ies-napkin.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Seven napkin sketches: the four columns, a line, a popup, pings and risks, asking the agent, hiding the columns, and the left column per person"><img class="figure-artwork-fit" src="../assets/intuit/ies-napkin.webp?v=20261205-case" alt="Seven napkin sketches: the four columns, a line, a popup, pings and risks, asking the agent, hiding the columns, and the left column per person" width="2400" height="2001" loading="lazy"/></a>
 </figure>
 </div>
-</div></div>
-</section>
-<section class="case-story-step" aria-labelledby="s12">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s12">12. Wireframes</h2></div></header>
-<div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> wireframing, prototyping in code.</p><p class="portfolio-reading">Interactive wireframes for all four people: every screen their tasks need, 44 in all, in the same layout. The bar at the top picks a person, a screen and a breakpoint; lines open their details, and the pings, actions and agent work.</p><div class="portfolio-evidence">
-<figure class="figure-panel" id="wf-finance-lead">
-<figcaption class="figure-caption"><div><div class="figure-title">Finance lead</div><span>First screen</span></div></figcaption>
-<a class="portfolio-evidence-link" href="../assets/intuit/ies-wf-finance-lead.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Wireframe: the finance lead’s first screen"><img class="figure-artwork-fit" src="../assets/intuit/ies-wf-finance-lead.webp?v=20261205-case" alt="Wireframe: the finance lead’s first screen" width="2400" height="1505" loading="lazy"/></a>
-</figure>
-</div><details class="figure-more"><summary>See the project manager and the outside accountant<span aria-hidden="true">+</span></summary>
+<h3>Wireframes and wireflows</h3>
+<p class="portfolio-reading">Based on the as-is journeys and the existing product UI (<a href="existing/" target="_blank" rel="noopener">the IES mockup</a>), we built the first wireframes and tested them with the user panel: first clicks and think-aloud tasks on each main journey.</p>
 <div class="portfolio-evidence">
-<figure class="figure-panel" id="wf-project-manager">
-<figcaption class="figure-caption"><div><div class="figure-title">Project manager</div><span>First screen</span></div></figcaption>
-<a class="portfolio-evidence-link" href="../assets/intuit/ies-wf-project-manager.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Wireframe: the project manager’s first screen"><img class="figure-artwork-fit" src="../assets/intuit/ies-wf-project-manager.webp?v=20261205-case" alt="Wireframe: the project manager’s first screen" width="2400" height="1505" loading="lazy"/></a>
+<figure class="figure-panel" id="wireframes">
+<figcaption class="figure-caption"><div></div><a class="figure-button" href="wireframes/" target="_blank" rel="noopener">Open</a></figcaption>
+<div class="case-embed"><iframe src="wireframes/" title="Interactive wireframes of Intuit Enterprise Suite for four people" loading="lazy"></iframe></div>
 </figure>
-<figure class="figure-panel" id="wf-outside-accountant">
-<figcaption class="figure-caption"><div><div class="figure-title">Outside accountant</div><span>First screen</span></div></figcaption>
-<a class="portfolio-evidence-link" href="../assets/intuit/ies-wf-outside-accountant.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Wireframe: the outside accountant’s first screen"><img class="figure-artwork-fit" src="../assets/intuit/ies-wf-outside-accountant.webp?v=20261205-case" alt="Wireframe: the outside accountant’s first screen" width="2400" height="1505" loading="lazy"/></a>
+</div>
+<details class="figure-more"><summary>See more: wireflows for the main journeys<span aria-hidden="true">+</span></summary>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="wireflow-accounting-staff">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-wireflow-accounting-staff.webp?v=20261205-design" target="_blank" rel="noopener" aria-label="Open full-size: wireflow of the accounting staff's main journey"><img class="figure-artwork-fit" src="../assets/intuit/ies-wireflow-accounting-staff.webp?v=20261205-design" alt="Wireflow of the accounting staff's main journey: four screens, each arrow starting at the control that was clicked" width="3290" height="612" loading="lazy"/></a>
+</figure>
+</div>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="wireflow-finance-lead">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-wireflow-finance-lead.webp?v=20261205-design" target="_blank" rel="noopener" aria-label="Open full-size: wireflow of the finance lead's main journey"><img class="figure-artwork-fit" src="../assets/intuit/ies-wireflow-finance-lead.webp?v=20261205-design" alt="Wireflow of the finance lead's main journey: four screens, each arrow starting at the control that was clicked" width="3290" height="612" loading="lazy"/></a>
+</figure>
+</div>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="wireflow-project-manager">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-wireflow-project-manager.webp?v=20261205-design" target="_blank" rel="noopener" aria-label="Open full-size: wireflow of the project manager's main journey"><img class="figure-artwork-fit" src="../assets/intuit/ies-wireflow-project-manager.webp?v=20261205-design" alt="Wireflow of the project manager's main journey: four screens, each arrow starting at the control that was clicked" width="3290" height="612" loading="lazy"/></a>
+</figure>
+</div>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="wireflow-outside-accountant">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-wireflow-outside-accountant.webp?v=20261205-design" target="_blank" rel="noopener" aria-label="Open full-size: wireflow of the outside accountant's main journey"><img class="figure-artwork-fit" src="../assets/intuit/ies-wireflow-outside-accountant.webp?v=20261205-design" alt="Wireflow of the outside accountant's main journey: four screens, each arrow starting at the control that was clicked" width="3290" height="612" loading="lazy"/></a>
 </figure>
 </div>
 </details>
 </div></div>
+<dialog class="blueprint-dialog ies-dialog" id="design-lists" aria-labelledby="design-lists-title"><header class="blueprint-dialog-header"><p class="figure-title" id="design-lists-title">Prioritised tasks and main journeys</p><button type="button" class="painpoints-close" data-dialog-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></header><div class="blueprint-dialog-content"><div class="ies-pf"><div class="ies-pf-grid"><section><h5>Accounting staff</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Review AI work that is ready for review</li><li>Review and post bank transactions</li><li>Approve and pay bills</li><li>Reconcile accounts</li><li>Create invoices and send payment reminders</li><li>Allocate expenses and create intercompany entries</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>AI items ready</li><li>Bank transactions</li><li>A bill waits</li><li>Month-end reconcile</li></ol></section><section><h5>Finance lead</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Close the books for all companies</li><li>Run consolidated reports and check cash</li><li>Review and approve AI work</li><li>Check the KPI scorecard and the biggest variance</li><li>Create the board report</li><li>Approve bills and release payments</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>Month-end close</li><li>Opens IES and the Feed</li><li>Reviews AI work</li><li>Runs reports and KPIs</li></ol></section><section><h5>Project manager</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Check budget against actual and committed costs</li><li>Send change orders</li><li>Invoice the work, AIA-style on construction jobs</li><li>Track earned vs. invoiced revenue</li><li>Track time</li><li>Set up a new project and its budget</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>Progress bills due</li><li>Budget on site</li><li>WIP and change order</li><li>Hands off the invoice</li></ol></section><section><h5>Outside accountant</h5><p class="ies-pf-sub">Tasks, in priority order</p><ol><li>Close the books for every entity</li><li>Get into a client's books and the consolidated view</li><li>Review bank transactions and reconcile</li><li>Record intercompany transactions and post eliminations</li><li>Run consolidated reports</li><li>Refer a client</li></ol><p class="ies-pf-sub">Main journey</p><ol><li>A new entity</li><li>Waits for access</li><li>Intercompany</li><li>Closes every entity</li></ol></section></div></div></div></dialog>
 </section>
 </div>
 </main>

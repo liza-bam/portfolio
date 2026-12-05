@@ -732,6 +732,10 @@ body.portfolio-template.case-study.tint-intuit .ies-pf p + h5{margin-top:var(--s
 body.portfolio-template.case-study.tint-intuit .ies-pf :is(p,ul){margin:0;font:var(--body-weight,400) var(--type-small)/1.55 var(--font-body);color:var(--text-primary)}
 body.portfolio-template.case-study.tint-intuit .ies-pf ul{padding-left:20px;list-style:disc}
 body.portfolio-template.case-study.tint-intuit .ies-pf li + li{margin-top:var(--space-1)}
+body.portfolio-template.case-study.tint-intuit .ies-pf ol{margin:0;padding-left:22px;list-style:decimal;font:var(--body-weight,400) var(--type-small)/1.55 var(--font-body);color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .ies-pf .ies-pf-sub{margin:var(--space-3) 0 var(--space-1);font-weight:600;color:var(--accent-text)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-tests{margin:var(--space-4) 0 0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-tests .ies-vis{height:132px}
 body.portfolio-template.case-study.tint-intuit .ies-dialog{width:min(1200px,calc(100vw - 32px))}
 /* Intuit Develop: three answer cards stacked, a pill for later scope */
 body.portfolio-template.case-study.tint-intuit .original-study .ies-dev{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-4);margin:0}
