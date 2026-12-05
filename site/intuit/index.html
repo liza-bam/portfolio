@@ -11,7 +11,7 @@
 <link href="../bigoil.css?v=20261123-btn" rel="stylesheet"/>
 <link href="../bigoil-opening.css?v=20261125-type" rel="stylesheet"/>
 <link href="../case-study-template.css?v=20261125-type" rel="stylesheet"/>
-<link href="../portfolio-template.css?v=20261205-nav" rel="stylesheet"/>
+<link href="../portfolio-template.css?v=20261205-develop" rel="stylesheet"/>
 <link href="../cs-drama.css?v=20261125-head" rel="stylesheet"/>
 <link rel="canonical" href="https://sandy.tayts.com/intuit/">
 <meta property="og:type" content="website">
@@ -170,40 +170,40 @@
 </section>
 <section class="case-story-step" aria-labelledby="develop">
 <header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="develop">Develop</h2></div></header>
-<div class="case-story-detail"><div class="portfolio-accordion-body"><p class="portfolio-reading">A hypothesis for each problem, a layout that answers all three, and wireframes for every person and task.</p></div></div>
-</section>
-<section class="case-story-step" aria-labelledby="s7">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s7">7. Task priorities</h2></div></header>
 <div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> task prioritisation.</p><p class="portfolio-reading">Each profile’s ten tasks set against phone, tablet and desktop: what shows on arrival, what is one step away, and what changes form, with nothing removed from any device. With no Intuit analytics, the marks are derived from where each profile works, as the profile research found it (desks with two screens for finance and accounting; the field on a phone or tablet for project managers), and from the as-is journeys. Every mark is an assumption to check against Intuit’s device data.</p>
-</div></div>
-</section>
-<section class="case-story-step" aria-labelledby="s8">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s8">8. Hypothesis 1, for the jumping: onboarding and flows</h2></div></header>
-<div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> user flows.</p><p class="portfolio-reading">A different approach for enterprise, set up at onboarding. The modules and data stay the same. Who does what differs from company to company, so onboarding records the entities, the modules each one uses, and which person takes which work in which entities. Each person’s workspace is built from that. The four profiles become starting templates a company can change, and the setup changes when the company does, for example when it adds an entity or someone leaves.</p><p class="portfolio-reading"><strong>People build their own flows.</strong> Much of the work repeats in the same order: send the invoice, check the payment came in, reconcile. Each role starts with flows set at onboarding; a person can change them or make their own, and the AI can offer to turn steps someone repeats every month into a flow. A step can belong to someone else, such as the approver of a bill, so the hand-off is part of the flow.</p><div class="portfolio-evidence">
+<div class="ies-two">
+<div>
+<p class="portfolio-reading">People jump between Apps and companies, see work that isn’t theirs, and use an AI that sits outside their work.</p>
+<p class="portfolio-reading">The modules and data stay. What changes is how work reaches each person: set up once, shown only when needed, and shared with AI agents.</p>
+</div>
+<div class="rc7 ies-dev" role="group" aria-label="Three answers">
+<div class="rc7-card"><div class="ies-dv-pic" aria-hidden="true"><img src="../assets/intuit/ies-ic-form.png?v=20261205-develop" alt="" width="72" height="72"/></div><div><h4>Modular onboarding</h4><p>For jumping between Apps and companies</p></div></div>
+<div class="rc7-card"><div class="ies-dv-pic" aria-hidden="true"><img src="../assets/intuit/ies-ic-magnifier.png?v=20261205-develop" alt="" width="72" height="72"/></div><div><h4>Show only what’s needed</h4><p>For too much going on</p></div></div>
+<div class="rc7-card"><div class="ies-dv-pic" aria-hidden="true"><img src="../assets/intuit/ies-ic-agent-l.png?v=20261205-develop" alt="" width="72" height="72"/></div><div><h4>Agents as workers</h4><p>For an AI outside the work</p></div></div>
+</div>
+</div>
+<h3>Modular structure defined in onboarding</h3>
+<p class="portfolio-reading">The admin records the entities, their modules and who does which work where. Each person’s workspace is built from that, starting from a role template.</p>
+<div class="portfolio-evidence">
 <figure class="figure-panel" id="onboarding">
-<figcaption class="figure-caption"><div><div class="figure-title">Onboarding</div><span>The admin sets up; then each person sets up their way of working</span></div></figcaption>
 <a class="portfolio-evidence-link" href="../assets/intuit/ies-onboarding.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Onboarding flow: the admin turns on modules, adds entities and invites people; each person ticks which work they do in which entity, sets what the AI may do, then gets their tabs"><img class="figure-artwork-fit" src="../assets/intuit/ies-onboarding.webp?v=20261205-case" alt="Onboarding flow: the admin turns on modules, adds entities and invites people; each person ticks which work they do in which entity, sets what the AI may do, then gets their tabs" width="2400" height="1195" loading="lazy"/></a>
 </figure>
 </div>
-</div></div>
-</section>
-<section class="case-story-step" aria-labelledby="s9">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s9">9. Hypothesis 2, for too much going on: surface only what’s needed</h2></div></header>
-<div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> user flows, object modelling.</p><p class="portfolio-reading">Each person sees only the work that needs them. Everything else happens quietly in the background, but stays visible. Work reaches a person in two ways: something arrives, such as a bill for Entity 2, or the person asks the agent for an outcome, such as “close December for Entity 2”. Both end the same way: the person opens the item, sees who did the work, why, and what changed, and approves it, fixes it or passes it on, on that same screen.</p><p class="portfolio-reading"><strong>Objects instead of screens.</strong> About a dozen things people deal with (bill, invoice, transaction, account, vendor, customer, job, entity, employee and a few more), each with one list and one page. Related things show inside the page: the vendor is on the bill, not on a screen of its own. This is how object-oriented UX builds a system (<a href="https://alistapart.com/article/object-oriented-ux/" target="_blank" rel="noopener">A List Apart</a>).</p><p class="portfolio-reading"><strong>Exceptions instead of review lists.</strong> Routine work moves through on its own, within each person’s limits; people see only what needs them (<a href="https://ramp.com/blog/ai-accounting-software" target="_blank" rel="noopener">Ramp</a> works this way for spend).</p><div class="portfolio-evidence">
-<figure class="figure-panel" id="flows">
-<figcaption class="figure-caption"><div><div class="figure-title">Two ways work reaches a person</div><span>Something arrives, or you ask the agent; both end at the item</span></div></figcaption>
-<a class="portfolio-evidence-link" href="../assets/intuit/ies-p2-flows.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Two flows: something arrives and you ask the agent, both ending at the item; AI marks the agent’s steps, Script marks scripts and lookups"><img class="figure-artwork-fit" src="../assets/intuit/ies-p2-flows.webp?v=20261205-case" alt="Two flows: something arrives and you ask the agent, both ending at the item; AI marks the agent’s steps, Script marks scripts and lookups" width="2400" height="1352" loading="lazy"/></a>
+<h3>Surface data when needed</h3>
+<p class="portfolio-reading">Routine work moves on its own. Work reaches a person when it needs them, or when they ask the agent; either way it ends at the item, ready to approve, fix or pass on.</p>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="p2-flows">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-p2-flows.webp?v=20261205-case" target="_blank" rel="noopener" aria-label="Open full-size: Two flows: something arrives and you ask the agent, both ending at the item"><img class="figure-artwork-fit" src="../assets/intuit/ies-p2-flows.webp?v=20261205-case" alt="Two flows: something arrives and you ask the agent, both ending at the item" width="2400" height="1352" loading="lazy"/></a>
 </figure>
 </div>
-</div></div>
-</section>
-<section class="case-story-step" aria-labelledby="s10">
-<header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="s10">10. Hypothesis 3, for where the AI sits: agents as workers</h2></div></header>
-<div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading"><strong>Methods:</strong> desk research, user flows.</p><p class="portfolio-reading"><strong>Agents as workers.</strong> Each agent is onboarded like a person: it gets its own row in the grid, a human owner, and limits the admin sets. It shows its plan before acting and hands work back to its owner when it is unsure.</p><p class="portfolio-reading"><strong>AI signals are marked and routed.</strong> Each AI signal shows which agent raised it, why, from which source and how sure it is: a confident one is <em>ready</em>, an unsure one is <em>check</em>. It goes to the person who owns that work in that entity, also to the approver above a set amount, and to a backup when nobody picks it up. Every AI action is in the audit trail and can be undone while the period is open.</p><p class="portfolio-reading"><strong>Insights where the work is.</strong> An insight shows on the item, number or row it is about, with the action it suggests, instead of in a chat or a separate Feed.</p><p class="portfolio-reading"><strong>The AI runs the flows.</strong> Steps that repeat every month become flows the AI runs within its owner’s limits; the person checks what it hands back.</p>
+<h3>Agents as workers <span class="ies-pill">Scaling</span></h3>
+<ul class="portfolio-reading ies-points"><li>Each agent has an owner and limits.</li><li>It shows its plan and hands back what it is unsure of.</li><li>Its insights sit on the item, with the source and how sure.</li><li>It runs repeating flows; people check the result.</li></ul>
+<p class="ies-note">Not shown in the current wireframes; planned for V2.</p>
+<div class="portfolio-evidence">
+<figure class="figure-panel" id="agents">
+<a class="portfolio-evidence-link" href="../assets/intuit/ies-agents.webp?v=20261205-agents" target="_blank" rel="noopener" aria-label="Open full-size: how an agent works"><img class="figure-artwork-fit" src="../assets/intuit/ies-agents.webp?v=20261205-agents" alt="How an agent works: the admin adds it with an owner and limits; it shows its plan; if sure it does the work and the owner checks it, if not it hands it back; every action is logged and repeating steps become flows" width="2400" height="638" loading="lazy"/></a>
+</figure>
+</div>
 </div></div>
 </section>
 <section class="case-story-step" aria-labelledby="s11">
