@@ -470,7 +470,7 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-row:has(.in-open):hover .in-open, .in-tr:has(.in-open):hover .in-open, .in-move:has(.in-open):hover .in-open, .in-popover-item:hover .in-open { color: var(--primary-ink); text-decoration-color: currentColor; }
 .in-row:has(.in-open):active:not(:has(.in-btn:active)), .in-tr:has(.in-open):active:not(:has(.in-btn:active)) { transform: scale(1.004); box-shadow: inset 4px 0 0 var(--state-edge, transparent), 0 1px 4px rgba(13, 0, 49, 0.08); }
 .in-move.action:has(.in-open) { transition: transform var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard); }
-.in-move.action:has(.in-open):hover { transform: translateY(-2px) scale(1.015); box-shadow: var(--shadow-raise); background: var(--surface); }
+.in-move.action:has(.in-open):hover { transform: translateY(-2px) scale(1.015); box-shadow: var(--shadow-raise); }
 .in-move.action:has(.in-open):active:not(:has(.in-btn:active)) { transform: translateY(0) scale(.99); box-shadow: none; }
 
 /* Filter pills: the status and urgency filters as small coloured pills with their word, the same colours as the flags and card edges */
@@ -496,3 +496,14 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-filterbar-row { padding: 4px; margin: -4px; }
 .in-filterbar .in-filterbar-row > .in-edge.prev button { left: -4px; }
 .in-filterbar .in-filterbar-row > .in-edge.next button { right: -4px; }
+
+/* Actions are secondary to the work: colour-coded by fill, smaller words, small secondary buttons. The content stays the focus. */
+.in-move.action { --act-bg: var(--muted); --act-line: var(--neutral); background: var(--act-bg); border: 1px solid transparent; border-left: 0; padding: var(--space-3); }
+.in-move.action.high { --act-bg: var(--risk-tint); --act-line: var(--risk); }
+.in-move.action.medium { --act-bg: var(--warning-tint); --act-line: var(--warning); }
+.in-move.action h3 { font-size: 14px; line-height: 20px; }
+.in-move.action p { font-size: 12px; line-height: 16px; margin: 2px 0 var(--space-2); }
+.in-move.action:hover, .in-move.action.high:hover, .in-move.action.medium:hover, .in-move.action:not(.high):not(.medium):hover { border-color: var(--act-line); }
+.in-side.actions .in-side-body { gap: var(--space-2); }
+.in button.in-btn.small { height: var(--control-compact); padding: 0 var(--space-3); font-size: 13px; }
+.in-move.action button.in-btn.secondary { background: var(--surface); }

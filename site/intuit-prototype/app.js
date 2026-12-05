@@ -122,7 +122,7 @@ function actions() {
     <div class="in-side-body in-scroll">
       ${filterBar({ squares: Object.keys(t.actions.filters).map(k => [k, LEVEL[k], k]), on: lv, act: "level", chip: `<span class="in-cochip" title="${esc(coName(S.co))}" aria-label="${esc(coName(S.co))}">${mark(D.companies.find(c => c.id === S.co).mark, true)}</span>` })}
       ${cards.map(c => `<div class="in-move action ${LEVEL[c.level]}" data-card="${c.id}"><h3>${open("card:" + c.id, c.title)}</h3><p>${esc(c.meta)}</p>
-        <div class="in-move-actions"><button type="button" class="in-btn" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
+        <div class="in-move-actions"><button type="button" class="in-btn secondary small" data-act="card" data-id="${c.id}">${esc(c.button)}</button></div></div>`).join("")}
     </div>`;
   const n = t.actions.cards.length;
   $("#strip").innerHTML = `${PANEL("open")}<span>Actions</span><b>${n}</b>`;
