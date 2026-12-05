@@ -88,11 +88,11 @@ button.in-tab[aria-selected="true"] { color: var(--primary); }
 
 /* Status flags: who did the work and whether it needs a look */
 .in-flag { flex: none; display: inline-block; font-size: 12px; line-height: 16px; padding: 2px 8px; border-radius: var(--radius-xl); white-space: nowrap; }
-.in-flag.ready { background: var(--success-tint); color: var(--success-ink); }
-.in-flag.check { background: var(--warning-tint); color: var(--warning-ink); }
-.in-flag.ai { background: var(--muted); color: var(--foreground); }
+.in-flag.ready { background: var(--code-ready-tint); color: var(--code-ready-ink); }
+.in-flag.check { background: var(--code-check-tint); color: var(--code-check-ink); }
+.in-flag.ai { background: var(--code-done-tint); color: var(--code-done-ink); }
 .in-flag.script { background: var(--surface); color: var(--muted-foreground); box-shadow: inset 0 0 0 1px var(--border-strong); }
-.in-flag.waiting { background: var(--caution-tint); color: var(--caution-ink); }
+.in-flag.waiting { background: var(--code-waiting-tint); color: var(--code-done-ink); }
 
 /* Data table: columns when the column is wide, stacked lines when it is narrow */
 .in-table { container: table / inline-size; }
@@ -127,9 +127,9 @@ button.in-tab[aria-selected="true"] { color: var(--primary); }
 .in-move.action p { margin: var(--space-1) 0 var(--space-3); }
 .in-move-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .in-move.action:hover { border-color: var(--move-hover-border); border-left-color: inherit; }
-.in-move.action.high:hover { border-left-color: var(--risk); }
-.in-move.action.medium:hover { border-left-color: var(--warning); }
-.in-move.action:not(.high):not(.medium):hover { border-left-color: var(--neutral); }
+.in-move.action.high:hover { border-left-color: var(--code-urgent); }
+.in-move.action.medium:hover { border-left-color: var(--code-check); }
+.in-move.action:not(.high):not(.medium):hover { border-left-color: var(--code-done); }
 
 /* Priority chips: filter the actions by when they are due */
 .in-filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
@@ -155,7 +155,7 @@ button.in-pchip:disabled:hover { border-color: var(--border) !important; backgro
 /* Minimized panel: a strip with its name */
 button.in-strip { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); width: var(--strip-width); padding: var(--space-4) 0; background: var(--surface) !important; border-left: 1px solid var(--border) !important; color: var(--foreground); }
 button.in-strip span { writing-mode: vertical-rl; font-size: 14px; letter-spacing: .02em; }
-button.in-strip b { min-width: 20px; height: 20px; padding: 0 5px; border-radius: var(--radius-full); background: var(--risk); color: var(--primary-foreground); font-size: 12px; line-height: 20px; text-align: center; font-weight: 300; }
+button.in-strip b { min-width: 20px; height: 20px; padding: 0 5px; border-radius: var(--radius-full); background: var(--code-urgent-ink); color: var(--primary-foreground); font-size: 12px; line-height: 20px; text-align: center; font-weight: 300; }
 button.in-strip:hover { background: var(--move-hover) !important; color: var(--primary); }
 
 /* Signal pills as buttons: hover and open */
@@ -289,7 +289,7 @@ textarea.in-field { height: auto; min-height: 104px; padding: var(--space-2) var
 .in-dots { display: flex; align-items: center; gap: 2px; margin-right: auto; margin-left: var(--space-1); }
 .in-dot { display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-full); }
 .in-dot::before { content: ""; width: 10px; height: 10px; border-radius: var(--radius-full); background: var(--primary); transition: transform var(--duration-fast) var(--ease-standard); }
-.in-dot.risk::before { background: var(--risk); }
+.in-dot.risk::before { background: var(--code-urgent); }
 button.in-dot:hover { background: var(--primary-tint-subtle); }
 button.in-dot:hover::before { transform: scale(1.2); }
 button.in-dot:active::before { transform: scale(.9); }
@@ -319,18 +319,18 @@ button.in-dot[aria-expanded="true"] { box-shadow: inset 0 0 0 2px var(--primary)
 
 /* Card colour coding: a line carries its flag's colour on its left edge */
 .in-row[class*="state-"], .in-tr[class*="state-"] { box-shadow: inset 4px 0 0 var(--state-edge, transparent); }
-.in-row.state-check, .in-tr.state-check { --state-edge: var(--warning); }
-.in-row.state-ready, .in-tr.state-ready { --state-edge: var(--success); }
-.in-row.state-ai, .in-tr.state-ai { --state-edge: var(--neutral); }
+.in-row.state-check, .in-tr.state-check { --state-edge: var(--code-check); }
+.in-row.state-ready, .in-tr.state-ready { --state-edge: var(--code-ready); }
+.in-row.state-ai, .in-tr.state-ai { --state-edge: var(--code-done); }
 .in-row.state-script, .in-tr.state-script { --state-edge: var(--border-strong); }
-.in-row.state-waiting, .in-tr.state-waiting { --state-edge: var(--neutral-ink); }
+.in-row.state-waiting, .in-tr.state-waiting { --state-edge: var(--code-waiting); }
 
 /* Filter squares for statuses: the PriorityFilter square in the card colours */
-.in-priority.state-check { background: var(--warning) !important; }
-.in-priority.state-ready { background: var(--success) !important; }
-.in-priority.state-ai { background: var(--neutral) !important; }
+.in-priority.state-check { background: var(--code-check) !important; }
+.in-priority.state-ready { background: var(--code-ready) !important; }
+.in-priority.state-ai { background: var(--code-done) !important; }
 .in-priority.state-script { background: var(--surface) !important; box-shadow: inset 0 0 0 2px var(--border-strong); }
-.in-priority.state-waiting { background: var(--neutral-ink) !important; }
+.in-priority.state-waiting { background: var(--code-waiting) !important; }
 
 /* FilterBar: every filter of a list on one compact line, the same component everywhere */
 .in-filterbar { position: relative; margin-bottom: var(--space-4); }
@@ -411,9 +411,9 @@ button.in-strip:hover svg { color: var(--primary); }
 .in-search-hit[aria-selected="true"] { background: var(--primary-tint-subtle); }
 .in-search-hit .in-mark { width: 28px; height: 28px; }
 .in-search-hit .in-mark svg { width: 16px; height: 16px; }
-.in-mark.level { background: var(--neutral); width: 8px !important; height: 28px; border-radius: var(--radius-sm); }
-.in-mark.level.high { background: var(--risk); }
-.in-mark.level.medium { background: var(--warning); }
+.in-mark.level { background: var(--code-done); width: 8px !important; height: 28px; border-radius: var(--radius-sm); }
+.in-mark.level.high { background: var(--code-urgent); }
+.in-mark.level.medium { background: var(--code-check); }
 .in-search-text { flex: 1; min-width: 0; display: grid; }
 .in-search-text b { font-weight: 300; font-size: 14px; line-height: 20px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .in-search-text small { font-size: 12px; line-height: 16px; color: var(--muted-foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -473,14 +473,14 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in button.in-fpill:hover { filter: brightness(.96); }
 .in button.in-fpill:active { transform: scale(.95); }
 .in button.in-fpill[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
-.in-fpill.state-check, .in-fpill.medium { --pill-bg: var(--warning-tint); --pill-ink: var(--warning-ink); --pill-dot: var(--warning); }
-.in-fpill.state-ready { --pill-bg: var(--success-tint); --pill-ink: var(--success-ink); --pill-dot: var(--success); }
-.in-fpill.state-ai, .in-fpill.later { --pill-bg: var(--muted); --pill-ink: var(--foreground); --pill-dot: var(--neutral); }
+.in-fpill.state-check, .in-fpill.medium { --pill-bg: var(--code-check-tint); --pill-ink: var(--code-check-ink); --pill-dot: var(--code-check); }
+.in-fpill.state-ready { --pill-bg: var(--code-ready-tint); --pill-ink: var(--code-ready-ink); --pill-dot: var(--code-ready); }
+.in-fpill.state-ai, .in-fpill.later { --pill-bg: var(--code-done-tint); --pill-ink: var(--code-done-ink); --pill-dot: var(--code-done); }
 .in-fpill.state-script { --pill-bg: var(--surface); --pill-ink: var(--muted-foreground); --pill-dot: var(--surface); --pill-dot-ring: inset 0 0 0 1.5px var(--border-strong); }
 .in button.in-fpill.state-script { box-shadow: inset 0 0 0 1px var(--border-strong); }
 .in button.in-fpill.state-script[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary); }
-.in-fpill.state-waiting { --pill-bg: var(--caution-tint); --pill-ink: var(--caution-ink); --pill-dot: var(--neutral-ink); }
-.in-fpill.high { --pill-bg: var(--risk-tint); --pill-ink: var(--risk-ink); --pill-dot: var(--risk); }
+.in-fpill.state-waiting { --pill-bg: var(--code-waiting-tint); --pill-ink: var(--code-done-ink); --pill-dot: var(--code-waiting); }
+.in-fpill.high { --pill-bg: var(--code-urgent-tint); --pill-ink: var(--code-urgent-ink); --pill-dot: var(--code-urgent); }
 .in-filterbar .in-filters.dense { gap: var(--space-1); }
 /* Company in Actions: its logo, not its name */
 .in-cochip { display: grid; }
@@ -492,9 +492,9 @@ button.in-sortpill.on { border-color: var(--primary); color: var(--primary-ink);
 .in-filterbar .in-filterbar-row > .in-edge.next button { right: -4px; }
 
 /* Actions are secondary to the work: colour-coded by fill, smaller words, small secondary buttons. The content stays the focus. */
-.in-move.action { --act-bg: var(--muted); --act-line: var(--neutral); background: var(--act-bg); border: 1px solid transparent; border-left: 0; padding: var(--space-3); }
-.in-move.action.high { --act-bg: var(--risk-tint); --act-line: var(--risk); }
-.in-move.action.medium { --act-bg: var(--warning-tint); --act-line: var(--warning); }
+.in-move.action { --act-bg: var(--code-done-tint); --act-line: var(--code-done); background: var(--act-bg); border: 1px solid transparent; border-left: 0; padding: var(--space-3); }
+.in-move.action.high { --act-bg: var(--code-urgent-tint); --act-line: var(--code-urgent); }
+.in-move.action.medium { --act-bg: var(--code-check-tint); --act-line: var(--code-check); }
 .in-move.action h3 { font-size: 14px; line-height: 20px; }
 .in-move.action p { font-size: 12px; line-height: 16px; margin: 2px 0 var(--space-2); }
 .in-move.action:hover, .in-move.action.high:hover, .in-move.action.medium:hover, .in-move.action:not(.high):not(.medium):hover { border-color: var(--act-line); }
