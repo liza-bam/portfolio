@@ -17,6 +17,12 @@
       <img src="ds/intuit-wordmark.svg" alt="Intuit">
       <nav class="in-tabs" role="tablist" aria-label="Work"><span class="in-tabs-line"></span></nav>
       <span class="in-appbar-tools">
+        <div class="in-search-anchor" id="searchbox">
+          <label class="in-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="search" placeholder="Search" aria-label="Search" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list" autocomplete="off" spellcheck="false"><kbd class="in-kbd">/</kbd></label>
+          <button type="button" class="in-btn quiet in-search-cancel" data-act="search-cancel">Cancel</button>
+          <div class="in-popover in-search-panel" id="search-results" role="listbox" aria-label="Search results"></div>
+        </div>
         <button type="button" class="in-btn secondary show-actions" id="show-actions" data-act="show-actions" aria-controls="actions" aria-expanded="false">Actions</button>
         <button type="button" class="in-btn secondary show-agent" id="show-agent" data-act="show-agent" aria-controls="agent" aria-expanded="false">Agent</button>
       </span>
@@ -27,6 +33,7 @@
         <div class="in-workarea-scroll in-scroll" id="main"></div>
       </div>
       <button type="button" class="in-strip in-actions-strip" id="strip" data-act="strip"></button>
+      <button type="button" class="in-strip in-agent-strip" id="agent-strip" data-act="agent-strip"></button>
       <aside class="in-side actions" id="actions" aria-label="Actions"></aside>
       <aside class="in-side agent" id="agent" aria-label="Agent"></aside>
       <div class="in-scrim" id="scrim" data-act="scrim"></div>
