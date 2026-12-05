@@ -50,6 +50,15 @@ function render() {
     const th = [...t.querySelectorAll("th")].map(h => h.textContent);
     t.querySelectorAll("tr").forEach(r => [...r.children].forEach((c, i) => { if (c.tagName === "TD" && th[i]) c.dataset.label = th[i]; }));
   });
+  // Tabs: keep the open one in view and show which side has more
+  const tb = fr.querySelector(".wtb"), on = tb.querySelector(".on");
+  tb.scrollLeft = on.offsetLeft - tb.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;
+  const fade = () => {
+    tb.classList.toggle("more-l", tb.scrollLeft > 2);
+    tb.classList.toggle("more-r", tb.scrollLeft + tb.clientWidth < tb.scrollWidth - 2);
+  };
+  tb.addEventListener("scroll", fade, { passive: true });
+  fade();
   preview();
 }
 

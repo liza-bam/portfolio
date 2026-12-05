@@ -21,9 +21,16 @@ body { margin: 0; background: #d9dcdf; font-family: var(--font-body); }
 .fr.min-wm .strip { display: flex; align-items: center; gap: 10px; height: 100%; padding: 16px 0; box-sizing: border-box; writing-mode: vertical-rl; font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: #333638; cursor: pointer; }
 .fr.min-wm .strip:hover { background: #f1f2f3; }
 
+/* Tabs that don't fit: one row that scrolls sideways, a fade on the side with more tabs, the open tab kept in view */
+.wtb { overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: 28px; overscroll-behavior-x: contain; }
+.wtb::-webkit-scrollbar { display: none; }
+.wtb span { flex: none; white-space: nowrap; scroll-snap-align: start; }
+.wtb.more-r { mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent); }
+.wtb.more-l { mask-image: linear-gradient(to right, transparent, #000 48px); }
+.wtb.more-l.more-r { mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
+
 /* A narrow main column: table rows stack, each value keeps its column name */
 @container ws (max-width: 640px) {
-  .wtb { flex-wrap: wrap; column-gap: 20px; row-gap: 0; }
   .wh { flex-wrap: wrap; row-gap: 8px; }
   table.wtab:has(th:nth-child(5)), table.wtab:has(th:nth-child(5)) tbody { display: block; }
   table.wtab:has(th:nth-child(5)) tr:first-child { display: none; }
@@ -65,7 +72,7 @@ table.wtab td.ds { min-width: 170px; }
   .wa { flex-direction: column; min-height: 0; }
   .wr { width: auto; flex-direction: row; justify-content: flex-start; padding: 10px 16px; border-right: 0; border-bottom: 1px solid #e6e8ea; }
   .ws { padding: 0 16px 24px; }
-  .wtb { flex-wrap: wrap; column-gap: 20px; row-gap: 0; margin: 0 -16px 18px; padding: 0 16px; }
+  .wtb { margin: 0 -16px 18px; padding: 0 16px; scroll-padding-inline: 16px; }
   .wm { display: none; }
   .fr.open-wm .wm { display: block; position: absolute; top: 0; right: 0; bottom: 0; z-index: 6; width: calc(100% - 40px); box-shadow: -12px 0 32px rgba(0, 0, 0, .15); }
   .pop { left: 16px !important; right: 16px !important; width: auto !important; }
