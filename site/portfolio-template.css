@@ -680,6 +680,10 @@ body.case-study.tint-alare{--sheet:#faf7fb;--canvas:#efe7f2;--dot:#cfbcd8;--acce
 body.portfolio-template.case-study.tint-alare :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 body.case-study.tint-intuit{--sheet:#f8fafe;--canvas:#e9eff9;--dot:#c3d2ee;--accent:#1d5fd6;--accent-text:#1d5fd6;--accent-dark:#1648a3;--accent-tint:#e8effc;--border-subtle:#d9e3f4;--rule:#c9d7ef;--band:#eff4fc}
 body.portfolio-template.case-study.tint-intuit :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
+/* Intuit: Discover in two columns, text and picture, on large screens only */
+body.portfolio-template.case-study.tint-intuit .ies-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:var(--space-10);align-items:start}
+body.portfolio-template.case-study.tint-intuit .ies-two .portfolio-evidence{margin:0}
+@media(max-width:1100px){body.portfolio-template.case-study.tint-intuit .ies-two{grid-template-columns:minmax(0,1fr);gap:var(--space-8)}}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .al-icon{display:block;width:40px;height:40px}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .rc7-card h4{margin:var(--space-3) 0 var(--space-2);font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .rc7-card .al-fixes{margin-top:auto;padding-top:var(--space-4);color:var(--text-secondary)}
