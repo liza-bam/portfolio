@@ -45,7 +45,7 @@ window.DATA = {
           { id: "f3", mark: "handyman", co: "E2", title: "Grainger · $1,240", meta: "John Deere · bill captured", tag: "AI · ready", note: "Read from the email forwarded on Dec 9.", buttons: ["Edit", "*Create bill"] },
           { id: "f4", mark: "savings", co: "E2", title: "Deposit · $2,300", meta: "John Deere · bank match", tag: "AI · check", note: "Two invoices could match: #1031 and #1036. 58% sure.", buttons: ["Skip", "*Match"] }
         ] },
-        { label: "Done quietly", rows: [
+        { label: "Done automatically", rows: [
           { id: "f5", mark: "account_balance", co: "all", title: "112 bank lines posted today", meta: "all companies", tag: "AI", note: "Within your limits and rules.", buttons: [] }
         ] }
       ],
