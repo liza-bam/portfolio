@@ -692,6 +692,46 @@ body.portfolio-template.case-study.tint-intuit .original-study .ies-problems .ie
 body.portfolio-template.case-study.tint-intuit .original-study .ies-problems .ies-ar{font:600 28px/1 var(--font-heading);color:var(--accent)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-problems > .rc7-card h4{margin:var(--space-5) var(--space-6) var(--space-2);font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-problems > .rc7-card > p{margin:0 var(--space-6) var(--space-6)}
+/* Intuit Define: people cards, short profiles, developed profile, benchmarks, step-through dialogs */
+body.portfolio-template.case-study.tint-intuit .original-study :is(.ies-two,.ies-profiles,.ies-bench,.portfolio-evidence,details.figure-more) + h3{margin-top:var(--space-12)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text ul{margin:0 0 var(--space-5);padding-left:22px;list-style:disc}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text p:has(+ ul){margin-bottom:var(--space-2)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text li + li{margin-top:var(--space-1)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-note{margin:var(--space-3) 0 0;font:var(--body-weight,400) var(--type-small)/1.5 var(--font-body);color:var(--text-secondary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4);margin:0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people > .rc7-card{grid-column:auto;padding:0;gap:0;overflow:hidden}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people .ies-vis{height:132px;display:flex;align-items:center;justify-content:center;background:var(--accent-tint);border-bottom:1px solid var(--border-subtle)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people .ies-vis img{width:96px;height:96px}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people > .rc7-card h4{margin:var(--space-4) var(--space-5) var(--space-1);font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-people > .rc7-card > p{margin:0 var(--space-5) var(--space-5);font-size:var(--type-small);line-height:1.5}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5);margin:var(--space-6) 0 var(--space-3)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles > .rc7-card{grid-column:auto;padding:var(--space-6)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-head{display:flex;align-items:center;gap:var(--space-4);margin:0 0 var(--space-2)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-head img{width:64px;height:64px;flex:none;background:var(--accent-tint)}
+body.portfolio-template.case-study.tint-intuit .original-study :is(.ies-profiles,.ies-bench) .rc7-card h4,body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-head h4{margin:0;font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles dl{margin:0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles dt{margin:var(--space-4) 0 var(--space-1);font:600 var(--type-small)/1.4 var(--font-body);letter-spacing:0;text-transform:none;color:var(--accent-text)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles dd{margin:0;font:var(--body-weight,400) var(--type-small)/1.5 var(--font-body);color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-bench{gap:var(--space-5);margin:var(--space-6) 0 0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-bench > .rc7-card{padding:var(--space-6);gap:var(--space-2)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-num{display:block;font:600 44px/1.1 var(--font-heading);letter-spacing:0;color:var(--accent-dark)}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-bench > .rc7-card > p{margin:0;font-size:var(--type-small);line-height:1.5}
+body.portfolio-template.case-study.tint-intuit .ies-pf{border:1px solid var(--border-subtle);background:var(--surface,#fff);padding:var(--space-8)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-head{display:flex;align-items:center;gap:var(--space-5);padding:0 0 var(--space-6);border-bottom:1px solid var(--rule)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-head img{width:88px;height:88px;flex:none;background:var(--accent-tint)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-head h4{margin:0 0 var(--space-1);font:600 var(--type-h4)/1.3 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-head p{margin:0;font:var(--body-weight,400) var(--type-body)/1.5 var(--font-body);color:var(--text-secondary)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6) var(--space-10);padding-top:var(--space-6)}
+body.portfolio-template.case-study.tint-intuit .ies-pf-wide{grid-column:1/-1}
+body.portfolio-template.case-study.tint-intuit .ies-pf h5{margin:0 0 var(--space-2);font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .ies-pf p + h5{margin-top:var(--space-5)}
+body.portfolio-template.case-study.tint-intuit .ies-pf :is(p,ul){margin:0;font:var(--body-weight,400) var(--type-small)/1.55 var(--font-body);color:var(--text-primary)}
+body.portfolio-template.case-study.tint-intuit .ies-pf ul{padding-left:20px;list-style:disc}
+body.portfolio-template.case-study.tint-intuit .ies-pf li + li{margin-top:var(--space-1)}
+body.portfolio-template.case-study.tint-intuit .ies-dialog{width:min(1200px,calc(100vw - 32px))}
+body.portfolio-template.case-study.tint-intuit .ies-pack-nav{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-left:auto}
+@media(max-width:900px){body.portfolio-template.case-study.tint-intuit .original-study .ies-profiles{grid-template-columns:minmax(0,1fr)}body.portfolio-template.case-study.tint-intuit .ies-pf-grid{grid-template-columns:minmax(0,1fr)}body.portfolio-template.case-study.tint-intuit .ies-pf{padding:var(--space-5)}}
+@media(max-width:600px){body.portfolio-template.case-study.tint-intuit .original-study .ies-people{grid-template-columns:minmax(0,1fr)}body.portfolio-template.case-study.tint-intuit .ies-pack-nav{margin-left:0}}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .al-icon{display:block;width:40px;height:40px}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .rc7-card h4{margin:var(--space-3) 0 var(--space-2);font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
 body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .rc7-card .al-fixes{margin-top:auto;padding-top:var(--space-4);color:var(--text-secondary)}

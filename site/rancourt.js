@@ -60,12 +60,12 @@ document.querySelectorAll('summary a').forEach(a=>a.addEventListener('click',e=>
 // The close X returns to the homepage exactly where it was left.
 // The close button is a plain link to the homepage, so it always opens at the top of the page.
 
-// Any button with data-dialog-open opens the dialog with that id.
+// Any button with data-dialog-open opens the dialog with that id, closing any dialog already open, so a set of dialogs can be stepped through.
 (() => {
  document.querySelectorAll('[data-dialog-open]').forEach(btn=>{
   const dialog=document.getElementById(btn.dataset.dialogOpen);
   if(!dialog)return;
-  btn.addEventListener('click',()=>dialog.showModal());
+  btn.addEventListener('click',()=>{document.querySelectorAll('dialog[open]').forEach(d=>d.close());dialog.showModal();});
   dialog.querySelectorAll('[data-dialog-close]').forEach(c=>c.addEventListener('click',()=>dialog.close()));
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
  });
