@@ -465,6 +465,17 @@ body.portfolio-template .original-study .case-lesson-card h3 {
   margin-top: 16px;
 }
 
+body.tint-intuit .case-lesson-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+body.tint-intuit .case-lesson-card .case-lesson-art {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
 .case-lesson-art {
   display: block;
   width: 100%;
