@@ -717,6 +717,7 @@ body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-body p + 
 body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-body strong{font-weight:600;color:var(--accent-text)}
 body.portfolio-template.case-study.tint-intuit .original-study :is(.ies-profiles,.ies-bench) .rc7-card h4,body.portfolio-template.case-study.tint-intuit .original-study .ies-pc-head h4{margin:0;font:600 var(--type-h5)/1.35 var(--font-heading);letter-spacing:0;text-transform:none;color:var(--text-primary)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-bench{gap:var(--space-5);margin:var(--space-6) 0 0}
+body.portfolio-template.case-study.tint-intuit .original-study .ies-note + p.case-callout{margin-top:var(--space-12)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-bench > .rc7-card{padding:var(--space-6);gap:var(--space-2)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-num{display:block;font:600 44px/1.1 var(--font-heading);letter-spacing:0;color:var(--accent-dark)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-bench > .rc7-card > p{margin:0;font-size:var(--type-small);line-height:1.5}
