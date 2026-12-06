@@ -461,6 +461,10 @@ body.portfolio-template .original-study .case-lesson-card h3 {
   line-height: 1.55;
 }
 
+.case-lesson-card .figure-button {
+  margin-top: 16px;
+}
+
 .case-lesson-art {
   display: block;
   width: 100%;
