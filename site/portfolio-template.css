@@ -747,6 +747,8 @@ body.portfolio-template.case-study.tint-intuit .original-study .ies-tests .ies-v
 body.portfolio-template.case-study.tint-intuit .ies-dialog{width:min(1200px,calc(100vw - 32px))}
 body.portfolio-template.case-study.tint-intuit .case-header .ies-cta{display:inline-flex;align-items:center;justify-self:start;align-self:start;margin-top:var(--space-5);min-height:52px;padding:0 var(--space-8);border-radius:999px;background:var(--accent);color:#fff;font:600 18px/1 var(--font-body);text-decoration:none;transition:scale .2s,background .2s}
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > .ies-pill{justify-self:start;margin:0 0 var(--space-3);display:inline-block;padding:3px 11px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent);font:600 var(--type-small)/1.3 var(--font-body)}
+@media(min-width:1101px){body.portfolio-template.case-study.tint-intuit{--type-case-title:48px}}
+body.portfolio-template.case-study.tint-intuit{--type-case-subtitle:17px}
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > p.project-subtitle{margin-bottom:var(--space-3)}
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > p.case-context{margin-bottom:var(--space-5);font-size:var(--type-small)}
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > .ies-cta{margin-top:0}
