@@ -680,6 +680,8 @@ body.case-study.tint-alare{--sheet:#faf7fb;--canvas:#efe7f2;--dot:#cfbcd8;--acce
 body.portfolio-template.case-study.tint-alare :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 body.case-study.tint-intuit{--sheet:#f8fafe;--canvas:#e9eff9;--dot:#c3d2ee;--accent:#1d5fd6;--accent-text:#1d5fd6;--accent-dark:#1648a3;--accent-tint:#e8effc;--border-subtle:#d9e3f4;--rule:#c9d7ef;--band:#eff4fc}
 body.portfolio-template.case-study.tint-intuit :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
+body.case-study.tint-agents{--sheet:#f8f8f9;--canvas:#ebecef;--dot:#c5c8d0;--accent:#c2410c;--accent-text:#b23c0b;--accent-dark:#8f300a;--accent-tint:#fbeae2;--border-subtle:#dcdde3;--rule:#cfd1d8;--band:#f1f2f4}
+body.portfolio-template.case-study.tint-agents :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 /* Intuit: Discover in two columns, text and picture, on large screens only */
 body.portfolio-template.case-study.tint-intuit .ies-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:var(--space-10);align-items:start}
 body.portfolio-template.case-study.tint-intuit .ies-two .portfolio-evidence{margin:0}
