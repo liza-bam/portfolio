@@ -105,6 +105,8 @@ document.querySelectorAll('summary a').forEach(a=>a.addEventListener('click',e=>
    fit();
   });
   addEventListener('resize', load);
+  let bw = box.clientWidth;
+  new ResizeObserver(() => { if (box.clientWidth !== bw) { bw = box.clientWidth; load(); } }).observe(box);
   load();
  });
 })();
