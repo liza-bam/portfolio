@@ -5,7 +5,8 @@ from playwright.async_api import async_playwright
 
 HERE = Path(__file__).resolve().parent
 CASES = {"bp-case.html": "Sandy_Tayts_BP_Case_Study.pdf",
-         "ey-case.html": "Sandy_Tayts_EY_Case_Study.pdf"}
+         "ey-case.html": "Sandy_Tayts_EY_Case_Study.pdf",
+         "mea-case.html": "Sandy_Tayts_Multi-Entity_Accounting_Case_Study.pdf"}
 
 
 async def main():
