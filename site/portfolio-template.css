@@ -745,6 +745,7 @@ body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .cas
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > p.project-subtitle{margin-bottom:var(--space-5)}
 body.portfolio-template.case-study.tint-intuit .case-header.has-links:has(> .case-title) > .case-title > .ies-cta{margin-top:0}
 body.portfolio-template .case-header > .case-media > picture.case-picture img{display:block;width:100%;height:auto}
+@media(max-width:999px){body.portfolio-template.case-study.tint-intuit .case-header > .case-media{margin-top:0}}
 body.portfolio-template.case-study.tint-intuit .case-header .ies-cta:hover{background:var(--accent-dark);scale:1.05}
 body.portfolio-template.case-study.tint-intuit .case-header .ies-cta:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 /* Intuit: the wireframes embed is scaled to its frame by rancourt.js, never scrolled */
