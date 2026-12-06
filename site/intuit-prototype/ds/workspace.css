@@ -276,9 +276,10 @@ textarea.in-field { height: auto; min-height: 104px; padding: var(--space-2) var
 .in-rail.named a span:not(.in-mark) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .in-app:has(.in-rail.named) { --rail-width: var(--rail-named-width); }
 
-/* Light app bar: Intuit wordmark, then the work menu */
+/* Light app bar: the platform wordmark, then the work menu */
 .in-appbar.light { background: var(--surface); color: var(--foreground); border-bottom: 1px solid var(--border); padding-top: 0; padding-bottom: 0; gap: var(--space-6); flex-wrap: nowrap; }
 .in-appbar.light img { height: 22px; }
+.in-appbar.light .in-wordmark { flex: none; font: 700 18px/1 var(--font-sans); letter-spacing: -0.01em; color: #236CFF; white-space: nowrap; }
 .in-appbar .in-tabs { flex: 1; min-width: 0; align-self: stretch; border-bottom: 0; padding: 0; background: none; }
 .in-appbar .in-tab { height: var(--header-height); }
 .in-appbar.light .in-appbar-tools { margin-left: auto; }
