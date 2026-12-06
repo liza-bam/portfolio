@@ -698,6 +698,7 @@ body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text 
 body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text p:has(+ ul){margin-bottom:var(--space-2)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text li + li{margin-top:var(--space-1)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text p.portfolio-reading{margin:0 0 var(--space-2)}
+body.portfolio-template.case-study.tint-intuit .original-study p.portfolio-reading:has(+ p.portfolio-reading){margin-bottom:var(--space-2)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-define-text p.portfolio-reading:last-child{margin-bottom:0}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-note{margin:var(--space-3) 0 0;font:var(--body-weight,400) var(--type-small)/1.5 var(--font-body);color:var(--text-secondary)}
 body.portfolio-template.case-study.tint-intuit .original-study .ies-people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4);margin:0}
