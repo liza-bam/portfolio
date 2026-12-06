@@ -7,199 +7,164 @@
 <style>
   @page { size: 11in 8.5in; margin: 0; }
   :root {
-    --ink: #223640; --muted: #5d6b72; --panel: #f7fafb; --line: #dce4e7;
-    --teal: #2c6e7e; --sub: #08778d; --tint: #e3eef1;
+    --ink: #223640; --muted: #5d6b72; --panel: #f4f7fd; --line: #d9e3f4;
+    --accent: #1d5fd6; --sub: #1648a3; --tint: #e8effc; --bad: #bb3446; --good: #1f8a5b;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font: 400 10.5pt/1.45 Inter, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   h1, h2, h3 { font-family: "Inter Tight", sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
 
-  .page { width: 11in; height: 8.5in; padding: 0.38in 0.5in 0.3in; display: flex; flex-direction: column; gap: 0.15in; page-break-after: always; overflow: hidden; position: relative; }
+  .page { width: 11in; height: 8.5in; padding: 0.38in 0.5in 0.3in; display: flex; flex-direction: column; gap: 0.2in; page-break-after: always; overflow: hidden; }
   .page:last-child { page-break-after: auto; }
   .foot { margin-top: auto; display: flex; justify-content: space-between; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 6pt; }
 
-  /* Header */
-  .head { display: grid; grid-template-columns: 1fr 3.1in; gap: 0.4in; align-items: end; }
+  /* Header, from the BP template */
+  .head { display: grid; grid-template-columns: 1fr 2.6in; gap: 0.4in; align-items: end; }
   h1 { font-size: 30pt; line-height: 1.02; letter-spacing: -0.035em; }
-  .hook { margin-top: 8pt; font-size: 12.5pt; line-height: 1.45; color: var(--sub); max-width: 6.2in; }
+  .hook { margin-top: 8pt; font-size: 12.5pt; line-height: 1.45; color: var(--sub); max-width: 6.6in; }
   .facts { display: grid; gap: 7pt; }
-  .facts div { border-left: 2px solid var(--teal); padding-left: 8pt; }
+  .facts div { border-left: 2px solid var(--accent); padding-left: 8pt; }
   .facts dt { font-size: 8.5pt; color: var(--muted); font-style: italic; }
   .facts dd { font-weight: 500; }
 
-  /* TL;DR */
-  .tldr { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12pt 14pt; display: grid; grid-template-columns: 0.55in repeat(2, 1fr); gap: 10pt 14pt; }
-  .tldr > h2 { font-size: 12pt; color: var(--teal); }
-  .tldr h3, .stage-text h3 { font: italic 400 8.5pt/1.4 Inter, sans-serif; color: var(--muted); letter-spacing: 0; margin-bottom: 2pt; }
-  .tldr-result { grid-column: 2 / -1; border-top: 1px solid var(--line); padding-top: 8pt; }
-  /* One metric style everywhere: red before, teal after */
-  .nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14pt; }
-  .nums div { border-left: 2px solid currentColor; padding-left: 8pt; }
-  .nums b { display: block; font: 600 18pt/1.1 "Inter Tight", sans-serif; }
-  .nums span { display: block; font-size: 8.5pt; color: var(--muted); }
-  .nums.after { color: var(--teal); }
-  .tldr-result-text { margin-bottom: 8pt; }
-  .tldr strong { font-weight: 600; }
-  .nums.three { grid-template-columns: repeat(3, 1fr); gap: 10pt 14pt; }
-  .nums.before-nums { color: #bb3446; grid-column: 1 / -1; margin: 0 calc(14pt + 1px) 0 calc(14pt + 1px + 0.55in + 14pt); }
+  /* Page title: one idea per page */
+  .part { display: grid; grid-template-columns: 1.6in 1fr; gap: 0.3in; align-items: baseline; border-top: 2px solid var(--accent); padding-top: 8pt; }
+  .part h2 { font-size: 20pt; color: var(--accent); }
+  .part p { font-size: 12pt; line-height: 1.45; color: var(--sub); }
 
-  /* Before */
-  .before { display: grid; grid-template-columns: 3.9in 1fr; gap: 12pt 0.3in; align-items: start; }
-  .before h2 { font-size: 17pt; margin-bottom: 6pt; }
-  .result h2 { font-size: 17pt; margin-bottom: 6pt; }
+  /* Page 1: her month */
+  .day { display: grid; grid-template-columns: 1.3in repeat(4, 1fr); gap: 12pt; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12pt 14pt; align-items: start; }
+  .who { text-align: center; font-size: 9pt; color: var(--muted); }
+  .who img { width: 0.9in; display: block; margin: 0 auto 4pt; }
+  .who b { display: block; color: var(--ink); font-size: 10pt; }
+  .step { border-left: 2px solid var(--line); padding-left: 10pt; }
+  .step .m { display: flex; align-items: center; gap: 6pt; font: 600 11pt/1.2 "Inter Tight", sans-serif; margin-bottom: 4pt; }
+  .step .m svg { width: 16pt; height: 16pt; flex: none; }
+  .step.bad { border-left-color: var(--bad); }
+  .step.ok { border-left-color: var(--good); }
+  .step p { font-size: 9.5pt; line-height: 1.4; }
 
-  /* Stages */
-  .stage { display: flex; flex-direction: column; gap: 6pt; }
-  .stage-head { display: flex; align-items: baseline; gap: 10pt; }
-  .stage-head .n { font: 600 22pt/1 "Inter Tight", sans-serif; color: var(--teal); }
-  .stage-head h2 { font-size: 16pt; }
-  .stage-text { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 16pt; }
-  .stage.side { display: grid; grid-template-columns: 3.6in 1fr; gap: 0.3in; align-items: start; }
-  .stage.side .stage-text { grid-template-columns: 1fr; gap: 6pt; }
-  .stage.side .col { display: flex; flex-direction: column; gap: 6pt; }
-  .bridge { font-style: italic; color: var(--sub); border-left: 2px solid var(--tint); padding-left: 8pt; }
+  .probs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.3in; }
+  .prob img { width: 0.6in; height: 0.6in; display: block; margin-bottom: 6pt; }
+  .prob h3 { font-size: 13pt; line-height: 1.2; margin-bottom: 8pt; }
+  .prob .stat { border-left: 2px solid var(--bad); padding-left: 8pt; }
+  .prob .stat b { display: block; font: 600 22pt/1.05 "Inter Tight", sans-serif; color: var(--bad); }
+  .prob .stat span { display: block; font-size: 9pt; color: var(--ink); }
+  .prob .stat i { display: block; font-size: 8pt; color: var(--muted); margin-top: 2pt; }
 
+  /* Page 2: one principle per problem */
+  .rows { display: grid; gap: 0.22in; }
+  .row { display: grid; grid-template-columns: 3.25in 1fr; gap: 0.3in; align-items: center; }
+  .row .was { font-size: 9pt; color: var(--bad); margin-bottom: 4pt; }
+  .row .was::before { content: "Problem: "; font-weight: 600; }
+  .row h3 { display: flex; gap: 8pt; align-items: baseline; font-size: 15pt; line-height: 1.15; margin-bottom: 6pt; }
+  .row h3 .n { color: var(--accent); font-size: 18pt; }
+  .row p { font-size: 10pt; }
   figure { margin: 0; }
   figure img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
-  figcaption { font-size: 8pt; color: var(--muted); margin-top: 3pt; }
-  .divider { border: 0; border-top: 1px solid var(--line); }
 
-  /* Result */
-  .result { display: grid; grid-template-columns: 1fr 4.4in; gap: 0.35in; align-items: start; }
-  .result .lead { font-size: 11pt; color: var(--sub); margin-bottom: 12pt; }
-  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14pt 16pt; }
-  .metrics div { border-left: 2px solid var(--teal); padding-left: 8pt; }
-  .metrics b { display: block; font: 600 20pt/1.1 "Inter Tight", sans-serif; color: var(--teal); }
-  .metrics span { font-size: 8.5pt; color: var(--muted); }
-
-  .page.tight { gap: 0.14in; }
-  .stage.side.wide { grid-template-columns: 5.85in 1fr; }
-  .stage.side.s4 { grid-template-columns: 4.1in 1fr; }
-  .stage.side.s4 .stage-text { grid-template-columns: 1fr; gap: 8pt; }
-  .result { grid-template-columns: 1fr 4.1in; }
-  .result h2 { font-size: 15pt; margin-bottom: 2pt; }
-  .result .lead { font-size: 10pt; margin-bottom: 8pt; }
-  .metrics { grid-template-columns: repeat(3, 1fr); gap: 8pt 14pt; }
-  .metrics b { font-size: 15pt; }
-</style>
-<style>
-  .tldr { grid-template-columns: 0.55in repeat(3, 1fr); }
-  .before { grid-template-columns: 3.8in 1fr; }
-  .before p + p { margin-top: 6pt; }
-  .stage.side.mea { grid-template-columns: 5.7in 1fr; }
-  .stage.side.mea3 { grid-template-columns: 3.7in 1fr; align-items: center; }
-  .stage.side.mea2 { grid-template-columns: 6.1in 1fr; }
-  .result { grid-template-columns: 1fr; }
-  .result .nums.three { margin-bottom: 10pt; }
-  .result .nums b { font-size: 15pt; }
-  .result p + p { margin-top: 6pt; }
+  /* Page 3: the proof */
+  .proof-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.3in; align-items: start; }
+  .proof-cols h3 { font-size: 12pt; margin-bottom: 6pt; }
+  .proof-cols ul { padding-left: 13pt; display: grid; gap: 5pt; font-size: 10pt; }
+  .proof-cols .block { border-top: 1px solid var(--line); padding-top: 8pt; }
+  .note { font-style: italic; color: var(--sub); border-left: 2px solid var(--accent); padding-left: 10pt; font-size: 11pt; }
 </style>
 </head>
 <body>
 
-<!-- Page 1 -->
+<!-- Page 1: the problem -->
 <section class="page">
   <header class="head">
     <div>
       <h1>Multi-Entity Accounting Platform</h1>
-      <p class="hook">How a multi-entity accounting platform could give each person a focused workspace, connect work across companies, and bring AI agents into real accounting workflows without removing human control.</p>
+      <p class="hook">How a multi-entity accounting platform could give each person a focused workspace, connect work across companies, and bring AI agents into the work without removing human control.</p>
     </div>
     <dl class="facts">
-      <div><dt>Type</dt><dd>Independent concept case, based on public information about Intuit Enterprise Suite and published research. Not commissioned, affiliated or endorsed.</dd></div>
+      <div><dt>Type</dt><dd>Independent concept case, from public information about Intuit Enterprise Suite and published research. Not commissioned, affiliated or endorsed.</dd></div>
       <div><dt>Time</dt><dd>Eight hours</dd></div>
     </dl>
   </header>
 
-  <section class="tldr">
-    <h2>TL;DR</h2>
-    <div><h3>Problem</h3><p>The platform runs up to 200 companies from one account, but keeps a menu built for one person in one company. One job takes several Apps and is repeated in every entity, everyone sees the same screens, and the AI sits outside the work.</p></div>
-    <div><h3>Solution</h3><p>A workspace for each person, set up once in onboarding. Work that reaches people only when it needs them. AI agents that work as team members, each with an owner and limits.</p></div>
-    <div><h3>Result (expected)</h3><p>A working prototype for the accounting staff, ready for user testing: a faster close, less work by hand and AI inside the work.</p></div>
+  <section class="part">
+    <h2>The problem</h2>
+    <p>The platform grew from one company to 200 in one account. Its design didn't: it keeps a menu built for one person in one company.</p>
   </section>
 
-  <section class="before">
-    <div>
-      <h2>Where the work breaks down</h2>
-      <p>I worked from desk research: the public product tour, help pages, release notes and published surveys. Three problems stand out: one person's work is split across Apps and done again in every entity; everyone sees the same screens, Feed and bell, whatever their work; and the AI gives answers but isn't part of the work.</p>
-      <p>On a real project I would add interviews, shadowing and card sorting with users.</p>
-    </div>
-    <figure>
-      <img src="mea-img/summary.png" alt="Each of the three problems, the evidence behind it and the ideas that answer it">
-      <figcaption>Each problem, the evidence for it, and the ideas that answer it.</figcaption>
-    </figure>
+  <section class="day">
+    <div class="who"><img src="mea-img/ies-ic-p-staff.png" alt=""><b>Accounting staff</b>Her month, in four steps</div>
+    <div class="step ok"><div class="m"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1f8a5b"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>AI items are ready</div><p>She opens the Feed to review what the AI did.</p></div>
+    <div class="step bad"><div class="m"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#bb3446"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>Bank transactions</div><p>Why did the AI suggest this? The reason sits in a chat only admins have.</p></div>
+    <div class="step bad"><div class="m"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#bb3446"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>A bill waits</div><p>It waits on an approver, so she chases them by email.</p></div>
+    <div class="step bad"><div class="m"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#bb3446"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>Month-end close</div><p>She reconciles entity by entity, with no view of what's left.</p></div>
+  </section>
+
+  <section class="probs">
+    <div class="prob"><img src="mea-img/ies-ic-entity.png" alt=""><h3>Work split across Apps and entities</h3>
+      <div class="stat"><b>80%</b><span>of multi-entity businesses report intercompany bottlenecks</span><i>Intuit survey</i></div></div>
+    <div class="prob"><img src="mea-img/ies-ic-screen.png" alt=""><h3>The same screens for everyone</h3>
+      <div class="stat"><b>69%</b><span>lack real-time visibility across entities, projects and departments</span><i>Intuit survey</i></div></div>
+    <div class="prob"><img src="mea-img/ies-ic-agent.png" alt=""><h3>AI outside the work</h3>
+      <div class="stat"><b>14%</b><span>fully trust AI data; 86% have met inaccurate AI data</span><i>Journal of Accountancy</i></div></div>
   </section>
 
   <footer class="foot"><span>Sandy Tayts · UX, Product and Service Designer</span><span>https://sandy.tayts.com</span></footer>
 </section>
 
-<!-- Page 2 -->
+<!-- Page 2: the idea -->
 <section class="page">
-  <section class="stage side mea">
-    <figure>
-      <img src="mea-img/journey.png" alt="As-is journey map of the accounting staff">
-      <figcaption>As-is journey of the accounting staff. Each of the four roles has one.</figcaption>
-    </figure>
-    <div class="col">
-      <div class="stage-head"><span class="n">1</span><h2>Who the work is for</h2></div>
-      <div class="stage-text">
-        <div><h3>Problem</h3><p>Four people share the work: the finance lead, the accounting staff, the project manager and the outside accountant. Each needs something different from the same screens.</p></div>
-        <div><h3>What I did</h3><p>Built a profile for each from desk research, with a goal, main tasks and challenges, and mapped each one's as-is journey, marking where the work leaves the platform, waits on someone or is done again by hand.</p></div>
-        <div><h3>On a real project</h3><p>Profiles and journeys built with a user panel: shadowing and interviews.</p></div>
-      </div>
-    </div>
+  <section class="part">
+    <h2>The idea</h2>
+    <p>The modules and data stay. What changes is how work reaches people: one principle for each problem.</p>
   </section>
 
-  <hr class="divider">
-
-  <section class="stage side mea3">
-    <div class="col">
-      <div class="stage-head"><span class="n">2</span><h2>Three principles</h2></div>
-      <div class="stage-text">
-        <div><h3>Problem</h3><p>The modules and data hold up. The way work reaches people does not.</p></div>
-        <div><h3>What I did</h3><p>Turned each problem into one principle: a workspace set up once in onboarding from who does which work in which entity; work shown only when it needs someone, ending at the item ready to approve, fix or pass on; and AI agents as team members, each with an owner, limits and its reasons on the item.</p></div>
-        <div><h3>On a real project</h3><p>Each principle agreed with the product, design and AI teams before design starts.</p></div>
-      </div>
-    </div>
-    <figure>
-      <img src="mea-img/agents.png" alt="Agents as workers: an owner, limits, a plan and a hand-back">
-      <figcaption>Agents as workers: each has an owner and limits, shows its plan and hands back what it is unsure of.</figcaption>
-    </figure>
-  </section>
+  <div class="rows">
+    <section class="row">
+      <div><p class="was">work split across Apps and entities</p>
+        <h3><span class="n">1</span>A workspace set up once, in onboarding</h3>
+        <p>Each person ticks which work they do in which entity. Each kind of work becomes a tab, so the work comes to them.</p></div>
+      <figure><img src="mea-img/setup.png" alt="Onboarding: each person sets up their way of working"></figure>
+    </section>
+    <section class="row">
+      <div><p class="was">the same screens for everyone</p>
+        <h3><span class="n">2</span>Only the work that needs you</h3>
+        <p>Routine work moves on its own. What needs a person reaches them across all companies, sorted by urgency and ready to act on.</p></div>
+      <figure><img src="mea-img/needs.png" alt="Prototype: the work ready for review across all companies, and the actions assigned to her"></figure>
+    </section>
+    <section class="row">
+      <div><p class="was">AI outside the work</p>
+        <h3><span class="n">3</span>AI agents as team members</h3>
+        <p>Each agent has an owner and limits, shows its plan, and hands back what it isn't sure of. Its reasons sit on the item.</p></div>
+      <figure><img src="mea-img/agents.png" alt="Agents as workers: an owner, limits, a plan and a hand-back"></figure>
+    </section>
+  </div>
 
   <footer class="foot"><span>Sandy Tayts · Multi-Entity Accounting Platform</span><span>2</span></footer>
 </section>
 
-<!-- Page 3 -->
+<!-- Page 3: the proof -->
 <section class="page">
-  <section class="stage side mea2">
-    <figure>
-      <img src="mea-img/prototype.png" alt="The working prototype for the accounting staff">
-      <figcaption>The working prototype for the accounting staff: companies, the Feed, actions and the agent.</figcaption>
-    </figure>
-    <div class="col">
-      <div class="stage-head"><span class="n">3</span><h2>From wireframes to a working prototype</h2></div>
-      <div class="stage-text">
-        <div><h3>Problem</h3><p>Wireframes show the idea, not whether it holds up against everything the product already does.</p></div>
-        <div><h3>What I did</h3><p>Built wireframes in code for the four main journeys. Then scaled the accounting staff's workspace to the product's real features, using an object model and a data model of everything she touches today, in my own dashboard design system adapted to the brand.</p></div>
-        <div><h3>On a real project</h3><p>Wireframes tested with first clicks and think-aloud tasks, built on the company's design system.</p></div>
-      </div>
-    </div>
+  <section class="part">
+    <h2>The proof</h2>
+    <p>A working prototype of the accounting staff's workspace, ready for user testing.</p>
   </section>
 
-  <hr class="divider">
+  <figure><img src="mea-img/prototype.png" alt="The working prototype: companies, the Feed, actions and the agent"></figure>
 
-  <section class="result">
-    <div>
-      <h2>Result (expected)</h2>
-      <p class="lead">A working prototype, ready for user testing.</p>
-      <div class="nums after three">
-        <div><b>A faster close</b><span>work reaches people when it needs them</span></div>
-        <div><b>Less work by hand</b><span>routine flows run on their own</span></div>
-        <div><b>AI inside the work</b><span>agents with an owner, limits and their reasons</span></div>
-      </div>
-      <p>Next step on a real project: moderated tasks in Maze with think-aloud and the SUS questionnaire, to set benchmarks, refine the UX and UI, and go into delivery planning with confidence.</p>
-      <p class="bridge">The whole exercise took eight hours. As prototyping gets faster and cheaper, a more sequential approach to product design may be worth returning to: it leads to results that are more considered, future-ready and cohesive.</p>
-    </div>
+  <section class="proof-cols">
+    <div class="block"><h3>How I built it, in eight hours</h3>
+      <ul>
+        <li>An object model and a data model of everything she touches today</li>
+        <li>Wireframes in code for the four main roles</li>
+        <li>The prototype scaled to the product's real features, in my own design system</li>
+      </ul></div>
+    <div class="block"><h3>Next, on a real project</h3>
+      <ul>
+        <li>Profiles and journeys checked with a user panel</li>
+        <li>Moderated tests in Maze: think-aloud and the SUS questionnaire, to set benchmarks</li>
+        <li>Built on the company's design system</li>
+      </ul></div>
+    <p class="note">As prototyping gets faster and cheaper, a more sequential approach to product design may be worth returning to: it leads to results that are more considered, future-ready and cohesive.</p>
   </section>
 
   <footer class="foot"><span>Sandy Tayts · Multi-Entity Accounting Platform</span><span>3</span></footer>
