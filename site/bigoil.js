@@ -10,8 +10,6 @@ function revealAccordionTarget() {
 window.addEventListener('hashchange',revealAccordionTarget);
 revealAccordionTarget();
 
-// Original artifacts remain in RGB and open at their native resolution.
-document.querySelectorAll('.source-figure a').forEach(link => { link.title = 'Open original at full size'; });
 const blueprintDialog = document.getElementById('blueprint-dialog');
 const blueprintTrigger = document.querySelector('.blueprint-open');
 blueprintTrigger.addEventListener('click', () => {if(matchMedia('(max-width:1100px)').matches){blueprintTrigger.closest('figure').dispatchEvent(new CustomEvent('show-fitted-notes'));}else blueprintDialog.showModal();});

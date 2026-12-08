@@ -206,7 +206,7 @@ body.portfolio-template .profile-description{margin:0;font:var(--body-weight,400
 body.portfolio-template .profile-summary .profile-line{margin:0;font:var(--body-weight,400) 14px/1.5 var(--font-body);min-width:0}
 .profile-summary .profile-full{display:flex;align-items:center;align-self:stretch;margin:0;font:var(--body-weight,400) 14px/1.5 var(--font-body);color:var(--brand-blue);text-underline-offset:3px}
 .profile-group > .figure-title{padding-block:var(--space-1)}
-.profile-original{display:block;cursor:zoom-in}
+.profile-original{display:block;cursor:default}
 .profile-full-image{display:block;width:100%;height:auto}
 @media(max-width:700px){
  body.case-study .figure-panel>.figure-caption{flex-direction:column;gap:16px}
@@ -438,16 +438,16 @@ body.portfolio-template .portfolio-table tbody tr:last-child :is(th,td){border-b
 .portfolio-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--card-gap);align-items:stretch}
 body.portfolio-template.case-study .portfolio-evidence-grid > .figure-panel + .figure-panel{margin-top:0}
 .portfolio-evidence-grid > .figure-panel{display:flex;flex-direction:column;min-width:0}
-.portfolio-evidence-link{display:block;cursor:zoom-in;min-width:0}
+.portfolio-evidence-link{display:block;cursor:default;min-width:0}
 .portfolio-evidence-grid .portfolio-evidence-link{margin-top:auto}
 body.portfolio-template .portfolio-evidence-grid .figure-artwork-fit{width:100%;height:320px;max-height:none;object-fit:contain;filter:none;opacity:1}
 @media(max-width:700px){.portfolio-evidence-grid{grid-template-columns:minmax(0,1fr)}body.portfolio-template .portfolio-evidence-grid .figure-artwork-fit{height:280px}}
 
-/* Thumbnail gallery: small previews that open a viewer with a row of thumbnails. */
-body.portfolio-template ul.thumb-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:var(--space-6) var(--space-4);margin:var(--space-6) 0 0;padding:0;list-style:none}
+/* Thumbnail gallery: small previews that open a viewer with a row of thumbnails. Other pictures stay put when clicked. */
+body.portfolio-template ul.thumb-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:var(--space-2);margin:var(--space-6) 0 0;padding:0;list-style:none}
 body.portfolio-template .thumb-gallery li{margin:0;padding:0}
-body.portfolio-template .thumb-gallery a{display:flex;flex-direction:column;gap:var(--space-2);color:var(--text-primary);font-size:var(--type-small);line-height:1.3;text-decoration:none;cursor:zoom-in}
-body.portfolio-template .thumb-gallery img{display:block;width:100%;height:136px;object-fit:contain;box-sizing:border-box;padding:var(--space-1);border:1px solid var(--border-subtle);border-radius:0;background:#fff}
+body.portfolio-template .thumb-gallery a{display:block;cursor:zoom-in}
+body.portfolio-template .thumb-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;box-sizing:border-box;border:1px solid var(--border-subtle);border-radius:0;background:#fff}
 body.portfolio-template .thumb-gallery a:hover img,body.portfolio-template .thumb-gallery a:focus-visible img{border-color:var(--accent)}
 .thumb-lightbox{border-radius:0}
 .thumb-lightbox .diagram-full-image{max-height:calc(100dvh - 250px)}
@@ -455,7 +455,7 @@ body.portfolio-template .thumb-gallery a:hover img,body.portfolio-template .thum
 .thumb-lightbox-row button{flex:0 0 96px;height:64px;padding:2px;border:2px solid var(--border-subtle);border-radius:0;background:#fff;cursor:pointer}
 .thumb-lightbox-row button[aria-current="true"]{border-color:var(--accent)}
 .thumb-lightbox-row img{display:block;width:100%;height:100%;object-fit:contain}
-@media(max-width:700px){body.portfolio-template ul.thumb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}body.portfolio-template .thumb-gallery img{height:112px}.thumb-lightbox .diagram-full-image{max-height:calc(100dvh - 270px)}.thumb-lightbox-row button{flex-basis:72px;height:52px}}
+@media(max-width:700px){body.portfolio-template ul.thumb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.thumb-lightbox .diagram-full-image{max-height:calc(100dvh - 270px)}.thumb-lightbox-row button{flex-basis:72px;height:52px}}
 
 /* Shared sticky portfolio header and contribution filter pills. */
 body.portfolio-template .masthead.shell{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:48px minmax(0,1fr) 44px;align-items:center;gap:var(--space-4);width:min(1520px,calc(100% - 32px));height:64px;background:var(--surface);box-shadow:0 5px 16px #173a2b0a;border-bottom:1px solid var(--border-subtle)}
