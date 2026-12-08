@@ -444,10 +444,11 @@ body.portfolio-template .portfolio-evidence-grid .figure-artwork-fit{width:100%;
 @media(max-width:700px){.portfolio-evidence-grid{grid-template-columns:minmax(0,1fr)}body.portfolio-template .portfolio-evidence-grid .figure-artwork-fit{height:280px}}
 
 /* Thumbnail gallery: small previews that open a viewer with a row of thumbnails. Other pictures stay put when clicked. */
-body.portfolio-template ul.thumb-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:var(--space-2);margin:var(--space-6) 0 0;padding:0;list-style:none}
+body.portfolio-template ul.thumb-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:var(--space-2);margin:var(--space-6) 0;padding:0;list-style:none}
 body.portfolio-template .thumb-gallery li{margin:0;padding:0}
 body.portfolio-template .thumb-gallery a{display:block;cursor:zoom-in}
 body.portfolio-template .thumb-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;box-sizing:border-box;border:1px solid var(--border-subtle);border-radius:0;background:#fff}
+body.portfolio-template .thumb-gallery.is-square img{aspect-ratio:1}
 body.portfolio-template .thumb-gallery a:hover img,body.portfolio-template .thumb-gallery a:focus-visible img{border-color:var(--accent)}
 .thumb-lightbox{border-radius:0}
 .thumb-lightbox .diagram-full-image{max-height:calc(100dvh - 250px)}
