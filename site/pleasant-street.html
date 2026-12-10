@@ -99,31 +99,26 @@
 <p class="portfolio-reading">The next diagram follows one real home through the quote check.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Quote check on a home in Elk, California</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div></div>
 <h3>How the pipeline works</h3>
-<p class="portfolio-reading">Two views of the same system. The architecture shows its parts, where its data is kept and where each check sits. The flow shows the order in which one area moves through it, and what each step costs.</p>
+<ol class="portfolio-reading">
+<li><strong>Plan.</strong> Code picks the next areas in the order I set, within the budget.</li>
+<li><strong>Search.</strong> An agent searches every source on a fixed list.</li>
+<li><strong>Read.</strong> Scripts read each page; an agent quotes what they can’t, and a script checks every quote and photo.</li>
+<li><strong>Check.</strong> Field rules, then an AI audit of 10 random homes.</li>
+<li><strong>Publish.</strong> Code publishes the area and confirms it is live.</li>
+</ol>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The five pipeline steps for one tourist area: who runs each and what it costs</div></div></figcaption><a href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp"/></a></figure></div></div>
+<details class="figure-more" id="checks"><summary>See more: architecture<span aria-hidden="true">+</span></summary>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Parts of the system and what passes between them</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong></p>
 </div>
 </div>
-<details class="figure-more" id="checks"><summary>See more: architecture, level 2<span aria-hidden="true">+</span></summary>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The 14 checks between a host’s page and the map</div></div></figcaption><a href="assets/pleasant-case/ps-checks.webp" rel="noopener" target="_blank"><img alt="The pipeline parts in run order with their checks phrased as questions, and the outcome of each no." loading="lazy" src="assets/pleasant-case/ps-checks.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><strong>Architecture, level 2: components and checks.</strong> Sources, agents, code and records, and where each check sends a failure.</p>
 </div>
 </div>
 </details>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The five pipeline steps for one tourist area: who runs each and what it costs</div></div></figcaption><a href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp"/></a></figure></div>
-<div class="ps-text">
-<p class="portfolio-reading"><strong>Flow, level 1: one area, five steps.</strong> I set the order of areas and the budget. For each area, the pipeline runs five steps:</p>
-<ol class="portfolio-reading">
-<li><strong>Plan.</strong> Code picks the next areas in that order, within the budget.</li>
-<li><strong>Search.</strong> An agent searches every source on a fixed list.</li>
-<li><strong>Read.</strong> Scripts read each page; an agent quotes what they can’t, and a script checks every quote and photo.</li>
-<li><strong>Check.</strong> Field rules, then an AI audit of 10 random homes.</li>
-<li><strong>Publish.</strong> Code publishes the area and confirms it is live.</li>
-</ol>
-</div>
-</div>
 </div></div></section>
 
 <section class="case-story-step" id="design" aria-labelledby="design-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="design-title">Design</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
