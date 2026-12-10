@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Pleasant Street: a vacation-home aggregator · Sandy Tayts</title>
-<meta content="A vacation-home aggregator for direct-booking websites, populated by AI agents. I designed the product and the pipeline: code runs a fixed process, AI agents search and read, and automated checks turn unreliable AI research into a trustworthy map." name="description"/>
+<meta content="A free map of vacation homes that hosts rent out through their own websites. I designed the product and the pipeline that fills it: code runs a fixed process, calls AI agents only where a script can’t do the job, and checks everything they return." name="description"/>
 <link href="https://sandy.tayts.com/pleasant-street.md" rel="alternate" type="text/markdown"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Abel&amp;family=Inter+Tight:wght@500;600;700&amp;family=Inter:ital,wght@0,300..700;1,400&amp;display=swap" rel="stylesheet"/>
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="Sandy Tayts">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Pleasant Street: a vacation-home aggregator · Sandy Tayts">
-<meta property="og:description" content="A vacation-home aggregator for direct-booking websites, populated by AI agents. I designed the product and the pipeline: code runs a fixed process, AI agents search and read, and automated checks turn unreliable AI research into a trustworthy map.">
+<meta property="og:description" content="A free map of vacation homes that hosts rent out through their own websites. I designed the product and the pipeline that fills it: code runs a fixed process, calls AI agents only where a script can’t do the job, and checks everything they return.">
 <meta property="og:url" content="https://sandy.tayts.com/pleasant-street.html">
 <meta property="og:image" content="https://sandy.tayts.com/assets/og/pleasant-street-20261130.jpg">
 <meta property="og:image:secure_url" content="https://sandy.tayts.com/assets/og/pleasant-street-20261130.jpg">
@@ -30,7 +30,7 @@
 <meta property="og:image:alt" content="Pleasant Street — A friendly map of independent rentals, filled by agents.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pleasant Street: a vacation-home aggregator · Sandy Tayts">
-<meta name="twitter:description" content="A vacation-home aggregator for direct-booking websites, populated by AI agents. I designed the product and the pipeline: code runs a fixed process, AI agents search and read, and automated checks turn unreliable AI research into a trustworthy map.">
+<meta name="twitter:description" content="A free map of vacation homes that hosts rent out through their own websites. I designed the product and the pipeline that fills it: code runs a fixed process, calls AI agents only where a script can’t do the job, and checks everything they return.">
 <meta name="twitter:image" content="https://sandy.tayts.com/assets/og/pleasant-street-20261130.jpg">
 <meta name="twitter:image:alt" content="Pleasant Street — A friendly map of independent rentals, filled by agents.">
 </head>
@@ -42,7 +42,7 @@
 <div class="opening-title case-header has-links">
 <div class="case-title">
 <h1 id="title">Pleasant Street</h1>
-<p class="subheader-1 project-subtitle">A vacation-home aggregator for direct-booking websites, populated by AI agents. I designed the product and the pipeline: code runs a fixed process, AI agents search and read, and automated checks turn unreliable AI research into a trustworthy map.</p>
+<p class="subheader-1 project-subtitle">A free map of vacation homes that hosts rent out through their own websites. I designed the product and the pipeline that fills it: code runs a fixed process, calls AI agents only where a script can’t do the job, and checks everything they return.</p>
 </div>
 <div class="case-media">
 <a aria-label="Open Pleasant Street, the live map" class="video-open" href="https://pleasant.vacations" rel="noopener" target="_blank"><img alt="Pleasant Street’s map of independent vacation rentals" class="video-open-poster" height="1900" src="assets/current/pleasant-map.png" width="2880"/><span class="video-open-label"><strong>Open the live map</strong><span>pleasant.vacations</span></span></a>
@@ -58,45 +58,44 @@
 <div class="original-study case-story-full">
 <section class="case-story-step case-summary" aria-label="Summary">
 <div class="rc7 rc7-four case-result-metrics ps-strengths" role="group" aria-label="What the system does">
-<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">140,000+</span><span class="ps-big-label">homes on the live map</span></div><h4>No hand edits</h4><p>Every value is quoted from the host’s own website; a guest or room count the page doesn’t give is marked as estimated.</p></div>
-<div class="rc7-card"><div class="ps-vis"><ol class="ps-steps" aria-label="The five steps"><li>Plan</li><li class="ps-agent">Search</li><li class="ps-agent">Read</li><li>Check</li><li>Publish</li></ol><div class="ps-key"><span>Code</span><span class="ps-agent">AI agent</span></div></div><h4>Deterministic orchestration</h4><p>Code decides every step; AI agents only search and read.</p></div>
-<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">14</span><span class="ps-big-label">automated checks between a host’s page and the map</span></div><h4>Every error becomes a rule</h4><p>Each AI mistake found in an audit gets its own automated check.</p></div>
-<div class="rc7-card"><div class="ps-vis"><ol class="ps-loop" aria-label="The improvement loop"><li>Audit finds a mistake</li><li>Agent proposes a fix</li><li>A human approves</li><li>Test set checks it</li></ol></div><h4>Built for self&#8209;improvement</h4><p>The test set and the rule for every mistake are in place; next, agents will propose fixes for a human to approve.</p></div>
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">140,000+</span><span class="ps-big-label">homes on the live map</span></div><h4>No hand edits</h4><p>Every value is read from the host’s own website; missing guest and room counts are estimated.</p></div>
+<div class="rc7-card"><div class="ps-vis"><ol class="ps-steps" aria-label="The five steps"><li>Plan</li><li class="ps-agent">Search</li><li class="ps-agent">Read</li><li>Check</li><li>Publish</li></ol><div class="ps-key"><span>Code</span><span class="ps-agent">AI agent</span></div></div><h4>Deterministic orchestration</h4><p>Code runs every step; AI agents handle only what scripts can’t.</p></div>
+<div class="rc7-card"><div class="ps-vis" aria-hidden="true"><span class="ps-big">14</span><span class="ps-big-label">automated checks between a host’s page and the map</span></div><h4>Every error becomes a rule</h4><p>Each mistake an audit finds gets its own automated check.</p></div>
+<div class="rc7-card"><div class="ps-vis"><ol class="ps-loop" aria-label="The improvement loop"><li>Audit finds a mistake</li><li>Agent proposes a fix</li><li>A human approves</li><li>Test set checks it</li></ol></div><h4>Built for self&#8209;improvement</h4><p>The test set and a rule for every mistake so far are in place; next, an agent will propose each fix for a human to approve.</p></div>
 </div>
 </section>
 <section class="case-story-step" id="context" aria-labelledby="context-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="context-title">Context</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <div class="ps-row"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div></div></figcaption><a href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.webp"/></a></figure></div>
 <div class="ps-text">
-<p class="portfolio-reading">I run <a href="https://lazy.vacations">Lazy</a>, a no-code website builder for vacation-rental hosts. Pleasant Street is our marketing strategy: a source of traffic we own.</p>
-<p class="portfolio-reading">Many hosts take bookings on their own websites, but guests rarely find them: booking platforms don’t link to hosts’ sites, and directories list only hosts who pay. Pleasant Street puts these sites on one free map. The more homes it holds, the more guests use it. Homes with a Lazy website appear first on the map, so the more guests it sends to hosts, the more hosts come to Lazy.</p>
+<p class="portfolio-reading">Many vacation-rental hosts take bookings on their own websites, but guests rarely find them. Booking platforms don’t link to those sites, and directories list only hosts who pay. Pleasant Street puts all of these homes on one free map.</p>
+<p class="portfolio-reading">The map is also how I market <a href="https://lazy.vacations">Lazy</a>, my no-code website builder for hosts. Only homes with their own website can be on the map, and homes with a Lazy website appear first. The more guests the map draws, the more reason a host has to build a website with Lazy. Every new Lazy website adds homes, and those homes draw more guests.</p>
 <p class="portfolio-reading">The diagram shows that cycle from start to finish.</p>
 </div>
 </div>
 </div></div></section>
 
 <section class="case-story-step" id="pipeline" aria-labelledby="pipeline-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="pipeline-title">Pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="case-callout">The map only works if it is complete: hundreds of thousands of homes, each read from its host’s own site. That is too much to do by hand, so AI agents do it.</p>
-<p class="portfolio-reading">The map is built one tourist area at a time, such as Sonoma or Hot Springs, by a pipeline: a fixed sequence of steps that code runs, with AI agents brought in to search the web and read hosts’ pages. This section covers why AI agents can’t run this alone, the decisions that keep them reliable, and how the system works.</p>
+<p class="case-callout">The map is only useful to guests if it is complete: every home that has its host’s own website, each read from that site. That is far too much to collect by hand.</p>
 <h3>Why AI agents need a fixed process</h3>
-<p class="portfolio-reading">The simplest plan would be to give the whole job to an AI agent. At this scale it doesn’t hold up. Left on their own, AI agents:</p>
+<p class="portfolio-reading">The obvious approach is to hand the whole job to an AI agent, but at this scale it doesn’t hold. Left on their own, agents:</p>
 <ol class="portfolio-reading">
-<li><strong>Forget the steps and where to search:</strong> each area gets searched its own way; Sonoma came from a single source.</li>
-<li><strong>Return data that looks right but isn’t:</strong> the review screen called Hot Springs ready, yet its 73 homes had cut-off descriptions and blank pet policies that the pages stated.</li>
-<li><strong>Spend unpredictably:</strong> a stuck agent kept spending and produced nothing.</li>
-<li><strong>Hide their progress:</strong> more than 5,000 California homes sat unpublished for three days, and only one session knew about it.</li>
+<li><strong>Skip steps and sources.</strong> Each area gets searched differently, and an area searched in only one place misses every home listed anywhere else.</li>
+<li><strong>Return data that looks right but isn’t.</strong> Hot Springs passed review, yet its 73 homes had cut-off descriptions and blank pet policies that their pages stated.</li>
+<li><strong>Spend unpredictably.</strong> A stuck agent keeps spending and produces nothing.</li>
+<li><strong>Hide their progress.</strong> More than 5,000 California homes sat unpublished for three days, and nothing showed it.</li>
 </ol>
 <h3>Key decisions</h3>
-<p class="portfolio-reading">Five decisions keep the agents reliable. The sixth is a trade-off that keeps the map complete.</p>
+<p class="portfolio-reading">So I built a pipeline instead: a fixed process that code runs, one tourist area at a time. Each decision answers one of those problems:</p>
 <div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks of AI agents and the decisions that answer them</div></div></figcaption><a href="assets/pleasant-case/ps-decisions.webp" rel="noopener" target="_blank"><img alt="Four challenges on the left joined to the decisions on the right, each line labelled with its result; a trade-off card below." loading="lazy" src="assets/pleasant-case/ps-decisions.webp"/></a></figure></div>
 <div class="ps-text">
 <ol class="portfolio-reading">
-<li>Code fixes the steps, their order and the sources; an agent is called only to search or to read a page.</li>
-<li>A mistake found once becomes a rule, and every page after it is checked for that mistake.</li>
-<li>A script compares every value with the words it was quoted from and refuses any value the quote doesn’t support.</li>
+<li>Code sets the steps, their order and the sources. An agent is called only to search, to read what scripts can’t, or to audit a sample.</li>
+<li>A script compares every value an agent returns with the words it quoted, and refuses any value the quote doesn’t support.</li>
+<li>Every mistake an audit finds becomes a rule, and every page from then on is checked for it.</li>
 <li>Each area gets a spending limit before it starts, so a stuck agent stops there.</li>
-<li>Homes and states sit in one console, so the progress of every run is visible.</li>
-<li>When a page is silent, guests, bedrooms and bathrooms get the most probable value, marked as estimated. Pets and children are never guessed.</li>
+<li>One console shows every area and every run, so nothing sits unseen.</li>
 </ol>
+<p class="portfolio-reading">One decision is a trade-off rather than a fix. When a page doesn’t give guests, bedrooms or bathrooms, the pipeline records the most probable value as an estimate, so the map stays complete. Pets and children are never guessed.</p>
 </div>
 </div>
 <p class="portfolio-reading">The next diagram follows one real home through the quote check.</p>
@@ -105,7 +104,7 @@
 <p class="portfolio-reading">Two views of the same system. The architecture shows its parts, where its data is kept and where each check sits. The flow shows the order in which one area moves through it, and what each step costs.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Parts of the system and what passes between them</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
 <div class="ps-text">
-<p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong> I set the order and the budget. Code runs the steps and the checks. Agents search and read.</p>
+<p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong></p>
 </div>
 </div>
 <details class="figure-more" id="checks"><summary>See more: architecture, level 2<span aria-hidden="true">+</span></summary>
@@ -117,13 +116,13 @@
 </details>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The five pipeline steps for one tourist area: who runs each and what it costs</div></div></figcaption><a href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp"/></a></figure></div>
 <div class="ps-text">
-<p class="portfolio-reading"><strong>Flow, level 1: one area, five steps.</strong></p>
+<p class="portfolio-reading"><strong>Flow, level 1: one area, five steps.</strong> I set the order of areas and the budget. For each area, the pipeline runs five steps:</p>
 <ol class="portfolio-reading">
-<li><strong>Plan.</strong> Code picks the next areas in the order I set, within the budget.</li>
+<li><strong>Plan.</strong> Code picks the next areas in that order, within the budget.</li>
 <li><strong>Search.</strong> An agent searches every source on a fixed list.</li>
-<li><strong>Read.</strong> An agent quotes every value; scripts check the quotes and the photos.</li>
+<li><strong>Read.</strong> Scripts read each page; an agent quotes what they can’t, and a script checks every quote and photo.</li>
 <li><strong>Check.</strong> Field rules, then an AI audit of 10 random homes.</li>
-<li><strong>Publish.</strong> Code publishes and confirms it live.</li>
+<li><strong>Publish.</strong> Code publishes the area and confirms it is live.</li>
 </ol>
 </div>
 </div>
@@ -131,12 +130,12 @@
 
 <section class="case-story-step" id="design" aria-labelledby="design-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="design-title">Design</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <h3>For guests: the map</h3>
-<p class="portfolio-reading">I chose a deliberately understated visual direction drawn from 1950s design: a script wordmark, serif type, a turquoise palette, rounded controls and illustrated houses. The map should feel like a local guide, not another booking platform.</p>
+<p class="portfolio-reading">The map should feel like a local guide, not another booking platform. I chose an understated direction drawn from 1950s design: a script wordmark, serif type, a turquoise palette, rounded controls and illustrated houses.</p>
 <ul class="portfolio-reading">
-<li><strong>Clusters instead of pins.</strong> At this density, individual pins become noise. Numbered circles show how many homes are in an area.</li>
+<li><strong>Clusters instead of pins.</strong> At this density, individual pins become noise; numbered circles show how many homes are in an area.</li>
 <li><strong>A card that leads to the host.</strong> Photos, the facts guests decide by, and one action: Open website.</li>
 <li><strong>Filters in plain language.</strong> Capacity, type of home, children and pets.</li>
-<li><strong>Facts that can be unknown.</strong> Pets and children show as allowed, not allowed or unknown, and are never guessed.</li>
+<li><strong>Facts that can be unknown.</strong> Pets and children show as allowed, not allowed or unknown.</li>
 <li><strong>Mobile.</strong> The map, search and cards adapted to a narrow screen.</li>
 </ul>
 <ul class="thumb-gallery" role="list" aria-label="Pleasant Street screens">
@@ -155,7 +154,7 @@
 </div></div></section>
 
 <section class="case-story-step" id="next-step" aria-labelledby="next-step-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="next-step-title">Next step: a self&#8209;improving pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
-<p class="portfolio-reading">The checks, the test set and the console are in place. The next step closes the loop: when an audit finds a mistake, an agent proposes a fix as a new rule with its check, I approve it in the console, and the test set runs it before it reaches the map.</p>
+<p class="portfolio-reading">Today, when an audit holds an area, it comes to me, and I have the fix written as a new rule with its check. The test set runs the rule before it joins every run. Next, an agent will propose the fix itself. I’ll approve it in the console, and the test set will run it as before.</p>
 <p class="portfolio-reading">The diagram shows how each fix is made today and which steps the fix agent will take over.</p>
 <div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">From an audit finding to a new rule</div></div></figcaption><a href="assets/pleasant-case/ps-next-step.webp" rel="noopener" target="_blank"><img alt="Every run goes to the AI audit before publishing; an area that passes goes live on the map. When most homes disagree, the area is held and goes to Sandy in the console, who asks Claude Code for a fix; the new check passes the test set and joins every run. Coming soon, in green: the audit sends a value that does not match its quote to a fix agent, which proposes a rule and its check to Sandy; she approves, and the test set runs it." loading="lazy" src="assets/pleasant-case/ps-next-step.webp"/></a></figure></div></div>
 </div></div></section>
