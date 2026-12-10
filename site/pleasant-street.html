@@ -64,10 +64,9 @@
 </div>
 </section>
 <section class="case-story-step" id="context" aria-labelledby="context-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="context-title">Context</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
-<div class="ps-row"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">How the free map brings hosts to Lazy</div></div></figcaption><a href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.webp"/></a></figure></div>
+<div class="ps-row"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The map and Lazy</div></div></figcaption><a href="assets/pleasant-case/ps-loop.webp" rel="noopener" target="_blank"><img alt="A loop of four cards: Pleasant Street, a guest, the host’s own website and Lazy. The guest finds a home on the map and books direct; the host sees guests come from the map and comes to Lazy; every Lazy site joins the map." loading="lazy" src="assets/pleasant-case/ps-loop.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading">I run <a href="https://lazy.vacations">Lazy</a>, a website service for hosts who take direct bookings. To bring guests to those websites, I’m building Pleasant Street, a map of direct-booking homes. It has to be as complete as possible: only then does it become a valuable free resource that earns guests’ trust and their traffic.</p>
-<p class="portfolio-reading">The diagram shows that cycle from start to finish.</p>
 </div>
 </div>
 </div></div></section>
@@ -84,7 +83,7 @@
 </ol>
 <h3>Key decisions</h3>
 <p class="portfolio-reading">So I split the work between code and AI agents:</p>
-<div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks of AI agents and the decisions that answer them</div></div></figcaption><a href="assets/pleasant-case/ps-decisions.webp" rel="noopener" target="_blank"><img alt="Four challenges on the left joined to the decisions on the right, each line labelled with its result; a trade-off card below." loading="lazy" src="assets/pleasant-case/ps-decisions.webp"/></a></figure></div>
+<div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks and decisions</div></div></figcaption><a href="assets/pleasant-case/ps-decisions.webp" rel="noopener" target="_blank"><img alt="Four challenges on the left joined to the decisions on the right, each line labelled with its result; a trade-off card below." loading="lazy" src="assets/pleasant-case/ps-decisions.webp"/></a></figure></div>
 <div class="ps-text">
 <ul class="portfolio-reading">
 <li><strong>Code</strong> runs the process: the steps, their order, the sources and the budget.</li>
@@ -95,8 +94,7 @@
 </ul>
 </div>
 </div>
-<p class="portfolio-reading">The next diagram follows one real home through the quote check.</p>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Quote check on a home in Elk, California</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div></div>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Quote check on one home</div></div></figcaption><a href="assets/pleasant-case/ps-quote-check.webp" rel="noopener" target="_blank"><img alt="A home in Elk, California: the host’s page, what a small AI model read blind during the audit, the script’s check and the result. Guests 8, quote 8 Guests: kept. Bedrooms 3, quote 2 Bedrooms: refused; the model probably took the 3 from 3 Bathrooms." loading="lazy" src="assets/pleasant-case/ps-quote-check.webp"/></a></figure></div></div>
 <h3>How the pipeline works</h3>
 <ol class="portfolio-reading">
 <li><strong>Plan.</strong> Code picks the next areas in the order I set, within the budget.</li>
@@ -105,14 +103,14 @@
 <li><strong>Check.</strong> Field rules, then an AI audit of 10 random homes.</li>
 <li><strong>Publish.</strong> Code publishes the area and confirms it is live.</li>
 </ol>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The five pipeline steps for one tourist area: who runs each and what it costs</div></div></figcaption><a href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp"/></a></figure></div></div>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Five steps for one area</div></div></figcaption><a href="assets/pleasant-case/ps-flow.webp" rel="noopener" target="_blank"><img alt="Five steps top to bottom with columns for Sandy, the script and AI agents, and the cost of each step." loading="lazy" src="assets/pleasant-case/ps-flow.webp"/></a></figure></div></div>
 <details class="figure-more" id="checks"><summary>See more: architecture<span aria-hidden="true">+</span></summary>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Parts of the system and what passes between them</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">System architecture</div></div></figcaption><a href="assets/pleasant-case/ps-system.webp" rel="noopener" target="_blank"><img alt="The console, the pipeline from planning to publishing, the records each part writes, and the sources on the web." loading="lazy" src="assets/pleasant-case/ps-system.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><strong>Architecture, level 1: the system at a glance.</strong></p>
 </div>
 </div>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The 14 checks between a host’s page and the map</div></div></figcaption><a href="assets/pleasant-case/ps-checks.webp" rel="noopener" target="_blank"><img alt="The pipeline parts in run order with their checks phrased as questions, and the outcome of each no." loading="lazy" src="assets/pleasant-case/ps-checks.webp"/></a></figure></div>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">The 14 checks</div></div></figcaption><a href="assets/pleasant-case/ps-checks.webp" rel="noopener" target="_blank"><img alt="The pipeline parts in run order with their checks phrased as questions, and the outcome of each no." loading="lazy" src="assets/pleasant-case/ps-checks.webp"/></a></figure></div>
 <div class="ps-text">
 <p class="portfolio-reading"><strong>Architecture, level 2: components and checks.</strong> Sources, agents, code and records, and where each check sends a failure.</p>
 </div>
@@ -149,8 +147,7 @@
 
 <section class="case-story-step" id="next-step" aria-labelledby="next-step-title"><header class="case-story-heading"><div class="portfolio-accordion-heading"><h2 id="next-step-title">Next step: a self&#8209;improving pipeline</h2></div></header><div class="case-story-detail"><div class="portfolio-accordion-body">
 <p class="portfolio-reading">Today, when an audit holds an area, it comes to me, and I have the fix written as a new rule with its check. The test set runs the rule before it joins every run. Next, an agent will propose the fix itself. I’ll approve it in the console, and the test set will run it as before.</p>
-<p class="portfolio-reading">The diagram shows how each fix is made today and which steps the fix agent will take over.</p>
-<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">From an audit finding to a new rule</div></div></figcaption><a href="assets/pleasant-case/ps-next-step.webp" rel="noopener" target="_blank"><img alt="Every run goes to the AI audit before publishing; an area that passes goes live on the map. When most homes disagree, the area is held and goes to Sandy in the console, who asks Claude Code for a fix; the new check passes the test set and joins every run. Coming soon, in green: the audit sends a value that does not match its quote to a fix agent, which proposes a rule and its check to Sandy; she approves, and the test set runs it." loading="lazy" src="assets/pleasant-case/ps-next-step.webp"/></a></figure></div></div>
+<div class="ps-row ps-row-below ps-row-wide"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">From a mistake to a rule</div></div></figcaption><a href="assets/pleasant-case/ps-next-step.webp" rel="noopener" target="_blank"><img alt="Every run goes to the AI audit before publishing; an area that passes goes live on the map. When most homes disagree, the area is held and goes to Sandy in the console, who asks Claude Code for a fix; the new check passes the test set and joins every run. Coming soon, in green: the audit sends a value that does not match its quote to a fix agent, which proposes a rule and its check to Sandy; she approves, and the test set runs it." loading="lazy" src="assets/pleasant-case/ps-next-step.webp"/></a></figure></div></div>
 </div></div></section>
 </div>
 </main>
