@@ -1353,8 +1353,7 @@ body.ps-page .original-study .case-story-heading{--case-story-h2-size:48px}
 @media(max-width:700px){body.ps-page .original-study .case-story-heading{--case-story-h2-size:40px}}
 body.ps-page .original-study .case-story-heading h2{color:var(--accent)}
 body.portfolio-template.case-study.ps-page .original-study .portfolio-accordion-body > h3{font-size:calc(var(--type-h3) + 4px)}
-body.ps-page .ps-strengths .rc7-card{grid-column:span 3}
-@media(max-width:1000px){body.ps-page .ps-strengths .rc7-card{grid-column:span 6}}
+body.ps-page .ps-strengths .rc7-card{grid-column:span 4}
 @media(max-width:700px){body.ps-page .ps-strengths .rc7-card{grid-column:1/-1}}
 @media(max-width:700px){body.ps-page .rc7-card{grid-column:1/-1}}
 @media(max-width:1000px){body.ps-page .ps-row{display:flex;flex-direction:column;gap:var(--space-6);margin-bottom:var(--space-8)}body.ps-page .ps-row > .portfolio-evidence{float:none;width:auto;margin:0;order:1}}
