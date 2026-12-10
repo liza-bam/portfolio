@@ -83,16 +83,16 @@
 <li>Hide their progress.</li>
 </ol>
 <h3>Key decisions</h3>
-<p class="portfolio-reading">So I built a pipeline instead: a fixed process that code runs, one tourist area at a time. Each decision answers one of those problems:</p>
+<p class="portfolio-reading">So I split the work between code and AI agents:</p>
 <div class="ps-row ps-row-two"><div class="portfolio-evidence"><figure class="figure-panel"><figcaption class="figure-caption"><div><div class="figure-title">Risks of AI agents and the decisions that answer them</div></div></figcaption><a href="assets/pleasant-case/ps-decisions.webp" rel="noopener" target="_blank"><img alt="Four challenges on the left joined to the decisions on the right, each line labelled with its result; a trade-off card below." loading="lazy" src="assets/pleasant-case/ps-decisions.webp"/></a></figure></div>
 <div class="ps-text">
-<ol class="portfolio-reading">
-<li>Code sets the steps, their order and the sources. An agent is called only to search, to read what scripts can’t, or to audit a sample.</li>
-<li>Every mistake an audit finds becomes a rule, and every page from then on is checked for it.</li>
-<li>A script compares every value an agent returns with the words it quoted, and refuses any value the quote doesn’t support.</li>
-<li>Each area gets a spending limit before it starts, so a stuck agent stops there.</li>
-<li>One console shows every area and every run, so nothing sits unseen.</li>
-</ol>
+<ul class="portfolio-reading">
+<li><strong>Code</strong> runs the process: the steps, their order, the sources and the budget.</li>
+<li><strong>Agents</strong> are called in only for work that needs judgement, such as finding homes and reading their pages.</li>
+<li><strong>Checks</strong> test everything the agents return before it reaches the map.</li>
+<li><strong>Rules</strong> grow from the checks: a recurring mistake becomes a permanent rule.</li>
+<li><strong>A console</strong> shows where every area stands.</li>
+</ul>
 <p class="portfolio-reading">One decision is a trade-off rather than a fix. When a page doesn’t give guests, bedrooms or bathrooms, the pipeline records the most probable value as an estimate, so the map stays complete. Pets and children are never guessed.</p>
 </div>
 </div>
