@@ -695,6 +695,11 @@ body.case-study.tint-alare{--sheet:#faf7fb;--canvas:#efe7f2;--dot:#cfbcd8;--acce
 body.portfolio-template.case-study.tint-alare :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 body.case-study.tint-intuit{--sheet:#f8fafe;--canvas:#e9eff9;--dot:#c3d2ee;--accent:#1d5fd6;--accent-text:#1d5fd6;--accent-dark:#1648a3;--accent-tint:#e8effc;--border-subtle:#d9e3f4;--rule:#c9d7ef;--band:#eff4fc}
 body.portfolio-template.case-study.tint-intuit :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
+body.case-study.tint-ce{--sheet:#f6f9fc;--canvas:#e6eef7;--dot:#bccde3;--accent:#1f6aad;--accent-text:#1f6aad;--accent-dark:#174f82;--accent-tint:#e3eef8;--border-subtle:#d3e0ee;--rule:#c4d5e8;--band:#edf3fa}
+body.portfolio-template.case-study.tint-ce :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
+/* Connected Employee: phone prototypes need the full phone height inside their figure. */
+body.portfolio-template.tint-ce .case-embed.ce-prototype iframe{height:900px}
+@media(max-width:760px){body.portfolio-template.tint-ce .case-embed.ce-prototype iframe{height:1180px}}
 body.case-study.tint-agents{--sheet:#f8f8f9;--canvas:#ebecef;--dot:#c5c8d0;--accent:#c2410c;--accent-text:#b23c0b;--accent-dark:#8f300a;--accent-tint:#fbeae2;--border-subtle:#dcdde3;--rule:#cfd1d8;--band:#f1f2f4}
 body.portfolio-template.case-study.tint-agents :is(img,video,iframe,.figure-panel,.video-open,.video-open-poster,.figure-artwork-fit,.figure-video,.case-embed,.portfolio-evidence-link,.rc7-card,.case-lesson-card,.business-card,.chart-panel){border-radius:0!important}
 /* Intuit: Discover in two columns, text and picture, on large screens only */
