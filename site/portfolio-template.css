@@ -659,6 +659,14 @@ body.portfolio-template .case-header > h1{font-size:64px}
 /* Anything on the teal accent is white. */
 body.portfolio-template .video-open-play,body.portfolio-template .video-open-play svg{color:#fff!important;fill:#fff!important}
 body.portfolio-template .video-open-play svg path{fill:#fff}
+/* Video tile controls. The film plays inside the tile, no native controls: the play badge plays and pauses, a sound button sits on the right, a thin line under the picture shows progress and seeks (video-tile.js). Thin frame around every tile. */
+.video-open[data-film]{border:1px solid var(--border-subtle)}
+.video-open video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#223640;border-bottom:1px solid var(--border-subtle);cursor:pointer}
+button.video-open-play{border:0;padding:0;cursor:pointer}
+.video-open-sound{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;margin-left:auto;padding:0;border:0;background:none;color:var(--text-primary,#223640);cursor:pointer}
+.video-open-sound svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.video-open-progress{display:block;height:4px;background:var(--border-subtle);cursor:pointer}
+.video-open-progress i{display:block;width:0;height:100%;background:var(--accent)}
 body.portfolio-template .portfolio-filter-pill[aria-pressed="true"],body.portfolio-template .portfolio-section-link[aria-current],body.portfolio-template .case-link,body.portfolio-template .blueprint-open.is-active{color:#fff!important}
 body.portfolio-template .portfolio-filter-pill[aria-pressed="true"] *{color:#fff}
 /* Keep metric numerals proportional to the available card width. */

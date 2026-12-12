@@ -837,7 +837,7 @@ body.portfolio-template .case-header.has-links:has(> .case-title) > .case-facts 
 body.portfolio-template .case-header.has-links:has(> .case-title) > .case-title > :not(h1):last-child { margin-bottom: var(--space-8); }
 body.portfolio-template .case-header.has-links:has(> .case-title) > .case-facts { margin-bottom: 0; }
 /* Facts: a list, one "Label: value" line each, with the shared list rhythm (--list-item-gap, --list-line-height); no card, band, dividers or logos. */
-body.portfolio-template.case-study .case-header.has-links:has(> .case-title) > .case-facts { grid-template-columns: minmax(0, 1fr); gap: var(--list-item-gap, 4px); max-width: 70%; margin-inline: 0; padding: 0; background: none; border: 0; }
+body.portfolio-template.case-study .case-header.has-links:has(> .case-title) > .case-facts { grid-template-columns: minmax(0, 1fr); gap: var(--list-item-gap, 4px); max-width: none; margin-inline: 0; padding: 0; background: none; border: 0; }
 body.portfolio-template.case-study .case-header.has-links:has(> .case-title) > .case-facts > div { display: block; padding: 0; border: 0; }
 body.portfolio-template.case-study .case-header.has-links:has(> .case-title) > .case-facts :is(dt, dd) { display: inline; margin: 0; font: var(--body-weight, 400) var(--type-body)/var(--list-line-height, 1.5) var(--font-body); letter-spacing: 0; text-transform: none; color: var(--text-primary); }
 body.portfolio-template.case-study .case-header.has-links:has(> .case-title) > .case-facts dt { font-weight: 600; }
