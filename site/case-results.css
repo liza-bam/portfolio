@@ -826,6 +826,8 @@ body.portfolio-template .opening-title.case-header.has-links:has(> .case-title) 
   grid-template-rows: auto auto auto auto 1fr;
   row-gap: 0;
 }
+/* Explainer films: the film rows use the header's column gap, so the header video lines up with the text column below. */
+@media (min-width: 1000px) { body.films-page .case-story-detail .portfolio-evidence-grid.cols-2 { column-gap: calc(var(--space-16) + var(--space-4)); } }
 body.portfolio-template .case-header.has-links > .case-title { display: contents; }
 body.portfolio-template .case-header.has-links:has(> .case-title) > .case-title > h1 { grid-column: 1; grid-row: auto; margin: 0 0 var(--space-4); text-wrap: balance; }
 /* Title and subtitle in the page's dark accent; the subtitle a step smaller and medium weight. */
