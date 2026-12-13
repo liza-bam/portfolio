@@ -143,3 +143,4 @@
 /* Book pages: section headings at the same size as the other case studies. */
 :is(.noah-case,.panic-case) :is(.book-section-title,.book-phone h2){font:400 clamp(26px,3.2vw,36px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:56px 0 16px}.noah-case :is(.book-section-title,.book-phone h2){color:var(--accent)}.panic-case .book-phone h2{color:var(--ink)}
 :is(.noah-case,.panic-case) .book-phone h3{font:500 clamp(18px,2vw,22px)/1.25 Inter,system-ui,sans-serif;color:var(--ink);margin:28px 0 10px}
+.book-buy{display:inline-flex;align-items:center;margin-top:20px}
