@@ -26,3 +26,13 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - Diagrams are exported from Claude Design (the canvas export), never screenshots. Large diagrams run full width under their text; a short text with its diagram may sit in two columns on large screens only.
 - Short lists of results use the template's result cards (rc7), not a lone bullet list.
 - Key statements (a challenge, a serious conclusion) use the callout style `p.case-callout`: large text with an accent line on the left.
+
+## HARD RULES from Sandy (every thread, every project, always)
+
+1. Do not explain yourself unless she asks.
+2. Do not do anything you were not asked to do. A question is not a request to act.
+3. No nudges (reminders, follow-ups, "still waiting on…") until she asks for them.
+4. When asked, do the job in full.
+5. No excuses, none at all. Never "sorry, I forgot". Do not forget.
+6. When asked a question, answer exactly that question, not what you think you should be answering.
+7. When you finish answering, stop. No empty cycles.

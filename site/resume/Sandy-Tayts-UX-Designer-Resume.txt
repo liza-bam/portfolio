@@ -1,55 +1,55 @@
 Sandy (Alexandra) Tayts
-Senior Product and Service Designer
+Senior UX, Product and Service Designer
 San Francisco Bay Area, CA | sandy.tayts.com | linkedin.com/in/atayts
 
 SUMMARY
-Senior product and service designer who turns complex workflows into usable systems, including e-commerce and reliable AI-agent products. I work in Adobe Creative Suite, Sketch, Keynote, Jira, and Figma connected to Claude Design.
+AI-native senior UX, product and service designer who designs and improves portal and product experiences across the SDLC: clarifies requirements, dependencies, and updates across teams and tracks, designs and refines screens and user experiences in Figma, keeps design decisions, assumptions, and changes organized and documented, and supports testing with functional insights.
 
 EXPERIENCE
 
 Founder and Service Design Consultant
 InkPromptu | Oct 2023 – Present
-- Pleasant Street · Founder, Product Designer & AI Systems Architect. A launched, searchable map of independent vacation homes, built from hosts’ own websites by an AI-agent pipeline with human review.
-- Designed and built an AI-agent pipeline with a human-in-the-loop review console, evaluation test sets (evals), and 14 automated checks, turning host websites into a searchable map of independent vacation homes.
-- Designed the guest map, search, filters, and responsive mobile experience in Claude Design, with a design system shared with Lazy.
-- Set a process in which code controls agent orchestration and AI agents only search and read, with prompt engineering and context engineering for every agent step, so every failure is visible, testable, and becomes a new rule.
-- LAZY · Founder, Product Designer & Builder. A website no-code builder for vacation-rental hosts, built on research into what makes guests book direct.
-- Researched with host communities. Research clearly showed that guest trust is the main barrier to direct bookings.
-- Prototyped an editor hosts can’t break using Claude Design connected to Figma, then built a design system on design tokens with seven layouts and one-click skins.
-- Shipped to production in four months with Claude Code and Codex, with stories, backlog, and design handoff in Jira, including a guest-facing AI assistant built with prompt engineering and context engineering, and reached 10 live hosts within five weeks of launch.
-- Rancourt & Co. · Shopify consultant and service designer. E-commerce UX, data design, and information architecture for a heritage handsewn footwear brand’s Shopify store. The brand made Team USA’s Olympic ceremony shoes and makes shoes for Saint Laurent, Ralph Lauren, Brooks Brothers, Cole Haan, and Sperry.
-- Built personas and ran discovery workshops, heuristic evaluation, card sorting, A/B tests, and six moderated usability tests, restructuring the information architecture to cut the main menu from nine items to five.
-- Built a product data model in Shopify metaobjects, cutting 14,000+ product patterns to 150.
-- Designed the store in Claude Design connected to Figma, built it in Claude Code using prompt engineering and context engineering, and set it up for the brand’s team to run.
-- Raised mobile Lighthouse performance from 37 to 100 and accessibility from 85 to 100 (WCAG, ADA, Section 508), fixed 11,525 broken URLs, and cut third-party apps from 24 to 2, keeping search rankings.
+Design and consulting practice: AI-native design, AI product design, UI/UX design, service design, end-to-end product development across the SDLC, Shopify and Salesforce consulting.
+- Pleasant Street · Founder, Product Designer & AI Systems Architect. A searchable map of independent vacation homes, built from hosts’ own websites by an AI-native pipeline with human review.
+- Designed and built an AI-native pipeline of LLM agents with a human-in-the-loop review console, evals, and 14 automated checks, turning host websites into a searchable map.
+- Designed and refined the guest map screens and user experience: search, filters, interaction design, responsive web and mobile, and a design system shared with Lazy.
+- Set and documented a process in which code controls agent orchestration and AI agents only search and read, with prompt and context engineering for every step, so every failure is visible, testable, and becomes a new rule.
+- LAZY · Founder, Product Designer & Builder. A no-code website builder (SaaS) for vacation-rental hosts, built 0 to 1 on research into direct booking.
+- Ran UX research with host communities, which showed that guest trust is the main barrier to direct bookings.
+- Designed and refined an editor hosts can’t break in Claude Design and Figma, from user flows and wireframes to high-fidelity prototypes, then built a design system on design tokens with seven layouts and one-click skins.
+- Shipped to production in four months across the full SDLC with Claude Code, Codex, and Jira, including a guest-facing conversational AI assistant; 10 live hosts within five weeks.
+- Rancourt & Co. · Shopify consultant and service designer. AI-native rebuild of a heritage handsewn footwear brand’s Shopify store: data design, information architecture, and e-commerce UX. The brand made Team USA’s Olympic ceremony shoes and makes shoes for Saint Laurent, Ralph Lauren, Brooks Brothers, Cole Haan, and Sperry.
+- Built personas and ran discovery workshops, heuristic evaluation, card sorting, A/B tests, and six usability tests; the new navigation cut the main menu from nine items to five.
+- Cleaned, organized, and structured the product database with Claude Code, human in the loop: proved each step on a sample, reviewed it, then migrated 1,400 products into 150 patterns in Shopify metaobjects.
+- Documented requirements and changes in one list of three tiers (launch, next, later), with a written definition of done and seven planned phases.
+- Designed and refined the store screens in Claude Design and Figma, built the front end in Claude Code, ran design QA, and set it up for the brand’s team to run.
+- Raised mobile Lighthouse performance from 37 to 100 and accessibility from 85 to 100 (WCAG, ADA, Section 508), fixed 11,525 broken URLs, cut third-party apps from 24 to 2, and added structured FAQ content for AI answers, keeping search rankings.
+- Case studies: Pleasant Street: https://sandy.tayts.com/pleasant-street.html; LAZY: https://sandy.tayts.com/lazy.html; Rancourt & Co.: https://sandy.tayts.com/rancourt.html; Multi-Entity Accounting Platform (AI-native concept): https://sandy.tayts.com/intuit/
 
 Managing Consultant
 Wipro Digital Transformation | Mar 2019 – Aug 2023
-Design lead for the practice’s North America branch, hands-on in every engagement below: solutions for 60+ RFP responses, design standards including accessibility (Section 508, ADA), design reviews, and hiring.
-- BP sales modernization · UX and service designer, DocuSign delivery lead · 2021–2023. Redesigned sales across four markets ($2.1B annually): four processes became one with 25% fewer steps and deal cycle time fell from 15.5 to 8 days. Delivered the largest US DocuSign CLM implementation as of 2023.
-- Led design across the Salesforce, Automation, and DocuSign teams in Jira-run agile delivery: personas, journey maps, service blueprints, heuristic evaluation, card sorting, A/B testing, and a Center of Excellence.
-- Consolidated 60,000 pages of market-specific contracts into a modular template architecture under 1,000 pages.
-- Defined the Salesforce-to-DocuSign lifecycle and data model; OAuth 2 integration removed up to 95% of duplicate entry.
-- EY Digital Hub · UX and service designer, Wipro proposal team · 2019–2020. Designed Digital Hub, a proactive IT-support service planned as a phone app and the centerpiece of Wipro’s 2019 EY bid, rated the strongest part of the proposal.
-- Directed discovery (workshops, interviews, 30+ surveys, personas, card sorting, heuristic evaluation) and mapped customer journeys and service blueprints.
-- Aligned the Automation, ServiceNow, and Genesys teams on one support model: self-service, AI bots, humans.
-- Consolidated 3+ support channels into one app with a single information architecture, addressing six root causes behind 76% of tickets; delivered wireframes, a phone-app prototype, and a design system in Figma, a wireflow explorer, and a five-year roadmap.
-- Practice assignment · Digital Hub and Connected Employee · Product owner and designer. Wipro offer for HR and IT automation based on AI personalization. Clients: BP, Humana, EY, Warner Bros., Estée Lauder.
+Design lead for the practice’s North America branch, hands-on in every engagement below: presales solution design for 60+ RFPs, design standards and accessibility (Section 508, ADA), design reviews, mentoring, hiring.
+- Engagement · BP sales modernization · UX and service designer, DocuSign delivery lead · 2021–2023. Process redesign and workflow automation for sales in four markets ($2.1B annually): four processes became one with 25% fewer steps, and deal cycle time fell from 15.5 to 8 days. Largest US DocuSign CLM implementation as of 2023.
+- Led design across Salesforce, Automation, and DocuSign teams and tracks in Agile delivery, clarifying requirements, dependencies, and updates: stakeholder management, personas, process mapping, journey maps, service blueprints, and a Center of Excellence.
+- Kept the project’s Jira: stories, backlog, design decisions, assumptions, and changes.
+- Consolidated 60,000 pages of market contracts into a modular template architecture under 1,000 pages.
+- Defined the Salesforce-to-DocuSign lifecycle, data model, and data migration, and worked with developers through the SDLC to production; OAuth 2 integration cut duplicate entry by up to 95%.
+- Engagement · EY Digital Hub · UX and service designer, Wipro proposal team · 2019–2020. Designed Digital Hub, an omnichannel IT-support and employee experience (EX) portal and the centerpiece of Wipro’s 2019 EY bid, rated the strongest part of the proposal.
+- Directed discovery and UX research (stakeholder workshops, user interviews, 30+ surveys, personas, card sorting, heuristic evaluation) and mapped customer journeys and service blueprints.
+- Worked across Automation, ServiceNow, and Genesys teams to clarify requirements and align on one model: self-service, conversational AI, humans.
+- Consolidated 3+ support channels into one mobile app with a single information architecture, addressing six root causes behind 76% of tickets; delivered user flows, wireframes, portal screens, data visualizations, a high-fidelity prototype, and a design system in Figma, a wireflow explorer, and a five-year roadmap.
+- Practice assignment · Digital Hub and Connected Employee · Product owner and designer. Wipro offer for HR and IT automation based on AI personalization. Connected Employee, built on the same principle as Digital Hub, integrates HR applications into one personalized worker portal experience on mobile and desktop.  Clients: BP, Humana, EY, Warner Bros., Estée Lauder.
+- Case studies: Sales modernization at BP: https://sandy.tayts.com/bigoil.html; EY Digital Hub: https://sandy.tayts.com/dh.html; EY Digital Hub wireflow explorer: https://sandy.tayts.com/dh-map/wireflows.html; Connected Employee and Digital Hub: https://sandy.tayts.com/connected-employee.html
 
 UX Designer
 CAFEX | Sep 2015 – Sep 2018
-Designed the Angular front end and design system for an omnichannel Microsoft Dynamics CRM app: personas, heuristic evaluation, card sorting, customer journeys, with stories and design handoff in Jira. Won Microsoft approval on the first design-to-development handoff and preferred-product status within four months.
-
-UX/UI Designer and Design Manager
-Looped In | 2015
-- Looped In, a launched phone app that rewarded students for everyday campus activities and that each university could make its own. Several teams built its features; I managed the design.
-- Mapped stakeholders and rewards and designed six everyday journeys (pay, send money, find events, get rewards, buy books, find places to eat) and the acceptance-testing user flow.
-- Designed a skin system in which each college chose its widgets, menu, colors, and graphics, with a custom icon font and color presets: 150 screens designed and built in one month, four universities onboarded.
+Designed the Angular front end and design system for an omnichannel Microsoft Dynamics CRM app (B2B SaaS) in Agile sprints across the SDLC with Jira: personas, heuristic evaluation, card sorting, customer journeys, user flows. Won Microsoft approval on the first design-to-development handoff and preferred-product status within four months.
 
 SKILLS
-User experience: UX and UI design in Figma, service design, journey maps and service blueprints, user research and moderated testing, information architecture, data modeling, design systems, accessibility (Section 508, ADA), e-commerce UX (Shopify), Adobe Creative Suite, Sketch, Keynote, Figma connected to Claude Design
-Product: Product ownership, roadmap and prioritization, outcome metrics, stakeholder and cross-functional alignment, Jira
-AI: AI product design, AI prototyping, building with Claude Code and Codex, system prompts and context engineering
+Portal analysis: worker portal experiences, portal screens and user experiences, UI/UX design in Figma, requirements, dependencies, and updates, collaboration across teams and tracks, documentation of design decisions, assumptions, and changes, testing support, functional insights, functional QA, SDLC, Agile
+Research and design: UX research, user interviews, personas, service design, journey maps, service blueprints, card sorting, heuristic evaluation, usability testing, A/B testing, information architecture, user flows, data visualization, prototyping, design systems, accessibility (WCAG, Section 508)
+AI-native: AI-native design, LLM agents, human in the loop, prompt and context engineering, evals, conversational AI
+Tools: Figma, Claude Design, Claude Code, Codex, Jira, Shopify, Salesforce, DocuSign CLM, ServiceNow, Angular
 
 CERTIFICATIONS
 - Project Management Professional (PMP) — PMI
@@ -57,4 +57,4 @@ CERTIFICATIONS
 - Service Designer — Cooper Professional Education
 - UX Designer, Strategy Designer, Business Analyst, AI Associate, Platform Developer, Platform App Builder, Administrator — Salesforce
 - Prompt Engineering for ChatGPT — Vanderbilt University
-- Author of about 20 books on Adobe software
+- Author of more than 20 bestselling books on graphic software
