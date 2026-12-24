@@ -9,6 +9,8 @@ name: Publish sandy.tayts.com
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 */6 * * *'   # keeps the number of Pleasant Street homes current
   workflow_dispatch: {}
 
 concurrency:
@@ -38,10 +40,16 @@ jobs:
           sparse-checkout: |
             /site/
             /scripts/build-markdown.py
+            /scripts/homes-count.py
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      # If pleasant.vacations can't be read, the page keeps the number saved in the repo.
+      - name: Update the number of homes
+        continue-on-error: true
+        run: python3 scripts/homes-count.py site
 
       # Markdown copies of the sitemap pages, for agents (page.html -> page.md).
       - name: Build Markdown copies

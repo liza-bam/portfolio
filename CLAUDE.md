@@ -16,6 +16,9 @@ Printed case studies (BP, EY) and their sources: `site/printed-portfolio/`. The 
 - When something is needed from Sandy, ask for one specific action, briefly.
 - Titles, headings and captions (site, case drafts, diagrams, anything for this portfolio): plain and descriptive, written for a serious portfolio of a senior specialist. A title says what the section or picture shows. Never a slogan, a catchy phrase, wordplay or a newspaper-style headline (no "One value, one quote", "Probable beats empty", "The loop that makes the map pay"). Check every title you write against this rule before it goes anywhere.
 
+## Number of homes
+- Never type the number of Pleasant Street homes. Write `<span data-homes="total">…</span>`: `scripts/homes-count.py` fills it with the live number on every publish and every 6 hours.
+
 ## Pleasant Street case (site/pleasant-street.html) — layout rules, this case only for now
 - Founder case study structure: Overview, then Context · Pipeline · Design · Outcome · Lessons. Text draft: https://claude.ai/artifact/BigG97wvxPKAqNvXhXBcA1
 - The header has no contents menu: only the logo and the close cross (Sandy, 2026-11-29).
