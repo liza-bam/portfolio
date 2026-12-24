@@ -1379,6 +1379,154 @@ body.ps-page .ps-strengths .rc7-card{grid-column:span 4}
   body.ps-page .ps-contents.is-open ul{display:flex}
 }
 
+/* Pleasant Street startup case: the summary in four cards and the diagrams drawn in HTML, so they read on a phone */
+body.ps-page .original-study .portfolio-accordion-body > .portfolio-evidence{margin:var(--space-6) 0 var(--space-10)}
+body.portfolio-template.case-study.ps-page .original-study .ps-four > .rc7-card{grid-column:span 3}
+body.portfolio-template.case-study.ps-page .original-study .ps-four .ps-vis{padding:var(--space-5);overflow:hidden}
+body.portfolio-template.case-study.ps-page .original-study .ps-four .ps-big{font-size:40px}
+body.portfolio-template.case-study.ps-page .original-study .ps-four > .rc7-card h4{margin-inline:var(--space-5)}
+body.portfolio-template.case-study.ps-page .original-study .ps-four > .rc7-card > p{margin-inline:var(--space-5)}
+body.ps-page .ps-four h4 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+body.portfolio-template.case-study.ps-page .original-study .ps-four .ps-vis:has(.ps-crop){padding:0}
+body.ps-page .ps-crop{width:100%;height:100%;object-fit:cover;object-position:left top}
+body.portfolio-template.case-study .original-study .ps-prices{display:grid;gap:var(--space-2);margin:0;padding:0;list-style:none}
+body.portfolio-template.case-study .original-study .ps-prices li{margin:0;padding:0;font:400 15px/1.25 var(--font-body);color:var(--ink,#17363c)}
+body.ps-page .ps-prices b{display:block;font-weight:700;font-size:19px;color:var(--accent-dark)}
+body.ps-page :is(.ps-two,.ps-flow,.ps-pay,.ps-canvas,.ps-area,.ps-needs,.ps-bars,.ps-now,.ps-again,.ps-source){--ps-ink:#333638;--ps-guest:#e3edf9;--ps-map:#e0f2e4;--ps-lazy:#fde6ee;--ps-quiet:#f3f6f7;font-family:Inter,sans-serif;color:var(--ps-ink)}
+body.portfolio-template.case-study.ps-page .original-study :is(.ps-two,.ps-flow,.ps-pay,.ps-canvas,.ps-area,.ps-needs,.ps-bars) :is(h4,p,ul,ol,li,b,span){margin:0;font-family:Inter,sans-serif;letter-spacing:0;text-transform:none}
+body.portfolio-template.case-study.ps-page .original-study :is(.ps-two,.ps-flow,.ps-pay,.ps-canvas,.ps-area,.ps-needs) :is(p,li,span){font-size:15px;line-height:1.45;color:var(--ps-ink)}
+body.portfolio-template.case-study.ps-page .original-study :is(.ps-two,.ps-flow,.ps-pay,.ps-canvas,.ps-area) b{display:block;font-size:17px;line-height:1.3;font-weight:600}
+body.portfolio-template.case-study.ps-page .original-study :is(.ps-two,.ps-canvas,.ps-area,.ps-bars) li{padding:0}
+body.portfolio-template.case-study.ps-page .original-study .ps-under span{display:block}
+body.portfolio-template.case-study.ps-page .original-study :is(.ps-two,.ps-canvas) h4{font-size:19px;line-height:1.3;font-weight:600;color:var(--ps-ink)}
+body.ps-page .original-study .ps-ic{display:block;width:72px;height:64px;object-fit:contain;border:0;background:none}
+body.ps-page .original-study :is(.ps-two,.ps-area,.ps-bars,.ps-canvas) :is(ul,ol),body.ps-page .original-study :is(ul.ps-bars,ol.ps-area){padding:0;list-style:none}
+/* dream and worries */
+body.ps-page .ps-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5)}
+body.ps-page .ps-side{padding:var(--space-6)}
+body.ps-page .ps-dream{background:var(--ps-map)}
+body.ps-page .ps-worry{background:var(--ps-lazy)}
+body.ps-page .ps-side ul{display:grid;gap:var(--space-4)}
+body.portfolio-template.case-study.ps-page .original-study .ps-side h4{margin-bottom:var(--space-5);font-size:22px}
+body.ps-page .ps-side li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:var(--space-4);align-items:center}
+/* from the map to the host */
+body.ps-page .ps-flow{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr) 92px minmax(0,1fr) 92px minmax(0,1fr);row-gap:var(--space-8)}
+body.ps-page .ps-node{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-1);min-height:180px;padding:var(--space-4) var(--space-3);border:1.5px solid var(--ps-ink);background:#fff;text-align:center}
+body.ps-page .original-study .ps-node .ps-ic{width:104px;height:84px;margin-bottom:var(--space-2)}
+body.ps-page .is-guest{background:var(--ps-guest)}
+body.ps-page .is-map{background:var(--ps-map)}
+body.ps-page .ps-arrow{position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0 var(--space-2);height:50%;text-align:center}
+body.ps-page .ps-arrow::before{content:"";position:absolute;left:6px;right:14px;bottom:-10px;height:2px;background:#4a7fd0}
+body.ps-page .ps-arrow::after{content:"";position:absolute;right:4px;bottom:-15px;border:6px solid transparent;border-left:10px solid #4a7fd0;border-right:0}
+body.portfolio-template.case-study.ps-page .original-study .ps-arrow span{font-size:14px;line-height:1.25;color:#55595c}
+body.ps-page .ps-under{position:relative;display:flex;align-items:center;gap:var(--space-4);padding:var(--space-4);border:1.5px solid var(--ps-ink)}
+body.ps-page .ps-under::before{content:"";position:absolute;bottom:100%;left:var(--up);width:2px;height:calc(var(--space-8) - 8px);background:var(--ps-ink)}
+body.ps-page .ps-under::after{content:"";position:absolute;bottom:calc(100% + var(--space-8) - 10px);left:calc(var(--up) - 5px);border:6px solid transparent;border-bottom:10px solid var(--ps-ink);border-top:0}
+body.ps-page .is-lazy{--up:calc(100% - 20%);grid-column:3/6;background:var(--ps-lazy)}
+body.ps-page .is-partners{--up:60%;grid-column:6/8;margin-left:var(--space-5);background:var(--ps-quiet)}
+/* who pays for what */
+body.ps-page .ps-pay{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--ps-ink)}
+body.ps-page .ps-price{padding:var(--space-5)}
+body.ps-page .ps-price + .ps-price{border-left:1.5px solid var(--ps-ink)}
+body.portfolio-template.case-study.ps-page .original-study .ps-price b{margin:var(--space-1) 0 var(--space-3);font-size:24px;line-height:1.2;color:var(--accent-dark)}
+body.ps-page .is-paid{background:var(--ps-lazy)}
+body.ps-page .is-next{background:repeating-linear-gradient(135deg,#fff 0 10px,var(--ps-quiet) 10px 20px)}
+/* the plan on one page */
+body.ps-page .ps-canvas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"prob prod prod cust" "host host guest guest" "part part cost rev";border:1.5px solid var(--ps-ink);background:var(--ps-ink);gap:1.5px}
+body.ps-page .ps-cell{padding:var(--space-5);background:#fff}
+body.ps-page .original-study .ps-cell .ps-ic{margin-bottom:var(--space-3)}
+body.portfolio-template.case-study.ps-page .original-study .ps-cell h4{margin-bottom:var(--space-2)}
+body.ps-page .ps-cell li + li,body.ps-page .ps-cell p + p{margin-top:var(--space-2)!important}
+body.ps-page .c-prob{grid-area:prob;background:var(--ps-lazy)}
+body.ps-page .c-prod{grid-area:prod;background:var(--ps-map)}
+body.ps-page .original-study .c-prod .ps-ic{width:130px;height:96px}
+body.portfolio-template.case-study.ps-page .original-study .c-prod p{font-size:18px}
+body.ps-page .c-cust{grid-area:cust;background:var(--ps-guest)}
+body.ps-page .c-host{grid-area:host}
+body.ps-page .c-guest{grid-area:guest}
+body.ps-page .c-part{grid-area:part}
+body.ps-page .c-cost{grid-area:cost}
+body.ps-page .c-rev{grid-area:rev;background:color-mix(in srgb,var(--ribbon-gold,#f4c04b) 26%,#fff)}
+/* four steps in every area */
+body.ps-page .original-study ol.ps-area{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-8);margin:0}
+body.ps-page .ps-area li{position:relative}
+body.ps-page .original-study .ps-area .ps-ic{width:112px;height:96px;margin-bottom:var(--space-3)}
+body.ps-page .ps-area li + li::before{content:"";position:absolute;left:calc(var(--space-8) * -1 - 4px);top:44px;width:26px;height:2px;background:var(--ps-ink)}
+body.ps-page .ps-area li + li::after{content:"";position:absolute;left:-14px;top:39px;border:6px solid transparent;border-left:10px solid var(--ps-ink);border-right:0}
+body.portfolio-template.case-study.ps-page .original-study .ps-again{margin:var(--space-6) 0 0;padding:var(--space-3) var(--space-4);border:1.5px dashed var(--ps-ink);font:500 15px/1.4 Inter,sans-serif}
+/* needs and design decisions */
+body.ps-page .ps-need{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:var(--space-6);align-items:center;padding:var(--space-5) 0;border-top:1px solid var(--border-subtle)}
+body.ps-page .ps-need-head{padding:0 0 var(--space-3);border-top:0}
+body.portfolio-template.case-study.ps-page .original-study .ps-need-head span{font-weight:600;color:var(--text-secondary)}
+body.ps-page .ps-said{display:grid;grid-template-columns:72px minmax(0,1fr);gap:var(--space-4);align-items:center}
+body.portfolio-template.case-study.ps-page .original-study .ps-said span{color:var(--accent-text);font-weight:600}
+body.portfolio-template.case-study.ps-page .original-study .ps-said p{font-size:18px;line-height:1.35;font-weight:600}
+body.portfolio-template.case-study.ps-page .original-study .ps-did p{font-size:16px;line-height:1.5}
+body.ps-page .original-study .ps-need > a img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top;border:1px solid var(--border-subtle)}
+/* two layouts */
+body.ps-page .ps-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5)}
+body.ps-page .original-study .ps-pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top}
+body.portfolio-template.ps-page .original-study ul.thumb-gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+/* survey bars: the bar is as long as the number */
+body.ps-page .original-study ul.ps-bars{display:grid;gap:var(--space-5);margin:0}
+body.ps-page .ps-bars li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:var(--space-4);align-items:start}
+body.portfolio-template.case-study.ps-page .original-study .ps-n{font-size:34px;line-height:1;font-weight:600;color:var(--accent-dark)}
+body.portfolio-template.case-study.ps-page .original-study .ps-t{font-size:15px;line-height:1.45}
+body.ps-page .ps-b{display:block;height:14px;margin-bottom:var(--space-2);background:linear-gradient(to right,var(--accent) var(--v),var(--accent-tint,#e3eef1) var(--v))}
+body.ps-page .ps-b36{--v:36%}
+body.ps-page .ps-b43{--v:43%}
+body.ps-page .ps-b49{--v:49%}
+body.ps-page .ps-b50{--v:50%}
+body.ps-page .ps-b57{--v:57%}
+body.ps-page .ps-b59{--v:59%}
+body.ps-page .ps-b60{--v:60%}
+body.ps-page .ps-b62{--v:62%}
+body.portfolio-template.ps-page .portfolio-table.ps-now{font-family:Inter,sans-serif;font-size:16px}
+body.portfolio-template.ps-page .ps-now thead th:first-child{width:18%}
+body.portfolio-template.ps-page .ps-now thead th:nth-child(n+2){width:41%}
+body.portfolio-template.ps-page .ps-now tbody td:nth-child(3){color:var(--accent-dark)}
+body.portfolio-template.case-study.ps-page .original-study .ps-source{margin:var(--space-3) 0 0;font:400 var(--type-small)/1.5 Inter,sans-serif}
+@media(max-width:1100px){body.portfolio-template.case-study.ps-page .original-study .ps-four > .rc7-card{grid-column:span 6}}
+@media(max-width:900px){
+ body.ps-page .ps-flow{grid-template-columns:minmax(0,1fr);row-gap:0}
+ body.ps-page .ps-node{flex-direction:row;flex-wrap:wrap;min-height:0;justify-content:flex-start;text-align:left;column-gap:var(--space-4);display:grid;grid-template-columns:88px minmax(0,1fr)}
+ body.ps-page .original-study .ps-node .ps-ic{grid-row:1/3;width:88px;height:72px;margin:0}
+ body.ps-page .ps-node b{align-self:end}
+ body.ps-page .ps-node span{align-self:start}
+ body.ps-page .ps-arrow{height:auto;min-height:56px;align-items:center;justify-content:flex-start;padding-left:64px;text-align:left}
+ body.ps-page .ps-arrow::before{left:43px;right:auto;top:4px;bottom:12px;width:2px;height:auto}
+ body.ps-page .ps-arrow::after{left:38px;right:auto;bottom:4px;border:6px solid transparent;border-top:10px solid #4a7fd0;border-bottom:0}
+ body.ps-page .ps-under{grid-column:1;margin:var(--space-4) 0 0}
+ body.portfolio-template.ps-page .original-study ul.thumb-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+ body.ps-page .ps-under::before,body.ps-page .ps-under::after{content:none}
+ body.ps-page .ps-pay{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.ps-page .ps-price:nth-child(odd){border-left:0}
+ body.ps-page .ps-price:nth-child(n+3){border-top:1.5px solid var(--ps-ink)}
+ body.ps-page .ps-canvas{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"prod prod" "prob cust" "host guest" "part part" "cost rev"}
+ body.ps-page .original-study ol.ps-area{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.ps-page .ps-area li:nth-child(3)::before,body.ps-page .ps-area li:nth-child(3)::after{content:none}
+}
+@media(max-width:700px){
+ body.portfolio-template.case-study.ps-page .original-study .ps-four > .rc7-card{grid-column:1/-1}
+ body.ps-page .ps-two,body.ps-page .ps-pay,body.ps-page .ps-canvas,body.ps-page .ps-need,body.ps-page .ps-pair{grid-template-columns:minmax(0,1fr)}
+ body.portfolio-template.ps-page .original-study ul.thumb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.ps-page .ps-side{padding:var(--space-4)}
+ body.ps-page .ps-price + .ps-price{border-left:0;border-top:1.5px solid var(--ps-ink)}
+ body.ps-page .ps-canvas{grid-template-areas:"prod" "prob" "cust" "host" "guest" "part" "cost" "rev"}
+ body.ps-page .ps-cell{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:var(--space-4);padding:var(--space-4)}
+ body.ps-page .original-study .ps-cell .ps-ic{grid-row:1/9;width:72px;height:64px}
+ body.ps-page .ps-cell > :not(.ps-ic){grid-column:2}
+ body.ps-page .original-study ol.ps-area{grid-template-columns:minmax(0,1fr);gap:var(--space-5)}
+ body.ps-page .ps-area li{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:var(--space-4)}
+ body.ps-page .original-study .ps-area .ps-ic{grid-row:1/3;width:88px;height:80px;margin:0}
+ body.ps-page .ps-area li b{align-self:end}
+ body.ps-page .ps-area li + li::before,body.ps-page .ps-area li + li::after{content:none}
+ body.ps-page .ps-need{gap:var(--space-4)}
+ body.ps-page .ps-need-head{display:none}
+ body.ps-page .ps-bars li{grid-template-columns:66px minmax(0,1fr)}
+ body.portfolio-template.case-study.ps-page .original-study .ps-n{font-size:27px}
+}
+
 /* Lazy and Pleasant Street openings: the Rancourt case look, in Lazy colours */
 body.case-study.tint-lazy .opening{--font-body:Inter,sans-serif;--body-weight:350}
 body.case-study.tint-lazy .opening :is(.project-subtitle,.case-context,.case-facts dt,.case-facts dd,.video-open,.video-open-label strong,.video-open-label span){font-family:Inter,sans-serif}
