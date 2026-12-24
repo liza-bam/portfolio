@@ -3,6 +3,7 @@
 <span data-homes="total">264,366</span> homes, <span data-homes="states">46</span> states (without Washington, DC).
 Counts what https://pleasant.vacations/maps/ counts: homes in the states on that map.
 """
+import gzip
 import json
 import re
 import sys
@@ -15,7 +16,9 @@ LIVE = sys.argv[2] if len(sys.argv) > 2 else "https://pleasant.vacations/"
 
 def load(path):
     with urlopen(Request(LIVE + path, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as response:
-        return json.load(response)
+        body = response.read()
+    # The live files are stored gzipped and arrive so even when not asked for.
+    return json.loads(gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body)
 
 
 counts = load(load("manifest.json")["summary"])["states"]
