@@ -68,6 +68,16 @@
       "image": "assets/og/pleasant-street-20261130.jpg"
     },
     {
+      "slug": "zy",
+      "title": "Zy",
+      "summary": "One website builder for many trades.",
+      "art": "assets/covers/zy.webp",
+      "pages": [
+        "zy.html"
+      ],
+      "image": "assets/og/zy-20261226.jpg"
+    },
+    {
       "slug": "looped-in",
       "title": "Looped In",
       "summary": "College life, connections and rewards.",

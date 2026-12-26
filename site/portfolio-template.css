@@ -832,6 +832,7 @@ body.portfolio-template.case-study.tint-alare .original-study .al-suggestions .r
 
 /* Lazy page tint: mint sheet, lagoon-tinted canvas, teal accent. */
 body.case-study.tint-lazy{--sheet:#eefaf6;--canvas:#d7f1ea;--dot:#9fd6c9;--accent:#068b88;--accent-text:#077a78;--accent-dark:#05605e;--accent-tint:#dff5ef;--border-subtle:#bfe0d7;--rule:#b0d8cd;--band:#e4f6f1}
+body.case-study.tint-zy{--sheet:#f3f8fa;--canvas:#dfecf0;--dot:#b3cdd6;--accent:#0b6e86;--accent-text:#0b6e86;--accent-dark:#084f61;--accent-tint:#e2f0f4;--border-subtle:#cbdfe6;--rule:#b9d3dc;--band:#eaf3f6}
 /* Live embed inside a figure panel (wireframes, prototypes). */
 body.portfolio-template .case-embed{border-top:1px solid var(--border-subtle);background:#fff}
 body.portfolio-template .case-embed iframe{display:block;width:100%;height:min(78vh,760px);border:0}
@@ -1561,3 +1562,12 @@ body.portfolio-template.case-study.tint-diagrams .dm-rule{margin:0;padding:8px 1
 body.portfolio-template.case-study.tint-diagrams .dm-rule span{display:block;font:400 12px/1.3 var(--font-body);color:#5f6468}
 body.portfolio-template.case-study.tint-diagrams .dm-icons{display:flex;flex-wrap:wrap;gap:8px}
 body.portfolio-template.case-study.tint-diagrams .dm-icons img{width:28px;height:28px;object-fit:contain}
+
+/* Zy case: three numbers in red, a two-column table, three lessons. */
+body.portfolio-template.case-study.tint-zy .original-study .zy-numbers{margin:0 0 var(--space-4)}
+body.portfolio-template.case-study.tint-zy .original-study .zy-numbers > .rc7-card .ps-vis{justify-content:flex-start;background:var(--surface)}
+body.portfolio-template.case-study.tint-zy .original-study .zy-numbers .ps-big{color:#d90b3c}
+body.portfolio-template.tint-zy .zy-wants thead th:is(:first-child,:nth-child(2)){width:50%}
+body.ps-page.tint-zy .original-study .ps-pair img{aspect-ratio:1800/1612}
+@media(min-width:1001px){body.tint-zy .case-lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+body.tint-zy .case-lesson-card{border-radius:0}
